@@ -55,6 +55,16 @@ T = {
  "flour":[364,10.3,1.0,0.16,0.09,0.4,0.02,0.4,0,76.3,2.7,0.27,2,107,15,4.6,22,108,0.7,0,0,0,0.06,0.3,0.79,0.49,5.9,0.04,183,0],
  "sugar":[387,0,0,0,0,0,0,0,0,100,0,100,1,2,1,0.05,0,0,0,0,0,0,0,0,0,0.02,0,0,0,0],
  "baking_powder":[53,0,0,0,0,0,0,0,0,27.7,0.2,0,10600,20,5876,11,27,7900,0,0,0,0,0,0,0,0,0,0,0,0],
+ "apple_cider":[46,0.1,0.13,0.02,0.01,0.04,0.01,0.03,0,11.3,0.2,9.6,4,101,8,0.12,5,7,0.02,0,0.9,0,0.01,0,0.02,0.02,0.07,0.02,0,0],
+ "applesauce":[42,0.17,0.1,0.02,0,0.03,0.01,0.02,0,11.3,1.1,9.4,2,74,3,0.12,3,6,0.03,1,0.5,0,0.2,0.6,0.03,0.03,0.08,0.03,1,0],
+ "apple":[48,0.27,0.13,0.02,0.01,0.04,0.01,0.03,0,12.8,1.3,10.1,0,90,5,0.07,4,11,0.05,2,4,0,0.05,0.6,0.02,0.03,0.09,0.04,0,0],
+ "brown_sugar":[380,0.12,0,0,0,0,0,0,0,98.1,0,97,28,133,83,0.71,9,4,0.03,0,0,0,0,0,0.01,0,0.08,0.04,1,0],
+ "veg_oil":[884,0,100,7.4,63.3,28.1,9.1,18.6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17.5,71.3,0,0,0,0,0,0],
+ "allspice":[263,6.1,8.7,2.6,0.7,2.4,0,2.4,0,72.1,21.6,0,77,1044,661,7.06,135,113,1.0,27,39.2,0,0,0,0.1,0.06,2.86,0.21,36,0],
+ "cloves":[274,6,13,4,1.4,3.6,0,3.6,0,65.5,33.9,2.4,277,1020,632,11.8,259,104,2.3,8,0.2,0,8.8,141.8,0.16,0.22,1.56,0.39,25,0],
+ "nutmeg":[525,5.8,36.3,25.9,3.2,0.35,0,0.35,0,49.3,20.8,3,16,350,184,3.04,183,213,2.15,5,3,0,0,0,0.35,0.06,1.3,0.16,76,0],
+ "baking_soda":[0,0,0,0,0,0,0,0,0,0,0,0,27360,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+ "butter":[717,0.85,81.1,51.4,21,3,0.3,2.7,215,0.06,0,0.06,11,24,24,0.02,2,24,0.09,684,0,0,2.3,7,0.01,0.03,0.04,0,3,0.17],
  "water":[0]*30,
 }
 # flags used by the app for diets/avoid: meat poultry fish shellfish egg dairy gluten grain legume sugar honey nut sesame fodmap liq
@@ -63,15 +73,15 @@ F = {
  "feta":["dairy"],"greek_yogurt":["dairy"],"yogurt":["dairy"],"chickpeas":["legume","fodmap"],"red_lentils":["legume","fodmap"],
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
- "almonds":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
+ "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
  "lemon_juice":["liq"],"vinegar":["liq"],"water":["liq"],
 }
 
-def I(name,q,u,g,key): return dict(n=name,q=q,u=u,g=g,k=key)
+def I(name,q,u,g,key,opt=False): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt)
 
 R = []
-def add(id,title,cat,serves,active,total,icon,ing,steps,notes="",yu="servings"):
-    R.append(dict(id=id,title=title,cat=cat,serves=serves,active=active,total=total,icon=icon,ing=ing,steps=steps,notes=notes,yu=yu))
+def add(id,title,cat,serves,active,total,icon,ing,steps,notes="",yu="servings",src="Claude",med=True,url=None,default=None):
+    R.append(dict(id=id,title=title,cat=cat,serves=serves,active=active,total=total,icon=icon,ing=ing,steps=steps,notes=notes,yu=yu,src=src,med=med,url=url,default=default))
 
 add("lemon-chicken-chickpeas","Lemon Chicken with Chickpeas & Spinach","entrees",2,15,35,"skillet",[
  I("boneless skinless chicken thighs",0.75,"lb",340,"chicken_thigh"),
@@ -335,16 +345,50 @@ add("tzatziki","Tzatziki","appendix",4,10,10,"bowl",[
  ("Chill","Refrigerate at least 30 minutes.",1800)],
  notes="Keeps 4 days in the fridge.")
 
+add("apple-cider-spice-muffins","Apple Cider Spice Muffins","desserts",12,40,70,"muffin",[
+ I("fresh apple cider (not hard cider or apple cider vinegar)",0.75,"cup",180,"apple_cider"),
+ I("all-purpose flour",1.75,"cup",219,"flour"),
+ I("baking powder",1,"tsp",4.6,"baking_powder"),
+ I("baking soda",0.5,"tsp",2.3,"baking_soda"),
+ I("salt",0.75,"tsp",4.5,"salt"),
+ I("ground cinnamon",2,"tsp",5.2,"cinnamon"),
+ I("ground allspice",0.25,"tsp",0.5,"allspice"),
+ I("ground cloves",0.25,"tsp",0.5,"cloves"),
+ I("ground nutmeg",0.25,"tsp",0.55,"nutmeg"),
+ I("vegetable oil or melted coconut oil",0.5,"cup",113,"veg_oil"),
+ I("light or dark brown sugar",0.5,"cup",100,"brown_sugar"),
+ I("granulated sugar",0.5,"cup",100,"sugar"),
+ I("large eggs, room temperature",2,"",100,"egg"),
+ I("unsweetened applesauce",0.25,"cup",60,"applesauce"),
+ I("peeled and shredded apple (about 1½–2 apples)",1.5,"cup",210,"apple"),
+ I("chopped walnuts (optional)",0.75,"cup",90,"walnuts",opt=True),
+ I("granulated sugar, for the topping",0.5,"cup",100,"sugar"),
+ I("ground cinnamon, for the topping",1.5,"tsp",3.9,"cinnamon"),
+ I("unsalted butter, melted, for the topping",2,"tbsp",28,"butter")],[
+ ("Reduce the cider","Simmer {0} in a small saucepan over medium heat, stirring now and then, until it reduces to about a third of its volume (¼ cup for a full batch), about 20 minutes. It will darken but not thicken much. Pour into a heat-safe cup and cool to room temperature. The fridge speeds this up.",1200),
+ ("Heat the oven","Heat the oven to 425°F (220°C). Grease a muffin pan or line it with liners.",0),
+ ("Mix the dry ingredients","In a large bowl, whisk {1}, {2}, {3}, {4}, {5}, {6}, {7} and {8}.",0),
+ ("Mix the wet ingredients","In a medium bowl, whisk {9}, {10}, {11}, {12}, {13} and the cooled cider. Pour into the dry ingredients and whisk until just combined. Fold in {14} and {15}.",0),
+ ("Fill the pan","Divide the batter between the cups, filling each one to the top.",0),
+ ("Bake hot","Bake 5 minutes at 425°F.",300),
+ ("Lower the heat","Without opening the oven, lower it to 350°F (175°C). Bake 15–16 minutes more, until a toothpick in the center comes out clean.",930),
+ ("Cool","Cool in the pan on a rack for 10 minutes, then move the muffins to the rack.",600),
+ ("Add the topping","Mix {16} and {17} in a bowl. Brush the top of each warm muffin with {18}, then dip it in the cinnamon sugar. For a full coat, peel off the liner and roll the whole muffin.",0)],
+ notes="Use fresh apple cider from the refrigerated produce section, not hard cider or apple cider vinegar. No applesauce: use mashed banana, sour cream or plain yogurt. Mini muffins: makes about 30; bake at 350°F the whole time for 11–13 minutes. The reduced cider keeps 3 days in the fridge. Muffins keep 3 days at room temperature or 1 week in the fridge, and freeze for 3 months. The coating gets sticky by day 2. Nutrition does not include the optional walnuts.",
+ yu="muffins",src="Sally's Baking Addiction",med=False,url="https://sallysbakingaddiction.com/apple-cider-spice-muffins/",default=12)
+
 out = []
 for r in R:
     tot = [0.0]*30
     for ing in r["ing"]:
+        if ing.get("opt"): continue
         row = T[ing["k"]]
         for i in range(30): tot[i] += row[i]*ing["g"]/100
     nut = {K[i]: round(tot[i]/r["serves"], 3) for i in range(30)}
     ings = [dict(n=i["n"],q=i["q"],u=i["u"],g=i["g"],f=F.get(i["k"],[])) for i in r["ing"]]
     steps = [dict(t=t,x=x,s=s) for t,x,s in r["steps"]]
     out.append(dict(id=r["id"],title=r["title"],cat=r["cat"],serves=r["serves"],yu=r["yu"],active=r["active"],total=r["total"],
-        icon=r["icon"],src="Claude",page=None,med=True,tags=[],ing=ings,steps=steps,notes=r["notes"],nut=nut,photo=None))
-json.dump(out,open("/home/claude/kb/recipes.json","w"),indent=0)
+        icon=r["icon"],src=r["src"],page=None,med=r["med"],tags=[],ing=ings,steps=steps,notes=r["notes"],nut=nut,photo=None,**({"url":r["url"]} if r["url"] else {}),**({"default":r["default"]} if r["default"] else {})))
+import os
+json.dump(out,open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","recipes.json"),"w"),indent=0)
 for o in out: print(o["title"], round(o["nut"]["kcal"]), "kcal", round(o["nut"]["prot"],1),"P", round(o["nut"]["fib"],1),"fib", round(o["nut"]["na"]),"Na")

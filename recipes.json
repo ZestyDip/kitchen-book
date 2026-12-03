@@ -2450,5 +2450,262 @@
 "b12": 0.45
 },
 "photo": null
+},
+{
+"id": "apple-cider-spice-muffins",
+"title": "Apple Cider Spice Muffins",
+"cat": "desserts",
+"serves": 12,
+"yu": "muffins",
+"active": 40,
+"total": 70,
+"icon": "muffin",
+"src": "Sally's Baking Addiction",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "fresh apple cider (not hard cider or apple cider vinegar)",
+"q": 0.75,
+"u": "cup",
+"g": 180,
+"f": [
+"fodmap",
+"liq"
+]
+},
+{
+"n": "all-purpose flour",
+"q": 1.75,
+"u": "cup",
+"g": 219,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baking powder",
+"q": 1,
+"u": "tsp",
+"g": 4.6,
+"f": []
+},
+{
+"n": "baking soda",
+"q": 0.5,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.75,
+"u": "tsp",
+"g": 4.5,
+"f": []
+},
+{
+"n": "ground cinnamon",
+"q": 2,
+"u": "tsp",
+"g": 5.2,
+"f": []
+},
+{
+"n": "ground allspice",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"f": []
+},
+{
+"n": "ground cloves",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"f": []
+},
+{
+"n": "ground nutmeg",
+"q": 0.25,
+"u": "tsp",
+"g": 0.55,
+"f": []
+},
+{
+"n": "vegetable oil or melted coconut oil",
+"q": 0.5,
+"u": "cup",
+"g": 113,
+"f": [
+"liq"
+]
+},
+{
+"n": "light or dark brown sugar",
+"q": 0.5,
+"u": "cup",
+"g": 100,
+"f": [
+"sugar"
+]
+},
+{
+"n": "granulated sugar",
+"q": 0.5,
+"u": "cup",
+"g": 100,
+"f": [
+"sugar"
+]
+},
+{
+"n": "large eggs, room temperature",
+"q": 2,
+"u": "",
+"g": 100,
+"f": [
+"egg"
+]
+},
+{
+"n": "unsweetened applesauce",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "peeled and shredded apple (about 1\u00bd\u20132 apples)",
+"q": 1.5,
+"u": "cup",
+"g": 210,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chopped walnuts (optional)",
+"q": 0.75,
+"u": "cup",
+"g": 90,
+"f": [
+"nut"
+]
+},
+{
+"n": "granulated sugar, for the topping",
+"q": 0.5,
+"u": "cup",
+"g": 100,
+"f": [
+"sugar"
+]
+},
+{
+"n": "ground cinnamon, for the topping",
+"q": 1.5,
+"u": "tsp",
+"g": 3.9,
+"f": []
+},
+{
+"n": "unsalted butter, melted, for the topping",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Reduce the cider",
+"x": "Simmer {0} in a small saucepan over medium heat, stirring now and then, until it reduces to about a third of its volume (\u00bc cup for a full batch), about 20 minutes. It will darken but not thicken much. Pour into a heat-safe cup and cool to room temperature. The fridge speeds this up.",
+"s": 1200
+},
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 425\u00b0F (220\u00b0C). Grease a muffin pan or line it with liners.",
+"s": 0
+},
+{
+"t": "Mix the dry ingredients",
+"x": "In a large bowl, whisk {1}, {2}, {3}, {4}, {5}, {6}, {7} and {8}.",
+"s": 0
+},
+{
+"t": "Mix the wet ingredients",
+"x": "In a medium bowl, whisk {9}, {10}, {11}, {12}, {13} and the cooled cider. Pour into the dry ingredients and whisk until just combined. Fold in {14} and {15}.",
+"s": 0
+},
+{
+"t": "Fill the pan",
+"x": "Divide the batter between the cups, filling each one to the top.",
+"s": 0
+},
+{
+"t": "Bake hot",
+"x": "Bake 5 minutes at 425\u00b0F.",
+"s": 300
+},
+{
+"t": "Lower the heat",
+"x": "Without opening the oven, lower it to 350\u00b0F (175\u00b0C). Bake 15\u201316 minutes more, until a toothpick in the center comes out clean.",
+"s": 930
+},
+{
+"t": "Cool",
+"x": "Cool in the pan on a rack for 10 minutes, then move the muffins to the rack.",
+"s": 600
+},
+{
+"t": "Add the topping",
+"x": "Mix {16} and {17} in a bowl. Brush the top of each warm muffin with {18}, then dip it in the cinnamon sugar. For a full coat, peel off the liner and roll the whole muffin.",
+"s": 0
+}
+],
+"notes": "Use fresh apple cider from the refrigerated produce section, not hard cider or apple cider vinegar. No applesauce: use mashed banana, sour cream or plain yogurt. Mini muffins: makes about 30; bake at 350\u00b0F the whole time for 11\u201313 minutes. The reduced cider keeps 3 days in the fridge. Muffins keep 3 days at room temperature or 1 week in the fridge, and freeze for 3 months. The coating gets sticky by day 2. Nutrition does not include the optional walnuts.",
+"nut": {
+"kcal": 294.427,
+"prot": 3.068,
+"fat": 12.365,
+"sfa": 2.208,
+"mufa": 6.783,
+"pufa": 2.965,
+"n3": 0.88,
+"n6": 2.035,
+"chol": 36.017,
+"carb": 44.123,
+"fib": 1.241,
+"sug": 28.531,
+"na": 254.302,
+"k": 82.0,
+"ca": 48.109,
+"fe": 1.205,
+"mg": 8.222,
+"p": 71.335,
+"zn": 0.27,
+"vA": 29.824,
+"vC": 0.907,
+"vD": 0.167,
+"vE": 1.841,
+"vK": 7.388,
+"b1": 0.157,
+"b2": 0.142,
+"b3": 1.134,
+"b6": 0.038,
+"fol": 37.623,
+"b12": 0.078
+},
+"photo": null,
+"url": "https://sallysbakingaddiction.com/apple-cider-spice-muffins/",
+"default": 12
 }
 ]

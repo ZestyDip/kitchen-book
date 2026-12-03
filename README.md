@@ -15,10 +15,11 @@ Kendra's personal recipe app. A static web app served by GitHub Pages and instal
   "id": "kebab-case-id",
   "title": "Dish name",
   "cat": "entrees | lunches | soups | appetizers | sides | desserts | appendix",
-  "serves": 2, "yu": "servings",          // yu "tsp" for spice blends
+  "serves": 2, "yu": "servings",          // yu: "tsp", "muffins", etc. Optional "default": starting count
+  "url": "https://... (optional, web source)",
   "active": 15, "total": 35,               // minutes
-  "icon": "skillet | pot | wrap | olive | leaf | pear | jar | lemon | fish | bowl",
-  "src": "Claude" or "The Encyclopedia of Mediterranean", "page": 123,
+  "icon": "skillet | pot | wrap | olive | leaf | pear | jar | lemon | fish | bowl | muffin",
+  "src": "Claude", "The Encyclopedia of Mediterranean" or a site name, "page": 123,
   "med": true, "tags": [],                 // tags: "salad", "meatsub"
   "ing": [{"n": "name, prep", "q": 0.75, "u": "lb|oz|cup|tbsp|tsp|can (15 oz)|", "g": 340, "f": ["poultry"]}],
   "steps": [{"t": "Step title", "x": "Text with {0} ingredient placeholders", "s": 600}],

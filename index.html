@@ -182,6 +182,7 @@ const ICONS={
  lemon:'<path d="M8 24c0-9 7-15 16-15s16 6 16 15-7 15-16 15S8 33 8 24z"/><path d="M5 24h3M40 24h3"/><path d="M17 20c2-3 5-4 8-4"/>',
  fish:'<path d="M5 24c8-10 23-10 31 0-8 10-23 10-31 0z"/><path d="M36 24l8-7v14z"/><circle cx="13" cy="22" r="1.5"/><path d="M20 18c2 4 2 8 0 12"/>',
  bowl:'<path d="M6 23h36a18 18 0 0 1-36 0z"/><path d="M13 23c2-6 6-9 11-9s9 3 11 9"/><path d="M19 15l-4-7M29 15l4-7"/>',
+ muffin:'<path d="M12 26h24l-3 15H15z"/><path d="M18 26l1 15M24 26v15M30 26l-1 15"/><path d="M10 26c-2-7 4-12 9-11 1-5 9-6 11-1 6-1 10 6 8 12z"/>',
  book:'<path d="M8 10h14a4 4 0 0 1 4 4v26a3 3 0 0 0-3-3H8zM40 10H28a4 4 0 0 0-4 4v26a3 3 0 0 1 3-3h13z"/>'
 };
 const ico=k=>`<svg viewBox="0 0 48 48" class="ic" aria-hidden="true">${ICONS[k]||ICONS.bowl}</svg>`;
@@ -235,7 +236,11 @@ function amt(i,m){const q=i.q*m,g=(i.g||0)*m,u=i.u||'';
   if(u==='lb'||u==='oz')return Math.round(g)+' g'}
  const n=frac(q);if(!u)return n;const pl=q>1&&(u==='cup'||u==='lb')?u+'s':u;return n+' '+pl}
 const stepText=(x,m,r)=>esc(x).replace(/\{(\d+)\}/g,(_,k)=>{const i=r.ing[+k];return i?`<span class="amt">${esc(amt(i,m))}</span> ${esc(i.n)}`:''});
-const defServ=r=>r.cat==='appendix'?r.serves:2;
+const defServ=r=>r.default||(r.cat==='appendix'?r.serves:2);
+const yuP=r=>r.yu==='tsp'?'teaspoons':(r.yu||'servings');
+const yuS=r=>yuP(r)==='teaspoons'?'teaspoon':yuP(r).replace(/s$/,'');
+const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+const srcText=r=>!r.src||r.src==='Claude'?'':(r.src+(r.page?', p. '+r.page:''));
 const mins=m=>m>=60?Math.floor(m/60)+' hr'+(m%60?' '+m%60+' min':''):m+' min';
 const photos={};
 const photoUrl=r=>photos[r.id]||(r.photo&&/^[A-Za-z0-9_.-]+$/.test(r.photo)?'photos/'+r.photo:null);
@@ -257,7 +262,7 @@ function renderList(){const {out,terms}=visible();
  hint.textContent=terms.length>1?`${out.length} recipes · best matches for all ${terms.length} ingredients first`:`${out.length} recipe${out.length===1?'':'s'}`;
  $('#list').innerHTML=out.length?out.map(({r,rare,ds,h})=>{const n=r.nut||{};
   const show=ds.filter(d=>['vegan','vegetarian','pescatarian','glutenfree','highprotein'].includes(d)).slice(0,3);
-  const src=r.src&&r.src!=='Claude'?`Book${r.page?' p. '+esc(r.page):''} · `:'';
+  const src=srcText(r)?esc(srcText(r))+' · ':'';
   return `<button class="card${rare?' dim':''}" data-id="${esc(r.id)}">${thumb(r,'thumb')}<span class="tx"><h3>${esc(r.title)}</h3>
   <span class="meta">${src}${esc(mins(r.total||0))} · ${Math.round(n.kcal||0)} cal · ${Math.round(n.prot||0)}g protein</span>
   <span class="badges">${rare?`<span class="b warn">Rarely: ${esc(h.map(x=>x.a.name).join(', '))}</span>`:''}${show.map(d=>`<span class="b">${dName(d)}</span>`).join('')}</span></span></button>`}).join('')
@@ -273,7 +278,7 @@ function nutRows(n){const v=Object.assign({},n,{net:Math.max(0,(n.carb||0)-(n.fi
   return `<div class="nr${sub?' sub':''}"><span>${lab}</span><span class="v">${val} ${u}${pct!==null?` · ${pct}%`:''}</span><span class="m">${pct!==null?`<i style="width:${Math.min(100,pct)}%"></i>`:''}</span></div>`}).join('')}</div>`).join('')}
 function renderRecipe(){const r=recipes.find(x=>x.id===openId);const el=$('#rs');if(!r){el.classList.remove('on');return}
  const m=serv/r.serves,n=r.nut||{},h=hits(r),hitIx=new Set(h.flatMap(x=>x.ingHit)),ds=diets(r);
- const src=r.src&&r.src!=='Claude'?`${esc(r.src)}${r.page?', p. '+esc(r.page):''}`:'Made with Claude';
+ const src=srcText(r)?(r.url&&/^https:\/\//.test(r.url)?`<a href="${esc(r.url)}" target="_blank" rel="noopener" style="color:inherit">${esc(srcText(r))}</a>`:esc(srcText(r))):'Made with Claude';
  el.innerHTML=`<div class="bar"><button class="ib" data-act="close" aria-label="Back">←</button><span class="t">${esc(r.title)}</span>
  <button class="ib" data-act="cook" aria-label="Cook mode" title="Cook mode">▶</button></div>
  <div class="wrap"><div class="hero" style="background:var(--c-${esc(r.cat)},var(--c-all))">${photoUrl(r)?`<img src="${photoUrl(r)}" alt="${esc(r.title)}">`:`<div class="big">${ico(r.icon)}</div>`}
@@ -281,9 +286,9 @@ function renderRecipe(){const r=recipes.find(x=>x.id===openId);const el=$('#rs')
  <h1 class="rt">${esc(r.title)}</h1>
  <div class="meta">${catName(r.cat)} · ${esc(mins(r.active||0))} active · ${esc(mins(r.total||0))} total · ${src}</div>
  ${h.length?`<div class="row"><span class="b warn">Contains ${esc(h.map(x=>x.a.name).join(', '))}</span></div>`:''}
- <div class="row"><span class="lbl">${r.yu==='tsp'?'Teaspoons':'Servings'}</span><span class="step"><button data-act="minus" aria-label="Fewer">−</button><output>${serv}</output><button data-act="plus" aria-label="More">+</button></span>
+ <div class="row"><span class="lbl">${cap(yuP(r))}</span><span class="step"><button data-act="minus" aria-label="Fewer">−</button><output>${serv}</output><button data-act="plus" aria-label="More">+</button></span>
  <span class="seg" role="group" aria-label="Units"><button data-u="us" aria-pressed="${settings.units!=='metric'}">US</button><button data-u="metric" aria-pressed="${settings.units==='metric'}">Metric</button></span></div>
- <div class="lbl">Per ${r.yu==='tsp'?'teaspoon':'serving'}</div>
+ <div class="lbl">Per ${yuS(r)}</div>
  <div class="nut"><div><b>${Math.round(n.kcal||0)}</b><span>Calories</span></div><div><b>${Math.round(n.prot||0)}g</b><span>Protein</span></div><div><b>${Math.round(n.carb||0)}g</b><span>Carbs</span></div><div><b>${Math.round(n.fat||0)}g</b><span>Fat</span></div><div><b>${Math.round(n.fib||0)}g</b><span>Fiber</span></div></div>
  <details class="full"><summary>Full nutrition</summary>${nutRows(n)}<div class="src">Estimated from ingredient weights using USDA reference values. % is of daily value.</div></details>
  <div class="badges" style="margin-top:10px">${ds.map(d=>`<span class="b">${dName(d)}</span>`).join('')}</div>
@@ -309,7 +314,7 @@ setInterval(()=>{let any=false;for(const k in timers){any=true;const t=timers[k]
 async function openCook(){cookI=0;renderCook();$('#cook').classList.add('on');try{wake=await navigator.wakeLock?.request('screen')}catch(e){wake=null}}
 function closeCook(){$('#cook').classList.remove('on');try{wake&&wake.release()}catch(e){}wake=null}
 function renderCook(){const r=recipes.find(x=>x.id===openId);if(!r)return;const s=r.steps[cookI],m=serv/r.serves;
- $('#cook').innerHTML=`<div class="bar"><button class="ib" data-act="cookx" aria-label="Close cook mode">✕</button><span class="t">${esc(r.title)}</span><span class="cn">${serv} ${r.yu==='tsp'?'tsp':'servings'}</span></div>
+ $('#cook').innerHTML=`<div class="bar"><button class="ib" data-act="cookx" aria-label="Close cook mode">✕</button><span class="t">${esc(r.title)}</span><span class="cn">${serv} ${serv===1?yuS(r):yuP(r)}</span></div>
  <div class="wrap"><div class="cn">Step ${cookI+1} of ${r.steps.length}</div><h2 class="ct">${esc(s.t)}</h2><div class="cx">${stepText(s.x,m,r)}</div>
  ${s.s?`<button class="tm" data-tm="${cookI}">${tmLabel(cookI,s.s)}</button>`:''}
  <div class="cnav"><button class="btn alt" data-act="prev" ${cookI?'':'disabled style="opacity:.4"'}>Back</button><button class="btn" data-act="${cookI<r.steps.length-1?'next':'cookx'}">${cookI<r.steps.length-1?'Next':'Finish'}</button></div></div>`;tmClass()}
@@ -344,7 +349,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing
  if(t.dataset.del){settings.custom=settings.custom.filter(x=>x.id!==t.dataset.del);saveSettings();renderAvoid();renderList();return}
  const a=t.dataset.act;const r=recipes.find(x=>x.id===openId);
  if(a==='close')closeRecipe();
- else if(a==='plus'&&r){serv=Math.min(r.cat==='appendix'?48:12,serv+1);renderRecipe()}
+ else if(a==='plus'&&r){serv=Math.min(Math.max(12,r.serves*3),serv+1);renderRecipe()}
  else if(a==='minus'&&r){serv=Math.max(1,serv-1);renderRecipe()}
  else if(a==='cook')openCook();
  else if(a==='cookx')closeCook();
