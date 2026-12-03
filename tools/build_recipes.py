@@ -65,6 +65,11 @@ T = {
  "nutmeg":[525,5.8,36.3,25.9,3.2,0.35,0,0.35,0,49.3,20.8,3,16,350,184,3.04,183,213,2.15,5,3,0,0,0,0.35,0.06,1.3,0.16,76,0],
  "baking_soda":[0,0,0,0,0,0,0,0,0,0,0,0,27360,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
  "butter":[717,0.85,81.1,51.4,21,3,0.3,2.7,215,0.06,0,0.06,11,24,24,0.02,2,24,0.09,684,0,0,2.3,7,0.01,0.03,0.04,0,3,0.17],
+ "milk":[61,3.15,3.25,1.87,0.81,0.2,0.08,0.12,10,4.8,0,5.05,43,132,113,0.03,10,84,0.37,46,0,1.3,0.07,0.3,0.05,0.17,0.09,0.04,5,0.45],
+ "yeast":[325,40.4,7.6,1.0,4.3,0,0,0,0,41.2,26.9,0,51,955,30,2.17,54,637,7.94,0,0.3,0,0,0,10.99,4.0,40.2,1.5,2340,0.04],
+ "vanilla":[288,0.06,0.06,0.01,0.01,0,0,0,0,12.7,0,12.7,9,148,11,0.12,12,6,0.11,0,0,0,0,0,0.01,0.1,0.43,0.03,0,0],
+ "maple_syrup":[260,0.04,0.06,0.01,0.02,0.01,0,0.01,0,67,0,60.5,12,212,102,0.11,21,2,1.47,0,0,0,0,0,0.07,1.27,0.08,0,0,0],
+ "bacon":[541,37,42,14,18.5,4.5,0.3,4.2,110,1.4,0,0,1717,565,11,1.4,34,533,3.5,11,0,0.4,0.3,0,0.4,0.25,10.6,0.35,2,1.2],
  "water":[0]*30,
 }
 # flags used by the app for diets/avoid: meat poultry fish shellfish egg dairy gluten grain legume sugar honey nut sesame fodmap liq
@@ -73,7 +78,7 @@ F = {
  "feta":["dairy"],"greek_yogurt":["dairy"],"yogurt":["dairy"],"chickpeas":["legume","fodmap"],"red_lentils":["legume","fodmap"],
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
- "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
+ "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
  "lemon_juice":["liq"],"vinegar":["liq"],"water":["liq"],
 }
 
@@ -376,6 +381,35 @@ add("apple-cider-spice-muffins","Apple Cider Spice Muffins","desserts",12,40,70,
  ("Add the topping","Mix {16} and {17} in a bowl. Brush the top of each warm muffin with {18}, then dip it in the cinnamon sugar. For a full coat, peel off the liner and roll the whole muffin.",0)],
  notes="Use fresh apple cider from the refrigerated produce section, not hard cider or apple cider vinegar. No applesauce: use mashed banana, sour cream or plain yogurt. Mini muffins: makes about 30; bake at 350°F the whole time for 11–13 minutes. The reduced cider keeps 3 days in the fridge. Muffins keep 3 days at room temperature or 1 week in the fridge, and freeze for 3 months. The coating gets sticky by day 2. Nutrition does not include the optional walnuts.",
  yu="muffins",src="Sally's Baking Addiction",med=False,url="https://sallysbakingaddiction.com/apple-cider-spice-muffins/",default=12)
+
+add("maple-bacon-doughnuts","Homemade Maple Bacon Doughnuts","desserts",12,50,130,"donut",[
+ I("whole milk, warmed to about 110°F (43°C)",1,"cup",244,"milk"),
+ I("active dry yeast",1,"tbsp",9,"yeast"),
+ I("granulated sugar",0.33,"cup",65,"sugar"),
+ I("large eggs",2,"",100,"egg"),
+ I("unsalted butter, melted and slightly cooled",6,"tbsp",85,"butter"),
+ I("pure vanilla extract",1,"tsp",4.2,"vanilla"),
+ I("ground nutmeg",0.25,"tsp",0.55,"nutmeg"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("all-purpose flour, plus more as needed",4,"cup",500,"flour"),
+ I("vegetable oil, for frying (1–2 quarts, enough to fill your pot about ⅓ deep)",None,"",120,"veg_oil"),
+ I("unsalted butter, for the icing",3,"tbsp",43,"butter"),
+ I("pure maple syrup",0.5,"cup",160,"maple_syrup"),
+ I("confectioners' sugar, sifted",1.75,"cup",195,"sugar"),
+ I("salt, for the icing",0.125,"tsp",0.75,"salt"),
+ I("maple extract (optional)",0.25,"tsp",1,"vanilla",opt=True),
+ I("slices cooked bacon, cut in half",12,"",96,"bacon")],[
+ ("Proof the yeast","In the bowl of a stand mixer, whisk {0}, {1} and {2}. Cover and let sit 5 minutes. It should be a little foamy on top. If it isn't, start again with fresh yeast.",300),
+ ("Make the dough","Add {3}, {4}, {5}, {6}, {7} and half of the {8}. Beat on low for 1 minute, scraping down the bowl. Add the rest of the flour and beat on medium until the dough pulls away from the sides, about 2 minutes. If it doesn't, add more flour 1 tablespoon at a time. The dough should stay slightly sticky. Without a mixer, use a wooden spoon or sturdy spatula.",120),
+ ("Knead","Beat 5–7 minutes more with the dough hook, or knead by hand on a lightly floured surface. If it gets too sticky, add flour 1 teaspoon at a time. It's ready when a poke slowly springs back, or when a small piece stretches thin enough to see light through without tearing.",420),
+ ("Rise","Put the dough in a lightly greased large bowl and turn to coat. Cover and leave somewhere warm until doubled, 1½–2 hours.",5400),
+ ("Shape","Punch down the dough and turn it out onto a lightly floured surface. Roll to ½ inch thick. Cut with a 3–3½ inch doughnut cutter, or a large and a small round cutter. Re-roll the scraps as needed.",0),
+ ("Rest","Set the doughnuts and holes on 1–2 baking sheets lined with parchment or silicone mats. Cover loosely and let them rest while the oil heats. Set a cooling rack over another baking sheet.",0),
+ ("Fry","Heat {9} in a large heavy pot over medium heat to 375°F (190°C). Fry 2–3 doughnuts at a time, about 1 minute per side. Fry the holes about 30 seconds per side. Lift out with a metal slotted spoon onto the rack. Turn off the heat when done.",60),
+ ("Make the icing","Melt {10} and {11} in a small saucepan over low heat, whisking now and then. Take off the heat and whisk in {12}, {13} and {14}.",0),
+ ("Ice and top","Dip each warm doughnut into the icing and set it back on the rack. The icing thickens quickly, so rewarm it over low heat as needed. Press {15} on top, or crumble it over. The icing sets in about 30 minutes.",1800)],
+ notes="Best the same day. Keeps 1–2 days in an airtight container at room temperature or in the fridge. Overnight: after kneading, refrigerate the covered dough 8–12 hours, then let it finish rising somewhere warm until doubled before shaping. Freezing: freeze shaped, unfried doughnuts up to 3 months, thaw at room temperature 4–5 hours, then fry. Or freeze fried, un-iced doughnuts up to 3 months, reheat, then ice. Whole milk or buttermilk make the most tender dough. Instant yeast rises a little faster. Let used oil cool, then bin it or reuse it. Don't pour it down the drain. Nutrition is per doughnut with its hole, assumes about 10 g of frying oil absorbed per doughnut, and leaves out the optional maple extract.",
+ yu="doughnuts",src="Sally's Baking Addiction",med=False,url="https://sallysbakingaddiction.com/homemade-maple-bacon-doughnuts/",default=12)
 
 out = []
 for r in R:

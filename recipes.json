@@ -2707,5 +2707,244 @@
 "photo": null,
 "url": "https://sallysbakingaddiction.com/apple-cider-spice-muffins/",
 "default": 12
+},
+{
+"id": "maple-bacon-doughnuts",
+"title": "Homemade Maple Bacon Doughnuts",
+"cat": "desserts",
+"serves": 12,
+"yu": "doughnuts",
+"active": 50,
+"total": 130,
+"icon": "donut",
+"src": "Sally's Baking Addiction",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "whole milk, warmed to about 110\u00b0F (43\u00b0C)",
+"q": 1,
+"u": "cup",
+"g": 244,
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "active dry yeast",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"f": []
+},
+{
+"n": "granulated sugar",
+"q": 0.33,
+"u": "cup",
+"g": 65,
+"f": [
+"sugar"
+]
+},
+{
+"n": "large eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"f": [
+"egg"
+]
+},
+{
+"n": "unsalted butter, melted and slightly cooled",
+"q": 6,
+"u": "tbsp",
+"g": 85,
+"f": [
+"dairy"
+]
+},
+{
+"n": "pure vanilla extract",
+"q": 1,
+"u": "tsp",
+"g": 4.2,
+"f": [
+"liq"
+]
+},
+{
+"n": "ground nutmeg",
+"q": 0.25,
+"u": "tsp",
+"g": 0.55,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "all-purpose flour, plus more as needed",
+"q": 4,
+"u": "cup",
+"g": 500,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "vegetable oil, for frying (1\u20132 quarts, enough to fill your pot about \u2153 deep)",
+"q": null,
+"u": "",
+"g": 120,
+"f": [
+"liq"
+]
+},
+{
+"n": "unsalted butter, for the icing",
+"q": 3,
+"u": "tbsp",
+"g": 43,
+"f": [
+"dairy"
+]
+},
+{
+"n": "pure maple syrup",
+"q": 0.5,
+"u": "cup",
+"g": 160,
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "confectioners' sugar, sifted",
+"q": 1.75,
+"u": "cup",
+"g": 195,
+"f": [
+"sugar"
+]
+},
+{
+"n": "salt, for the icing",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"f": []
+},
+{
+"n": "maple extract (optional)",
+"q": 0.25,
+"u": "tsp",
+"g": 1,
+"f": [
+"liq"
+]
+},
+{
+"n": "slices cooked bacon, cut in half",
+"q": 12,
+"u": "",
+"g": 96,
+"f": [
+"meat"
+]
+}
+],
+"steps": [
+{
+"t": "Proof the yeast",
+"x": "In the bowl of a stand mixer, whisk {0}, {1} and {2}. Cover and let sit 5 minutes. It should be a little foamy on top. If it isn't, start again with fresh yeast.",
+"s": 300
+},
+{
+"t": "Make the dough",
+"x": "Add {3}, {4}, {5}, {6}, {7} and half of the {8}. Beat on low for 1 minute, scraping down the bowl. Add the rest of the flour and beat on medium until the dough pulls away from the sides, about 2 minutes. If it doesn't, add more flour 1 tablespoon at a time. The dough should stay slightly sticky. Without a mixer, use a wooden spoon or sturdy spatula.",
+"s": 120
+},
+{
+"t": "Knead",
+"x": "Beat 5\u20137 minutes more with the dough hook, or knead by hand on a lightly floured surface. If it gets too sticky, add flour 1 teaspoon at a time. It's ready when a poke slowly springs back, or when a small piece stretches thin enough to see light through without tearing.",
+"s": 420
+},
+{
+"t": "Rise",
+"x": "Put the dough in a lightly greased large bowl and turn to coat. Cover and leave somewhere warm until doubled, 1\u00bd\u20132 hours.",
+"s": 5400
+},
+{
+"t": "Shape",
+"x": "Punch down the dough and turn it out onto a lightly floured surface. Roll to \u00bd inch thick. Cut with a 3\u20133\u00bd inch doughnut cutter, or a large and a small round cutter. Re-roll the scraps as needed.",
+"s": 0
+},
+{
+"t": "Rest",
+"x": "Set the doughnuts and holes on 1\u20132 baking sheets lined with parchment or silicone mats. Cover loosely and let them rest while the oil heats. Set a cooling rack over another baking sheet.",
+"s": 0
+},
+{
+"t": "Fry",
+"x": "Heat {9} in a large heavy pot over medium heat to 375\u00b0F (190\u00b0C). Fry 2\u20133 doughnuts at a time, about 1 minute per side. Fry the holes about 30 seconds per side. Lift out with a metal slotted spoon onto the rack. Turn off the heat when done.",
+"s": 60
+},
+{
+"t": "Make the icing",
+"x": "Melt {10} and {11} in a small saucepan over low heat, whisking now and then. Take off the heat and whisk in {12}, {13} and {14}.",
+"s": 0
+},
+{
+"t": "Ice and top",
+"x": "Dip each warm doughnut into the icing and set it back on the rack. The icing thickens quickly, so rewarm it over low heat as needed. Press {15} on top, or crumble it over. The icing sets in about 30 minutes.",
+"s": 1800
+}
+],
+"notes": "Best the same day. Keeps 1\u20132 days in an airtight container at room temperature or in the fridge. Overnight: after kneading, refrigerate the covered dough 8\u201312 hours, then let it finish rising somewhere warm until doubled before shaping. Freezing: freeze shaped, unfried doughnuts up to 3 months, thaw at room temperature 4\u20135 hours, then fry. Or freeze fried, un-iced doughnuts up to 3 months, reheat, then ice. Whole milk or buttermilk make the most tender dough. Instant yeast rises a little faster. Let used oil cool, then bin it or reuse it. Don't pour it down the drain. Nutrition is per doughnut with its hole, assumes about 10 g of frying oil absorbed per doughnut, and leaves out the optional maple extract.",
+"nut": {
+"kcal": 506.349,
+"prot": 9.344,
+"fat": 23.962,
+"sfa": 8.069,
+"mufa": 10.597,
+"pufa": 3.857,
+"n3": 0.999,
+"n6": 2.81,
+"chol": 64.767,
+"carb": 63.92,
+"fib": 1.336,
+"sug": 30.958,
+"na": 283.3,
+"k": 167.249,
+"ca": 51.573,
+"fe": 2.227,
+"mg": 18.467,
+"p": 128.943,
+"zn": 1.022,
+"vA": 96.529,
+"vC": 0.004,
+"vD": 0.463,
+"vE": 2.146,
+"vK": 8.088,
+"b1": 0.468,
+"b2": 0.504,
+"b3": 3.65,
+"b6": 0.078,
+"fol": 99.248,
+"b12": 0.28
+},
+"photo": null,
+"url": "https://sallysbakingaddiction.com/homemade-maple-bacon-doughnuts/",
+"default": 12
 }
 ]

@@ -18,10 +18,11 @@ Kendra's personal recipe app. A static web app served by GitHub Pages and instal
   "serves": 2, "yu": "servings",          // yu: "tsp", "muffins", etc. Optional "default": starting count
   "url": "https://... (optional, web source)",
   "active": 15, "total": 35,               // minutes
-  "icon": "skillet | pot | wrap | olive | leaf | pear | jar | lemon | fish | bowl | muffin",
+  "icon": "skillet | pot | wrap | olive | leaf | pear | jar | lemon | fish | bowl | muffin | donut",
   "src": "Claude", "The Encyclopedia of Mediterranean" or a site name, "page": 123,
   "med": true, "tags": [],                 // tags: "salad", "meatsub"
-  "ing": [{"n": "name, prep", "q": 0.75, "u": "lb|oz|cup|tbsp|tsp|can (15 oz)|", "g": 340, "f": ["poultry"]}],
+  "ing": [ // q null = no amount shown (e.g. frying oil)
+    {"n": "name, prep", "q": 0.75, "u": "lb|oz|cup|tbsp|tsp|can (15 oz)|", "g": 340, "f": ["poultry"]}],
   "steps": [{"t": "Step title", "x": "Text with {0} ingredient placeholders", "s": 600}],
   "notes": "", "photo": null,
   "nut": { per-serving values: kcal prot fat sfa mufa pufa n3 n6 chol carb fib sug na k ca fe mg p zn vA vC vD vE vK b1 b2 b3 b6 fol b12 }
