@@ -1,0 +1,31 @@
+# Kitchen Book
+
+Kendra's personal recipe app. A static web app served by GitHub Pages and installed to the iPhone home screen.
+
+## Files
+- `index.html`: the whole app (UI, search, filters, avoid list, nutrition, cook mode)
+- `recipes.json`: every recipe. The app fetches this on open, so editing it updates the app.
+- `photos/`: recipe photos, referenced by a recipe's `photo` field (file name only)
+- `sw.js`: offline cache (network first, so updates show up straight away)
+- `tools/build_recipes.py`: per-100 g nutrient table (USDA reference values) and the script that built the starter recipes and their per-serving nutrition
+
+## Recipe format
+```json
+{
+  "id": "kebab-case-id",
+  "title": "Dish name",
+  "cat": "entrees | lunches | soups | appetizers | sides | desserts | appendix",
+  "serves": 2, "yu": "servings",          // yu "tsp" for spice blends
+  "active": 15, "total": 35,               // minutes
+  "icon": "skillet | pot | wrap | olive | leaf | pear | jar | lemon | fish | bowl",
+  "src": "Claude" or "The Encyclopedia of Mediterranean", "page": 123,
+  "med": true, "tags": [],                 // tags: "salad", "meatsub"
+  "ing": [{"n": "name, prep", "q": 0.75, "u": "lb|oz|cup|tbsp|tsp|can (15 oz)|", "g": 340, "f": ["poultry"]}],
+  "steps": [{"t": "Step title", "x": "Text with {0} ingredient placeholders", "s": 600}],
+  "notes": "", "photo": null,
+  "nut": { per-serving values: kcal prot fat sfa mufa pufa n3 n6 chol carb fib sug na k ca fe mg p zn vA vC vD vE vK b1 b2 b3 b6 fol b12 }
+}
+```
+Ingredient flags (`f`): meat, poultry, fish, shellfish, egg, dairy, gluten, grain, legume, sugar, honey, nut, sesame, fodmap, liq. Diet tags are computed from these flags plus `nut`.
+
+Style rule: plain ingredients and steps. No commentary.

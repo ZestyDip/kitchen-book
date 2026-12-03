@@ -1,0 +1,2454 @@
+[
+{
+"id": "lemon-chicken-chickpeas",
+"title": "Lemon Chicken with Chickpeas & Spinach",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 35,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "boneless skinless chicken thighs",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"f": [
+"poultry"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onion, sliced",
+"q": 1,
+"u": "",
+"g": 110,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "low-sodium chicken broth",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "baby spinach",
+"q": 3,
+"u": "cup",
+"g": 90,
+"f": []
+},
+{
+"n": "lemon juice",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"f": [
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.75,
+"u": "tsp",
+"g": 4.5,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Season the chicken",
+"x": "Pat {0} dry. Rub with {8}, {9}, {10} and {11}.",
+"s": 0
+},
+{
+"t": "Sear the chicken",
+"x": "Heat {1} in a large skillet over medium-high heat. Cook the chicken about 5 minutes per side, until browned and 165\u00b0F inside. Move to a plate.",
+"s": 600
+},
+{
+"t": "Cook the aromatics",
+"x": "Turn the heat to medium. Add {2} and cook until soft, 4\u20135 minutes. Add {3} and cook 1 minute.",
+"s": 300
+},
+{
+"t": "Simmer",
+"x": "Add {4} and {5}, scraping up the browned bits. Return the chicken and its juices to the pan. Simmer 5 minutes.",
+"s": 300
+},
+{
+"t": "Finish",
+"x": "Stir in {6} until wilted, about 1 minute. Stir in {7}. Taste and adjust salt.",
+"s": 60
+}
+],
+"notes": "",
+"nut": {
+"kcal": 484.046,
+"prot": 44.979,
+"fat": 17.673,
+"sfa": 3.123,
+"mufa": 8.113,
+"pufa": 3.904,
+"n3": 0.257,
+"n6": 3.488,
+"chol": 160.4,
+"carb": 37.713,
+"fib": 11.874,
+"sug": 3.171,
+"na": 1457.322,
+"k": 1067.05,
+"ca": 144.7,
+"fe": 4.894,
+"mg": 126.907,
+"p": 523.91,
+"zn": 4.617,
+"vA": 256.531,
+"vC": 24.012,
+"vD": 0.17,
+"vE": 3.038,
+"vK": 233.648,
+"b1": 0.259,
+"b2": 0.475,
+"b3": 10.467,
+"b6": 1.832,
+"fol": 183.684,
+"b12": 1.05
+},
+"photo": null
+},
+{
+"id": "salmon-tomatoes-olives",
+"title": "Baked Salmon with Tomatoes & Olives",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 10,
+"total": 25,
+"icon": "fish",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "salmon fillets (6 oz each)",
+"q": 2,
+"u": "",
+"g": 340,
+"f": [
+"fish"
+]
+},
+{
+"n": "cherry tomatoes",
+"q": 1.5,
+"u": "cup",
+"g": 225,
+"f": []
+},
+{
+"n": "kalamata olives, pitted and halved",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"f": []
+},
+{
+"n": "garlic cloves, sliced",
+"q": 2,
+"u": "",
+"g": 6,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "olive oil",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"f": [
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh parsley, chopped",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 425\u00b0F (220\u00b0C).",
+"s": 0
+},
+{
+"t": "Prepare the tray",
+"x": "On a rimmed baking sheet, toss {1}, {2} and {3} with half of the {4}. Push to the edges of the tray.",
+"s": 0
+},
+{
+"t": "Season the salmon",
+"x": "Place {0} in the middle of the tray. Brush with the remaining oil. Season with {5}, {6} and {7}.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake 12\u201315 minutes, until the salmon flakes easily and the tomatoes have burst.",
+"s": 840
+},
+{
+"t": "Finish",
+"x": "Spoon {8} over the salmon and scatter {9} on top.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 496.601,
+"prot": 36.259,
+"fat": 35.768,
+"sfa": 7.053,
+"mufa": 15.788,
+"pufa": 8.018,
+"n3": 4.515,
+"n6": 2.827,
+"chol": 93.5,
+"carb": 7.177,
+"fib": 2.327,
+"sug": 3.278,
+"na": 962.743,
+"k": 940.347,
+"ca": 52.832,
+"fe": 1.388,
+"mg": 64.603,
+"p": 444.054,
+"zn": 0.971,
+"vA": 166.558,
+"vC": 24.571,
+"vD": 18.7,
+"vE": 8.925,
+"vK": 83.0,
+"b1": 0.417,
+"b2": 0.307,
+"b3": 15.602,
+"b6": 1.231,
+"fol": 69.914,
+"b12": 5.44
+},
+"photo": null
+},
+{
+"id": "shakshuka-feta",
+"title": "Shakshuka with Feta",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 10,
+"total": 30,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onion, diced",
+"q": 1,
+"u": "",
+"g": 110,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red bell pepper, diced",
+"q": 1,
+"u": "",
+"g": 120,
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.2,
+"f": []
+},
+{
+"n": "crushed tomatoes",
+"q": 1,
+"u": "can (14.5 oz)",
+"g": 411,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "large eggs",
+"q": 4,
+"u": "",
+"g": 200,
+"f": [
+"egg"
+]
+},
+{
+"n": "feta, crumbled",
+"q": 0.25,
+"u": "cup",
+"g": 38,
+"f": [
+"dairy"
+]
+},
+{
+"n": "fresh parsley, chopped",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"f": []
+},
+{
+"n": "whole wheat pitas",
+"q": 2,
+"u": "",
+"g": 128,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Soften the vegetables",
+"x": "Heat {0} in a medium skillet over medium heat. Add {1} and {2}. Cook until soft, 6\u20137 minutes.",
+"s": 420
+},
+{
+"t": "Add the spices",
+"x": "Add {3}, {4}, {5} and {6}. Stir for 1 minute.",
+"s": 60
+},
+{
+"t": "Simmer the sauce",
+"x": "Add {7} and {8}. Simmer until thickened, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Cook the eggs",
+"x": "Make a small well in the sauce for each egg and crack {9} into the wells. Cover and cook until the whites are set and the yolks are still soft, 6\u20138 minutes.",
+"s": 480
+},
+{
+"t": "Finish",
+"x": "Top with {10} and {11}. Serve with {12}, warmed.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 542.704,
+"prot": 26.832,
+"fat": 23.267,
+"sfa": 7.293,
+"mufa": 9.995,
+"pufa": 3.802,
+"n3": 0.276,
+"n6": 3.332,
+"chol": 388.91,
+"carb": 63.236,
+"fib": 11.601,
+"sug": 15.796,
+"na": 1558.826,
+"k": 1154.995,
+"ca": 272.639,
+"fe": 8.212,
+"mg": 122.752,
+"p": 492.889,
+"zn": 3.808,
+"vA": 373.132,
+"vC": 106.659,
+"vD": 2.076,
+"vE": 6.401,
+"vK": 80.545,
+"b1": 0.531,
+"b2": 0.872,
+"b3": 5.451,
+"b6": 1.061,
+"fol": 147.234,
+"b12": 1.211
+},
+"photo": null
+},
+{
+"id": "turkey-zucchini-orzo",
+"title": "Turkey & Zucchini Orzo",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 25,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "93% lean ground turkey",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"f": [
+"poultry"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "yellow onion, diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "medium zucchini, diced",
+"q": 1,
+"u": "",
+"g": 200,
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"f": []
+},
+{
+"n": "dry orzo",
+"q": 0.66,
+"u": "cup",
+"g": 113,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "low-sodium chicken broth",
+"q": 1.5,
+"u": "cup",
+"g": 360,
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "baby spinach",
+"q": 2,
+"u": "cup",
+"g": 60,
+"f": []
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+},
+{
+"n": "feta, crumbled",
+"q": 0.25,
+"u": "cup",
+"g": 38,
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Brown the turkey",
+"x": "Heat {0} in a deep skillet over medium-high heat. Add {1}, {2} and {3}. Cook, breaking it up, 5\u20136 minutes.",
+"s": 360
+},
+{
+"t": "Add the vegetables",
+"x": "Add {4} and {5}. Cook 4 minutes. Add {6} and {7} and cook 1 minute.",
+"s": 300
+},
+{
+"t": "Cook the orzo",
+"x": "Stir in {8} and {9}. Bring to a boil, cover, and simmer on low, stirring now and then, until the orzo is tender and the liquid is absorbed, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Finish",
+"x": "Stir in {10} until wilted, then {11}. Top with {12}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 545.583,
+"prot": 35.734,
+"fat": 21.937,
+"sfa": 6.653,
+"mufa": 9.469,
+"pufa": 3.8,
+"n3": 0.323,
+"n6": 3.245,
+"chol": 102.7,
+"carb": 52.628,
+"fib": 4.309,
+"sug": 6.679,
+"na": 1201.38,
+"k": 1043.794,
+"ca": 201.947,
+"fe": 4.851,
+"mg": 108.518,
+"p": 510.949,
+"zn": 4.843,
+"vA": 188.651,
+"vC": 32.179,
+"vD": 0.416,
+"vE": 2.015,
+"vK": 157.412,
+"b1": 0.714,
+"b2": 0.796,
+"b3": 12.22,
+"b6": 0.949,
+"fol": 241.781,
+"b12": 1.773
+},
+"photo": null
+},
+{
+"id": "chickpea-sweet-potato-pitas",
+"title": "Spiced Chickpea & Sweet Potato Pitas",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 10,
+"total": 35,
+"icon": "wrap",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "sweet potato, cut into \u00bd-inch cubes",
+"q": 1,
+"u": "",
+"g": 200,
+"f": []
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.33,
+"u": "cup",
+"g": 80,
+"f": [
+"dairy"
+]
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, grated",
+"q": 1,
+"u": "",
+"g": 3,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "whole wheat pitas",
+"q": 2,
+"u": "",
+"g": 128,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baby spinach",
+"q": 1,
+"u": "cup",
+"g": 30,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 425\u00b0F (220\u00b0C).",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "On a baking sheet, toss {0} and {1} with {2}, {3}, {4}, {5} and {6}. Roast 25 minutes, stirring once halfway.",
+"s": 1500
+},
+{
+"t": "Make the sauce",
+"x": "Stir together {7}, {8} and {9}.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Warm {10}. Fill with {11}, the roasted mixture and the sauce.",
+"s": 0
+}
+],
+"notes": "Keeps 3 days in the fridge. Store the sauce separately.",
+"nut": {
+"kcal": 535.948,
+"prot": 20.903,
+"fat": 14.297,
+"sfa": 2.583,
+"mufa": 6.441,
+"pufa": 3.027,
+"n3": 0.161,
+"n6": 2.799,
+"chol": 5.2,
+"carb": 87.083,
+"fib": 17.819,
+"sug": 6.735,
+"na": 1290.961,
+"k": 860.169,
+"ca": 162.644,
+"fe": 5.605,
+"mg": 132.317,
+"p": 370.4,
+"zn": 2.76,
+"vA": 820.022,
+"vC": 10.188,
+"vD": 0.0,
+"vE": 2.663,
+"vK": 83.505,
+"b1": 0.372,
+"b2": 0.298,
+"b3": 2.908,
+"b6": 1.22,
+"fol": 136.666,
+"b12": 0.3
+},
+"photo": null
+},
+{
+"id": "greek-chicken-pitas",
+"title": "Greek Chicken Pitas",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "wrap",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "boneless skinless chicken breast, thinly sliced",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"f": [
+"poultry"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.33,
+"u": "cup",
+"g": 80,
+"f": [
+"dairy"
+]
+},
+{
+"n": "cucumber, diced",
+"q": 0.5,
+"u": "cup",
+"g": 65,
+"f": []
+},
+{
+"n": "fresh dill, chopped",
+"q": 1,
+"u": "tbsp",
+"g": 1,
+"f": []
+},
+{
+"n": "whole wheat pitas",
+"q": 2,
+"u": "",
+"g": 128,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "cherry tomatoes, halved",
+"q": 0.5,
+"u": "cup",
+"g": 75,
+"f": []
+},
+{
+"n": "red onion, thinly sliced",
+"q": 0.25,
+"u": "cup",
+"g": 40,
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Marinate",
+"x": "Toss {0} with {1}, {2}, {3}, {4}, {5} and {6}. Rest 10 minutes, or cover and refrigerate overnight.",
+"s": 600
+},
+{
+"t": "Cook the chicken",
+"x": "Cook in a skillet over medium-high heat, 3\u20134 minutes per side, until 165\u00b0F inside.",
+"s": 420
+},
+{
+"t": "Make the sauce",
+"x": "Stir together {7}, half of the {8} and {9}.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Warm {10}. Fill with the chicken, the remaining cucumber, {11}, {12} and the sauce.",
+"s": 0
+}
+],
+"notes": "Chicken keeps 3 days in the fridge. Assemble just before eating.",
+"nut": {
+"kcal": 428.4,
+"prot": 36.423,
+"fat": 13.556,
+"sfa": 2.878,
+"mufa": 6.374,
+"pufa": 1.932,
+"n3": 0.126,
+"n6": 1.79,
+"chol": 88.055,
+"carb": 42.927,
+"fib": 6.077,
+"sug": 4.707,
+"na": 988.2,
+"k": 740.977,
+"ca": 80.649,
+"fe": 3.007,
+"mg": 93.87,
+"p": 438.804,
+"zn": 2.167,
+"vA": 40.501,
+"vC": 10.876,
+"vD": 0.114,
+"vE": 1.91,
+"vK": 16.254,
+"b1": 0.369,
+"b2": 0.33,
+"b3": 13.097,
+"b6": 1.195,
+"fol": 44.478,
+"b12": 0.527
+},
+"photo": null
+},
+{
+"id": "red-lentil-pumpkin-soup",
+"title": "Spiced Red Lentil & Pumpkin Soup with Yogurt",
+"cat": "soups",
+"serves": 2,
+"yu": "servings",
+"active": 10,
+"total": 35,
+"icon": "pot",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onion, diced",
+"q": 1,
+"u": "",
+"g": 110,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"f": []
+},
+{
+"n": "turmeric",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "dried red lentils",
+"q": 0.75,
+"u": "cup",
+"g": 144,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "canned pumpkin puree",
+"q": 1,
+"u": "cup",
+"g": 245,
+"f": []
+},
+{
+"n": "vegetable broth or water",
+"q": 3,
+"u": "cup",
+"g": 720,
+"f": [
+"liq"
+]
+},
+{
+"n": "coarse sea salt",
+"q": 1,
+"u": "tsp",
+"g": 4.8,
+"f": []
+},
+{
+"n": "red wine vinegar",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"f": [
+"liq"
+]
+},
+{
+"n": "plain yogurt",
+"q": 0.25,
+"u": "cup",
+"g": 61,
+"f": [
+"dairy"
+]
+},
+{
+"n": "crushed red pepper",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the aromatics",
+"x": "Heat {0} in a medium pot over medium heat. Add {1} and cook until soft and lightly golden, 6\u20137 minutes. Add {2} and cook 1 minute.",
+"s": 420
+},
+{
+"t": "Bloom the spices",
+"x": "Add {3}, {4}, {5} and {6}. Stir and cook 30\u201360 seconds.",
+"s": 60
+},
+{
+"t": "Add lentils and liquid",
+"x": "Add {7}, {8} and {9}. Bring to a boil, then lower to a steady simmer. Add {10}.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Cook uncovered, stirring occasionally, until the lentils break down into a thick soup, about 20 minutes. Add a splash of water if it gets too thick.",
+"s": 1200
+},
+{
+"t": "Finish",
+"x": "Stir in {11}. Taste and adjust salt. Top each bowl with a spoonful of {12} and a pinch of {13}.",
+"s": 0
+}
+],
+"notes": "Red lentils only. Green or brown lentils hold their shape and will not thicken the soup.",
+"nut": {
+"kcal": 496.202,
+"prot": 21.74,
+"fat": 17.419,
+"sfa": 3.171,
+"mufa": 10.755,
+"pufa": 2.401,
+"n3": 0.197,
+"n6": 2.206,
+"chol": 3.965,
+"carb": 68.604,
+"fib": 13.223,
+"sug": 10.587,
+"na": 2005.773,
+"k": 961.62,
+"ca": 150.439,
+"fe": 9.105,
+"mg": 96.74,
+"p": 330.436,
+"zn": 3.283,
+"vA": 1328.143,
+"vC": 12.611,
+"vD": 0.031,
+"vE": 4.239,
+"vK": 33.275,
+"b1": 0.443,
+"b2": 0.295,
+"b3": 2.248,
+"b6": 0.575,
+"fol": 179.434,
+"b12": 0.113
+},
+"photo": null
+},
+{
+"id": "lemon-chicken-orzo-soup",
+"title": "Lemon Chicken Orzo Soup",
+"cat": "soups",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 40,
+"icon": "pot",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onion, diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "carrot, diced",
+"q": 1,
+"u": "",
+"g": 60,
+"f": []
+},
+{
+"n": "celery stalk, diced",
+"q": 1,
+"u": "",
+"g": 40,
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "low-sodium chicken broth",
+"q": 4,
+"u": "cup",
+"g": 960,
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "boneless skinless chicken breast",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"f": [
+"poultry"
+]
+},
+{
+"n": "dry orzo",
+"q": 0.33,
+"u": "cup",
+"g": 57,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "lemon juice",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh dill, chopped",
+"q": 1,
+"u": "tbsp",
+"g": 1,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Soften the vegetables",
+"x": "Heat {0} in a medium pot over medium heat. Add {1}, {2} and {3}. Cook 6 minutes. Add {4} and cook 1 minute.",
+"s": 360
+},
+{
+"t": "Poach the chicken",
+"x": "Add {5} and {6}. Bring to a simmer and cook until the chicken reaches 165\u00b0F, about 15 minutes.",
+"s": 900
+},
+{
+"t": "Shred",
+"x": "Lift out the chicken and shred it with two forks.",
+"s": 0
+},
+{
+"t": "Cook the orzo",
+"x": "Add {7} to the pot and simmer until tender, about 9 minutes.",
+"s": 540
+},
+{
+"t": "Finish",
+"x": "Return the chicken. Stir in {8}, {9}, {10} and {11}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 370.043,
+"prot": 35.048,
+"fat": 11.288,
+"sfa": 2.025,
+"mufa": 6.174,
+"pufa": 1.586,
+"n3": 0.092,
+"n6": 1.472,
+"chol": 87.655,
+"carb": 31.979,
+"fib": 2.734,
+"sug": 4.961,
+"na": 1441.115,
+"k": 1074.139,
+"ca": 64.211,
+"fe": 2.227,
+"mg": 67.488,
+"p": 469.489,
+"zn": 1.63,
+"vA": 267.276,
+"vC": 11.585,
+"vD": 0.114,
+"vE": 1.516,
+"vK": 14.778,
+"b1": 0.452,
+"b2": 0.441,
+"b3": 16.265,
+"b6": 1.179,
+"fol": 103.701,
+"b12": 0.467
+},
+"photo": null
+},
+{
+"id": "lemon-garlic-hummus",
+"title": "Lemon Garlic Hummus with Crudit\u00e9s",
+"cat": "appetizers",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 10,
+"icon": "olive",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "tahini",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"f": [
+"sesame"
+]
+},
+{
+"n": "lemon juice",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "ice water",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"f": [
+"liq"
+]
+},
+{
+"n": "paprika",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "carrots, cut into sticks",
+"q": 2,
+"u": "",
+"g": 120,
+"f": []
+},
+{
+"n": "cucumber, cut into sticks",
+"q": 1,
+"u": "",
+"g": 200,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Whip the tahini",
+"x": "Blend {0} and {1} in a food processor for 1 minute.",
+"s": 60
+},
+{
+"t": "Add the rest",
+"x": "Add {2}, {3}, {4}, {5} and {6}. Blend until a thick paste forms.",
+"s": 0
+},
+{
+"t": "Loosen",
+"x": "With the machine running, add {7} a little at a time until smooth, 2\u20133 minutes.",
+"s": 180
+},
+{
+"t": "Serve",
+"x": "Dust with {8}. Serve with {9} and {10}.",
+"s": 0
+}
+],
+"notes": "Keeps 5 days in the fridge.",
+"nut": {
+"kcal": 227.238,
+"prot": 7.498,
+"fat": 13.358,
+"sfa": 1.815,
+"mufa": 5.915,
+"pufa": 4.689,
+"n3": 0.116,
+"n6": 4.544,
+"chol": 0.0,
+"carb": 22.575,
+"fib": 7.173,
+"sug": 2.645,
+"na": 474.464,
+"k": 357.379,
+"ca": 112.517,
+"fe": 2.593,
+"mg": 46.202,
+"p": 202.066,
+"zn": 1.436,
+"vA": 258.017,
+"vC": 7.837,
+"vD": 0.0,
+"vE": 0.986,
+"vK": 16.431,
+"b1": 0.243,
+"b2": 0.121,
+"b3": 1.294,
+"b6": 0.464,
+"fol": 61.071,
+"b12": 0.0
+},
+"photo": null
+},
+{
+"id": "lemon-oregano-potatoes",
+"title": "Lemon Oregano Roasted Potatoes",
+"cat": "sides",
+"serves": 2,
+"yu": "servings",
+"active": 10,
+"total": 45,
+"icon": "leaf",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "Yukon Gold potatoes, cut into 1-inch pieces",
+"q": 1,
+"u": "lb",
+"g": 454,
+"f": []
+},
+{
+"n": "olive oil",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, smashed",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh parsley, chopped",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 425\u00b0F (220\u00b0C).",
+"s": 0
+},
+{
+"t": "Season",
+"x": "Toss {0} with {1}, {2}, {3}, {4} and {5} on a baking sheet. Spread in one layer.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Roast 35\u201340 minutes, flipping halfway, until crisp and golden.",
+"s": 2250
+},
+{
+"t": "Finish",
+"x": "Toss with {6} and {7}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 274.343,
+"prot": 4.99,
+"fat": 10.315,
+"sfa": 1.47,
+"mufa": 7.313,
+"pufa": 1.166,
+"n3": 0.103,
+"n6": 1.068,
+"chol": 0.0,
+"carb": 42.39,
+"fib": 5.238,
+"sug": 2.089,
+"na": 597.335,
+"k": 1012.107,
+"ca": 48.369,
+"fe": 2.297,
+"mg": 56.663,
+"p": 139.249,
+"zn": 0.777,
+"vA": 9.001,
+"vC": 51.688,
+"vD": 0.0,
+"vE": 1.587,
+"vK": 47.018,
+"b1": 0.195,
+"b2": 0.08,
+"b3": 2.474,
+"b6": 0.748,
+"fol": 39.961,
+"b12": 0.0
+},
+"photo": null
+},
+{
+"id": "garlic-green-beans-almonds",
+"title": "Garlicky Green Beans with Almonds",
+"cat": "sides",
+"serves": 2,
+"yu": "servings",
+"active": 10,
+"total": 15,
+"icon": "leaf",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "green beans, trimmed",
+"q": 8,
+"u": "oz",
+"g": 227,
+"f": []
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, sliced",
+"q": 2,
+"u": "",
+"g": 6,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sliced almonds",
+"q": 2,
+"u": "tbsp",
+"g": 14,
+"f": [
+"nut"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"f": []
+},
+{
+"n": "crushed red pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.2,
+"f": []
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Blanch",
+"x": "Boil {0} in salted water for 3 minutes. Drain.",
+"s": 180
+},
+{
+"t": "Toast",
+"x": "Heat {1} in a skillet over medium heat. Add {3} and cook until golden, about 2 minutes. Add {2} and cook 30 seconds.",
+"s": 150
+},
+{
+"t": "Finish",
+"x": "Add the beans, {4} and {5}. Toss 2 minutes. Stir in {6}.",
+"s": 120
+}
+],
+"notes": "",
+"nut": {
+"kcal": 140.723,
+"prot": 3.74,
+"fat": 10.508,
+"sfa": 1.261,
+"mufa": 7.154,
+"pufa": 1.711,
+"n3": 0.098,
+"n6": 1.606,
+"chol": 0.0,
+"carb": 10.676,
+"fib": 4.037,
+"sug": 4.156,
+"na": 298.265,
+"k": 307.542,
+"ca": 66.8,
+"fe": 1.529,
+"mg": 48.334,
+"p": 81.883,
+"zn": 0.529,
+"vA": 41.831,
+"vC": 15.821,
+"vD": 0.0,
+"vE": 3.265,
+"vK": 52.986,
+"b1": 0.112,
+"b2": 0.198,
+"b3": 1.113,
+"b6": 0.21,
+"fol": 41.231,
+"b12": 0.0
+},
+"photo": null
+},
+{
+"id": "honey-roasted-pears",
+"title": "Honey Roasted Pears with Yogurt & Walnuts",
+"cat": "desserts",
+"serves": 2,
+"yu": "servings",
+"active": 5,
+"total": 30,
+"icon": "pear",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "ripe pears, halved and cored",
+"q": 2,
+"u": "",
+"g": 356,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tbsp",
+"g": 21,
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "ground cinnamon",
+"q": 0.5,
+"u": "tsp",
+"g": 1.3,
+"f": []
+},
+{
+"n": "walnuts, chopped",
+"q": 2,
+"u": "tbsp",
+"g": 15,
+"f": [
+"nut"
+]
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 400\u00b0F (200\u00b0C).",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Place {0} cut side up in a baking dish. Brush with {1} and dust with {2}. Roast until tender, 20\u201325 minutes.",
+"s": 1380
+},
+{
+"t": "Toast the walnuts",
+"x": "Add {3} to the dish for the last 5 minutes.",
+"s": 300
+},
+{
+"t": "Serve",
+"x": "Serve the pears warm with {4} and the walnuts.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 242.236,
+"prot": 7.238,
+"fat": 8.147,
+"sfa": 1.935,
+"mufa": 1.412,
+"pufa": 3.761,
+"n3": 0.695,
+"n6": 2.971,
+"chol": 7.8,
+"carb": 39.659,
+"fib": 6.387,
+"sug": 28.674,
+"na": 23.415,
+"k": 332.417,
+"ca": 90.513,
+"fe": 0.636,
+"mg": 31.51,
+"p": 129.146,
+"zn": 0.745,
+"vA": 17.552,
+"vC": 7.829,
+"vD": 0.0,
+"vE": 0.281,
+"vK": 8.237,
+"b1": 0.055,
+"b2": 0.237,
+"b3": 0.508,
+"b6": 0.133,
+"fol": 23.059,
+"b12": 0.45
+},
+"photo": null
+},
+{
+"id": "lemon-olive-oil-cake",
+"title": "Lemon Olive Oil Yogurt Cake",
+"cat": "desserts",
+"serves": 8,
+"yu": "servings",
+"active": 15,
+"total": 60,
+"icon": "lemon",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "all-purpose flour",
+"q": 1.5,
+"u": "cup",
+"g": 188,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baking powder",
+"q": 2,
+"u": "tsp",
+"g": 9.2,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"f": []
+},
+{
+"n": "granulated sugar",
+"q": 0.75,
+"u": "cup",
+"g": 150,
+"f": [
+"sugar"
+]
+},
+{
+"n": "zest of lemons",
+"q": 2,
+"u": "",
+"g": 4,
+"f": [
+"liq"
+]
+},
+{
+"n": "large eggs",
+"q": 3,
+"u": "",
+"g": 150,
+"f": [
+"egg"
+]
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"f": [
+"dairy"
+]
+},
+{
+"n": "olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"f": [
+"liq"
+]
+},
+{
+"n": "lemon juice",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 350\u00b0F (180\u00b0C). Grease and line a 9-inch round pan or loaf pan.",
+"s": 0
+},
+{
+"t": "Mix the dry ingredients",
+"x": "Whisk {0}, {1} and {2}.",
+"s": 0
+},
+{
+"t": "Mix the wet ingredients",
+"x": "Rub {4} into {3}. Whisk in {5} until pale, then {6}, {7} and {8}.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Fold the dry ingredients into the wet until just combined. Pour into the pan.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake 40\u201345 minutes, until a toothpick comes out clean. Cool 15 minutes before removing from the pan.",
+"s": 2550
+}
+],
+"notes": "Keeps 4 days at room temperature, wrapped.",
+"nut": {
+"kcal": 320.349,
+"prot": 6.148,
+"fat": 16.276,
+"sfa": 2.844,
+"mufa": 10.72,
+"pufa": 1.884,
+"n3": 0.129,
+"n6": 1.733,
+"chol": 71.7,
+"carb": 38.024,
+"fib": 0.65,
+"sug": 19.595,
+"na": 227.416,
+"k": 77.303,
+"ca": 97.222,
+"fe": 1.625,
+"mg": 9.637,
+"p": 173.945,
+"zn": 0.486,
+"vA": 33.943,
+"vC": 1.645,
+"vD": 0.375,
+"vE": 2.161,
+"vK": 8.227,
+"b1": 0.197,
+"b2": 0.248,
+"b3": 1.435,
+"b6": 0.052,
+"fol": 53.418,
+"b12": 0.279
+},
+"photo": null
+},
+{
+"id": "shawarma-spice-blend",
+"title": "Shawarma Spice Blend",
+"cat": "appendix",
+"serves": 12,
+"yu": "tsp",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tbsp",
+"g": 6.3,
+"f": []
+},
+{
+"n": "ground coriander",
+"q": 1,
+"u": "tbsp",
+"g": 5,
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tbsp",
+"g": 6.9,
+"f": []
+},
+{
+"n": "turmeric",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 1,
+"u": "tsp",
+"g": 3.1,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground cinnamon",
+"q": 0.5,
+"u": "tsp",
+"g": 1.3,
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Stir together {0}, {1}, {2}, {3}, {4}, {5}, {6} and {7}.",
+"s": 0
+},
+{
+"t": "Store",
+"x": "Keep in an airtight jar, away from heat and light, for up to 6 months.",
+"s": 0
+}
+],
+"notes": "Use about 2 teaspoons per pound of chicken, plus salt.",
+"nut": {
+"kcal": 7.335,
+"prot": 0.322,
+"fat": 0.289,
+"sfa": 0.034,
+"mufa": 0.144,
+"pufa": 0.077,
+"n3": 0.004,
+"n6": 0.072,
+"chol": 0.0,
+"carb": 1.358,
+"fib": 0.627,
+"sug": 0.093,
+"na": 1.702,
+"k": 39.827,
+"ca": 11.773,
+"fe": 0.72,
+"mg": 5.489,
+"p": 8.428,
+"zn": 0.094,
+"vA": 15.347,
+"vC": 0.171,
+"vD": 0.0,
+"vE": 0.213,
+"vK": 0.901,
+"b1": 0.008,
+"b2": 0.011,
+"b3": 0.103,
+"b6": 0.021,
+"fol": 0.585,
+"b12": 0.0
+},
+"photo": null
+},
+{
+"id": "lemon-tahini-sauce",
+"title": "Lemon Tahini Sauce",
+"cat": "appendix",
+"serves": 4,
+"yu": "servings",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "tahini",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"f": [
+"sesame"
+]
+},
+{
+"n": "lemon juice",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, grated",
+"q": 1,
+"u": "",
+"g": 3,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"f": []
+},
+{
+"n": "cold water",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Whisk {0}, {1}, {2} and {3}. It will thicken and seize.",
+"s": 0
+},
+{
+"t": "Thin",
+"x": "Whisk in {4} a tablespoon at a time until smooth and pourable.",
+"s": 0
+}
+],
+"notes": "Keeps 5 days in the fridge. Serving size is 2 tablespoons.",
+"nut": {
+"kcal": 92.018,
+"prot": 2.624,
+"fat": 8.092,
+"sfa": 1.129,
+"mufa": 3.046,
+"pufa": 3.543,
+"n3": 0.06,
+"n6": 3.483,
+"chol": 0.0,
+"carb": 3.945,
+"fib": 1.433,
+"sug": 0.27,
+"na": 162.795,
+"k": 72.862,
+"ca": 65.797,
+"fe": 1.362,
+"mg": 14.891,
+"p": 111.547,
+"zn": 0.703,
+"vA": 0.525,
+"vC": 3.135,
+"vD": 0.0,
+"vE": 0.049,
+"vK": 0.013,
+"b1": 0.186,
+"b2": 0.073,
+"b3": 0.83,
+"b6": 0.036,
+"fol": 16.223,
+"b12": 0.0
+},
+"photo": null
+},
+{
+"id": "tzatziki",
+"title": "Tzatziki",
+"cat": "appendix",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 10,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "plain Greek yogurt",
+"q": 1,
+"u": "cup",
+"g": 240,
+"f": [
+"dairy"
+]
+},
+{
+"n": "cucumber, grated and squeezed dry",
+"q": 0.5,
+"u": "",
+"g": 150,
+"f": []
+},
+{
+"n": "garlic clove, grated",
+"q": 1,
+"u": "",
+"g": 3,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh dill, chopped",
+"q": 2,
+"u": "tbsp",
+"g": 2,
+"f": []
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Stir together {0}, {1}, {2}, {3}, {4}, {5} and {6}.",
+"s": 0
+},
+{
+"t": "Chill",
+"x": "Refrigerate at least 30 minutes.",
+"s": 1800
+}
+],
+"notes": "Keeps 4 days in the fridge.",
+"nut": {
+"kcal": 75.928,
+"prot": 5.722,
+"fat": 4.184,
+"sfa": 1.613,
+"mufa": 1.429,
+"pufa": 0.193,
+"n3": 0.024,
+"n6": 0.184,
+"chol": 7.8,
+"carb": 4.291,
+"fib": 0.225,
+"sug": 3.139,
+"na": 167.585,
+"k": 150.326,
+"ca": 68.724,
+"fe": 0.161,
+"mg": 12.166,
+"p": 91.777,
+"zn": 0.39,
+"vA": 19.443,
+"vC": 3.159,
+"vD": 0.0,
+"vE": 0.179,
+"vK": 6.838,
+"b1": 0.026,
+"b2": 0.182,
+"b3": 0.174,
+"b6": 0.063,
+"fol": 7.147,
+"b12": 0.45
+},
+"photo": null
+}
+]

@@ -1,0 +1,350 @@
+import json
+
+# per 100 g: kcal prot fat sfa mufa pufa n3 n6 chol carb fib sug na k ca fe mg p zn vA vC vD vE vK b1 b2 b3 b6 fol b12
+K = "kcal prot fat sfa mufa pufa n3 n6 chol carb fib sug na k ca fe mg p zn vA vC vD vE vK b1 b2 b3 b6 fol b12".split()
+T = {
+ "chicken_thigh":[121,19.7,4.1,1.0,1.4,0.9,0.05,0.8,94,0,0,0,95,240,7,0.8,23,190,1.8,9,0,0.1,0.2,1.9,0.08,0.18,5.5,0.5,6,0.6],
+ "chicken_breast":[120,22.5,2.6,0.6,0.7,0.4,0.03,0.35,73,0,0,0,45,334,5,0.4,28,213,0.7,9,0,0.1,0.2,0.2,0.09,0.12,9.6,0.8,4,0.2],
+ "salmon":[208,20.4,13.4,3.1,3.8,3.9,2.6,0.9,55,0,0,0,59,363,9,0.3,27,240,0.4,58,0,11,3.6,0.1,0.21,0.16,8.7,0.64,26,3.2],
+ "turkey":[150,18.7,8.3,2.2,3.0,2.1,0.1,1.8,74,0,0,0,69,224,19,1.0,21,193,2.5,12,0,0.3,0.1,0,0.06,0.17,5.4,0.4,7,1.2],
+ "egg":[143,12.6,9.5,3.1,3.7,1.9,0.1,1.6,372,0.7,0,0.4,142,138,56,1.75,12,198,1.3,160,0,2.0,1.05,0.3,0.04,0.46,0.08,0.17,47,0.89],
+ "feta":[265,14.2,21.3,14.9,4.6,0.6,0.27,0.3,89,3.9,0,4.1,1140,62,493,0.65,19,337,2.9,125,0,0.4,0.18,1.8,0.15,0.84,1.0,0.42,32,1.69],
+ "greek_yogurt":[97,9.0,5.0,2.4,1.0,0.1,0.02,0.1,13,4.0,0,4.0,35,141,100,0,11,135,0.5,26,0,0,0,0,0.02,0.28,0.2,0.06,5,0.75],
+ "yogurt":[61,3.5,3.3,2.1,0.9,0.1,0.03,0.07,13,4.7,0,4.7,46,155,121,0.05,12,95,0.6,27,0.5,0.1,0.06,0.2,0.03,0.14,0.08,0.03,7,0.37],
+ "chickpeas":[139,7.0,2.8,0.3,0.6,1.2,0.04,1.1,0,22.5,7.6,0,240,172,43,1.3,33,110,0.9,1,0.1,0,0.3,3.5,0.03,0.02,0.15,0.6,58,0],
+ "red_lentils":[358,23.9,2.2,0.38,0.38,0.9,0.1,0.8,0,63.1,10.8,1.5,7,578,48,7.4,59,294,3.6,2,1.7,0,0.5,5,0.5,0.1,1.5,0.4,204,0],
+ "pumpkin":[34,1.1,0.3,0.15,0.04,0.02,0,0.02,0,8.1,2.9,3.3,5,206,26,1.4,23,35,0.17,953,4.2,0,1.06,16,0.02,0.08,0.37,0.06,12,0],
+ "spinach":[23,2.9,0.4,0.06,0.01,0.17,0.14,0.03,0,3.6,2.2,0.4,79,558,99,2.7,79,49,0.5,469,28,0,2.0,483,0.08,0.19,0.72,0.2,194,0],
+ "cherry_tomatoes":[18,0.9,0.2,0.03,0.03,0.08,0,0.08,0,3.9,1.2,2.6,5,237,10,0.27,11,24,0.17,42,13.7,0,0.54,7.9,0.04,0.02,0.6,0.08,15,0],
+ "crushed_tomatoes":[32,1.6,0.3,0.04,0.04,0.1,0.01,0.1,0,7.3,1.9,4.4,132,293,34,1.3,20,32,0.27,23,9.2,0,1.25,2.9,0.08,0.05,1.2,0.15,13,0],
+ "onion":[40,1.1,0.1,0.04,0.01,0.02,0,0.01,0,9.3,1.7,4.2,4,146,23,0.2,10,29,0.17,0,7.4,0,0.02,0.4,0.05,0.03,0.12,0.12,19,0],
+ "garlic":[149,6.4,0.5,0.09,0.01,0.25,0.02,0.23,0,33,2.1,1.0,17,401,181,1.7,25,153,1.16,0,31,0,0.08,1.7,0.2,0.11,0.7,1.24,3,0],
+ "lemon_juice":[22,0.35,0.24,0.04,0.01,0.02,0,0.02,0,6.9,0.3,2.5,1,103,6,0.08,6,8,0.05,1,38.7,0,0.15,0,0.02,0.02,0.09,0.05,20,0],
+ "olive_oil":[884,0,100,13.8,73,10.5,0.76,9.8,0,0,0,0,2,1,1,0.56,0,0,0,0,0,0,14.4,60,0,0,0,0,0,0],
+ "olives":[145,1.0,15.3,2.0,11.3,1.3,0.09,1.2,0,3.8,3.3,0.5,1556,42,52,0.5,11,4,0.04,20,0,0,3.8,1.4,0.02,0.01,0.24,0.03,3,0],
+ "parsley":[36,3.0,0.8,0.13,0.29,0.12,0.01,0.11,0,6.3,3.3,0.9,56,554,138,6.2,50,58,1.07,421,133,0,0.75,1640,0.09,0.1,1.3,0.09,152,0],
+ "oregano":[265,9,4.3,1.6,0.7,1.4,0.6,0.7,0,69,42.5,4.1,25,1260,1597,36.8,270,148,2.7,85,2.3,0,18.3,622,0.18,0.53,4.6,1.04,237,0],
+ "cumin":[375,17.8,22.3,1.5,14,3.3,0.18,3.1,0,44.2,10.5,2.25,168,1788,931,66.4,366,499,4.8,64,7.7,0,3.3,5.4,0.63,0.33,4.6,0.44,10,0],
+ "paprika":[282,14.1,12.9,2.1,1.7,7.8,0.46,7.3,0,54,34.9,10.3,68,2280,229,21.1,178,314,4.3,2463,0.9,0,29.1,80,0.33,1.23,10.1,2.1,49,0],
+ "turmeric":[312,9.7,3.25,1.8,0.45,0.75,0.05,0.7,0,67,22.7,3.2,27,2080,168,55,208,299,4.5,0,0.7,0,4.4,13.4,0.06,0.15,1.35,0.11,20,0],
+ "cayenne":[318,12,17.3,3.3,2.8,8.4,0.65,7.7,0,56.6,27.2,10.3,30,2014,148,7.8,152,293,2.5,2081,76.4,0,29.8,80,0.33,0.92,8.7,2.45,106,0],
+ "coriander":[298,12.4,17.8,1.0,13.6,1.75,0,1.75,0,55,41.9,0,35,1267,709,16.3,330,409,4.7,0,21,0,0,0,0.24,0.29,2.1,0,0,0],
+ "cinnamon":[247,4,1.2,0.35,0.25,0.07,0.01,0.04,0,80.6,53.1,2.2,10,431,1002,8.3,60,64,1.8,15,3.8,0,2.3,31.2,0.02,0.04,1.3,0.16,6,0],
+ "black_pepper":[251,10.4,3.3,1.4,0.74,1.0,0.15,0.85,0,64,25.3,0.64,20,1329,443,9.7,171,158,1.2,27,0,0,1.0,164,0.11,0.18,1.1,0.29,17,0],
+ "garlic_powder":[331,16.6,0.7,0.25,0.12,0.18,0.01,0.17,0,72.7,9,2.4,60,1193,79,5.65,77,414,3.0,0,1.2,0,0.67,0.4,0.43,0.14,0.8,1.65,47,0],
+ "salt":[0,0,0,0,0,0,0,0,0,0,0,0,38758,8,24,0.33,1,0,0.1,0,0,0,0,0,0,0,0,0,0,0],
+ "vinegar":[19,0.04,0,0,0,0,0,0,0,0.27,0,0,8,39,6,0.45,4,8,0.03,0,0.5,0,0,0,0,0,0,0,0,0],
+ "veg_broth":[5,0.2,0.1,0.03,0.03,0.02,0,0.02,0,0.9,0,0.4,290,20,3,0.1,2,3,0,30,0,0,0,0,0,0.01,0.1,0.01,1,0],
+ "chicken_broth":[7,1.0,0.2,0.06,0.08,0.04,0,0.04,1,0.5,0,0.2,160,85,4,0.1,2,30,0.05,0,0,0,0,0,0.01,0.03,0.6,0.02,2,0.05],
+ "orzo":[371,13,1.5,0.28,0.17,0.56,0.02,0.54,0,74.7,3.2,2.7,6,223,21,3.3,53,189,1.4,0,0,0,0.11,0.1,0.89,0.4,7.2,0.14,237,0],
+ "zucchini":[17,1.2,0.3,0.08,0.01,0.13,0.05,0.08,0,3.1,1.0,2.5,8,261,16,0.37,18,38,0.32,10,17.9,0,0.12,4.3,0.05,0.09,0.45,0.16,24,0],
+ "bell_pepper":[31,1.0,0.3,0.03,0,0.07,0.03,0.04,0,6.0,2.1,4.2,4,211,7,0.43,12,26,0.25,157,128,0,1.58,4.9,0.05,0.09,1.0,0.29,46,0],
+ "carrot":[41,0.9,0.24,0.04,0.01,0.12,0,0.12,0,9.6,2.8,4.7,69,320,33,0.3,12,35,0.24,835,5.9,0,0.66,13.2,0.07,0.06,0.98,0.14,19,0],
+ "celery":[14,0.7,0.17,0.04,0.03,0.08,0,0.08,0,3.0,1.6,1.3,80,260,40,0.2,11,24,0.13,22,3.1,0,0.27,29.3,0.02,0.06,0.32,0.07,36,0],
+ "sweet_potato":[86,1.6,0.05,0.02,0,0.01,0,0.01,0,20.1,3.0,4.2,55,337,30,0.6,25,47,0.3,709,2.4,0,0.26,1.8,0.08,0.06,0.56,0.21,11,0],
+ "pita":[262,9.8,2.6,0.4,0.35,1.05,0.04,1.0,0,55,7.4,0.8,527,170,15,3.1,69,180,1.5,0,0,0,0.6,0,0.34,0.08,2.8,0.27,35,0],
+ "tahini":[595,17,53.8,7.5,20.3,23.6,0.4,23.2,0,21.2,9.3,0.5,115,414,426,8.95,95,732,4.6,3,0,0,0.25,0,1.22,0.47,5.45,0.15,98,0],
+ "potato":[77,2.0,0.1,0.03,0,0.04,0.01,0.03,0,17.5,2.1,0.8,6,425,12,0.8,23,57,0.3,0,19.7,0,0.01,2,0.08,0.03,1.05,0.3,15,0],
+ "green_beans":[31,1.8,0.2,0.05,0.01,0.11,0.04,0.06,0,7.0,2.7,3.3,6,211,37,1.03,25,38,0.24,35,12.2,0,0.41,43,0.08,0.1,0.73,0.14,33,0],
+ "almonds":[579,21.2,49.9,3.8,31.6,12.3,0,12.3,0,21.6,12.5,4.4,1,733,269,3.7,270,481,3.1,0,0,0,25.6,0,0.21,1.14,3.6,0.14,44,0],
+ "pear":[57,0.36,0.14,0.02,0.08,0.09,0,0.03,0,15.2,3.1,9.8,1,116,9,0.18,7,12,0.1,1,4.3,0,0.12,4.4,0.01,0.03,0.16,0.03,7,0],
+ "honey":[304,0.3,0,0,0,0,0,0,0,82.4,0.2,82.1,4,52,6,0.42,2,4,0.22,0,0.5,0,0,0,0,0.04,0.12,0.02,2,0],
+ "walnuts":[654,15.2,65.2,6.1,8.9,47.2,9.1,38.1,0,13.7,6.7,2.6,2,441,98,2.9,158,346,3.1,1,1.3,0,0.7,2.7,0.34,0.15,1.1,0.54,98,0],
+ "cucumber":[15,0.65,0.11,0.04,0.01,0.03,0.01,0.03,0,3.6,0.5,1.7,2,147,16,0.28,13,24,0.2,5,2.8,0,0.03,16.4,0.03,0.03,0.1,0.04,7,0],
+ "dill":[43,3.5,1.1,0.06,0.8,0.1,0,0.1,0,7,2.1,0,61,738,208,6.6,55,66,0.9,386,85,0,0,0,0.06,0.3,1.6,0.19,150,0],
+ "flour":[364,10.3,1.0,0.16,0.09,0.4,0.02,0.4,0,76.3,2.7,0.27,2,107,15,4.6,22,108,0.7,0,0,0,0.06,0.3,0.79,0.49,5.9,0.04,183,0],
+ "sugar":[387,0,0,0,0,0,0,0,0,100,0,100,1,2,1,0.05,0,0,0,0,0,0,0,0,0,0.02,0,0,0,0],
+ "baking_powder":[53,0,0,0,0,0,0,0,0,27.7,0.2,0,10600,20,5876,11,27,7900,0,0,0,0,0,0,0,0,0,0,0,0],
+ "water":[0]*30,
+}
+# flags used by the app for diets/avoid: meat poultry fish shellfish egg dairy gluten grain legume sugar honey nut sesame fodmap liq
+F = {
+ "chicken_thigh":["poultry"],"chicken_breast":["poultry"],"salmon":["fish"],"turkey":["poultry"],"egg":["egg"],
+ "feta":["dairy"],"greek_yogurt":["dairy"],"yogurt":["dairy"],"chickpeas":["legume","fodmap"],"red_lentils":["legume","fodmap"],
+ "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
+ "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
+ "almonds":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
+ "lemon_juice":["liq"],"vinegar":["liq"],"water":["liq"],
+}
+
+def I(name,q,u,g,key): return dict(n=name,q=q,u=u,g=g,k=key)
+
+R = []
+def add(id,title,cat,serves,active,total,icon,ing,steps,notes="",yu="servings"):
+    R.append(dict(id=id,title=title,cat=cat,serves=serves,active=active,total=total,icon=icon,ing=ing,steps=steps,notes=notes,yu=yu))
+
+add("lemon-chicken-chickpeas","Lemon Chicken with Chickpeas & Spinach","entrees",2,15,35,"skillet",[
+ I("boneless skinless chicken thighs",0.75,"lb",340,"chicken_thigh"),
+ I("olive oil",1,"tbsp",13.5,"olive_oil"),
+ I("yellow onion, sliced",1,"",110,"onion"),
+ I("garlic cloves, minced",3,"",9,"garlic"),
+ I("canned chickpeas, drained and rinsed",1,"can (15 oz)",240,"chickpeas"),
+ I("low-sodium chicken broth",0.5,"cup",120,"chicken_broth"),
+ I("baby spinach",3,"cup",90,"spinach"),
+ I("lemon juice",2,"tbsp",30,"lemon_juice"),
+ I("dried oregano",1,"tsp",1,"oregano"),
+ I("paprika",1,"tsp",2.3,"paprika"),
+ I("salt",0.75,"tsp",4.5,"salt"),
+ I("black pepper",0.25,"tsp",0.6,"black_pepper")],[
+ ("Season the chicken","Pat {0} dry. Rub with {8}, {9}, {10} and {11}.",0),
+ ("Sear the chicken","Heat {1} in a large skillet over medium-high heat. Cook the chicken about 5 minutes per side, until browned and 165°F inside. Move to a plate.",600),
+ ("Cook the aromatics","Turn the heat to medium. Add {2} and cook until soft, 4–5 minutes. Add {3} and cook 1 minute.",300),
+ ("Simmer","Add {4} and {5}, scraping up the browned bits. Return the chicken and its juices to the pan. Simmer 5 minutes.",300),
+ ("Finish","Stir in {6} until wilted, about 1 minute. Stir in {7}. Taste and adjust salt.",60)])
+
+add("salmon-tomatoes-olives","Baked Salmon with Tomatoes & Olives","entrees",2,10,25,"fish",[
+ I("salmon fillets (6 oz each)",2,"",340,"salmon"),
+ I("cherry tomatoes",1.5,"cup",225,"cherry_tomatoes"),
+ I("kalamata olives, pitted and halved",0.25,"cup",35,"olives"),
+ I("garlic cloves, sliced",2,"",6,"garlic"),
+ I("olive oil",1.5,"tbsp",20,"olive_oil"),
+ I("dried oregano",0.5,"tsp",0.5,"oregano"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("black pepper",0.25,"tsp",0.6,"black_pepper"),
+ I("lemon juice",1,"tbsp",15,"lemon_juice"),
+ I("fresh parsley, chopped",2,"tbsp",8,"parsley")],[
+ ("Heat the oven","Heat the oven to 425°F (220°C).",0),
+ ("Prepare the tray","On a rimmed baking sheet, toss {1}, {2} and {3} with half of the {4}. Push to the edges of the tray.",0),
+ ("Season the salmon","Place {0} in the middle of the tray. Brush with the remaining oil. Season with {5}, {6} and {7}.",0),
+ ("Bake","Bake 12–15 minutes, until the salmon flakes easily and the tomatoes have burst.",840),
+ ("Finish","Spoon {8} over the salmon and scatter {9} on top.",0)])
+
+add("shakshuka-feta","Shakshuka with Feta","entrees",2,10,30,"skillet",[
+ I("olive oil",1,"tbsp",13.5,"olive_oil"),
+ I("yellow onion, diced",1,"",110,"onion"),
+ I("red bell pepper, diced",1,"",120,"bell_pepper"),
+ I("garlic cloves, minced",3,"",9,"garlic"),
+ I("ground cumin",1,"tsp",2.1,"cumin"),
+ I("paprika",1,"tsp",2.3,"paprika"),
+ I("cayenne pepper",0.125,"tsp",0.2,"cayenne"),
+ I("crushed tomatoes",1,"can (14.5 oz)",411,"crushed_tomatoes"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("large eggs",4,"",200,"egg"),
+ I("feta, crumbled",0.25,"cup",38,"feta"),
+ I("fresh parsley, chopped",2,"tbsp",8,"parsley"),
+ I("whole wheat pitas",2,"",128,"pita")],[
+ ("Soften the vegetables","Heat {0} in a medium skillet over medium heat. Add {1} and {2}. Cook until soft, 6–7 minutes.",420),
+ ("Add the spices","Add {3}, {4}, {5} and {6}. Stir for 1 minute.",60),
+ ("Simmer the sauce","Add {7} and {8}. Simmer until thickened, about 10 minutes.",600),
+ ("Cook the eggs","Make a small well in the sauce for each egg and crack {9} into the wells. Cover and cook until the whites are set and the yolks are still soft, 6–8 minutes.",480),
+ ("Finish","Top with {10} and {11}. Serve with {12}, warmed.",0)])
+
+add("turkey-zucchini-orzo","Turkey & Zucchini Orzo","entrees",2,20,25,"bowl",[
+ I("olive oil",1,"tbsp",13.5,"olive_oil"),
+ I("93% lean ground turkey",0.5,"lb",227,"turkey"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("black pepper",0.25,"tsp",0.6,"black_pepper"),
+ I("yellow onion, diced",0.5,"",55,"onion"),
+ I("medium zucchini, diced",1,"",200,"zucchini"),
+ I("garlic cloves, minced",2,"",6,"garlic"),
+ I("dried oregano",1,"tsp",1,"oregano"),
+ I("dry orzo",0.66,"cup",113,"orzo"),
+ I("low-sodium chicken broth",1.5,"cup",360,"chicken_broth"),
+ I("baby spinach",2,"cup",60,"spinach"),
+ I("lemon juice",1,"tbsp",15,"lemon_juice"),
+ I("feta, crumbled",0.25,"cup",38,"feta")],[
+ ("Brown the turkey","Heat {0} in a deep skillet over medium-high heat. Add {1}, {2} and {3}. Cook, breaking it up, 5–6 minutes.",360),
+ ("Add the vegetables","Add {4} and {5}. Cook 4 minutes. Add {6} and {7} and cook 1 minute.",300),
+ ("Cook the orzo","Stir in {8} and {9}. Bring to a boil, cover, and simmer on low, stirring now and then, until the orzo is tender and the liquid is absorbed, about 10 minutes.",600),
+ ("Finish","Stir in {10} until wilted, then {11}. Top with {12}.",0)])
+
+add("chickpea-sweet-potato-pitas","Spiced Chickpea & Sweet Potato Pitas","lunches",2,10,35,"wrap",[
+ I("sweet potato, cut into ½-inch cubes",1,"",200,"sweet_potato"),
+ I("canned chickpeas, drained and rinsed",1,"can (15 oz)",240,"chickpeas"),
+ I("olive oil",1,"tbsp",13.5,"olive_oil"),
+ I("ground cumin",1,"tsp",2.1,"cumin"),
+ I("paprika",1,"tsp",2.3,"paprika"),
+ I("garlic powder",0.5,"tsp",1.5,"garlic_powder"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("plain Greek yogurt",0.33,"cup",80,"greek_yogurt"),
+ I("lemon juice",1,"tbsp",15,"lemon_juice"),
+ I("garlic clove, grated",1,"",3,"garlic"),
+ I("whole wheat pitas",2,"",128,"pita"),
+ I("baby spinach",1,"cup",30,"spinach")],[
+ ("Heat the oven","Heat the oven to 425°F (220°C).",0),
+ ("Roast","On a baking sheet, toss {0} and {1} with {2}, {3}, {4}, {5} and {6}. Roast 25 minutes, stirring once halfway.",1500),
+ ("Make the sauce","Stir together {7}, {8} and {9}.",0),
+ ("Assemble","Warm {10}. Fill with {11}, the roasted mixture and the sauce.",0)],
+ notes="Keeps 3 days in the fridge. Store the sauce separately.")
+
+add("greek-chicken-pitas","Greek Chicken Pitas","lunches",2,15,30,"wrap",[
+ I("boneless skinless chicken breast, thinly sliced",0.5,"lb",227,"chicken_breast"),
+ I("olive oil",1,"tbsp",13.5,"olive_oil"),
+ I("lemon juice",1,"tbsp",15,"lemon_juice"),
+ I("dried oregano",1,"tsp",1,"oregano"),
+ I("garlic powder",0.5,"tsp",1.5,"garlic_powder"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("black pepper",0.25,"tsp",0.6,"black_pepper"),
+ I("plain Greek yogurt",0.33,"cup",80,"greek_yogurt"),
+ I("cucumber, diced",0.5,"cup",65,"cucumber"),
+ I("fresh dill, chopped",1,"tbsp",1,"dill"),
+ I("whole wheat pitas",2,"",128,"pita"),
+ I("cherry tomatoes, halved",0.5,"cup",75,"cherry_tomatoes"),
+ I("red onion, thinly sliced",0.25,"cup",40,"onion")],[
+ ("Marinate","Toss {0} with {1}, {2}, {3}, {4}, {5} and {6}. Rest 10 minutes, or cover and refrigerate overnight.",600),
+ ("Cook the chicken","Cook in a skillet over medium-high heat, 3–4 minutes per side, until 165°F inside.",420),
+ ("Make the sauce","Stir together {7}, half of the {8} and {9}.",0),
+ ("Assemble","Warm {10}. Fill with the chicken, the remaining cucumber, {11}, {12} and the sauce.",0)],
+ notes="Chicken keeps 3 days in the fridge. Assemble just before eating.")
+
+add("red-lentil-pumpkin-soup","Spiced Red Lentil & Pumpkin Soup with Yogurt","soups",2,10,35,"pot",[
+ I("olive oil",2,"tbsp",27,"olive_oil"),
+ I("yellow onion, diced",1,"",110,"onion"),
+ I("garlic cloves, minced",3,"",9,"garlic"),
+ I("ground cumin",1,"tsp",2.1,"cumin"),
+ I("turmeric",0.5,"tsp",1.5,"turmeric"),
+ I("cayenne pepper",0.25,"tsp",0.45,"cayenne"),
+ I("paprika",1,"tsp",2.3,"paprika"),
+ I("dried red lentils",0.75,"cup",144,"red_lentils"),
+ I("canned pumpkin puree",1,"cup",245,"pumpkin"),
+ I("vegetable broth or water",3,"cup",720,"veg_broth"),
+ I("coarse sea salt",1,"tsp",4.8,"salt"),
+ I("red wine vinegar",1,"tsp",5,"vinegar"),
+ I("plain yogurt",0.25,"cup",61,"yogurt"),
+ I("crushed red pepper",0.5,"tsp",0.9,"cayenne")],[
+ ("Cook the aromatics","Heat {0} in a medium pot over medium heat. Add {1} and cook until soft and lightly golden, 6–7 minutes. Add {2} and cook 1 minute.",420),
+ ("Bloom the spices","Add {3}, {4}, {5} and {6}. Stir and cook 30–60 seconds.",60),
+ ("Add lentils and liquid","Add {7}, {8} and {9}. Bring to a boil, then lower to a steady simmer. Add {10}.",0),
+ ("Simmer","Cook uncovered, stirring occasionally, until the lentils break down into a thick soup, about 20 minutes. Add a splash of water if it gets too thick.",1200),
+ ("Finish","Stir in {11}. Taste and adjust salt. Top each bowl with a spoonful of {12} and a pinch of {13}.",0)],
+ notes="Red lentils only. Green or brown lentils hold their shape and will not thicken the soup.")
+
+add("lemon-chicken-orzo-soup","Lemon Chicken Orzo Soup","soups",2,15,40,"pot",[
+ I("olive oil",1,"tbsp",13.5,"olive_oil"),
+ I("yellow onion, diced",0.5,"",55,"onion"),
+ I("carrot, diced",1,"",60,"carrot"),
+ I("celery stalk, diced",1,"",40,"celery"),
+ I("garlic cloves, minced",2,"",6,"garlic"),
+ I("low-sodium chicken broth",4,"cup",960,"chicken_broth"),
+ I("boneless skinless chicken breast",0.5,"lb",227,"chicken_breast"),
+ I("dry orzo",0.33,"cup",57,"orzo"),
+ I("lemon juice",2,"tbsp",30,"lemon_juice"),
+ I("fresh dill, chopped",1,"tbsp",1,"dill"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("black pepper",0.25,"tsp",0.6,"black_pepper")],[
+ ("Soften the vegetables","Heat {0} in a medium pot over medium heat. Add {1}, {2} and {3}. Cook 6 minutes. Add {4} and cook 1 minute.",360),
+ ("Poach the chicken","Add {5} and {6}. Bring to a simmer and cook until the chicken reaches 165°F, about 15 minutes.",900),
+ ("Shred","Lift out the chicken and shred it with two forks.",0),
+ ("Cook the orzo","Add {7} to the pot and simmer until tender, about 9 minutes.",540),
+ ("Finish","Return the chicken. Stir in {8}, {9}, {10} and {11}.",0)])
+
+add("lemon-garlic-hummus","Lemon Garlic Hummus with Crudités","appetizers",4,10,10,"olive",[
+ I("tahini",0.25,"cup",60,"tahini"),
+ I("lemon juice",3,"tbsp",45,"lemon_juice"),
+ I("garlic clove",1,"",3,"garlic"),
+ I("ground cumin",0.5,"tsp",1,"cumin"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("canned chickpeas, drained and rinsed",1,"can (15 oz)",240,"chickpeas"),
+ I("olive oil",1,"tbsp",13.5,"olive_oil"),
+ I("ice water",3,"tbsp",45,"water"),
+ I("paprika",0.25,"tsp",0.6,"paprika"),
+ I("carrots, cut into sticks",2,"",120,"carrot"),
+ I("cucumber, cut into sticks",1,"",200,"cucumber")],[
+ ("Whip the tahini","Blend {0} and {1} in a food processor for 1 minute.",60),
+ ("Add the rest","Add {2}, {3}, {4}, {5} and {6}. Blend until a thick paste forms.",0),
+ ("Loosen","With the machine running, add {7} a little at a time until smooth, 2–3 minutes.",180),
+ ("Serve","Dust with {8}. Serve with {9} and {10}.",0)],
+ notes="Keeps 5 days in the fridge.")
+
+add("lemon-oregano-potatoes","Lemon Oregano Roasted Potatoes","sides",2,10,45,"leaf",[
+ I("Yukon Gold potatoes, cut into 1-inch pieces",1,"lb",454,"potato"),
+ I("olive oil",1.5,"tbsp",20,"olive_oil"),
+ I("garlic cloves, smashed",3,"",9,"garlic"),
+ I("dried oregano",1,"tsp",1,"oregano"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("black pepper",0.25,"tsp",0.6,"black_pepper"),
+ I("lemon juice",1,"tbsp",15,"lemon_juice"),
+ I("fresh parsley, chopped",1,"tbsp",4,"parsley")],[
+ ("Heat the oven","Heat the oven to 425°F (220°C).",0),
+ ("Season","Toss {0} with {1}, {2}, {3}, {4} and {5} on a baking sheet. Spread in one layer.",0),
+ ("Roast","Roast 35–40 minutes, flipping halfway, until crisp and golden.",2250),
+ ("Finish","Toss with {6} and {7}.",0)])
+
+add("garlic-green-beans-almonds","Garlicky Green Beans with Almonds","sides",2,10,15,"leaf",[
+ I("green beans, trimmed",8,"oz",227,"green_beans"),
+ I("olive oil",1,"tbsp",13.5,"olive_oil"),
+ I("garlic cloves, sliced",2,"",6,"garlic"),
+ I("sliced almonds",2,"tbsp",14,"almonds"),
+ I("salt",0.25,"tsp",1.5,"salt"),
+ I("crushed red pepper",0.125,"tsp",0.2,"cayenne"),
+ I("lemon juice",1,"tsp",5,"lemon_juice")],[
+ ("Blanch","Boil {0} in salted water for 3 minutes. Drain.",180),
+ ("Toast","Heat {1} in a skillet over medium heat. Add {3} and cook until golden, about 2 minutes. Add {2} and cook 30 seconds.",150),
+ ("Finish","Add the beans, {4} and {5}. Toss 2 minutes. Stir in {6}.",120)])
+
+add("honey-roasted-pears","Honey Roasted Pears with Yogurt & Walnuts","desserts",2,5,30,"pear",[
+ I("ripe pears, halved and cored",2,"",356,"pear"),
+ I("honey",1,"tbsp",21,"honey"),
+ I("ground cinnamon",0.5,"tsp",1.3,"cinnamon"),
+ I("walnuts, chopped",2,"tbsp",15,"walnuts"),
+ I("plain Greek yogurt",0.5,"cup",120,"greek_yogurt")],[
+ ("Heat the oven","Heat the oven to 400°F (200°C).",0),
+ ("Roast","Place {0} cut side up in a baking dish. Brush with {1} and dust with {2}. Roast until tender, 20–25 minutes.",1380),
+ ("Toast the walnuts","Add {3} to the dish for the last 5 minutes.",300),
+ ("Serve","Serve the pears warm with {4} and the walnuts.",0)])
+
+add("lemon-olive-oil-cake","Lemon Olive Oil Yogurt Cake","desserts",8,15,60,"lemon",[
+ I("all-purpose flour",1.5,"cup",188,"flour"),
+ I("baking powder",2,"tsp",9.2,"baking_powder"),
+ I("salt",0.25,"tsp",1.5,"salt"),
+ I("granulated sugar",0.75,"cup",150,"sugar"),
+ I("zest of lemons",2,"",4,"lemon_juice"),
+ I("large eggs",3,"",150,"egg"),
+ I("plain Greek yogurt",0.5,"cup",120,"greek_yogurt"),
+ I("olive oil",0.5,"cup",108,"olive_oil"),
+ I("lemon juice",2,"tbsp",30,"lemon_juice")],[
+ ("Heat the oven","Heat the oven to 350°F (180°C). Grease and line a 9-inch round pan or loaf pan.",0),
+ ("Mix the dry ingredients","Whisk {0}, {1} and {2}.",0),
+ ("Mix the wet ingredients","Rub {4} into {3}. Whisk in {5} until pale, then {6}, {7} and {8}.",0),
+ ("Combine","Fold the dry ingredients into the wet until just combined. Pour into the pan.",0),
+ ("Bake","Bake 40–45 minutes, until a toothpick comes out clean. Cool 15 minutes before removing from the pan.",2550)],
+ notes="Keeps 4 days at room temperature, wrapped.")
+
+add("shawarma-spice-blend","Shawarma Spice Blend","appendix",12,5,5,"jar",[
+ I("ground cumin",1,"tbsp",6.3,"cumin"),
+ I("ground coriander",1,"tbsp",5,"coriander"),
+ I("paprika",1,"tbsp",6.9,"paprika"),
+ I("turmeric",1,"tsp",3,"turmeric"),
+ I("black pepper",1,"tsp",2.3,"black_pepper"),
+ I("garlic powder",1,"tsp",3.1,"garlic_powder"),
+ I("ground cinnamon",0.5,"tsp",1.3,"cinnamon"),
+ I("cayenne pepper",0.25,"tsp",0.45,"cayenne")],[
+ ("Mix","Stir together {0}, {1}, {2}, {3}, {4}, {5}, {6} and {7}.",0),
+ ("Store","Keep in an airtight jar, away from heat and light, for up to 6 months.",0)],
+ notes="Use about 2 teaspoons per pound of chicken, plus salt.", yu="tsp")
+
+add("lemon-tahini-sauce","Lemon Tahini Sauce","appendix",4,5,5,"jar",[
+ I("tahini",0.25,"cup",60,"tahini"),
+ I("lemon juice",2,"tbsp",30,"lemon_juice"),
+ I("garlic clove, grated",1,"",3,"garlic"),
+ I("salt",0.25,"tsp",1.5,"salt"),
+ I("cold water",3,"tbsp",45,"water")],[
+ ("Mix","Whisk {0}, {1}, {2} and {3}. It will thicken and seize.",0),
+ ("Thin","Whisk in {4} a tablespoon at a time until smooth and pourable.",0)],
+ notes="Keeps 5 days in the fridge. Serving size is 2 tablespoons.")
+
+add("tzatziki","Tzatziki","appendix",4,10,10,"bowl",[
+ I("plain Greek yogurt",1,"cup",240,"greek_yogurt"),
+ I("cucumber, grated and squeezed dry",0.5,"",150,"cucumber"),
+ I("garlic clove, grated",1,"",3,"garlic"),
+ I("fresh dill, chopped",2,"tbsp",2,"dill"),
+ I("lemon juice",1,"tbsp",15,"lemon_juice"),
+ I("olive oil",1,"tsp",4.5,"olive_oil"),
+ I("salt",0.25,"tsp",1.5,"salt")],[
+ ("Mix","Stir together {0}, {1}, {2}, {3}, {4}, {5} and {6}.",0),
+ ("Chill","Refrigerate at least 30 minutes.",1800)],
+ notes="Keeps 4 days in the fridge.")
+
+out = []
+for r in R:
+    tot = [0.0]*30
+    for ing in r["ing"]:
+        row = T[ing["k"]]
+        for i in range(30): tot[i] += row[i]*ing["g"]/100
+    nut = {K[i]: round(tot[i]/r["serves"], 3) for i in range(30)}
+    ings = [dict(n=i["n"],q=i["q"],u=i["u"],g=i["g"],f=F.get(i["k"],[])) for i in r["ing"]]
+    steps = [dict(t=t,x=x,s=s) for t,x,s in r["steps"]]
+    out.append(dict(id=r["id"],title=r["title"],cat=r["cat"],serves=r["serves"],yu=r["yu"],active=r["active"],total=r["total"],
+        icon=r["icon"],src="Claude",page=None,med=True,tags=[],ing=ings,steps=steps,notes=r["notes"],nut=nut,photo=None))
+json.dump(out,open("/home/claude/kb/recipes.json","w"),indent=0)
+for o in out: print(o["title"], round(o["nut"]["kcal"]), "kcal", round(o["nut"]["prot"],1),"P", round(o["nut"]["fib"],1),"fib", round(o["nut"]["na"]),"Na")
