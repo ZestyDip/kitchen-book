@@ -70,6 +70,11 @@ T = {
  "vanilla":[288,0.06,0.06,0.01,0.01,0,0,0,0,12.7,0,12.7,9,148,11,0.12,12,6,0.11,0,0,0,0,0,0.01,0.1,0.43,0.03,0,0],
  "maple_syrup":[260,0.04,0.06,0.01,0.02,0.01,0,0.01,0,67,0,60.5,12,212,102,0.11,21,2,1.47,0,0,0,0,0,0.07,1.27,0.08,0,0,0],
  "bacon":[541,37,42,14,18.5,4.5,0.3,4.2,110,1.4,0,0,1717,565,11,1.4,34,533,3.5,11,0,0.4,0.3,0,0.4,0.25,10.6,0.35,2,1.2],
+ "cornstarch":[381,0.26,0.05,0.01,0.02,0.03,0,0.03,0,91.3,0.9,0,9,3,2,0.47,3,13,0.06,0,0,0,0,0,0,0,0,0,0,0],
+ "mixed_berries":[45,0.8,0.4,0.02,0.05,0.2,0.06,0.12,0,10.5,3.2,6.5,1,120,15,0.4,13,17,0.2,3,30,0,0.6,10,0.03,0.03,0.5,0.05,20,0],
+ "oats":[379,13.2,6.5,1.1,1.98,2.3,0.1,2.2,0,67.7,10.1,1,6,362,52,4.3,138,410,3.6,0,0,0,0.42,2,0.46,0.16,1.1,0.1,32,0],
+ "almond_butter":[614,21,55.5,4.2,32.6,13.6,0,13.6,0,18.8,10.3,4.4,7,748,347,3.5,279,508,3.3,0,0,0,24.2,0,0.04,0.94,3.2,0.1,53,0],
+ "coconut_oil":[892,0,99,82.5,6.3,1.7,0,1.7,0,0,0,0,0,0,1,0.05,0,0,0.02,0,0,0,0.1,0.6,0,0,0,0,0,0],
  "water":[0]*30,
 }
 # flags used by the app for diets/avoid: meat poultry fish shellfish egg dairy gluten grain legume sugar honey nut sesame fodmap liq
@@ -78,7 +83,7 @@ F = {
  "feta":["dairy"],"greek_yogurt":["dairy"],"yogurt":["dairy"],"chickpeas":["legume","fodmap"],"red_lentils":["legume","fodmap"],
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
- "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
+ "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
  "lemon_juice":["liq"],"vinegar":["liq"],"water":["liq"],
 }
 
@@ -410,6 +415,32 @@ add("maple-bacon-doughnuts","Homemade Maple Bacon Doughnuts","desserts",12,50,13
  ("Ice and top","Dip each warm doughnut into the icing and set it back on the rack. The icing thickens quickly, so rewarm it over low heat as needed. Press {15} on top, or crumble it over. The icing sets in about 30 minutes.",1800)],
  notes="Best the same day. Keeps 1–2 days in an airtight container at room temperature or in the fridge. Overnight: after kneading, refrigerate the covered dough 8–12 hours, then let it finish rising somewhere warm until doubled before shaping. Freezing: freeze shaped, unfried doughnuts up to 3 months, thaw at room temperature 4–5 hours, then fry. Or freeze fried, un-iced doughnuts up to 3 months, reheat, then ice. Whole milk or buttermilk make the most tender dough. Instant yeast rises a little faster. Let used oil cool, then bin it or reuse it. Don't pour it down the drain. Nutrition is per doughnut with its hole, assumes about 10 g of frying oil absorbed per doughnut, and leaves out the optional maple extract.",
  yu="doughnuts",src="Sally's Baking Addiction",med=False,url="https://sallysbakingaddiction.com/homemade-maple-bacon-doughnuts/",default=12)
+
+add("healthy-berry-streusel-bars","Healthy Berry Streusel Bars","desserts",12,35,180,"bars",[
+ I("cornstarch",1.5,"tbsp",12,"cornstarch"),
+ I("water",1.5,"tbsp",23,"water"),
+ I("fresh or frozen mixed berries (don't thaw)",2,"cup",300,"mixed_berries"),
+ I("pure maple syrup, for the filling",0.25,"cup",80,"maple_syrup"),
+ I("coconut sugar, brown sugar or granulated sugar",1,"tbsp",11,"brown_sugar"),
+ I("old-fashioned rolled oats or quick oats",2.5,"cup",213,"oats"),
+ I("ground cinnamon",0.5,"tsp",1.3,"cinnamon"),
+ I("salt",1,"pinch",0.4,"salt"),
+ I("almond butter",1,"cup",255,"almond_butter"),
+ I("pure maple syrup, for the crust",0.25,"cup",80,"maple_syrup"),
+ I("unsweetened applesauce",0.25,"cup",60,"applesauce"),
+ I("coconut oil, melted (or melted butter)",0.25,"cup",56,"coconut_oil"),
+ I("sliced or chopped almonds, for the topping",0.5,"cup",64,"almonds"),
+ I("rolled oats, for the topping",1,"tbsp",5,"oats")],[
+ ("Make the filling","Stir {0} and {1} until the cornstarch dissolves. In a medium saucepan over medium heat, combine the cornstarch mixture, {2}, {3} and {4}. Stir with a rubber spatula, pressing some of the berries against the pan to break them up. Bring to a simmer and cook 2 minutes, stirring constantly.",120),
+ ("Cool the filling","Take off the heat and cool completely. It thickens as it cools. After 30 minutes at room temperature it can go in the fridge to finish. It can be cold or room temperature when you use it, but not warm.",1800),
+ ("Heat the oven","Heat the oven to 350°F (175°C). Line an 8- or 9-inch square pan with parchment, leaving an overhang on two sides for lifting the bars out.",0),
+ ("Make the crust and streusel","Pulse {5} in a food processor or blender until slightly broken up, about 10 pulses for rolled oats or 5–6 for quick oats. Tip into a bowl and stir in {6}, {7}, {8}, {9}, {10} and {11}. The mixture will be thick and wet.",0),
+ ("Press the crust","Press about ¾ of the oat mixture firmly and evenly into the pan with a flat spatula or the back of a spoon. Spread the cooled filling evenly over it.",0),
+ ("Add the topping","Mix {12} into the remaining oat mixture and scatter it over the filling. Sprinkle {13} on top.",0),
+ ("Bake","Bake 27–31 minutes, until the topping is lightly browned.",1740),
+ ("Cool and cut","Cool in the pan on a rack. After about 1 hour, move the pan to the fridge to finish cooling. Lift the bars out by the parchment and cut into squares.",3600)],
+ notes="Keep covered in the fridge up to 1 week. Freeze cut bars between sheets of parchment up to 3 months; thaw in the fridge or at room temperature. Any berry mix works (1 cup blueberries, ½ cup chopped strawberries and ½ cup raspberries is one option), or chopped cherries. Peanut, cashew or sunflower seed butter can replace the almond butter. Any chopped nut, sunflower seeds or pepitas can replace the almonds. With no nuts, add ¼ cup (20 g) oats to the topping instead and skip the extra tablespoon of oats. Use certified gluten-free oats for gluten-free bars.",
+ yu="bars",src="Sally's Baking Addiction",med=False,url="https://sallysbakingaddiction.com/healthy-berry-streusel-bars/",default=12)
 
 out = []
 for r in R:

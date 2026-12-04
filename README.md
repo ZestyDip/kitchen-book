@@ -18,7 +18,7 @@ Kendra's personal recipe app. A static web app served by GitHub Pages and instal
   "serves": 2, "yu": "servings",          // yu: "tsp", "muffins", etc. Optional "default": starting count
   "url": "https://... (optional, web source)",
   "active": 15, "total": 35,               // minutes
-  "icon": "skillet | pot | wrap | olive | leaf | pear | jar | lemon | fish | bowl | muffin | donut",
+  "icon": "skillet | pot | wrap | olive | leaf | pear | jar | lemon | fish | bowl | muffin | donut | bars",
   "src": "Claude", "The Encyclopedia of Mediterranean" or a site name, "page": 123,
   "med": true, "tags": [],                 // tags: "salad", "meatsub"
   "ing": [ // q null = no amount shown (e.g. frying oil)
