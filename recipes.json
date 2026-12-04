@@ -174,7 +174,165 @@
 "fol": 183.684,
 "b12": 1.05
 },
-"photo": null
+"photo": null,
+"vars": [
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "canned white beans (cannellini), drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onion, sliced",
+"q": 1,
+"u": "",
+"g": 110,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "vegetable broth",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"f": [
+"liq"
+]
+},
+{
+"n": "baby spinach",
+"q": 3,
+"u": "cup",
+"g": 90,
+"f": []
+},
+{
+"n": "lemon juice",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"f": [
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.75,
+"u": "tsp",
+"g": 4.5,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the aromatics",
+"x": "Heat {1} in a large skillet over medium heat. Add {2} and cook until soft, 4\u20135 minutes. Add {3}, {8}, {9}, {10} and {11} and cook 1 minute.",
+"s": 300
+},
+{
+"t": "Simmer",
+"x": "Add {0}, {4} and {5}. Simmer 8 minutes, mashing a few beans against the pan to thicken it.",
+"s": 480
+},
+{
+"t": "Finish",
+"x": "Stir in {6} until wilted, about 1 minute. Stir in {7}. Taste and adjust salt.",
+"s": 60
+}
+],
+"nut": {
+"kcal": 413.946,
+"prot": 19.769,
+"fat": 11.003,
+"sfa": 1.489,
+"mufa": 5.739,
+"pufa": 2.506,
+"n3": 0.232,
+"n6": 2.2,
+"chol": 0.0,
+"carb": 63.153,
+"fib": 17.634,
+"sug": 3.651,
+"na": 1673.822,
+"k": 1164.85,
+"ca": 219.8,
+"fe": 7.074,
+"mg": 168.208,
+"p": 320.31,
+"zn": 2.727,
+"vA": 259.231,
+"vC": 24.012,
+"vD": 0.0,
+"vE": 3.418,
+"vK": 233.298,
+"b1": 0.237,
+"b2": 0.205,
+"b3": 0.961,
+"b6": 1.096,
+"fol": 270.084,
+"b12": 0.0
+},
+"title": "Lemon White Beans with Chickpeas & Spinach"
+}
+]
 },
 {
 "id": "salmon-tomatoes-olives",
@@ -693,7 +851,342 @@
 "fol": 241.781,
 "b12": 1.773
 },
-"photo": null
+"photo": null,
+"vars": [
+{
+"k": "vegetarian",
+"label": "Vegetarian",
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "yellow onion, diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "medium zucchini, diced",
+"q": 1,
+"u": "",
+"g": 200,
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"f": []
+},
+{
+"n": "dry orzo",
+"q": 0.66,
+"u": "cup",
+"g": 113,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "vegetable broth",
+"q": 1.5,
+"u": "cup",
+"g": 360,
+"f": [
+"liq"
+]
+},
+{
+"n": "baby spinach",
+"q": 2,
+"u": "cup",
+"g": 60,
+"f": []
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+},
+{
+"n": "feta, crumbled",
+"q": 0.25,
+"u": "cup",
+"g": 38,
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the vegetables",
+"x": "Heat {0} in a deep skillet over medium heat. Add {4}, {5}, {2} and {3}. Cook 5 minutes.",
+"s": 300
+},
+{
+"t": "Add the garlic and chickpeas",
+"x": "Add {6}, {7} and {1}. Cook 2 minutes.",
+"s": 120
+},
+{
+"t": "Cook the orzo",
+"x": "Stir in {8} and {9}. Bring to a boil, cover, and simmer on low, stirring now and then, until the orzo is tender and the liquid is absorbed, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Finish",
+"x": "Stir in {10} until wilted, then {11}. Top with {12}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 538.533,
+"prot": 21.47,
+"fat": 15.696,
+"sfa": 4.462,
+"mufa": 6.694,
+"pufa": 2.821,
+"n3": 0.258,
+"n6": 2.486,
+"chol": 16.91,
+"carb": 80.349,
+"fib": 13.429,
+"sug": 7.039,
+"na": 1645.065,
+"k": 878.954,
+"ca": 230.181,
+"fe": 5.276,
+"mg": 124.283,
+"p": 375.294,
+"zn": 2.996,
+"vA": 230.231,
+"vC": 32.299,
+"vD": 0.076,
+"vE": 2.262,
+"vK": 161.612,
+"b1": 0.664,
+"b2": 0.591,
+"b3": 5.371,
+"b6": 1.197,
+"fol": 301.636,
+"b12": 0.321
+},
+"title": "Chickpea & Zucchini Orzo"
+},
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "yellow onion, diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "medium zucchini, diced",
+"q": 1,
+"u": "",
+"g": 200,
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"f": []
+},
+{
+"n": "dry orzo",
+"q": 0.66,
+"u": "cup",
+"g": 113,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "vegetable broth",
+"q": 1.5,
+"u": "cup",
+"g": 360,
+"f": [
+"liq"
+]
+},
+{
+"n": "baby spinach",
+"q": 2,
+"u": "cup",
+"g": 60,
+"f": []
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the vegetables",
+"x": "Heat {0} in a deep skillet over medium heat. Add {4}, {5}, {2} and {3}. Cook 5 minutes.",
+"s": 300
+},
+{
+"t": "Add the garlic and chickpeas",
+"x": "Add {6}, {7} and {1}. Cook 2 minutes.",
+"s": 120
+},
+{
+"t": "Cook the orzo",
+"x": "Stir in {8} and {9}. Bring to a boil, cover, and simmer on low, stirring now and then, until the orzo is tender and the liquid is absorbed, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Finish",
+"x": "Stir in {10} until wilted, then {11}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 488.183,
+"prot": 18.772,
+"fat": 11.649,
+"sfa": 1.631,
+"mufa": 5.82,
+"pufa": 2.707,
+"n3": 0.207,
+"n6": 2.429,
+"chol": 0.0,
+"carb": 79.608,
+"fib": 13.429,
+"sug": 6.26,
+"na": 1428.465,
+"k": 867.174,
+"ca": 136.511,
+"fe": 5.152,
+"mg": 120.673,
+"p": 311.264,
+"zn": 2.445,
+"vA": 206.481,
+"vC": 32.299,
+"vD": 0.0,
+"vE": 2.228,
+"vK": 161.269,
+"b1": 0.635,
+"b2": 0.431,
+"b3": 5.181,
+"b6": 1.117,
+"fol": 295.556,
+"b12": 0.0
+},
+"title": "Chickpea & Zucchini Orzo"
+}
+]
 },
 {
 "id": "chickpea-sweet-potato-pitas",
@@ -866,7 +1359,170 @@
 "fol": 136.666,
 "b12": 0.3
 },
-"photo": null
+"photo": null,
+"vars": [
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "sweet potato, cut into \u00bd-inch cubes",
+"q": 1,
+"u": "",
+"g": 200,
+"f": []
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "lemon tahini sauce (see Appendix)",
+"q": 0.33,
+"u": "cup",
+"g": 90,
+"f": [
+"sesame"
+]
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, grated",
+"q": 1,
+"u": "",
+"g": 3,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "whole wheat pitas",
+"q": 2,
+"u": "",
+"g": 128,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baby spinach",
+"q": 1,
+"u": "cup",
+"g": 30,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 425\u00b0F (220\u00b0C).",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "On a baking sheet, toss {0} and {1} with {2}, {3}, {4}, {5} and {6}. Roast 25 minutes, stirring once halfway.",
+"s": 1500
+},
+{
+"t": "Make the sauce",
+"x": "Stir {8} and {9} into {7}.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Warm {10}. Fill with {11}, the roasted mixture and the sauce.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 615.88,
+"prot": 20.689,
+"fat": 22.738,
+"sfa": 3.079,
+"mufa": 9.971,
+"pufa": 7.559,
+"n3": 0.231,
+"n6": 7.253,
+"chol": 0.0,
+"carb": 90.573,
+"fib": 19.668,
+"sug": 5.483,
+"na": 1487.019,
+"k": 897.785,
+"ca": 207.544,
+"fe": 7.364,
+"mg": 147.132,
+"p": 460.333,
+"zn": 3.467,
+"vA": 810.299,
+"vC": 14.233,
+"vD": 0.0,
+"vE": 2.726,
+"vK": 83.522,
+"b1": 0.604,
+"b2": 0.279,
+"b3": 3.898,
+"b6": 1.242,
+"fol": 155.598,
+"b12": 0.0
+}
+}
+]
 },
 {
 "id": "greek-chicken-pitas",
@@ -1045,7 +1701,347 @@
 "fol": 44.478,
 "b12": 0.527
 },
-"photo": null
+"photo": null,
+"vars": [
+{
+"k": "vegetarian",
+"label": "Vegetarian",
+"ing": [
+{
+"n": "canned chickpeas, drained, rinsed and patted dry",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.33,
+"u": "cup",
+"g": 80,
+"f": [
+"dairy"
+]
+},
+{
+"n": "cucumber, diced",
+"q": 0.5,
+"u": "cup",
+"g": 65,
+"f": []
+},
+{
+"n": "fresh dill, chopped",
+"q": 1,
+"u": "tbsp",
+"g": 1,
+"f": []
+},
+{
+"n": "whole wheat pitas",
+"q": 2,
+"u": "",
+"g": 128,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "cherry tomatoes, halved",
+"q": 0.5,
+"u": "cup",
+"g": 75,
+"f": []
+},
+{
+"n": "red onion, thinly sliced",
+"q": 0.25,
+"u": "cup",
+"g": 40,
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Season",
+"x": "Toss {0} with {1}, {2}, {3}, {4}, {5} and {6}.",
+"s": 0
+},
+{
+"t": "Crisp the chickpeas",
+"x": "Cook in a skillet over medium-high heat, shaking the pan now and then, until crisp in spots, 8\u201310 minutes.",
+"s": 540
+},
+{
+"t": "Make the sauce",
+"x": "Stir together {7}, half of the {8} and {9}.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Warm {10}. Fill with the chickpeas, the remaining cucumber, {11}, {12} and the sauce.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 459.0,
+"prot": 19.285,
+"fat": 13.965,
+"sfa": 2.557,
+"mufa": 6.299,
+"pufa": 2.918,
+"n3": 0.14,
+"n6": 2.713,
+"chol": 5.2,
+"carb": 69.927,
+"fib": 15.197,
+"sug": 4.707,
+"na": 1225.125,
+"k": 568.287,
+"ca": 126.574,
+"fe": 4.113,
+"mg": 101.691,
+"p": 329.049,
+"zn": 2.452,
+"vA": 31.486,
+"vC": 10.995,
+"vD": 0.0,
+"vE": 2.043,
+"vK": 20.227,
+"b1": 0.303,
+"b2": 0.218,
+"b3": 2.381,
+"b6": 1.007,
+"fol": 109.539,
+"b12": 0.3
+},
+"title": "Greek Chickpea Pitas"
+},
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "canned chickpeas, drained, rinsed and patted dry",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "lemon tahini sauce (see Appendix)",
+"q": 0.33,
+"u": "cup",
+"g": 90,
+"f": [
+"sesame"
+]
+},
+{
+"n": "cucumber, diced",
+"q": 0.5,
+"u": "cup",
+"g": 65,
+"f": []
+},
+{
+"n": "fresh dill, chopped",
+"q": 1,
+"u": "tbsp",
+"g": 1,
+"f": []
+},
+{
+"n": "whole wheat pitas",
+"q": 2,
+"u": "",
+"g": 128,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "cherry tomatoes, halved",
+"q": 0.5,
+"u": "cup",
+"g": 75,
+"f": []
+},
+{
+"n": "red onion, thinly sliced",
+"q": 0.25,
+"u": "cup",
+"g": 40,
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Season",
+"x": "Toss {0} with {1}, {2}, {3}, {4}, {5} and {6}.",
+"s": 0
+},
+{
+"t": "Crisp the chickpeas",
+"x": "Cook in a skillet over medium-high heat, shaking the pan now and then, until crisp in spots, 8\u201310 minutes.",
+"s": 540
+},
+{
+"t": "Make the sauce",
+"x": "Stir half of the {8} and {9} into {7}.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Warm {10}. Fill with the chickpeas, the remaining cucumber, {11}, {12} and the sauce.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 538.933,
+"prot": 19.071,
+"fat": 22.406,
+"sfa": 3.053,
+"mufa": 9.829,
+"pufa": 7.45,
+"n3": 0.209,
+"n6": 7.167,
+"chol": 0.0,
+"carb": 73.418,
+"fib": 17.047,
+"sug": 3.456,
+"na": 1421.183,
+"k": 605.903,
+"ca": 171.474,
+"fe": 5.872,
+"mg": 116.505,
+"p": 418.981,
+"zn": 3.159,
+"vA": 21.763,
+"vC": 15.041,
+"vD": 0.0,
+"vE": 2.107,
+"vK": 20.244,
+"b1": 0.535,
+"b2": 0.2,
+"b3": 3.371,
+"b6": 1.029,
+"fol": 128.471,
+"b12": 0.0
+},
+"title": "Greek Chickpea Pitas"
+}
+]
 },
 {
 "id": "red-lentil-pumpkin-soup",
@@ -1235,7 +2231,179 @@
 "fol": 179.434,
 "b12": 0.113
 },
-"photo": null
+"photo": null,
+"vars": [
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onion, diced",
+"q": 1,
+"u": "",
+"g": 110,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"f": []
+},
+{
+"n": "turmeric",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "dried red lentils",
+"q": 0.75,
+"u": "cup",
+"g": 144,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "canned pumpkin puree",
+"q": 1,
+"u": "cup",
+"g": 245,
+"f": []
+},
+{
+"n": "vegetable broth or water",
+"q": 3,
+"u": "cup",
+"g": 720,
+"f": [
+"liq"
+]
+},
+{
+"n": "coarse sea salt",
+"q": 1,
+"u": "tsp",
+"g": 4.8,
+"f": []
+},
+{
+"n": "red wine vinegar",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"f": [
+"liq"
+]
+},
+{
+"n": "crushed red pepper",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the aromatics",
+"x": "Heat {0} in a medium pot over medium heat. Add {1} and cook until soft and lightly golden, 6\u20137 minutes. Add {2} and cook 1 minute.",
+"s": 420
+},
+{
+"t": "Bloom the spices",
+"x": "Add {3}, {4}, {5} and {6}. Stir and cook 30\u201360 seconds.",
+"s": 60
+},
+{
+"t": "Add lentils and liquid",
+"x": "Add {7}, {8} and {9}. Bring to a boil, then lower to a steady simmer. Add {10}.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Cook uncovered, stirring occasionally, until the lentils break down into a thick soup, about 20 minutes. Add a splash of water if it gets too thick.",
+"s": 1200
+},
+{
+"t": "Finish",
+"x": "Stir in {11}. Taste and adjust salt. Top each bowl with a pinch of {12}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 477.597,
+"prot": 20.672,
+"fat": 16.413,
+"sfa": 2.53,
+"mufa": 10.48,
+"pufa": 2.371,
+"n3": 0.187,
+"n6": 2.185,
+"chol": 0.0,
+"carb": 67.171,
+"fib": 13.223,
+"sug": 9.153,
+"na": 1991.743,
+"k": 914.346,
+"ca": 113.534,
+"fe": 9.089,
+"mg": 93.08,
+"p": 301.461,
+"zn": 3.1,
+"vA": 1319.908,
+"vC": 12.459,
+"vD": 0.0,
+"vE": 4.221,
+"vK": 33.214,
+"b1": 0.434,
+"b2": 0.252,
+"b3": 2.224,
+"b6": 0.565,
+"fol": 177.299,
+"b12": 0.0
+},
+"title": "Spiced Red Lentil & Pumpkin Soup"
+}
+]
 },
 {
 "id": "lemon-chicken-orzo-soup",
@@ -1413,7 +2581,171 @@
 "fol": 103.701,
 "b12": 0.467
 },
-"photo": null
+"photo": null,
+"vars": [
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onion, diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "carrot, diced",
+"q": 1,
+"u": "",
+"g": 60,
+"f": []
+},
+{
+"n": "celery stalk, diced",
+"q": 1,
+"u": "",
+"g": 40,
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "vegetable broth",
+"q": 4,
+"u": "cup",
+"g": 960,
+"f": [
+"liq"
+]
+},
+{
+"n": "canned white beans (cannellini), drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "dry orzo",
+"q": 0.33,
+"u": "cup",
+"g": 57,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "lemon juice",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh dill, chopped",
+"q": 1,
+"u": "tbsp",
+"g": 1,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Soften the vegetables",
+"x": "Heat {0} in a medium pot over medium heat. Add {1}, {2} and {3}. Cook 6 minutes. Add {4} and cook 1 minute.",
+"s": 360
+},
+{
+"t": "Simmer",
+"x": "Add {5}. Bring to a simmer and cook 10 minutes.",
+"s": 600
+},
+{
+"t": "Cook the orzo",
+"x": "Add {7} and {6}. Simmer until the orzo is tender, about 9 minutes.",
+"s": 540
+},
+{
+"t": "Finish",
+"x": "Stir in {8}, {9}, {10} and {11}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 361.043,
+"prot": 14.431,
+"fat": 8.217,
+"sfa": 1.284,
+"mufa": 5.176,
+"pufa": 1.18,
+"n3": 0.118,
+"n6": 1.063,
+"chol": 0.0,
+"carb": 59.099,
+"fib": 8.494,
+"sug": 6.281,
+"na": 2314.04,
+"k": 927.849,
+"ca": 141.337,
+"fe": 5.313,
+"mg": 116.108,
+"p": 233.734,
+"zn": 1.796,
+"vA": 401.061,
+"vC": 11.585,
+"vD": 0.0,
+"vE": 2.009,
+"vK": 17.432,
+"b1": 0.422,
+"b2": 0.257,
+"b3": 3.113,
+"b6": 0.343,
+"fol": 191.561,
+"b12": 0.0
+},
+"title": "Lemon White Bean Orzo Soup"
+}
+]
 },
 {
 "id": "lemon-garlic-hummus",
@@ -2945,7 +4277,226 @@
 },
 "photo": null,
 "url": "https://sallysbakingaddiction.com/homemade-maple-bacon-doughnuts/",
-"default": 12
+"default": 12,
+"vars": [
+{
+"k": "vegetarian",
+"label": "Vegetarian",
+"ing": [
+{
+"n": "whole milk, warmed to about 110\u00b0F (43\u00b0C)",
+"q": 1,
+"u": "cup",
+"g": 244,
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "active dry yeast",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"f": []
+},
+{
+"n": "granulated sugar",
+"q": 0.33,
+"u": "cup",
+"g": 65,
+"f": [
+"sugar"
+]
+},
+{
+"n": "large eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"f": [
+"egg"
+]
+},
+{
+"n": "unsalted butter, melted and slightly cooled",
+"q": 6,
+"u": "tbsp",
+"g": 85,
+"f": [
+"dairy"
+]
+},
+{
+"n": "pure vanilla extract",
+"q": 1,
+"u": "tsp",
+"g": 4.2,
+"f": [
+"liq"
+]
+},
+{
+"n": "ground nutmeg",
+"q": 0.25,
+"u": "tsp",
+"g": 0.55,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"f": []
+},
+{
+"n": "all-purpose flour, plus more as needed",
+"q": 4,
+"u": "cup",
+"g": 500,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "vegetable oil, for frying (1\u20132 quarts, enough to fill your pot about \u2153 deep)",
+"q": null,
+"u": "",
+"g": 120,
+"f": [
+"liq"
+]
+},
+{
+"n": "unsalted butter, for the icing",
+"q": 3,
+"u": "tbsp",
+"g": 43,
+"f": [
+"dairy"
+]
+},
+{
+"n": "pure maple syrup",
+"q": 0.5,
+"u": "cup",
+"g": 160,
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "confectioners' sugar, sifted",
+"q": 1.75,
+"u": "cup",
+"g": 195,
+"f": [
+"sugar"
+]
+},
+{
+"n": "salt, for the icing",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"f": []
+},
+{
+"n": "maple extract (optional)",
+"q": 0.25,
+"u": "tsp",
+"g": 1,
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Proof the yeast",
+"x": "In the bowl of a stand mixer, whisk {0}, {1} and {2}. Cover and let sit 5 minutes. It should be a little foamy on top. If it isn't, start again with fresh yeast.",
+"s": 300
+},
+{
+"t": "Make the dough",
+"x": "Add {3}, {4}, {5}, {6}, {7} and half of the {8}. Beat on low for 1 minute, scraping down the bowl. Add the rest of the flour and beat on medium until the dough pulls away from the sides, about 2 minutes. If it doesn't, add more flour 1 tablespoon at a time. The dough should stay slightly sticky. Without a mixer, use a wooden spoon or sturdy spatula.",
+"s": 120
+},
+{
+"t": "Knead",
+"x": "Beat 5\u20137 minutes more with the dough hook, or knead by hand on a lightly floured surface. If it gets too sticky, add flour 1 teaspoon at a time. It's ready when a poke slowly springs back, or when a small piece stretches thin enough to see light through without tearing.",
+"s": 420
+},
+{
+"t": "Rise",
+"x": "Put the dough in a lightly greased large bowl and turn to coat. Cover and leave somewhere warm until doubled, 1\u00bd\u20132 hours.",
+"s": 5400
+},
+{
+"t": "Shape",
+"x": "Punch down the dough and turn it out onto a lightly floured surface. Roll to \u00bd inch thick. Cut with a 3\u20133\u00bd inch doughnut cutter, or a large and a small round cutter. Re-roll the scraps as needed.",
+"s": 0
+},
+{
+"t": "Rest",
+"x": "Set the doughnuts and holes on 1\u20132 baking sheets lined with parchment or silicone mats. Cover loosely and let them rest while the oil heats. Set a cooling rack over another baking sheet.",
+"s": 0
+},
+{
+"t": "Fry",
+"x": "Heat {9} in a large heavy pot over medium heat to 375\u00b0F (190\u00b0C). Fry 2\u20133 doughnuts at a time, about 1 minute per side. Fry the holes about 30 seconds per side. Lift out with a metal slotted spoon onto the rack. Turn off the heat when done.",
+"s": 60
+},
+{
+"t": "Make the icing",
+"x": "Melt {10} and {11} in a small saucepan over low heat, whisking now and then. Take off the heat and whisk in {12}, {13} and {14}.",
+"s": 0
+},
+{
+"t": "Ice",
+"x": "Dip each warm doughnut into the icing and set it back on the rack. The icing thickens quickly, so rewarm it over low heat as needed. It sets in about 30 minutes.",
+"s": 1800
+}
+],
+"nut": {
+"kcal": 463.069,
+"prot": 6.384,
+"fat": 20.602,
+"sfa": 6.949,
+"mufa": 9.117,
+"pufa": 3.497,
+"n3": 0.975,
+"n6": 2.474,
+"chol": 55.967,
+"carb": 63.808,
+"fib": 1.336,
+"sug": 30.958,
+"na": 145.94,
+"k": 122.049,
+"ca": 50.693,
+"fe": 2.115,
+"mg": 15.747,
+"p": 86.303,
+"zn": 0.742,
+"vA": 95.649,
+"vC": 0.004,
+"vD": 0.431,
+"vE": 2.122,
+"vK": 8.088,
+"b1": 0.436,
+"b2": 0.484,
+"b3": 2.802,
+"b6": 0.05,
+"fol": 99.088,
+"b12": 0.184
+},
+"title": "Homemade Maple Doughnuts"
+}
+]
 },
 {
 "id": "healthy-berry-streusel-bars",
@@ -3158,5 +4709,524 @@
 "photo": null,
 "url": "https://sallysbakingaddiction.com/healthy-berry-streusel-bars/",
 "default": 12
+},
+{
+"id": "greek-chicken-lemon-potatoes",
+"title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 50,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "Yukon Gold potatoes, cut into wedges",
+"q": 1,
+"u": "lb",
+"g": 454,
+"f": []
+},
+{
+"n": "olive oil, divided",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"f": [
+"liq"
+]
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "dried oregano, divided",
+"q": 1.5,
+"u": "tsp",
+"g": 1.5,
+"f": []
+},
+{
+"n": "salt, divided",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"f": []
+},
+{
+"n": "boneless skinless chicken thighs, cut into 1\u00bd-inch pieces",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"f": [
+"poultry"
+]
+},
+{
+"n": "lemon juice, divided",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "red onion, cut into wedges",
+"q": 1,
+"u": "",
+"g": 150,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cherry tomatoes",
+"q": 1,
+"u": "cup",
+"g": 150,
+"f": []
+},
+{
+"n": "tzatziki (see Appendix)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"f": [
+"dairy"
+]
+},
+{
+"n": "feta, crumbled",
+"q": 2,
+"u": "tbsp",
+"g": 19,
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 425\u00b0F (220\u00b0C).",
+"s": 0
+},
+{
+"t": "Roast the potatoes",
+"x": "Toss {0} with half of the {1}, {2}, half of the {3} and half of the {4}. Spread on a rimmed baking sheet, cut sides down. Roast 20 minutes.",
+"s": 1200
+},
+{
+"t": "Season the chicken",
+"x": "While the potatoes roast, toss {5} with the rest of the oil, two-thirds of the {6}, {7}, {8} and the rest of the oregano and salt.",
+"s": 0
+},
+{
+"t": "Roast together",
+"x": "Flip the potatoes and push them to the edges. Add the chicken, {9} and {10} to the middle. Roast 20\u201325 minutes, until the chicken reaches 165\u00b0F and the potatoes are crisp and golden.",
+"s": 1320
+},
+{
+"t": "Finish",
+"x": "Drizzle with the rest of the lemon juice. Top with {12} and serve with {11}.",
+"s": 0
+}
+],
+"notes": "Keeps 3 days in the fridge. Store the sauce separately. Reheat in the oven or air fryer to keep the potatoes crisp. For fries, cut the potatoes into \u00bd-inch sticks instead of wedges. Tzatziki and lemon tahini sauce are in the Appendix.",
+"nut": {
+"kcal": 629.948,
+"prot": 44.808,
+"fat": 25.627,
+"sfa": 6.083,
+"mufa": 13.556,
+"pufa": 3.4,
+"n3": 0.261,
+"n6": 3.06,
+"chol": 172.755,
+"carb": 56.839,
+"fib": 8.03,
+"sug": 9.875,
+"na": 1551.883,
+"k": 1833.869,
+"ca": 176.663,
+"fe": 4.411,
+"mg": 122.974,
+"p": 590.984,
+"zn": 4.637,
+"vA": 99.16,
+"vC": 72.496,
+"vD": 0.208,
+"vE": 3.36,
+"vK": 32.364,
+"b1": 0.433,
+"b2": 0.625,
+"b3": 12.675,
+"b6": 1.857,
+"fol": 83.941,
+"b12": 1.44
+},
+"photo": null,
+"vars": [
+{
+"k": "vegetarian",
+"label": "Vegetarian",
+"ing": [
+{
+"n": "Yukon Gold potatoes, cut into wedges",
+"q": 1,
+"u": "lb",
+"g": 454,
+"f": []
+},
+{
+"n": "olive oil, divided",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"f": [
+"liq"
+]
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "dried oregano, divided",
+"q": 1.5,
+"u": "tsp",
+"g": 1.5,
+"f": []
+},
+{
+"n": "salt, divided",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"f": []
+},
+{
+"n": "canned chickpeas, drained, rinsed and patted dry",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "lemon juice, divided",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "red onion, cut into wedges",
+"q": 1,
+"u": "",
+"g": 150,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cherry tomatoes",
+"q": 1,
+"u": "cup",
+"g": 150,
+"f": []
+},
+{
+"n": "tzatziki (see Appendix)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"f": [
+"dairy"
+]
+},
+{
+"n": "feta, crumbled",
+"q": 2,
+"u": "tbsp",
+"g": 19,
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 425\u00b0F (220\u00b0C).",
+"s": 0
+},
+{
+"t": "Roast the potatoes",
+"x": "Toss {0} with half of the {1}, {2}, half of the {3} and half of the {4}. Spread on a rimmed baking sheet, cut sides down. Roast 20 minutes.",
+"s": 1200
+},
+{
+"t": "Season the chickpeas",
+"x": "While the potatoes roast, toss {5} with the rest of the oil, two-thirds of the {6}, {7}, {8} and the rest of the oregano and salt.",
+"s": 0
+},
+{
+"t": "Roast together",
+"x": "Flip the potatoes and push them to the edges. Add the chickpeas, {9} and {10} to the middle. Roast 20\u201325 minutes, until the chickpeas are crisp at the edges and the potatoes are golden.",
+"s": 1320
+},
+{
+"t": "Finish",
+"x": "Drizzle with the rest of the lemon juice. Top with {12} and serve with {11}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 591.048,
+"prot": 19.718,
+"fat": 22.017,
+"sfa": 4.743,
+"mufa": 11.896,
+"pufa": 3.31,
+"n3": 0.224,
+"n6": 3.02,
+"chol": 12.955,
+"carb": 83.839,
+"fib": 17.15,
+"sug": 9.875,
+"na": 1678.383,
+"k": 1632.269,
+"ca": 216.363,
+"fe": 4.611,
+"mg": 123.474,
+"p": 399.984,
+"zn": 2.657,
+"vA": 85.06,
+"vC": 72.616,
+"vD": 0.038,
+"vE": 3.38,
+"vK": 33.334,
+"b1": 0.333,
+"b2": 0.343,
+"b3": 3.505,
+"b6": 1.727,
+"fol": 143.341,
+"b12": 0.42
+},
+"title": "Sheet-Pan Greek Chickpeas & Lemon Potatoes"
+},
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "Yukon Gold potatoes, cut into wedges",
+"q": 1,
+"u": "lb",
+"g": 454,
+"f": []
+},
+{
+"n": "olive oil, divided",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"f": [
+"liq"
+]
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "dried oregano, divided",
+"q": 1.5,
+"u": "tsp",
+"g": 1.5,
+"f": []
+},
+{
+"n": "salt, divided",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"f": []
+},
+{
+"n": "canned chickpeas, drained, rinsed and patted dry",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "lemon juice, divided",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"f": []
+},
+{
+"n": "red onion, cut into wedges",
+"q": 1,
+"u": "",
+"g": 150,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cherry tomatoes",
+"q": 1,
+"u": "cup",
+"g": 150,
+"f": []
+},
+{
+"n": "lemon tahini sauce (see Appendix)",
+"q": 0.5,
+"u": "cup",
+"g": 138,
+"f": [
+"sesame"
+]
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 425\u00b0F (220\u00b0C).",
+"s": 0
+},
+{
+"t": "Roast the potatoes",
+"x": "Toss {0} with half of the {1}, {2}, half of the {3} and half of the {4}. Spread on a rimmed baking sheet, cut sides down. Roast 20 minutes.",
+"s": 1200
+},
+{
+"t": "Season the chickpeas",
+"x": "While the potatoes roast, toss {5} with the rest of the oil, two-thirds of the {6}, {7}, {8} and the rest of the oregano and salt.",
+"s": 0
+},
+{
+"t": "Roast together",
+"x": "Flip the potatoes and push them to the edges. Add the chickpeas, {9} and {10} to the middle. Roast 20\u201325 minutes, until the chickpeas are crisp at the edges and the potatoes are golden.",
+"s": 1320
+},
+{
+"t": "Finish",
+"x": "Drizzle with the rest of the lemon juice and serve with {11}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 704.125,
+"prot": 20.26,
+"fat": 33.588,
+"sfa": 4.63,
+"mufa": 16.661,
+"pufa": 10.153,
+"n3": 0.303,
+"n6": 9.777,
+"chol": 0.0,
+"carb": 88.798,
+"fib": 19.856,
+"sug": 8.209,
+"na": 1795.489,
+"k": 1683.81,
+"ca": 260.06,
+"fe": 7.152,
+"mg": 144.112,
+"p": 535.716,
+"zn": 3.546,
+"vA": 63.007,
+"vC": 76.997,
+"vD": 0.0,
+"vE": 3.357,
+"vK": 29.244,
+"b1": 0.672,
+"b2": 0.302,
+"b3": 4.95,
+"b6": 1.721,
+"fol": 168.273,
+"b12": 0.0
+},
+"title": "Sheet-Pan Greek Chickpeas & Lemon Potatoes"
+}
+]
 }
 ]

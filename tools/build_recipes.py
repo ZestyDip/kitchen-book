@@ -442,18 +442,134 @@ add("healthy-berry-streusel-bars","Healthy Berry Streusel Bars","desserts",12,35
  notes="Keep covered in the fridge up to 1 week. Freeze cut bars between sheets of parchment up to 3 months; thaw in the fridge or at room temperature. Any berry mix works (1 cup blueberries, ½ cup chopped strawberries and ½ cup raspberries is one option), or chopped cherries. Peanut, cashew or sunflower seed butter can replace the almond butter. Any chopped nut, sunflower seeds or pepitas can replace the almonds. With no nuts, add ¼ cup (20 g) oats to the topping instead and skip the extra tablespoon of oats. Use certified gluten-free oats for gluten-free bars.",
  yu="bars",src="Sally's Baking Addiction",med=False,url="https://sallysbakingaddiction.com/healthy-berry-streusel-bars/",default=12)
 
+# ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
+def composite(parts):
+    tot=[0.0]*30; g=sum(w for _,w in parts)
+    for k,w in parts:
+        for j in range(30): tot[j]+=T[k][j]*w/100
+    return [x*100/g for x in tot]
+T["tzatziki"]=composite([("greek_yogurt",240),("cucumber",150),("garlic",3),("dill",2),("lemon_juice",15),("olive_oil",4.5),("salt",1.5)])
+T["tahini_sauce"]=composite([("tahini",60),("lemon_juice",30),("garlic",3),("salt",1.5),("water",45)])
+T["white_beans"]=[114,7.3,0.3,0.07,0.03,0.12,0.05,0.07,0,21,4.8,0.3,250,454,73,2.95,67,113,1,0,0,0,0.6,2.4,0.1,0.04,0.12,0.1,81,0]
+F.update({"tzatziki":["dairy"],"tahini_sauce":["sesame"],"white_beans":["legume","fodmap"]})
+
+add("greek-chicken-lemon-potatoes","Sheet-Pan Greek Chicken & Lemon Potatoes","lunches",2,15,50,"skillet",[
+ I("Yukon Gold potatoes, cut into wedges",1,"lb",454,"potato"),
+ I("olive oil, divided",2,"tbsp",27,"olive_oil"),
+ I("paprika",1,"tsp",2.3,"paprika"),
+ I("dried oregano, divided",1.5,"tsp",1.5,"oregano"),
+ I("salt, divided",1,"tsp",6,"salt"),
+ I("boneless skinless chicken thighs, cut into 1½-inch pieces",0.75,"lb",340,"chicken_thigh"),
+ I("lemon juice, divided",3,"tbsp",45,"lemon_juice"),
+ I("garlic cloves, minced",3,"",9,"garlic"),
+ I("black pepper",0.25,"tsp",0.6,"black_pepper"),
+ I("red onion, cut into wedges",1,"",150,"onion"),
+ I("cherry tomatoes",1,"cup",150,"cherry_tomatoes"),
+ I("tzatziki (see Appendix)",0.5,"cup",120,"tzatziki"),
+ I("feta, crumbled",2,"tbsp",19,"feta")],[
+ ("Heat the oven","Heat the oven to 425°F (220°C).",0),
+ ("Roast the potatoes","Toss {0} with half of the {1}, {2}, half of the {3} and half of the {4}. Spread on a rimmed baking sheet, cut sides down. Roast 20 minutes.",1200),
+ ("Season the chicken","While the potatoes roast, toss {5} with the rest of the oil, two-thirds of the {6}, {7}, {8} and the rest of the oregano and salt.",0),
+ ("Roast together","Flip the potatoes and push them to the edges. Add the chicken, {9} and {10} to the middle. Roast 20–25 minutes, until the chicken reaches 165°F and the potatoes are crisp and golden.",1320),
+ ("Finish","Drizzle with the rest of the lemon juice. Top with {12} and serve with {11}.",0)],
+ notes="Keeps 3 days in the fridge. Store the sauce separately. Reheat in the oven or air fryer to keep the potatoes crisp. For fries, cut the potatoes into ½-inch sticks instead of wedges. Tzatziki and lemon tahini sauce are in the Appendix.")
+
+CHICKPEAS=lambda n="canned chickpeas, drained, rinsed and patted dry": I(n,1,"can (15 oz)",240,"chickpeas")
+WHITE=lambda: I("canned white beans (cannellini), drained and rinsed",1,"can (15 oz)",240,"white_beans")
+VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
+TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
+
+VARS={
+"greek-chicken-lemon-potatoes":[
+ dict(k="vegetarian",label="Vegetarian",title="Sheet-Pan Greek Chickpeas & Lemon Potatoes",repl={5:CHICKPEAS()},steps={
+  2:("Season the chickpeas","While the potatoes roast, toss {5} with the rest of the oil, two-thirds of the {6}, {7}, {8} and the rest of the oregano and salt.",0),
+  3:("Roast together","Flip the potatoes and push them to the edges. Add the chickpeas, {9} and {10} to the middle. Roast 20–25 minutes, until the chickpeas are crisp at the edges and the potatoes are golden.",1320)}),
+ dict(k="vegan",label="Vegan",title="Sheet-Pan Greek Chickpeas & Lemon Potatoes",repl={5:CHICKPEAS(),11:TAHINI(0.5,138),12:None},steps={
+  2:("Season the chickpeas","While the potatoes roast, toss {5} with the rest of the oil, two-thirds of the {6}, {7}, {8} and the rest of the oregano and salt.",0),
+  3:("Roast together","Flip the potatoes and push them to the edges. Add the chickpeas, {9} and {10} to the middle. Roast 20–25 minutes, until the chickpeas are crisp at the edges and the potatoes are golden.",1320),
+  4:("Finish","Drizzle with the rest of the lemon juice and serve with {11}.",0)})],
+"lemon-chicken-chickpeas":[
+ dict(k="vegan",label="Vegan",title="Lemon White Beans with Chickpeas & Spinach",repl={0:WHITE(),5:VEG_BROTH(0.5,120)},steps={
+  0:None,1:None,
+  2:("Cook the aromatics","Heat {1} in a large skillet over medium heat. Add {2} and cook until soft, 4–5 minutes. Add {3}, {8}, {9}, {10} and {11} and cook 1 minute.",300),
+  3:("Simmer","Add {0}, {4} and {5}. Simmer 8 minutes, mashing a few beans against the pan to thicken it.",480)})],
+"greek-chicken-pitas":[
+ dict(k="vegetarian",label="Vegetarian",title="Greek Chickpea Pitas",repl={0:CHICKPEAS()},steps={
+  0:("Season","Toss {0} with {1}, {2}, {3}, {4}, {5} and {6}.",0),
+  1:("Crisp the chickpeas","Cook in a skillet over medium-high heat, shaking the pan now and then, until crisp in spots, 8–10 minutes.",540),
+  3:("Assemble","Warm {10}. Fill with the chickpeas, the remaining cucumber, {11}, {12} and the sauce.",0)}),
+ dict(k="vegan",label="Vegan",title="Greek Chickpea Pitas",repl={0:CHICKPEAS(),7:TAHINI(0.33,90)},steps={
+  0:("Season","Toss {0} with {1}, {2}, {3}, {4}, {5} and {6}.",0),
+  1:("Crisp the chickpeas","Cook in a skillet over medium-high heat, shaking the pan now and then, until crisp in spots, 8–10 minutes.",540),
+  2:("Make the sauce","Stir half of the {8} and {9} into {7}.",0),
+  3:("Assemble","Warm {10}. Fill with the chickpeas, the remaining cucumber, {11}, {12} and the sauce.",0)})],
+"turkey-zucchini-orzo":[
+ dict(k="vegetarian",label="Vegetarian",title="Chickpea & Zucchini Orzo",repl={1:CHICKPEAS("canned chickpeas, drained and rinsed"),9:VEG_BROTH(1.5,360)},steps={
+  0:("Cook the vegetables","Heat {0} in a deep skillet over medium heat. Add {4}, {5}, {2} and {3}. Cook 5 minutes.",300),
+  1:("Add the garlic and chickpeas","Add {6}, {7} and {1}. Cook 2 minutes.",120)}),
+ dict(k="vegan",label="Vegan",title="Chickpea & Zucchini Orzo",repl={1:CHICKPEAS("canned chickpeas, drained and rinsed"),9:VEG_BROTH(1.5,360),12:None},steps={
+  0:("Cook the vegetables","Heat {0} in a deep skillet over medium heat. Add {4}, {5}, {2} and {3}. Cook 5 minutes.",300),
+  1:("Add the garlic and chickpeas","Add {6}, {7} and {1}. Cook 2 minutes.",120),
+  3:("Finish","Stir in {10} until wilted, then {11}.",0)})],
+"lemon-chicken-orzo-soup":[
+ dict(k="vegan",label="Vegan",title="Lemon White Bean Orzo Soup",repl={5:VEG_BROTH(4,960),6:WHITE()},steps={
+  1:("Simmer","Add {5}. Bring to a simmer and cook 10 minutes.",600),
+  2:None,
+  3:("Cook the orzo","Add {7} and {6}. Simmer until the orzo is tender, about 9 minutes.",540),
+  4:("Finish","Stir in {8}, {9}, {10} and {11}.",0)})],
+"chickpea-sweet-potato-pitas":[
+ dict(k="vegan",label="Vegan",repl={7:TAHINI(0.33,90)},steps={
+  2:("Make the sauce","Stir {8} and {9} into {7}.",0)})],
+"red-lentil-pumpkin-soup":[
+ dict(k="vegan",label="Vegan",title="Spiced Red Lentil & Pumpkin Soup",repl={12:None},steps={
+  4:("Finish","Stir in {11}. Taste and adjust salt. Top each bowl with a pinch of {13}.",0)})],
+"maple-bacon-doughnuts":[
+ dict(k="vegetarian",label="Vegetarian",title="Homemade Maple Doughnuts",repl={15:None},steps={
+  8:("Ice","Dip each warm doughnut into the icing and set it back on the rack. The icing thickens quickly, so rewarm it over low heat as needed. It sets in about 30 minutes.",1800)})],
+}
+
+import re
+def build(rec_ing, rec_steps, serves):
+    tot=[0.0]*30
+    for ing in rec_ing:
+        if ing.get("opt"): continue
+        for j in range(30): tot[j]+=T[ing["k"]][j]*ing["g"]/100
+    nut={K[j]: round(tot[j]/serves,3) for j in range(30)}
+    ings=[dict(n=i["n"],q=i["q"],u=i["u"],g=i["g"],f=F.get(i["k"],[])) for i in rec_ing]
+    return nut,ings
+
 out = []
 for r in R:
-    tot = [0.0]*30
-    for ing in r["ing"]:
-        if ing.get("opt"): continue
-        row = T[ing["k"]]
-        for i in range(30): tot[i] += row[i]*ing["g"]/100
-    nut = {K[i]: round(tot[i]/r["serves"], 3) for i in range(30)}
-    ings = [dict(n=i["n"],q=i["q"],u=i["u"],g=i["g"],f=F.get(i["k"],[])) for i in r["ing"]]
+    nut,ings=build(r["ing"],r["steps"],r["serves"])
     steps = [dict(t=t,x=x,s=s) for t,x,s in r["steps"]]
-    out.append(dict(id=r["id"],title=r["title"],cat=r["cat"],serves=r["serves"],yu=r["yu"],active=r["active"],total=r["total"],
-        icon=r["icon"],src=r["src"],page=None,med=r["med"],tags=[],ing=ings,steps=steps,notes=r["notes"],nut=nut,photo=None,**({"url":r["url"]} if r["url"] else {}),**({"default":r["default"]} if r["default"] else {})))
+    doc=dict(id=r["id"],title=r["title"],cat=r["cat"],serves=r["serves"],yu=r["yu"],active=r["active"],total=r["total"],
+        icon=r["icon"],src=r["src"],page=None,med=r["med"],tags=[],ing=ings,steps=steps,notes=r["notes"],nut=nut,photo=None,**({"url":r["url"]} if r["url"] else {}),**({"default":r["default"]} if r["default"] else {}))
+    vs=[]
+    for v in VARS.get(r["id"],[]):
+        new=list(r["ing"])
+        for ix,rep in v["repl"].items(): new[ix]=rep
+        remap={}; kept=[]
+        for ix,ing in enumerate(new):
+            if ing is not None: remap[ix]=len(kept); kept.append(ing)
+        vsteps=[]
+        for ix,st in enumerate(r["steps"]):
+            st=v["steps"].get(ix,st) if ix in v["steps"] else st
+            if st is None: continue
+            t,x,sec=st
+            def sub(m):
+                o=int(m.group(1))
+                if o not in remap: raise SystemExit(f"{r['id']}/{v['k']}: step '{t}' uses removed ingredient {o}")
+                return "{%d}"%remap[o]
+            vsteps.append(dict(t=t,x=re.sub(r"\{(\d+)\}",sub,x),s=sec))
+        vnut,vings=build(kept,None,r["serves"])
+        vd=dict(k=v["k"],label=v["label"],ing=vings,steps=vsteps,nut=vnut)
+        if v.get("title"): vd["title"]=v["title"]
+        if v.get("notes") is not None: vd["notes"]=v["notes"]
+        vs.append(vd)
+    if vs: doc["vars"]=vs
+    out.append(doc)
 import os
 json.dump(out,open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","recipes.json"),"w"),indent=0)
-for o in out: print(o["title"], round(o["nut"]["kcal"]), "kcal", round(o["nut"]["prot"],1),"P", round(o["nut"]["fib"],1),"fib", round(o["nut"]["na"]),"Na")
+for o in out:
+    print(o["title"], round(o["nut"]["kcal"]), "kcal", round(o["nut"]["prot"],1),"P")
+    for v in o.get("vars",[]): print("   ->",v["label"],v.get("title",""),round(v["nut"]["kcal"]),"kcal",round(v["nut"]["prot"],1),"P")

@@ -31,3 +31,10 @@ Kendra's personal recipe app. A static web app served by GitHub Pages and instal
 Ingredient flags (`f`): meat, poultry, fish, shellfish, egg, dairy, gluten, grain, legume, sugar, honey, nut, sesame, fodmap, liq. Diet tags are computed from these flags plus `nut`.
 
 Style rule: plain ingredients and steps. No commentary.
+
+## Versions (vegetarian / vegan)
+A recipe can carry `"vars": [{"k":"vegetarian","label":"Vegetarian","title":"(optional new name)","ing":[...],"steps":[...],"nut":{...}}]`.
+Each version holds its own full ingredient list, steps and per-serving nutrition. The app shows Original / version buttons on the recipe,
+and filters, search and the avoid list fall back to a version when the original doesn't qualify.
+In `tools/build_recipes.py`, versions are written in `VARS` as replacements by ingredient index (None removes one) and step overrides
+by step index (None removes one); placeholders are renumbered automatically.
