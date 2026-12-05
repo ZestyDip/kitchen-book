@@ -75,6 +75,11 @@ T = {
  "oats":[379,13.2,6.5,1.1,1.98,2.3,0.1,2.2,0,67.7,10.1,1,6,362,52,4.3,138,410,3.6,0,0,0,0.42,2,0.46,0.16,1.1,0.1,32,0],
  "almond_butter":[614,21,55.5,4.2,32.6,13.6,0,13.6,0,18.8,10.3,4.4,7,748,347,3.5,279,508,3.3,0,0,0,24.2,0,0.04,0.94,3.2,0.1,53,0],
  "coconut_oil":[892,0,99,82.5,6.3,1.7,0,1.7,0,0,0,0,0,0,1,0.05,0,0,0.02,0,0,0,0.1,0.6,0,0,0,0,0,0],
+ "banana":[89,1.09,0.33,0.11,0.03,0.07,0.03,0.05,0,22.8,2.6,12.2,1,358,5,0.26,27,22,0.15,3,8.7,0,0.1,0.5,0.03,0.07,0.67,0.37,20,0],
+ "dates":[277,1.81,0.15,0,0,0,0,0,0,75,6.7,66.5,1,696,64,0.9,54,62,0.44,7,0,0,0.05,2.7,0.05,0.06,1.61,0.25,15,0],
+ "dried_figs":[249,3.3,0.93,0.15,0.16,0.35,0,0.35,0,63.9,9.8,47.9,10,680,162,2.03,68,67,0.55,0,1.2,0,0.35,15.6,0.09,0.08,0.62,0.11,9,0],
+ "pomegranate_juice":[54,0.15,0.29,0.08,0.05,0.06,0,0.06,0,13.1,0.1,12.7,9,214,11,0.1,7,11,0.09,0,0.1,0,0.38,10.4,0.02,0.03,0.23,0.04,24,0],
+ "orange":[47,0.94,0.12,0.02,0.02,0.03,0.01,0.02,0,11.8,2.4,9.4,0,181,40,0.1,10,14,0.07,11,53.2,0,0.18,0,0.09,0.04,0.28,0.06,30,0],
  "water":[0]*30,
 }
 # flags used by the app for diets/avoid: meat poultry fish shellfish egg dairy gluten grain legume sugar honey nut sesame fodmap liq
@@ -83,7 +88,7 @@ F = {
  "feta":["dairy"],"greek_yogurt":["dairy"],"yogurt":["dairy"],"chickpeas":["legume","fodmap"],"red_lentils":["legume","fodmap"],
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
- "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
+ "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
  "lemon_juice":["liq"],"vinegar":["liq"],"water":["liq"],
 }
 
@@ -442,6 +447,68 @@ add("healthy-berry-streusel-bars","Healthy Berry Streusel Bars","desserts",12,35
  notes="Keep covered in the fridge up to 1 week. Freeze cut bars between sheets of parchment up to 3 months; thaw in the fridge or at room temperature. Any berry mix works (1 cup blueberries, ½ cup chopped strawberries and ½ cup raspberries is one option), or chopped cherries. Peanut, cashew or sunflower seed butter can replace the almond butter. Any chopped nut, sunflower seeds or pepitas can replace the almonds. With no nuts, add ¼ cup (20 g) oats to the topping instead and skip the extra tablespoon of oats. Use certified gluten-free oats for gluten-free bars.",
  yu="bars",src="Sally's Baking Addiction",med=False,url="https://sallysbakingaddiction.com/healthy-berry-streusel-bars/",default=12)
 
+add("baked-maple-doughnuts","Baked Maple Doughnuts","desserts",6,15,40,"donut",[
+ I("all-purpose flour",1,"cup",125,"flour"),
+ I("baking powder",0.75,"tsp",3.4,"baking_powder"),
+ I("baking soda",0.25,"tsp",1.2,"baking_soda"),
+ I("salt",0.25,"tsp",1.5,"salt"),
+ I("ground nutmeg",0.25,"tsp",0.55,"nutmeg"),
+ I("ground cinnamon",0.25,"tsp",0.65,"cinnamon"),
+ I("large egg",1,"",50,"egg"),
+ I("whole milk",0.33,"cup",81,"milk"),
+ I("pure maple syrup, for the batter",0.25,"cup",80,"maple_syrup"),
+ I("brown sugar or coconut sugar",2,"tbsp",25,"brown_sugar"),
+ I("unsalted butter, melted, for the batter",3,"tbsp",43,"butter"),
+ I("pure vanilla extract",1,"tsp",4.2,"vanilla"),
+ I("confectioners' sugar, for the glaze",0.75,"cup",90,"sugar"),
+ I("pure maple syrup, for the glaze",3,"tbsp",60,"maple_syrup"),
+ I("unsalted butter, melted, for the glaze",1,"tbsp",14,"butter"),
+ I("salt, for the glaze",1,"pinch",0.4,"salt")],[
+ ("Heat the oven","Heat the oven to 350°F (175°C). Grease a 6-cavity doughnut pan well with butter.",0),
+ ("Mix the dry ingredients","Whisk {0}, {1}, {2}, {3}, {4} and {5} in a large bowl.",0),
+ ("Mix the wet ingredients","In another bowl, whisk {6}, {7}, {8}, {9}, {10} and {11}. Pour into the dry ingredients and stir until just combined.",0),
+ ("Fill the pan","Spoon the batter into the cavities, filling each about ¾ full.",0),
+ ("Bake","Bake 10–12 minutes, until the tops spring back when pressed.",660),
+ ("Cool","Cool in the pan 5 minutes, then turn out onto a rack and cool 10 minutes more.",300),
+ ("Glaze","Whisk {12}, {13}, {14} and {15} until smooth. Dip the top of each doughnut in the glaze and set on the rack until it sets, about 15 minutes.",900)],
+ notes="No doughnut pan: bake in a greased muffin tin as doughnut muffins, 14–18 minutes for regular cups or about 20 minutes for jumbo cups. Best the same day. Keeps 2 days covered at room temperature.",
+ yu="doughnuts",med=False,default=6)
+
+add("fig-date-tahini-smoothie","Fig, Date & Tahini Smoothie","drinks",1,5,15,"glass",[
+ I("frozen banana",1,"",118,"banana"),
+ I("dried figs, stems removed",3,"",45,"dried_figs"),
+ I("Medjool date, pitted",1,"",24,"dates"),
+ I("plain Greek yogurt",0.33,"cup",80,"greek_yogurt"),
+ I("tahini",1,"tbsp",15,"tahini"),
+ I("milk",0.75,"cup",183,"milk"),
+ I("ground cinnamon",0.25,"tsp",0.65,"cinnamon"),
+ I("ice cubes",4,"",100,"water")],[
+ ("Soften the fruit","If {1} and {2} are firm, soak them in hot water for 10 minutes, then drain.",600),
+ ("Blend","Blend {0}, the figs and date, {3}, {4}, {5}, {6} and {7} until smooth, about 1 minute. Add a splash more milk if it's too thick.",60)],
+ notes="Best fresh. Freeze ripe bananas peeled and broken in half.",
+ med=True,default=1)
+
+add("pomegranate-berry-smoothie","Pomegranate Berry Smoothie","drinks",1,5,5,"glass",[
+ I("frozen mixed berries",1,"cup",150,"mixed_berries"),
+ I("100% pomegranate juice",0.5,"cup",125,"pomegranate_juice"),
+ I("plain Greek yogurt",0.5,"cup",120,"greek_yogurt"),
+ I("frozen banana",0.5,"",59,"banana"),
+ I("honey (optional)",1,"tsp",7,"honey",opt=True)],[
+ ("Blend","Blend {0}, {1}, {2}, {3} and {4} until smooth, about 1 minute. Add a splash of water or more juice if it's too thick.",60)],
+ notes="Best fresh. Nutrition does not include the optional honey.",
+ med=True,default=1)
+
+add("orange-date-smoothie","Orange, Date & Vanilla Smoothie","drinks",1,5,5,"glass",[
+ I("large orange, peeled and seeded",1,"",180,"orange"),
+ I("Medjool dates, pitted",2,"",48,"dates"),
+ I("plain Greek yogurt",0.5,"cup",120,"greek_yogurt"),
+ I("milk",0.5,"cup",122,"milk"),
+ I("pure vanilla extract",0.5,"tsp",2.1,"vanilla"),
+ I("ice cubes",4,"",100,"water")],[
+ ("Blend","Blend {0}, {1}, {2}, {3}, {4} and {5} until smooth, about 1 minute.",60)],
+ notes="Best fresh. Soak the dates in hot water for 10 minutes first if they're firm.",
+ med=True,default=1)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -523,6 +590,9 @@ VARS={
 "red-lentil-pumpkin-soup":[
  dict(k="vegan",label="Vegan",title="Spiced Red Lentil & Pumpkin Soup",repl={12:None},steps={
   4:("Finish","Stir in {11}. Taste and adjust salt. Top each bowl with a pinch of {13}.",0)})],
+"baked-maple-doughnuts":[
+ dict(k="bacon",label="Maple bacon",title="Baked Maple Bacon Doughnuts",repl={16:I("slices cooked bacon, crumbled",3,"",24,"bacon")},steps={
+  6:("Glaze","Whisk {12}, {13}, {14} and {15} until smooth. Dip the top of each doughnut in the glaze, set on the rack and sprinkle with {16}. Let the glaze set, about 15 minutes.",900)})],
 "maple-bacon-doughnuts":[
  dict(k="vegetarian",label="Vegetarian",title="Homemade Maple Doughnuts",repl={15:None},steps={
   8:("Ice","Dip each warm doughnut into the icing and set it back on the rack. The icing thickens quickly, so rewarm it over low heat as needed. It sets in about 30 minutes.",1800)})],
@@ -547,7 +617,9 @@ for r in R:
     vs=[]
     for v in VARS.get(r["id"],[]):
         new=list(r["ing"])
-        for ix,rep in v["repl"].items(): new[ix]=rep
+        for ix,rep in sorted(v["repl"].items()):
+            if ix>=len(new): new.append(rep)
+            else: new[ix]=rep
         remap={}; kept=[]
         for ix,ing in enumerate(new):
             if ing is not None: remap[ix]=len(kept); kept.append(ing)

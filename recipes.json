@@ -4711,6 +4711,798 @@
 "default": 12
 },
 {
+"id": "baked-maple-doughnuts",
+"title": "Baked Maple Doughnuts",
+"cat": "desserts",
+"serves": 6,
+"yu": "doughnuts",
+"active": 15,
+"total": 40,
+"icon": "donut",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "all-purpose flour",
+"q": 1,
+"u": "cup",
+"g": 125,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baking powder",
+"q": 0.75,
+"u": "tsp",
+"g": 3.4,
+"f": []
+},
+{
+"n": "baking soda",
+"q": 0.25,
+"u": "tsp",
+"g": 1.2,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"f": []
+},
+{
+"n": "ground nutmeg",
+"q": 0.25,
+"u": "tsp",
+"g": 0.55,
+"f": []
+},
+{
+"n": "ground cinnamon",
+"q": 0.25,
+"u": "tsp",
+"g": 0.65,
+"f": []
+},
+{
+"n": "large egg",
+"q": 1,
+"u": "",
+"g": 50,
+"f": [
+"egg"
+]
+},
+{
+"n": "whole milk",
+"q": 0.33,
+"u": "cup",
+"g": 81,
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "pure maple syrup, for the batter",
+"q": 0.25,
+"u": "cup",
+"g": 80,
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "brown sugar or coconut sugar",
+"q": 2,
+"u": "tbsp",
+"g": 25,
+"f": [
+"sugar"
+]
+},
+{
+"n": "unsalted butter, melted, for the batter",
+"q": 3,
+"u": "tbsp",
+"g": 43,
+"f": [
+"dairy"
+]
+},
+{
+"n": "pure vanilla extract",
+"q": 1,
+"u": "tsp",
+"g": 4.2,
+"f": [
+"liq"
+]
+},
+{
+"n": "confectioners' sugar, for the glaze",
+"q": 0.75,
+"u": "cup",
+"g": 90,
+"f": [
+"sugar"
+]
+},
+{
+"n": "pure maple syrup, for the glaze",
+"q": 3,
+"u": "tbsp",
+"g": 60,
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "unsalted butter, melted, for the glaze",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"f": [
+"dairy"
+]
+},
+{
+"n": "salt, for the glaze",
+"q": 1,
+"u": "pinch",
+"g": 0.4,
+"f": []
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 350\u00b0F (175\u00b0C). Grease a 6-cavity doughnut pan well with butter.",
+"s": 0
+},
+{
+"t": "Mix the dry ingredients",
+"x": "Whisk {0}, {1}, {2}, {3}, {4} and {5} in a large bowl.",
+"s": 0
+},
+{
+"t": "Mix the wet ingredients",
+"x": "In another bowl, whisk {6}, {7}, {8}, {9}, {10} and {11}. Pour into the dry ingredients and stir until just combined.",
+"s": 0
+},
+{
+"t": "Fill the pan",
+"x": "Spoon the batter into the cavities, filling each about \u00be full.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake 10\u201312 minutes, until the tops spring back when pressed.",
+"s": 660
+},
+{
+"t": "Cool",
+"x": "Cool in the pan 5 minutes, then turn out onto a rack and cool 10 minutes more.",
+"s": 300
+},
+{
+"t": "Glaze",
+"x": "Whisk {12}, {13}, {14} and {15} until smooth. Dip the top of each doughnut in the glaze and set on the rack until it sets, about 15 minutes.",
+"s": 900
+}
+],
+"notes": "No doughnut pan: bake in a greased muffin tin as doughnut muffins, 14\u201318 minutes for regular cups or about 20 minutes for jumbo cups. Best the same day. Keeps 2 days covered at room temperature.",
+"nut": {
+"kcal": 301.715,
+"prot": 3.726,
+"fat": 9.192,
+"sfa": 5.454,
+"mufa": 2.439,
+"pufa": 0.556,
+"n3": 0.052,
+"n6": 0.492,
+"chol": 52.775,
+"carb": 51.707,
+"fib": 0.64,
+"sug": 34.029,
+"na": 260.825,
+"k": 111.162,
+"ca": 87.439,
+"fe": 1.249,
+"mg": 12.871,
+"p": 98.327,
+"zn": 0.662,
+"vA": 84.544,
+"vC": 0.007,
+"vD": 0.342,
+"vE": 0.33,
+"vK": 0.827,
+"b1": 0.193,
+"b2": 0.466,
+"b3": 1.279,
+"b6": 0.03,
+"fol": 43.12,
+"b12": 0.151
+},
+"photo": null,
+"default": 6,
+"vars": [
+{
+"k": "bacon",
+"label": "Maple bacon",
+"ing": [
+{
+"n": "all-purpose flour",
+"q": 1,
+"u": "cup",
+"g": 125,
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baking powder",
+"q": 0.75,
+"u": "tsp",
+"g": 3.4,
+"f": []
+},
+{
+"n": "baking soda",
+"q": 0.25,
+"u": "tsp",
+"g": 1.2,
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"f": []
+},
+{
+"n": "ground nutmeg",
+"q": 0.25,
+"u": "tsp",
+"g": 0.55,
+"f": []
+},
+{
+"n": "ground cinnamon",
+"q": 0.25,
+"u": "tsp",
+"g": 0.65,
+"f": []
+},
+{
+"n": "large egg",
+"q": 1,
+"u": "",
+"g": 50,
+"f": [
+"egg"
+]
+},
+{
+"n": "whole milk",
+"q": 0.33,
+"u": "cup",
+"g": 81,
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "pure maple syrup, for the batter",
+"q": 0.25,
+"u": "cup",
+"g": 80,
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "brown sugar or coconut sugar",
+"q": 2,
+"u": "tbsp",
+"g": 25,
+"f": [
+"sugar"
+]
+},
+{
+"n": "unsalted butter, melted, for the batter",
+"q": 3,
+"u": "tbsp",
+"g": 43,
+"f": [
+"dairy"
+]
+},
+{
+"n": "pure vanilla extract",
+"q": 1,
+"u": "tsp",
+"g": 4.2,
+"f": [
+"liq"
+]
+},
+{
+"n": "confectioners' sugar, for the glaze",
+"q": 0.75,
+"u": "cup",
+"g": 90,
+"f": [
+"sugar"
+]
+},
+{
+"n": "pure maple syrup, for the glaze",
+"q": 3,
+"u": "tbsp",
+"g": 60,
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "unsalted butter, melted, for the glaze",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"f": [
+"dairy"
+]
+},
+{
+"n": "salt, for the glaze",
+"q": 1,
+"u": "pinch",
+"g": 0.4,
+"f": []
+},
+{
+"n": "slices cooked bacon, crumbled",
+"q": 3,
+"u": "",
+"g": 24,
+"f": [
+"meat"
+]
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 350\u00b0F (175\u00b0C). Grease a 6-cavity doughnut pan well with butter.",
+"s": 0
+},
+{
+"t": "Mix the dry ingredients",
+"x": "Whisk {0}, {1}, {2}, {3}, {4} and {5} in a large bowl.",
+"s": 0
+},
+{
+"t": "Mix the wet ingredients",
+"x": "In another bowl, whisk {6}, {7}, {8}, {9}, {10} and {11}. Pour into the dry ingredients and stir until just combined.",
+"s": 0
+},
+{
+"t": "Fill the pan",
+"x": "Spoon the batter into the cavities, filling each about \u00be full.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake 10\u201312 minutes, until the tops spring back when pressed.",
+"s": 660
+},
+{
+"t": "Cool",
+"x": "Cool in the pan 5 minutes, then turn out onto a rack and cool 10 minutes more.",
+"s": 300
+},
+{
+"t": "Glaze",
+"x": "Whisk {12}, {13}, {14} and {15} until smooth. Dip the top of each doughnut in the glaze, set on the rack and sprinkle with {16}. Let the glaze set, about 15 minutes.",
+"s": 900
+}
+],
+"nut": {
+"kcal": 323.355,
+"prot": 5.206,
+"fat": 10.872,
+"sfa": 6.014,
+"mufa": 3.179,
+"pufa": 0.736,
+"n3": 0.064,
+"n6": 0.66,
+"chol": 57.175,
+"carb": 51.763,
+"fib": 0.64,
+"sug": 34.029,
+"na": 329.505,
+"k": 133.762,
+"ca": 87.879,
+"fe": 1.305,
+"mg": 14.231,
+"p": 119.647,
+"zn": 0.802,
+"vA": 84.984,
+"vC": 0.007,
+"vD": 0.358,
+"vE": 0.342,
+"vK": 0.827,
+"b1": 0.209,
+"b2": 0.476,
+"b3": 1.703,
+"b6": 0.044,
+"fol": 43.2,
+"b12": 0.199
+},
+"title": "Baked Maple Bacon Doughnuts"
+}
+]
+},
+{
+"id": "fig-date-tahini-smoothie",
+"title": "Fig, Date & Tahini Smoothie",
+"cat": "drinks",
+"serves": 1,
+"yu": "servings",
+"active": 5,
+"total": 15,
+"icon": "glass",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "frozen banana",
+"q": 1,
+"u": "",
+"g": 118,
+"f": []
+},
+{
+"n": "dried figs, stems removed",
+"q": 3,
+"u": "",
+"g": 45,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Medjool date, pitted",
+"q": 1,
+"u": "",
+"g": 24,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.33,
+"u": "cup",
+"g": 80,
+"f": [
+"dairy"
+]
+},
+{
+"n": "tahini",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"f": [
+"sesame"
+]
+},
+{
+"n": "milk",
+"q": 0.75,
+"u": "cup",
+"g": 183,
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "ground cinnamon",
+"q": 0.25,
+"u": "tsp",
+"g": 0.65,
+"f": []
+},
+{
+"n": "ice cubes",
+"q": 4,
+"u": "",
+"g": 100,
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Soften the fruit",
+"x": "If {1} and {2} are firm, soak them in hot water for 10 minutes, then drain.",
+"s": 600
+},
+{
+"t": "Blend",
+"x": "Blend {0}, the figs and date, {3}, {4}, {5}, {6} and {7} until smooth, about 1 minute. Add a splash more milk if it's too thick.",
+"s": 60
+}
+],
+"notes": "Best fresh. Freeze ripe bananas peeled and broken in half.",
+"nut": {
+"kcal": 563.635,
+"prot": 18.746,
+"fat": 18.869,
+"sfa": 6.667,
+"mufa": 5.436,
+"pufa": 4.227,
+"n3": 0.258,
+"n6": 3.996,
+"chol": 28.7,
+"carb": 89.347,
+"fib": 10.826,
+"sug": 64.442,
+"na": 129.925,
+"k": 1314.741,
+"ca": 451.363,
+"fe": 2.888,
+"mg": 117.16,
+"p": 442.926,
+"zn": 2.309,
+"vA": 110.748,
+"vC": 10.831,
+"vD": 2.379,
+"vE": 0.468,
+"vK": 9.01,
+"b1": 0.379,
+"b2": 0.739,
+"b3": 2.607,
+"b6": 0.691,
+"fol": 59.139,
+"b12": 1.424
+},
+"photo": null,
+"default": 1
+},
+{
+"id": "pomegranate-berry-smoothie",
+"title": "Pomegranate Berry Smoothie",
+"cat": "drinks",
+"serves": 1,
+"yu": "servings",
+"active": 5,
+"total": 5,
+"icon": "glass",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "frozen mixed berries",
+"q": 1,
+"u": "cup",
+"g": 150,
+"f": []
+},
+{
+"n": "100% pomegranate juice",
+"q": 0.5,
+"u": "cup",
+"g": 125,
+"f": [
+"liq"
+]
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"f": [
+"dairy"
+]
+},
+{
+"n": "frozen banana",
+"q": 0.5,
+"u": "",
+"g": 59,
+"f": []
+},
+{
+"n": "honey (optional)",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"f": [
+"honey",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Blend",
+"x": "Blend {0}, {1}, {2}, {3} and {4} until smooth, about 1 minute. Add a splash of water or more juice if it's too thick.",
+"s": 60
+}
+],
+"notes": "Best fresh. Nutrition does not include the optional honey.",
+"nut": {
+"kcal": 303.91,
+"prot": 12.831,
+"fat": 7.157,
+"sfa": 3.075,
+"mufa": 1.355,
+"pufa": 0.536,
+"n3": 0.132,
+"n6": 0.405,
+"chol": 15.6,
+"carb": 50.377,
+"fib": 6.459,
+"sug": 37.623,
+"na": 55.34,
+"k": 827.92,
+"ca": 159.2,
+"fe": 0.878,
+"mg": 57.38,
+"p": 214.23,
+"zn": 1.101,
+"vA": 37.47,
+"vC": 50.258,
+"vD": 0.0,
+"vE": 1.434,
+"vK": 28.295,
+"b1": 0.112,
+"b2": 0.46,
+"b3": 1.673,
+"b6": 0.415,
+"fol": 77.8,
+"b12": 0.9
+},
+"photo": null,
+"default": 1
+},
+{
+"id": "orange-date-smoothie",
+"title": "Orange, Date & Vanilla Smoothie",
+"cat": "drinks",
+"serves": 1,
+"yu": "servings",
+"active": 5,
+"total": 5,
+"icon": "glass",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "large orange, peeled and seeded",
+"q": 1,
+"u": "",
+"g": 180,
+"f": []
+},
+{
+"n": "Medjool dates, pitted",
+"q": 2,
+"u": "",
+"g": 48,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"f": [
+"dairy"
+]
+},
+{
+"n": "milk",
+"q": 0.5,
+"u": "cup",
+"g": 122,
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "pure vanilla extract",
+"q": 0.5,
+"u": "tsp",
+"g": 2.1,
+"f": [
+"liq"
+]
+},
+{
+"n": "ice cubes",
+"q": 4,
+"u": "",
+"g": 100,
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Blend",
+"x": "Blend {0}, {1}, {2}, {3}, {4} and {5} until smooth, about 1 minute.",
+"s": 60
+}
+],
+"notes": "Best fresh. Soak the dates in hot water for 10 minutes first if they're firm.",
+"nut": {
+"kcal": 414.428,
+"prot": 17.205,
+"fat": 10.254,
+"sfa": 5.198,
+"mufa": 2.224,
+"pufa": 0.418,
+"n3": 0.14,
+"n6": 0.302,
+"chol": 27.8,
+"carb": 68.163,
+"fib": 7.536,
+"sug": 60.068,
+"na": 95.129,
+"k": 993.228,
+"ca": 360.811,
+"fe": 0.651,
+"mg": 69.572,
+"p": 319.566,
+"zn": 1.391,
+"vA": 110.48,
+"vC": 95.76,
+"vD": 1.586,
+"vE": 0.433,
+"vK": 1.662,
+"b1": 0.271,
+"b2": 0.646,
+"b3": 1.636,
+"b6": 0.349,
+"fol": 73.3,
+"b12": 1.449
+},
+"photo": null,
+"default": 1
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
