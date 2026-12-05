@@ -541,7 +541,7 @@ add("sesame-ginger-stir-fry","Sesame Ginger Stir-Fry over Rice","entrees",2,15,3
  notes="Fresh ginger works instead of ground: use about 1 teaspoon, grated. Keeps 3 days in the fridge.",
  med=False)
 
-add("crispy-chickpea-carrot-bowl","Crispy Chickpea & Roasted Carrot Bowl with Tahini-Lemon Dressing","lunches",2,20,45,"bowl",[
+add("crispy-chickpea-carrot-bowl","Crispy Chickpea & Roasted Carrot Bowl with Tahini-Lemon Dressing","entrees",2,20,45,"bowl",[
  I("canned chickpeas, drained, rinsed and patted dry",1,"can (15 oz)",240,"chickpeas"),
  I("carrots, cut into coins or sticks",3,"",180,"carrot"),
  I("dry quinoa",0.75,"cup",128,"quinoa"),
