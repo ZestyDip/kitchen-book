@@ -80,6 +80,15 @@ T = {
  "dried_figs":[249,3.3,0.93,0.15,0.16,0.35,0,0.35,0,63.9,9.8,47.9,10,680,162,2.03,68,67,0.55,0,1.2,0,0.35,15.6,0.09,0.08,0.62,0.11,9,0],
  "pomegranate_juice":[54,0.15,0.29,0.08,0.05,0.06,0,0.06,0,13.1,0.1,12.7,9,214,11,0.1,7,11,0.09,0,0.1,0,0.38,10.4,0.02,0.03,0.23,0.04,24,0],
  "orange":[47,0.94,0.12,0.02,0.02,0.03,0.01,0.02,0,11.8,2.4,9.4,0,181,40,0.1,10,14,0.07,11,53.2,0,0.18,0,0.09,0.04,0.28,0.06,30,0],
+ "stirfry_veg":[30,2.0,0.2,0.04,0.02,0.1,0.05,0.05,0,6,2.4,2.2,25,230,35,0.6,18,45,0.3,120,40,0,0.6,60,0.05,0.08,0.6,0.15,45,0],
+ "rice_cooked":[130,2.7,0.3,0.08,0.09,0.08,0.02,0.06,0,28.2,0.4,0.05,1,35,10,1.2,12,43,0.49,0,0,0,0.04,0,0.16,0.01,1.5,0.09,58,0],
+ "soy_sauce":[53,8.1,0.6,0.07,0.1,0.25,0.03,0.22,0,4.9,0.8,0.4,5493,435,33,1.45,74,125,0.4,0,0,0,0,0,0.06,0.15,3.95,0.2,18,0],
+ "sesame_oil":[884,0,100,14.2,39.7,41.7,0.3,41.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.4,13.6,0,0,0,0,0,0],
+ "chili_garlic":[50,1,0.5,0.07,0.05,0.25,0.01,0.24,0,10,1,5,2400,200,15,0.5,10,20,0.1,50,10,0,0.5,5,0.02,0.03,0.4,0.1,10,0],
+ "ginger_ground":[335,9,4.2,2.6,0.5,0.9,0,0.9,0,71.6,14.1,3.4,27,1320,114,19.8,214,168,3.6,2,0.7,0,0,0.8,0.05,0.17,9.6,0.63,13,0],
+ "sesame_seeds":[573,17.7,49.7,7,18.8,21.8,0.4,21.4,0,23.4,11.8,0.3,11,468,975,14.6,351,629,7.8,0,0,0,0.25,0,0.79,0.25,4.5,0.79,97,0],
+ "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
+ "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
 }
 # flags used by the app for diets/avoid: meat poultry fish shellfish egg dairy gluten grain legume sugar honey nut sesame fodmap liq
@@ -88,7 +97,7 @@ F = {
  "feta":["dairy"],"greek_yogurt":["dairy"],"yogurt":["dairy"],"chickpeas":["legume","fodmap"],"red_lentils":["legume","fodmap"],
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
- "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
+ "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
  "lemon_juice":["liq"],"vinegar":["liq"],"water":["liq"],
 }
 
@@ -509,6 +518,54 @@ add("orange-date-smoothie","Orange, Date & Vanilla Smoothie","drinks",1,5,5,"gla
  notes="Best fresh. Soak the dates in hot water for 10 minutes first if they're firm.",
  med=True,default=1)
 
+add("sesame-ginger-stir-fry","Sesame Ginger Stir-Fry over Rice","entrees",2,15,30,"bowl",[
+ I("frozen broccoli stir-fry vegetable blend",1,"lb",454,"stirfry_veg"),
+ I("cooked white or brown rice",2,"cup",316,"rice_cooked"),
+ I("soy sauce",3,"tbsp",48,"soy_sauce"),
+ I("toasted sesame oil",1,"tbsp",13.6,"sesame_oil"),
+ I("chili garlic sauce",1.5,"tsp",9,"chili_garlic"),
+ I("honey",1,"tbsp",21,"honey"),
+ I("ground ginger",0.5,"tsp",0.9,"ginger_ground"),
+ I("cornstarch",1,"tbsp",8,"cornstarch"),
+ I("water",3,"tbsp",45,"water"),
+ I("garlic cloves, minced",3,"",9,"garlic"),
+ I("sesame seeds",1,"tsp",3,"sesame_seeds"),
+ I("olive oil or other cooking oil",1,"tbsp",13.5,"olive_oil"),
+ I("large eggs",2,"",100,"egg")],[
+ ("Cook the rice","Start the rice first, enough for {1}, since it takes the longest.",1200),
+ ("Mix the sauce","Whisk {2}, {3}, {4}, {5}, {6}, {7} and {8} in a small bowl until the cornstarch dissolves.",0),
+ ("Stir-fry the vegetables","Heat {11} in a large pan or wok over high heat until shimmering. Add {0} straight from frozen. Stir-fry 4–5 minutes, until most of the moisture has cooked off and the edges start to brown. Add {9} and cook 1 minute.",300),
+ ("Scramble the eggs","Push the vegetables to one side. Crack {12} into the empty side and scramble until just set, then mix them into the vegetables.",0),
+ ("Add the sauce","Stir the sauce, pour it over everything and toss to coat. It thickens in 30–60 seconds. Take off the heat.",60),
+ ("Serve","Serve over the rice and top with {10}. Add more chili garlic sauce for more heat.",0)],
+ notes="Fresh ginger works instead of ground: use about 1 teaspoon, grated. Keeps 3 days in the fridge.",
+ med=False)
+
+add("crispy-chickpea-carrot-bowl","Crispy Chickpea & Roasted Carrot Bowl with Tahini-Lemon Dressing","lunches",2,20,45,"bowl",[
+ I("canned chickpeas, drained, rinsed and patted dry",1,"can (15 oz)",240,"chickpeas"),
+ I("carrots, cut into coins or sticks",3,"",180,"carrot"),
+ I("dry quinoa",0.75,"cup",128,"quinoa"),
+ I("water, for the quinoa",1.5,"cup",355,"water"),
+ I("olive oil",3,"tbsp",40,"olive_oil"),
+ I("paprika",1,"tsp",2.3,"paprika"),
+ I("ground cumin",0.75,"tsp",1.6,"cumin"),
+ I("turmeric",0.25,"tsp",0.75,"turmeric"),
+ I("garlic powder",0.5,"tsp",1.5,"garlic_powder"),
+ I("coarse sea salt",0.75,"tsp",3.6,"salt"),
+ I("tahini",3,"tbsp",45,"tahini"),
+ I("lemon juice",2,"tbsp",30,"lemon_juice"),
+ I("water, for the dressing",2,"tbsp",30,"water"),
+ I("garlic clove, grated",1,"",3,"garlic"),
+ I("kalamata olives",0.25,"cup",35,"olives"),
+ I("fresh parsley, chopped",2,"tbsp",8,"parsley"),
+ I("honey",0.5,"tsp",3.5,"honey")],[
+ ("Heat the oven","Heat the oven to 425°F (220°C). Spread {0} on a clean towel and pat completely dry.",0),
+ ("Season and roast","Toss the chickpeas and {1} with {4}, {5}, {6}, {7}, {8} and {9}. Spread in a single layer on a sheet pan, chickpeas on one side and carrots on the other. Roast 25–30 minutes, shaking the pan halfway, until the chickpeas are golden and crisp and the carrots are caramelized.",1800),
+ ("Cook the quinoa","Rinse {2}. Bring to a boil with {3}, then cover and cook on low 15 minutes, until the water is absorbed. Fluff with a fork.",900),
+ ("Make the dressing","Whisk {10}, {11}, {12}, {13} and {16} until smooth. Add a little more water if it's too thick to pour. Season with salt.",0),
+ ("Assemble","Divide the quinoa between two bowls. Top with the chickpeas, carrots and {14}. Drizzle with the dressing and scatter {15} over the top.",0)],
+ notes="Keeps 3 days in the fridge. Store the dressing separately. The chickpeas soften once stored.")
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -590,12 +647,31 @@ VARS={
 "red-lentil-pumpkin-soup":[
  dict(k="vegan",label="Vegan",title="Spiced Red Lentil & Pumpkin Soup",repl={12:None},steps={
   4:("Finish","Stir in {11}. Taste and adjust salt. Top each bowl with a pinch of {13}.",0)})],
+"sesame-ginger-stir-fry":[
+ dict(k="vegan",label="Vegan (tofu)",title="Sesame Ginger Tofu Stir-Fry over Rice",repl={5:I("maple syrup",1,"tbsp",20,"maple_syrup"),12:I("extra-firm tofu, pressed and cut into cubes",7,"oz",200,"tofu")},steps={
+  2:("Crisp the tofu","Heat half of the {11} in a large pan or wok over medium-high heat. Add {12} and cook, turning now and then, until golden on most sides, 8–10 minutes. Move to a plate.",540),
+  3:("Stir-fry the vegetables","Turn the heat to high and add the rest of the oil. Add {0} straight from frozen. Stir-fry 4–5 minutes, until most of the moisture has cooked off and the edges start to brown. Add {9} and cook 1 minute.",300),
+  4:("Add the sauce","Return the tofu to the pan. Stir the sauce, pour it over everything and toss to coat. It thickens in 30–60 seconds. Take off the heat.",60)})],
+"crispy-chickpea-carrot-bowl":[
+ dict(k="vegan",label="Vegan",repl={16:I("maple syrup",0.5,"tsp",3.5,"maple_syrup")},steps={})],
 "baked-maple-doughnuts":[
  dict(k="bacon",label="Maple bacon",title="Baked Maple Bacon Doughnuts",repl={16:I("slices cooked bacon, crumbled",3,"",24,"bacon")},steps={
   6:("Glaze","Whisk {12}, {13}, {14} and {15} until smooth. Dip the top of each doughnut in the glaze, set on the rack and sprinkle with {16}. Let the glaze set, about 15 minutes.",900)})],
 "maple-bacon-doughnuts":[
  dict(k="vegetarian",label="Vegetarian",title="Homemade Maple Doughnuts",repl={15:None},steps={
   8:("Ice","Dip each warm doughnut into the icing and set it back on the rack. The icing thickens quickly, so rewarm it over low heat as needed. It sets in about 30 minutes.",1800)})],
+}
+
+CZ={
+ "lemon-chicken-chickpeas":["greek"],"salmon-tomatoes-olives":["greek"],"shakshuka-feta":["north-african","israeli"],
+ "turkey-zucchini-orzo":["greek"],"chickpea-sweet-potato-pitas":["middle-eastern"],"greek-chicken-pitas":["greek"],
+ "red-lentil-pumpkin-soup":["turkish"],"lemon-chicken-orzo-soup":["greek"],"lemon-garlic-hummus":["lebanese"],
+ "lemon-oregano-potatoes":["greek"],"garlic-green-beans-almonds":["french"],"honey-roasted-pears":["greek"],
+ "lemon-olive-oil-cake":["italian"],"shawarma-spice-blend":["middle-eastern"],"lemon-tahini-sauce":["middle-eastern"],
+ "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
+ "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
+ "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],
 }
 
 import re
@@ -614,6 +690,7 @@ for r in R:
     steps = [dict(t=t,x=x,s=s) for t,x,s in r["steps"]]
     doc=dict(id=r["id"],title=r["title"],cat=r["cat"],serves=r["serves"],yu=r["yu"],active=r["active"],total=r["total"],
         icon=r["icon"],src=r["src"],page=None,med=r["med"],tags=[],ing=ings,steps=steps,notes=r["notes"],nut=nut,photo=None,**({"url":r["url"]} if r["url"] else {}),**({"default":r["default"]} if r["default"] else {}))
+    if CZ.get(r["id"]): doc["cz"]=CZ[r["id"]]
     vs=[]
     for v in VARS.get(r["id"],[]):
         new=list(r["ing"])

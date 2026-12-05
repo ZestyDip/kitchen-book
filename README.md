@@ -38,3 +38,7 @@ Each version holds its own full ingredient list, steps and per-serving nutrition
 and filters, search and the avoid list fall back to a version when the original doesn't qualify.
 In `tools/build_recipes.py`, versions are written in `VARS` as replacements by ingredient index (None removes one) and step overrides
 by step index (None removes one); placeholders are renumbered automatically.
+
+## Cuisines
+Recipes carry `"cz": ["greek"]` (a sub-cuisine code) or a region code (`"middle-eastern"`). The region/sub list is `CUISINES` in index.html;
+codes are set per recipe in the `CZ` map in `tools/build_recipes.py`. Filtering by a region includes all its sub-cuisines.

@@ -175,6 +175,9 @@
 "b12": 1.05
 },
 "photo": null,
+"cz": [
+"greek"
+],
 "vars": [
 {
 "k": "vegan",
@@ -487,7 +490,10 @@
 "fol": 69.914,
 "b12": 5.44
 },
-"photo": null
+"photo": null,
+"cz": [
+"greek"
+]
 },
 {
 "id": "shakshuka-feta",
@@ -669,7 +675,11 @@
 "fol": 147.234,
 "b12": 1.211
 },
-"photo": null
+"photo": null,
+"cz": [
+"north-african",
+"israeli"
+]
 },
 {
 "id": "turkey-zucchini-orzo",
@@ -852,6 +862,9 @@
 "b12": 1.773
 },
 "photo": null,
+"cz": [
+"greek"
+],
 "vars": [
 {
 "k": "vegetarian",
@@ -1360,6 +1373,9 @@
 "b12": 0.3
 },
 "photo": null,
+"cz": [
+"middle-eastern"
+],
 "vars": [
 {
 "k": "vegan",
@@ -1702,6 +1718,9 @@
 "b12": 0.527
 },
 "photo": null,
+"cz": [
+"greek"
+],
 "vars": [
 {
 "k": "vegetarian",
@@ -2232,6 +2251,9 @@
 "b12": 0.113
 },
 "photo": null,
+"cz": [
+"turkish"
+],
 "vars": [
 {
 "k": "vegan",
@@ -2582,6 +2604,9 @@
 "b12": 0.467
 },
 "photo": null,
+"cz": [
+"greek"
+],
 "vars": [
 {
 "k": "vegan",
@@ -2907,7 +2932,10 @@
 "fol": 61.071,
 "b12": 0.0
 },
-"photo": null
+"photo": null,
+"cz": [
+"lebanese"
+]
 },
 {
 "id": "lemon-oregano-potatoes",
@@ -3041,7 +3069,10 @@
 "fol": 39.961,
 "b12": 0.0
 },
-"photo": null
+"photo": null,
+"cz": [
+"greek"
+]
 },
 {
 "id": "garlic-green-beans-almonds",
@@ -3165,7 +3196,10 @@
 "fol": 41.231,
 "b12": 0.0
 },
-"photo": null
+"photo": null,
+"cz": [
+"french"
+]
 },
 {
 "id": "honey-roasted-pears",
@@ -3281,7 +3315,10 @@
 "fol": 23.059,
 "b12": 0.45
 },
-"photo": null
+"photo": null,
+"cz": [
+"greek"
+]
 },
 {
 "id": "lemon-olive-oil-cake",
@@ -3437,7 +3474,10 @@
 "fol": 53.418,
 "b12": 0.279
 },
-"photo": null
+"photo": null,
+"cz": [
+"italian"
+]
 },
 {
 "id": "shawarma-spice-blend",
@@ -3557,7 +3597,10 @@
 "fol": 0.585,
 "b12": 0.0
 },
-"photo": null
+"photo": null,
+"cz": [
+"middle-eastern"
+]
 },
 {
 "id": "lemon-tahini-sauce",
@@ -3662,7 +3705,10 @@
 "fol": 16.223,
 "b12": 0.0
 },
-"photo": null
+"photo": null,
+"cz": [
+"middle-eastern"
+]
 },
 {
 "id": "tzatziki",
@@ -3781,7 +3827,10 @@
 "fol": 7.147,
 "b12": 0.45
 },
-"photo": null
+"photo": null,
+"cz": [
+"greek"
+]
 },
 {
 "id": "apple-cider-spice-muffins",
@@ -4038,7 +4087,10 @@
 },
 "photo": null,
 "url": "https://sallysbakingaddiction.com/apple-cider-spice-muffins/",
-"default": 12
+"default": 12,
+"cz": [
+"new-england"
+]
 },
 {
 "id": "maple-bacon-doughnuts",
@@ -4278,6 +4330,9 @@
 "photo": null,
 "url": "https://sallysbakingaddiction.com/homemade-maple-bacon-doughnuts/",
 "default": 12,
+"cz": [
+"american"
+],
 "vars": [
 {
 "k": "vegetarian",
@@ -4708,7 +4763,10 @@
 },
 "photo": null,
 "url": "https://sallysbakingaddiction.com/healthy-berry-streusel-bars/",
-"default": 12
+"default": 12,
+"cz": [
+"american"
+]
 },
 {
 "id": "baked-maple-doughnuts",
@@ -4934,6 +4992,9 @@
 },
 "photo": null,
 "default": 6,
+"cz": [
+"american"
+],
 "vars": [
 {
 "k": "bacon",
@@ -5289,7 +5350,10 @@
 "b12": 1.424
 },
 "photo": null,
-"default": 1
+"default": 1,
+"cz": [
+"middle-eastern"
+]
 },
 {
 "id": "pomegranate-berry-smoothie",
@@ -5389,7 +5453,10 @@
 "b12": 0.9
 },
 "photo": null,
-"default": 1
+"default": 1,
+"cz": [
+"middle-eastern"
+]
 },
 {
 "id": "orange-date-smoothie",
@@ -5501,6 +5568,817 @@
 },
 "photo": null,
 "default": 1
+},
+{
+"id": "sesame-ginger-stir-fry",
+"title": "Sesame Ginger Stir-Fry over Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "frozen broccoli stir-fry vegetable blend",
+"q": 1,
+"u": "lb",
+"g": 454,
+"f": []
+},
+{
+"n": "cooked white or brown rice",
+"q": 2,
+"u": "cup",
+"g": 316,
+"f": [
+"grain"
+]
+},
+{
+"n": "soy sauce",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "chili garlic sauce",
+"q": 1.5,
+"u": "tsp",
+"g": 9,
+"f": []
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tbsp",
+"g": 21,
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "ground ginger",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"f": []
+},
+{
+"n": "cornstarch",
+"q": 1,
+"u": "tbsp",
+"g": 8,
+"f": []
+},
+{
+"n": "water",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"f": [
+"sesame"
+]
+},
+{
+"n": "olive oil or other cooking oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "large eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"f": [
+"egg"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the rice",
+"x": "Start the rice first, enough for {1}, since it takes the longest.",
+"s": 1200
+},
+{
+"t": "Mix the sauce",
+"x": "Whisk {2}, {3}, {4}, {5}, {6}, {7} and {8} in a small bowl until the cornstarch dissolves.",
+"s": 0
+},
+{
+"t": "Stir-fry the vegetables",
+"x": "Heat {11} in a large pan or wok over high heat until shimmering. Add {0} straight from frozen. Stir-fry 4\u20135 minutes, until most of the moisture has cooked off and the edges start to brown. Add {9} and cook 1 minute.",
+"s": 300
+},
+{
+"t": "Scramble the eggs",
+"x": "Push the vegetables to one side. Crack {12} into the empty side and scramble until just set, then mix them into the vegetables.",
+"s": 0
+},
+{
+"t": "Add the sauce",
+"x": "Stir the sauce, pour it over everything and toss to coat. It thickens in 30\u201360 seconds. Take off the heat.",
+"s": 60
+},
+{
+"t": "Serve",
+"x": "Serve over the rice and top with {10}. Add more chili garlic sauce for more heat.",
+"s": 0
+}
+],
+"notes": "Fresh ginger works instead of ground: use about 1 teaspoon, grated. Keeps 3 days in the fridge.",
+"nut": {
+"kcal": 543.72,
+"prot": 17.731,
+"fat": 20.183,
+"sfa": 3.805,
+"mufa": 9.976,
+"pufa": 5.263,
+"n3": 0.281,
+"n6": 4.878,
+"chol": 186.0,
+"carb": 74.614,
+"fib": 6.709,
+"sug": 14.279,
+"na": 1557.616,
+"k": 796.452,
+"ca": 155.905,
+"fe": 4.989,
+"mg": 91.713,
+"p": 318.006,
+"zn": 2.417,
+"vA": 354.659,
+"vC": 92.701,
+"vD": 1.0,
+"vE": 3.047,
+"vK": 141.63,
+"b1": 0.423,
+"b2": 0.478,
+"b3": 4.893,
+"b6": 0.693,
+"fol": 223.919,
+"b12": 0.445
+},
+"photo": null,
+"cz": [
+"chinese"
+],
+"vars": [
+{
+"k": "vegan",
+"label": "Vegan (tofu)",
+"ing": [
+{
+"n": "frozen broccoli stir-fry vegetable blend",
+"q": 1,
+"u": "lb",
+"g": 454,
+"f": []
+},
+{
+"n": "cooked white or brown rice",
+"q": 2,
+"u": "cup",
+"g": 316,
+"f": [
+"grain"
+]
+},
+{
+"n": "soy sauce",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "chili garlic sauce",
+"q": 1.5,
+"u": "tsp",
+"g": 9,
+"f": []
+},
+{
+"n": "maple syrup",
+"q": 1,
+"u": "tbsp",
+"g": 20,
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "ground ginger",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"f": []
+},
+{
+"n": "cornstarch",
+"q": 1,
+"u": "tbsp",
+"g": 8,
+"f": []
+},
+{
+"n": "water",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"f": [
+"sesame"
+]
+},
+{
+"n": "olive oil or other cooking oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"f": [
+"liq"
+]
+},
+{
+"n": "extra-firm tofu, pressed and cut into cubes",
+"q": 7,
+"u": "oz",
+"g": 200,
+"f": [
+"legume"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the rice",
+"x": "Start the rice first, enough for {1}, since it takes the longest.",
+"s": 1200
+},
+{
+"t": "Mix the sauce",
+"x": "Whisk {2}, {3}, {4}, {5}, {6}, {7} and {8} in a small bowl until the cornstarch dissolves.",
+"s": 0
+},
+{
+"t": "Crisp the tofu",
+"x": "Heat half of the {11} in a large pan or wok over medium-high heat. Add {12} and cook, turning now and then, until golden on most sides, 8\u201310 minutes. Move to a plate.",
+"s": 540
+},
+{
+"t": "Stir-fry the vegetables",
+"x": "Turn the heat to high and add the rest of the oil. Add {0} straight from frozen. Stir-fry 4\u20135 minutes, until most of the moisture has cooked off and the edges start to brown. Add {9} and cook 1 minute.",
+"s": 300
+},
+{
+"t": "Add the sauce",
+"x": "Return the tofu to the pan. Stir the sauce, pour it over everything and toss to coat. It thickens in 30\u201360 seconds. Take off the heat.",
+"s": 60
+},
+{
+"t": "Serve",
+"x": "Serve over the rice and top with {10}. Add more chili garlic sauce for more heat.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 610.3,
+"prot": 28.703,
+"fat": 24.139,
+"sfa": 3.516,
+"mufa": 10.028,
+"pufa": 9.213,
+"n3": 0.811,
+"n6": 8.379,
+"chol": 0.0,
+"carb": 75.112,
+"fib": 8.988,
+"sug": 12.109,
+"na": 1501.396,
+"k": 980.192,
+"ca": 820.476,
+"fe": 6.781,
+"mg": 145.603,
+"p": 408.786,
+"zn": 3.49,
+"vA": 274.659,
+"vC": 92.848,
+"vD": 0.0,
+"vE": 2.532,
+"vK": 143.88,
+"b1": 0.57,
+"b2": 0.471,
+"b3": 5.228,
+"b6": 0.696,
+"fol": 229.209,
+"b12": 0.0
+},
+"title": "Sesame Ginger Tofu Stir-Fry over Rice"
+}
+]
+},
+{
+"id": "crispy-chickpea-carrot-bowl",
+"title": "Crispy Chickpea & Roasted Carrot Bowl with Tahini-Lemon Dressing",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 45,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "canned chickpeas, drained, rinsed and patted dry",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "carrots, cut into coins or sticks",
+"q": 3,
+"u": "",
+"g": 180,
+"f": []
+},
+{
+"n": "dry quinoa",
+"q": 0.75,
+"u": "cup",
+"g": 128,
+"f": [
+"grain"
+]
+},
+{
+"n": "water, for the quinoa",
+"q": 1.5,
+"u": "cup",
+"g": 355,
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"f": [
+"liq"
+]
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "ground cumin",
+"q": 0.75,
+"u": "tsp",
+"g": 1.6,
+"f": []
+},
+{
+"n": "turmeric",
+"q": 0.25,
+"u": "tsp",
+"g": 0.75,
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "coarse sea salt",
+"q": 0.75,
+"u": "tsp",
+"g": 3.6,
+"f": []
+},
+{
+"n": "tahini",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"f": [
+"sesame"
+]
+},
+{
+"n": "lemon juice",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"f": [
+"liq"
+]
+},
+{
+"n": "water, for the dressing",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, grated",
+"q": 1,
+"u": "",
+"g": 3,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kalamata olives",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"f": []
+},
+{
+"n": "fresh parsley, chopped",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"f": []
+},
+{
+"n": "honey",
+"q": 0.5,
+"u": "tsp",
+"g": 3.5,
+"f": [
+"honey",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 425\u00b0F (220\u00b0C). Spread {0} on a clean towel and pat completely dry.",
+"s": 0
+},
+{
+"t": "Season and roast",
+"x": "Toss the chickpeas and {1} with {4}, {5}, {6}, {7}, {8} and {9}. Spread in a single layer on a sheet pan, chickpeas on one side and carrots on the other. Roast 25\u201330 minutes, shaking the pan halfway, until the chickpeas are golden and crisp and the carrots are caramelized.",
+"s": 1800
+},
+{
+"t": "Cook the quinoa",
+"x": "Rinse {2}. Bring to a boil with {3}, then cover and cook on low 15 minutes, until the water is absorbed. Fluff with a fork.",
+"s": 900
+},
+{
+"t": "Make the dressing",
+"x": "Whisk {10}, {11}, {12}, {13} and {16} until smooth. Add a little more water if it's too thick to pour. Season with salt.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Divide the quinoa between two bowls. Top with the chickpeas, carrots and {14}. Drizzle with the dressing and scatter {15} over the top.",
+"s": 0
+}
+],
+"notes": "Keeps 3 days in the fridge. Store the dressing separately. The chickpeas soften once stored.",
+"nut": {
+"kcal": 797.461,
+"prot": 22.973,
+"fat": 42.682,
+"sfa": 5.699,
+"mufa": 23.045,
+"pufa": 11.429,
+"n3": 0.48,
+"n6": 10.849,
+"chol": 0.0,
+"carb": 87.158,
+"fib": 19.64,
+"sug": 6.459,
+"na": 1354.911,
+"k": 1057.371,
+"ca": 237.506,
+"fe": 8.309,
+"mg": 209.441,
+"p": 639.094,
+"zn": 4.523,
+"vA": 803.341,
+"vC": 17.112,
+"vD": 0.0,
+"vE": 6.528,
+"vK": 94.967,
+"b1": 0.629,
+"b2": 0.418,
+"b3": 3.532,
+"b6": 1.269,
+"fol": 237.266,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+],
+"vars": [
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "canned chickpeas, drained, rinsed and patted dry",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "carrots, cut into coins or sticks",
+"q": 3,
+"u": "",
+"g": 180,
+"f": []
+},
+{
+"n": "dry quinoa",
+"q": 0.75,
+"u": "cup",
+"g": 128,
+"f": [
+"grain"
+]
+},
+{
+"n": "water, for the quinoa",
+"q": 1.5,
+"u": "cup",
+"g": 355,
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"f": [
+"liq"
+]
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"f": []
+},
+{
+"n": "ground cumin",
+"q": 0.75,
+"u": "tsp",
+"g": 1.6,
+"f": []
+},
+{
+"n": "turmeric",
+"q": 0.25,
+"u": "tsp",
+"g": 0.75,
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "coarse sea salt",
+"q": 0.75,
+"u": "tsp",
+"g": 3.6,
+"f": []
+},
+{
+"n": "tahini",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"f": [
+"sesame"
+]
+},
+{
+"n": "lemon juice",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"f": [
+"liq"
+]
+},
+{
+"n": "water, for the dressing",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, grated",
+"q": 1,
+"u": "",
+"g": 3,
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kalamata olives",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"f": []
+},
+{
+"n": "fresh parsley, chopped",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"f": []
+},
+{
+"n": "maple syrup",
+"q": 0.5,
+"u": "tsp",
+"g": 3.5,
+"f": [
+"sugar",
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 425\u00b0F (220\u00b0C). Spread {0} on a clean towel and pat completely dry.",
+"s": 0
+},
+{
+"t": "Season and roast",
+"x": "Toss the chickpeas and {1} with {4}, {5}, {6}, {7}, {8} and {9}. Spread in a single layer on a sheet pan, chickpeas on one side and carrots on the other. Roast 25\u201330 minutes, shaking the pan halfway, until the chickpeas are golden and crisp and the carrots are caramelized.",
+"s": 1800
+},
+{
+"t": "Cook the quinoa",
+"x": "Rinse {2}. Bring to a boil with {3}, then cover and cook on low 15 minutes, until the water is absorbed. Fluff with a fork.",
+"s": 900
+},
+{
+"t": "Make the dressing",
+"x": "Whisk {10}, {11}, {12}, {13} and {16} until smooth. Add a little more water if it's too thick to pour. Season with salt.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Divide the quinoa between two bowls. Top with the chickpeas, carrots and {14}. Drizzle with the dressing and scatter {15} over the top.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 796.69,
+"prot": 22.969,
+"fat": 42.683,
+"sfa": 5.699,
+"mufa": 23.046,
+"pufa": 11.429,
+"n3": 0.48,
+"n6": 10.849,
+"chol": 0.0,
+"carb": 86.889,
+"fib": 19.636,
+"sug": 6.081,
+"na": 1355.051,
+"k": 1060.171,
+"ca": 239.186,
+"fe": 8.303,
+"mg": 209.773,
+"p": 639.059,
+"zn": 4.544,
+"vA": 803.341,
+"vC": 17.104,
+"vD": 0.0,
+"vE": 6.528,
+"vK": 94.967,
+"b1": 0.631,
+"b2": 0.44,
+"b3": 3.532,
+"b6": 1.269,
+"fol": 237.231,
+"b12": 0.0
+}
+}
+]
 },
 {
 "id": "greek-chicken-lemon-potatoes",
@@ -5683,6 +6561,9 @@
 "b12": 1.44
 },
 "photo": null,
+"cz": [
+"greek"
+],
 "vars": [
 {
 "k": "vegetarian",

@@ -119,6 +119,10 @@ h2.sec{font-size:22px;margin:26px 0 10px}
 .fs h3{font-size:19px;margin-bottom:8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{min-height:40px;padding:0 14px;border-radius:999px;background:var(--soft);font-weight:700;font-size:14px}
+.chip .cnt{opacity:.6;font-weight:600;font-size:12px}
+.chips.sub{margin-top:10px;padding:10px;border-radius:16px;background:var(--soft)}
+.chips.sub .chip{background:var(--card)}
+.chips.sub .chip[aria-pressed=true]{background:var(--ink)}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .rg{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:6px 12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
 .rg label{font-weight:700}
@@ -200,10 +204,21 @@ const NG=[['Fats',[['fat','Total fat','g'],['sfa','Saturated','g',1],['mufa','Mo
  ['Protein',[['prot','Protein','g']]],
  ['Vitamins',[['vA','Vitamin A','µg'],['b1','Thiamin (B1)','mg'],['b2','Riboflavin (B2)','mg'],['b3','Niacin (B3)','mg'],['b6','Vitamin B6','mg'],['fol','Folate','µg'],['b12','Vitamin B12','µg'],['vC','Vitamin C','mg'],['vD','Vitamin D','µg'],['vE','Vitamin E','mg'],['vK','Vitamin K','µg']]],
  ['Minerals',[['ca','Calcium','mg'],['fe','Iron','mg'],['mg','Magnesium','mg'],['p','Phosphorus','mg'],['k','Potassium','mg'],['na','Sodium','mg'],['zn','Zinc','mg']]]];
+const CUISINES=[['asian','Asian',[['chinese','Chinese'],['japanese','Japanese'],['korean','Korean'],['thai','Thai'],['vietnamese','Vietnamese'],['filipino','Filipino'],['indonesian','Indonesian & Malaysian']]],
+ ['south-asian','Indian & South Asian',[['indian','Indian'],['pakistani','Pakistani'],['sri-lankan','Sri Lankan'],['nepali','Nepali']]],
+ ['middle-eastern','Middle Eastern',[['lebanese','Lebanese'],['turkish','Turkish'],['persian','Persian'],['israeli','Israeli']]],
+ ['african','African',[['north-african','North African'],['ethiopian','Ethiopian'],['west-african','West African'],['south-african','South African']]],
+ ['european','European',[['greek','Greek'],['italian','Italian'],['spanish','Spanish'],['portuguese','Portuguese'],['french','French'],['german','German'],['swiss','Swiss'],['british','British & Irish'],['scandinavian','Scandinavian'],['eastern-european','Eastern European']]],
+ ['american','American',[['southern','Southern'],['tex-mex','Tex-Mex'],['cajun','Cajun & Creole'],['midwestern','Midwestern'],['new-england','New England'],['southwestern','Southwestern'],['californian','Californian'],['hawaiian','Hawaiian']]],
+ ['canadian','Canadian',[]],
+ ['latin','Latin American',[['mexican','Mexican'],['caribbean','Caribbean'],['central-american','Central American'],['brazilian','Brazilian'],['argentinian','Argentinian'],['peruvian','Peruvian'],['colombian','Colombian']]]];
+const CZ_REGION={},CZ_NAME={};CUISINES.forEach(([k,n,subs])=>{CZ_REGION[k]=k;CZ_NAME[k]=n;subs.forEach(([sk,sn])=>{CZ_REGION[sk]=k;CZ_NAME[sk]=sn})});
+const czMatch=(r,f)=>!f||(r.cz||[]).some(c=>c===f||CZ_REGION[c]===f&&f!==c&&CUISINES.some(x=>x[0]===f));
+const czLabel=r=>(r.cz||[]).map(c=>CZ_NAME[c]).filter(Boolean).join(', ');
 const RANGES=[['cal','Calories','max',100,1200,50,' cal','kcal'],['pro','Protein','min',0,60,5,'g','prot'],['carb','Carbs','max',0,120,5,'g','carb'],['fat','Fat','max',0,60,5,'g','fat'],['fib','Fiber','min',0,20,1,'g','fib']];
 
 let recipes=[],settings={avoid:{},custom:[],units:'us'};
-let cat='all',query='',fDiets=new Set(),fR={},openId=null,serv=2,checked=new Set(),cookI=0,timers={},wake=null,actx=null;
+let cat='all',query='',fCz='',fDiets=new Set(),fR={},openId=null,serv=2,checked=new Set(),cookI=0,timers={},wake=null,actx=null;
 RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);
 try{const s=JSON.parse(localStorage.getItem('kb-settings')||'null');if(s)settings=Object.assign(settings,s)}catch(e){}
 
@@ -258,7 +273,7 @@ const cur=()=>view(recipes.find(x=>x.id===openId),openVar);
 const tkey=ix=>openId+':'+(openVar||'o')+':'+ix;
 
 /* list */
-function passes(v,terms){const h=hits(v);if(h.some(x=>x.a.mode==='hide'))return null;
+function passes(v,terms){if(!czMatch(v,fCz))return null;const h=hits(v);if(h.some(x=>x.a.mode==='hide'))return null;
  let sc=0;for(const t of terms){if(v.title.toLowerCase().includes(t)||v.ing.some(i=>i.n.toLowerCase().includes(t)))sc++}
  if(terms.length&&!sc)return null;
  const ds=diets(v);if([...fDiets].some(d=>!ds.includes(d)))return null;
@@ -279,7 +294,7 @@ function renderList(){const {out,terms}=visible();
   <span class="meta">${src}${esc(mins(r.total||0))} · ${Math.round(n.kcal||0)} cal · ${Math.round(n.prot||0)}g protein</span>
   <span class="badges">${vl}${rare?`<span class="b warn">Rarely: ${esc(h.map(x=>x.a.name).join(', '))}</span>`:''}${show.map(d=>`<span class="b">${dName(d)}</span>`).join('')}</span></span></button>`}).join('')
  :`<div class="empty"><div class="ill">${ico('bowl')}</div>Nothing matches. Loosen a filter or the search.</div>`;
- const fc=fDiets.size+RANGES.filter(r=>fR[r[0]]!==(r[2]==='max'?r[4]:r[3])).length;$('#fn').hidden=!fc;$('#fn').textContent=fc;
+ const fc=(fCz?1:0)+fDiets.size+RANGES.filter(r=>fR[r[0]]!==(r[2]==='max'?r[4]:r[3])).length;$('#fn').hidden=!fc;$('#fn').textContent=fc;
  const ac=avoidItems().filter(a=>a.mode!=='off').length;$('#an').hidden=!ac;$('#an').textContent=ac}
 function renderTabs(){$('#tabs').innerHTML=CATS.map(([id,nm,ic])=>`<button class="tab" data-cat="${id}" aria-pressed="${cat===id}"><i style="background:var(--c-${id})">${ico(ic)}</i>${nm}</button>`).join('')}
 
@@ -297,7 +312,7 @@ function renderRecipe(){const r=cur();const el=$('#rs');if(!r){el.classList.remo
  <div class="wrap"><div class="hero" style="background:var(--c-${esc(r.cat)},var(--c-all))">${photoUrl(r)?`<img src="${photoUrl(r)}" alt="${esc(r.title)}">`:`<div class="big">${ico(r.icon)}</div>`}
  <button class="ph" data-act="photo">${photoUrl(r)?'Change photo':'Add photo'}</button></div>
  <h1 class="rt">${esc(r.title)}</h1>
- <div class="meta">${catName(r.cat)} · ${esc(mins(r.active||0))} active · ${esc(mins(r.total||0))} total · ${src}</div>
+ <div class="meta">${catName(r.cat)}${czLabel(r)?' · '+esc(czLabel(r)):''} · ${esc(mins(r.active||0))} active · ${esc(mins(r.total||0))} total · ${src}</div>
  ${vs.length>1?`<div class="row"><span class="seg" role="group" aria-label="Version">${vs.map(v=>`<button data-v="${esc(v.k)}" aria-pressed="${(openVar||'')===v.k}">${esc(v.label)}</button>`).join('')}</span></div>`:''}
  ${h.length?`<div class="row"><span class="b warn">Contains ${esc(h.map(x=>x.a.name).join(', '))}</span></div>`:''}
  <div class="row"><span class="lbl">${cap(yuP(r))}</span><span class="step"><button data-act="minus" aria-label="Fewer">−</button><output>${serv}</output><button data-act="plus" aria-label="More">+</button></span>
@@ -335,9 +350,14 @@ function renderCook(){const r=cur();if(!r)return;const s=r.steps[cookI],m=serv/r
 
 /* filters + avoid */
 function renderFilters(){$('#fsheet').innerHTML=`<div class="bar"><button class="ib" data-act="sx" aria-label="Close">←</button><span class="t">Filters</span><button class="pill" data-act="freset">Reset</button></div>
- <div class="wrap"><div class="fs"><h3>Diets</h3><div class="chips">${DIETS.map(([k,n])=>`<button class="chip" data-diet="${k}" aria-pressed="${fDiets.has(k)}">${n}</button>`).join('')}</div></div>
+ <div class="wrap">${czSection()}<div class="fs"><h3>Diets</h3><div class="chips">${DIETS.map(([k,n])=>`<button class="chip" data-diet="${k}" aria-pressed="${fDiets.has(k)}">${n}</button>`).join('')}</div></div>
  <div class="fs"><h3>Per serving</h3>${RANGES.map(([k,n,mm,lo,hi,st,u])=>`<div class="rg"><label for="r-${k}">${mm==='max'?'Max':'Min'} ${n.toLowerCase()}</label><output id="o-${k}">${rLabel(k)}</output><input id="r-${k}" type="range" min="${lo}" max="${hi}" step="${st}" value="${fR[k]}" data-r="${k}"></div>`).join('')}</div>
  <button class="btn" data-act="sx" style="width:100%">Show recipes</button></div>`}
+function czCount(f){return recipes.filter(r=>czMatch(r,f)).length}
+function czSection(){const reg=fCz?CZ_REGION[fCz]:'';const R=CUISINES.find(x=>x[0]===reg);
+ const chip=(k,label,on)=>{const n=k?czCount(k):recipes.length;return `<button class="chip" data-cz="${k}" aria-pressed="${on}">${label}${n?` <span class="cnt">${n}</span>`:''}</button>`};
+ return `<div class="fs"><h3>Cuisine</h3><div class="chips">${chip('','Any',!fCz)}${CUISINES.map(([k,n])=>chip(k,n,reg===k)).join('')}</div>
+ ${R&&R[2].length?`<div class="chips sub">${chip(R[0],'All '+R[1],fCz===R[0])}${R[2].map(([k,n])=>chip(k,n,fCz===k)).join('')}</div>`:''}</div>`}
 function rLabel(k){const r=RANGES.find(x=>x[0]===k);const v=fR[k];if((r[2]==='max'&&v>=r[4])||(r[2]==='min'&&v<=r[3]))return'Any';return(r[2]==='max'?'≤ ':'≥ ')+v+r[6]}
 function renderAvoid(){const it=avoidItems();const seg=a=>`<span class="seg" role="group" aria-label="${esc(a.name)}">${['off','rarely','hide'].map(md=>`<button data-av="${esc(a.id)}" data-md="${md}" aria-pressed="${a.mode===md}">${md==='off'?'Off':md==='rarely'?'Rarely':'Hide'}</button>`).join('')}</span>`;
  $('#asheet').innerHTML=`<div class="bar"><button class="ib" data-act="sx" aria-label="Close">←</button><span class="t">Avoid list</span></div>
@@ -359,6 +379,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing
  if(t.dataset.ing!==undefined){const i=+t.dataset.ing;checked.has(i)?checked.delete(i):checked.add(i);t.classList.toggle('done');return}
  if(t.dataset.tm!==undefined){toggleTimer(+t.dataset.tm);return}
  if(t.dataset.u){settings.units=t.dataset.u;saveSettings();renderRecipe();return}
+ if(t.dataset.cz!==undefined){fCz=t.dataset.cz;renderFilters();renderList();return}
  if(t.dataset.diet){const k=t.dataset.diet;fDiets.has(k)?fDiets.delete(k):fDiets.add(k);t.setAttribute('aria-pressed',fDiets.has(k));renderList();return}
  if(t.dataset.av){const id=t.dataset.av,md=t.dataset.md;const c=settings.custom.find(x=>x.id===id);if(c)c.mode=md;else settings.avoid[id]=md;saveSettings();renderAvoid();renderList();return}
  if(t.dataset.del){settings.custom=settings.custom.filter(x=>x.id!==t.dataset.del);saveSettings();renderAvoid();renderList();return}
@@ -373,7 +394,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing
  else if(a==='photo')$('#file').click();
  else if(a==='print'){try{window.print()}catch(e){toast('Printing is not available here')}}
  else if(a==='sx'){$('#fsheet').classList.remove('on');$('#asheet').classList.remove('on')}
- else if(a==='freset'){fDiets.clear();RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);renderFilters();renderList()}
+ else if(a==='freset'){fDiets.clear();fCz='';RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);renderFilters();renderList()}
 });
 $('#bFilt').onclick=()=>{renderFilters();$('#fsheet').classList.add('on');$('#fsheet').scrollTop=0};
 $('#bAvoid').onclick=()=>{renderAvoid();$('#asheet').classList.add('on');$('#asheet').scrollTop=0};
