@@ -90,6 +90,10 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "peanut_butter":[597,22.2,51.4,10.5,25.3,12.4,0.08,12.3,0,22.3,5.0,10.5,459,557,49,1.7,168,335,2.8,0,0,0,9.1,0.3,0.08,0.11,13.1,0.44,87,0],
+ "lentils":[352,24.6,1.1,0.15,0.19,0.53,0.11,0.42,0,63.4,10.7,2.0,6,677,35,6.5,47,281,3.3,2,4.5,0,0.49,5,0.87,0.21,2.6,0.54,479,0],
+ "pepitas":[559,30.2,49,8.7,16.2,21,0.12,20.7,0,10.7,6.0,1.4,7,809,46,8.8,592,1233,7.8,16,1.9,0,2.2,7.3,0.27,0.15,5.0,0.14,58,0],
+ "soy_yogurt":[50,4.0,2.5,0.4,0.5,1.3,0.15,1.1,0,3.5,0.5,1.0,30,150,120,0.6,20,50,0.3,0,0,1.0,0.1,2,0.05,0.2,0.2,0.05,10,0.4],
 }
 # flags used by the app for diets/avoid: meat poultry fish shellfish egg dairy gluten grain legume sugar honey nut sesame fodmap liq
 F = {
@@ -98,7 +102,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt)
@@ -566,6 +570,32 @@ add("crispy-chickpea-carrot-bowl","Crispy Chickpea & Roasted Carrot Bowl with Ta
  ("Assemble","Divide the quinoa between two bowls. Top with the chickpeas, carrots and {14}. Drizzle with the dressing and scatter {15} over the top.",0)],
  notes="Keeps 3 days in the fridge. Store the dressing separately. The chickpeas soften once stored.")
 
+add("lentil-grain-bowl-yogurt-peppers","Mediterranean Lentil Bowl with Herby Yogurt & Roasted Peppers","entrees",2,20,40,"bowl",[
+ I("green or brown lentils (dry)",0.75,"cup",144,"lentils"),
+ I("water, for the lentils",2,"cup",473,"water"),
+ I("frozen pepper and onion blend",2,"cup",230,"pepper_onion"),
+ I("olive oil, divided",3,"tbsp",40,"olive_oil"),
+ I("ground cumin",1,"tsp",2.1,"cumin"),
+ I("paprika",0.75,"tsp",1.7,"paprika"),
+ I("turmeric",0.25,"tsp",0.75,"turmeric"),
+ I("garlic powder",0.5,"tsp",1.5,"garlic_powder"),
+ I("red wine vinegar",1,"tsp",5,"vinegar"),
+ I("coarse sea salt, divided",1,"tsp",4.8,"salt"),
+ I("plain yogurt",0.5,"cup",122,"yogurt"),
+ I("garlic clove, grated",1,"",3,"garlic"),
+ I("lemon juice",1.5,"tbsp",22,"lemon_juice"),
+ I("dried oregano",0.5,"tsp",0.5,"oregano"),
+ I("kalamata olives",0.25,"cup",35,"olives"),
+ I("pepitas",3,"tbsp",24,"pepitas"),
+ I("walnuts, roughly chopped",3,"tbsp",22,"walnuts"),
+ I("crushed red pepper",0.25,"tsp",0.5,"cayenne",opt=True)],[
+ ("Cook the lentils","Rinse {0} and add to a pot with {1}. Bring to a boil, then simmer uncovered 20–25 minutes, until tender but not mushy. Drain any excess water. Stir in half the olive oil, {4}, {5}, {6}, {7}, {8} and most of the salt. Taste and adjust.",1500),
+ ("Roast the peppers and onions","While the lentils cook, heat the oven to 425°F (220°C). Spread {2} straight from frozen on a sheet pan in a single layer. Toss with the remaining olive oil and a pinch of salt. Roast 20–25 minutes, until the edges are charred and most of the moisture is gone.",1500),
+ ("Toast the nuts and seeds","Toast {15} and {16} in a dry pan over medium heat for 3–4 minutes, stirring constantly, until golden. Remove from the heat right away.",240),
+ ("Make the yogurt sauce","Stir together {10}, {11}, {12}, {13} and a pinch of salt. Thin with a splash of water if needed.",0),
+ ("Assemble","Divide the lentils between two bowls. Top with the peppers and onions, {14} and the toasted nuts and seeds. Spoon the yogurt sauce over the top and finish with {17}.",0)],
+ notes="Can be served over rice or quinoa.")
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -575,7 +605,8 @@ def composite(parts):
 T["tzatziki"]=composite([("greek_yogurt",240),("cucumber",150),("garlic",3),("dill",2),("lemon_juice",15),("olive_oil",4.5),("salt",1.5)])
 T["tahini_sauce"]=composite([("tahini",60),("lemon_juice",30),("garlic",3),("salt",1.5),("water",45)])
 T["white_beans"]=[114,7.3,0.3,0.07,0.03,0.12,0.05,0.07,0,21,4.8,0.3,250,454,73,2.95,67,113,1,0,0,0,0.6,2.4,0.1,0.04,0.12,0.1,81,0]
-F.update({"tzatziki":["dairy"],"tahini_sauce":["sesame"],"white_beans":["legume","fodmap"]})
+T["pepper_onion"]=composite([("bell_pepper",160),("onion",70)])
+F.update({"pepper_onion":["fodmap"],"tzatziki":["dairy"],"tahini_sauce":["sesame"],"white_beans":["legume","fodmap"]})
 
 add("greek-chicken-lemon-potatoes","Sheet-Pan Greek Chicken & Lemon Potatoes","lunches",2,15,50,"skillet",[
  I("Yukon Gold potatoes, cut into wedges",1,"lb",454,"potato"),
@@ -653,7 +684,16 @@ VARS={
   3:("Stir-fry the vegetables","Turn the heat to high and add the rest of the oil. Add {0} straight from frozen. Stir-fry 4–5 minutes, until most of the moisture has cooked off and the edges start to brown. Add {9} and cook 1 minute.",300),
   4:("Add the sauce","Return the tofu to the pan. Stir the sauce, pour it over everything and toss to coat. It thickens in 30–60 seconds. Take off the heat.",60)})],
 "crispy-chickpea-carrot-bowl":[
- dict(k="vegan",label="Vegan",repl={16:I("maple syrup",0.5,"tsp",3.5,"maple_syrup")},steps={})],
+ dict(k="vegan",label="Vegan",repl={16:I("maple syrup",0.5,"tsp",3.5,"maple_syrup")},steps={}),
+ dict(k="peanut",label="Peanut",title="Crispy Chickpea & Roasted Carrot Bowl with Peanut-Lemon Dressing",repl={
+  10:I("creamy peanut butter",3,"tbsp",48,"peanut_butter"),
+  15:I("crushed red pepper",0.25,"tsp",0.5,"cayenne",opt=True),
+  16:I("honey",1,"tsp",7,"honey"),
+  17:I("soy sauce",1,"tbsp",16,"soy_sauce")},steps={
+  3:("Make the dressing","Whisk {10}, {11}, {17}, {16} and {13}. Add {12} a little at a time, whisking, until pourable. It thickens before it loosens. Season with salt.",0),
+  4:("Assemble","Divide the quinoa between two bowls. Top with the chickpeas, carrots and {14}. Drizzle with the dressing and finish with {15}.",0)})],
+"lentil-grain-bowl-yogurt-peppers":[
+ dict(k="vegan",label="Vegan",repl={10:I("plain unsweetened soy yogurt",0.5,"cup",122,"soy_yogurt")},steps={})],
 "baked-maple-doughnuts":[
  dict(k="bacon",label="Maple bacon",title="Baked Maple Bacon Doughnuts",repl={16:I("slices cooked bacon, crumbled",3,"",24,"bacon")},steps={
   6:("Glaze","Whisk {12}, {13}, {14} and {15} until smooth. Dip the top of each doughnut in the glaze, set on the rack and sprinkle with {16}. Let the glaze set, about 15 minutes.",900)})],
@@ -671,7 +711,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],
 }
 
 import re
