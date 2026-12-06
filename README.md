@@ -42,3 +42,7 @@ by step index (None removes one); placeholders are renumbered automatically.
 ## Cuisines
 Recipes carry `"cz": ["greek"]` (a sub-cuisine code) or a region code (`"middle-eastern"`). The region/sub list is `CUISINES` in index.html;
 codes are set per recipe in the `CZ` map in `tools/build_recipes.py`. Filtering by a region includes all its sub-cuisines.
+
+## Prices, meal plan, groceries
+- `tools/prices.py` holds store-brand package prices per ingredient key (`k`). The build writes `prices.json`; cost per serving counts only the grams each recipe uses (optional ingredients and water excluded). Price edits made in the app are stored on the device.
+- Meal plan entries and the grocery list live in localStorage (`kb-settings` → `plan`, `groc`). Adding a recipe to the plan copies its scaled ingredients to the list; checking an item removes it (with Undo).
