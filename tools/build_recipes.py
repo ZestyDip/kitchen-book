@@ -90,6 +90,13 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "pork_shoulder":[192,17.8,12.9,4.5,5.8,1.2,0.05,1.1,72,0,0,0,73,325,15,1.1,20,197,3.0,3,0.5,0.7,0.2,0,0.7,0.27,4.7,0.39,4,0.8],
+ "thyme":[101,5.6,1.7,0.47,0.08,0.53,0,0,0,24.5,14,0,9,609,405,17.5,160,106,1.8,238,160,0,0,0,0.05,0.47,1.8,0.35,45,0],
+ "diced_tomatoes":[32,1.6,0.3,0.04,0.04,0.11,0,0.1,0,7.3,1.9,4.4,130,293,34,1.3,20,32,0.27,34,9.2,0,1.25,2.8,0.08,0.05,1.2,0.15,13,0],
+ "mussels":[86,11.9,2.2,0.43,0.51,0.6,0.45,0.03,28,3.7,0,0,286,320,26,3.95,34,197,1.6,48,8,0,0.55,0.1,0.16,0.21,1.6,0.05,42,12],
+ "seafood_mix":[85,15,1.2,0.3,0.2,0.4,0.3,0.03,120,2.5,0,0,350,250,40,1.5,35,200,1.2,20,2,0,1,0.1,0.03,0.1,2,0.1,15,3],
+ "arborio":[365,7.1,0.66,0.18,0.21,0.18,0.03,0.15,0,80,1.3,0.12,5,115,28,4.3,25,115,1.1,0,0,0,0.11,0.1,0.58,0.05,4.2,0.16,231,0],
+ "pecorino":[387,31.8,26.9,17.1,7.4,0.6,0.3,0.3,104,3.6,0,0.8,1200,86,1064,0.8,41,760,2.7,120,0,0.5,0.2,2,0.04,0.37,0.08,0.09,7,1.1],
  "cilantro":[23,2.1,0.5,0.01,0.28,0.04,0,0.04,0,3.7,2.8,0.9,46,521,67,1.8,26,48,0.5,337,27,0,2.5,310,0.07,0.16,1.1,0.15,62,0],
  "powdered_sugar":[389,0,0,0,0,0,0,0,0,99.8,0,97.8,2,2,1,0.06,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
  "phyllo":[299,7.1,6,1.5,3.3,0.8,0.04,0.7,0,52.6,1.9,0.2,483,75,11,3.2,19,74,0.5,0,0,0,0.2,1.6,0.47,0.31,4.2,0.03,140,0],
@@ -146,7 +153,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -943,6 +950,54 @@ add("chicken-bstilla","Chicken B'stilla","entrees",4,60,150,"skillet",[
  notes="The book says 4 to 6 servings.",
  src="The Encyclopedia of Mediterranean",page=144)
 
+add("braised-pork-horiatiki-skordalia","Braised Pork with Horiatiki Salad & Skordalia","entrees",6,45,180,"pot",[
+ I("extra-virgin olive oil, divided",3,"tbsp",40,"olive_oil"),
+ I("boneless pork shoulder, cut into 1-inch cubes",2,"lb",907,"pork_shoulder"),
+ I("salt and pepper, to taste",None,"",3,"salt"),
+ I("onions, chopped",2,"",220,"onion"),
+ I("celery stalk, chopped",1,"",40,"celery"),
+ I("carrot, peeled and cut into thin half-moons",1,"",60,"carrot"),
+ I("fresh thyme",1,"tsp",1,"thyme"),
+ I("garlic cloves, minced",2,"",6,"garlic"),
+ I("chicken stock, for deglazing",0.75,"cup",180,"chicken_broth"),
+ I("diced tomatoes, drained",1,"can (14 oz)",260,"diced_tomatoes"),
+ I("kalamata olives, pits removed",0.5,"cup",70,"olives"),
+ I("chicken stock",4,"cup",960,"chicken_broth"),
+ I("bay leaf",1,"",0.2,"bay_leaf"),
+ I("dried oregano",1,"tbsp",3,"oregano"),
+ I("Skordalia (p. 509), for serving",None,"",0,"water",opt=True),
+ I("Horiatiki Salad (p. 394), for serving",None,"",0,"water",opt=True)],[
+ ("Brown the pork","Heat the oven to 300°F. Warm 1 tablespoon of the olive oil in a Dutch oven over medium heat. Season {1} with salt and pepper and brown it in batches, turning as needed, about 10 minutes. Move to a paper towel-lined plate.",600),
+ ("Soften the vegetables","Add the remaining olive oil and {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4} and {5} and cook 3 minutes.",480),
+ ("Build the braise","Add {6} and {7} and cook, stirring, for 1 minute. Add {8} and cook 3 minutes, scraping up the browned bits. Add {9}, {10}, {11}, {12} and {13}, return the pork to the pot and bring to a simmer.",240),
+ ("Braise","Cover and braise in the oven until the pork is very tender and almost falling apart, about 2 hours.",7200),
+ ("Serve","Serve with the skordalia and horiatiki salad.",0)],
+ notes="Made without wine: the book uses ¾ cup white wine in step 3. Skordalia: p. 509. Horiatiki Salad: p. 394. Homemade chicken stock: p. 482.",
+ src="The Encyclopedia of Mediterranean",page=146)
+
+add("tiella-barese","Tiella Barese","entrees",4,50,120,"pot",[
+ I("extra-virgin olive oil, divided",7,"tbsp",95,"olive_oil"),
+ I("mussels, rinsed well and debearded",2.2,"lb",998,"mussels",ng=250),
+ I("onions, sliced thin",3,"",330,"onion"),
+ I("potatoes, peeled and sliced thin",6,"",1020,"potato"),
+ I("cherry tomatoes, quartered",1,"lb",454,"cherry_tomatoes"),
+ I("garlic clove, minced",1,"",3,"garlic"),
+ I("finely chopped fresh parsley, divided",6,"tbsp",23,"parsley"),
+ I("salt and pepper, to taste",None,"",3,"salt"),
+ I("arborio rice",0.75,"lb",340,"arborio"),
+ I("grated pecorino cheese",3.5,"oz",99,"pecorino"),
+ I("bread crumbs",3,"tbsp",21,"breadcrumbs")],[
+ ("Steam the mussels","Warm 3 tablespoons of the olive oil in a deep pot over medium heat. Add {1}, cover and cook until most have opened, about 5 minutes. Throw out any that stay closed. Strain, saving the liquid, then strain the liquid again and set it aside.",300),
+ ("Split the mussels","Pull the shells apart and keep the halves with the mussels in them.",0),
+ ("Layer the base","Coat a Dutch oven with 2 tablespoons of the olive oil and cover the bottom with {2}. Layer half of {3}, half of {4}, {5} and half of {6} on top, and season with salt and pepper.",0),
+ ("Add the mussels","Arrange the mussels on top with the insides of the shells facing up.",0),
+ ("Add the rice","Cover the mussels with {8}, filling the shells and the gaps. Season with salt and pepper and drizzle with the remaining olive oil and the saved mussel liquid.",0),
+ ("Top","Layer the remaining potatoes and tomatoes on top. Add the remaining parsley, season with salt and pepper, and sprinkle with {9} and {10}.",0),
+ ("Add water","Pour in water until the rice is covered, keeping it below the top layer.",0),
+ ("Bake covered","Heat the oven to 360°F. Cover the pot, bring it to a boil over medium heat, then bake for 40 minutes.",2400),
+ ("Crisp the top","Uncover and bake 20 minutes more, until the top is crunchy. Serve.",1200)],
+ src="The Encyclopedia of Mediterranean",page=147)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -982,6 +1037,19 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"braised-pork-horiatiki-skordalia":[
+ dict(k="easy",label="Easy",active=25,total=45,repl={
+  1:I("pork tenderloin, cut into 1-inch cubes",2,"lb",907,"pork_tenderloin"),
+  11:I("chicken stock",1,"cup",240,"chicken_broth")},steps={
+  0:("Brown the pork","Warm 1 tablespoon of the olive oil in a large, deep skillet over medium-high heat. Season {1} with salt and pepper and brown it, 6–8 minutes. Set aside on a plate.",480),
+  3:("Simmer","Simmer uncovered until the pork is cooked through and the sauce has thickened, about 15 minutes.",900)})],
+"tiella-barese":[
+ dict(k="easy",label="Easy",active=25,total=90,repl={
+  0:I("extra-virgin olive oil, divided",4,"tbsp",54,"olive_oil"),
+  1:I("frozen cooked mussel meat or seafood mix, thawed",1,"lb",454,"seafood_mix")},steps={
+  0:None,1:None,
+  3:("Add the seafood","Scatter {1} over the top.",0),
+  4:("Add the rice","Cover with {8}, filling the gaps. Season with salt and pepper and drizzle with the remaining olive oil.",0)})],
 "chicken-bstilla":[
  dict(k="easy",label="Easy",active=25,total=60,repl={
   0:I("olive oil",1,"tbsp",13.5,"olive_oil"),
@@ -1132,7 +1200,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

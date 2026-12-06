@@ -66,6 +66,13 @@
 "g": 680,
 "usd": 1.98
 },
+"arborio": {
+"n": "arborio rice",
+"a": "Grains, beans & pasta",
+"p": "1 lb",
+"g": 454,
+"usd": 2.98
+},
 "avocado_oil": {
 "n": "avocado oil",
 "a": "Oils, vinegar & sauces",
@@ -339,6 +346,13 @@
 "g": 227,
 "usd": 3.48
 },
+"diced_tomatoes": {
+"n": "diced tomatoes",
+"a": "Canned & jarred",
+"p": "14.5 oz can",
+"g": 260,
+"usd": 0.98
+},
 "dill": {
 "n": "fresh dill",
 "a": "Produce",
@@ -507,6 +521,13 @@
 "g": 454,
 "usd": 3.48
 },
+"mussels": {
+"n": "fresh mussels",
+"a": "Meat & seafood",
+"p": "2 lb bag",
+"g": 907,
+"usd": 7.98
+},
 "mustard": {
 "n": "whole-grain mustard",
 "a": "Oils, vinegar & sauces",
@@ -612,6 +633,13 @@
 "g": 454,
 "usd": 1.48
 },
+"pecorino": {
+"n": "pecorino romano (wedge)",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 5.98
+},
 "pepitas": {
 "n": "pepitas",
 "a": "Nuts, seeds & dried fruit",
@@ -660,6 +688,13 @@
 "p": "16 fl oz",
 "g": 473,
 "usd": 4.48
+},
+"pork_shoulder": {
+"n": "boneless pork shoulder",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 2.48
 },
 "pork_tenderloin": {
 "n": "pork tenderloin",
@@ -766,6 +801,13 @@
 "g": 85,
 "usd": 1.48
 },
+"seafood_mix": {
+"n": "frozen seafood mix",
+"a": "Frozen",
+"p": "20 oz bag",
+"g": 567,
+"usd": 12.84
+},
 "sesame_oil": {
 "n": "toasted sesame oil",
 "a": "Oils, vinegar & sauces",
@@ -871,6 +913,13 @@
 "p": "0.5 oz",
 "g": 14,
 "usd": 2.48
+},
+"thyme": {
+"n": "fresh thyme",
+"a": "Produce",
+"p": "0.75 oz",
+"g": 21,
+"usd": 1.98
 },
 "tofu": {
 "n": "firm tofu",

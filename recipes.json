@@ -12766,6 +12766,836 @@
 ]
 },
 {
+"id": "braised-pork-horiatiki-skordalia",
+"title": "Braised Pork with Horiatiki Salad & Skordalia",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 45,
+"total": 180,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 146,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "boneless pork shoulder, cut into 1-inch cubes",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "pork_shoulder",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "onions, chopped",
+"q": 2,
+"u": "",
+"g": 220,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "celery stalk, chopped",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "celery",
+"f": []
+},
+{
+"n": "carrot, peeled and cut into thin half-moons",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "carrot",
+"f": []
+},
+{
+"n": "fresh thyme",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chicken stock, for deglazing",
+"q": 0.75,
+"u": "cup",
+"g": 180,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "diced tomatoes, drained",
+"q": 1,
+"u": "can (14 oz)",
+"g": 260,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "kalamata olives, pits removed",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "olives",
+"f": []
+},
+{
+"n": "chicken stock",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tbsp",
+"g": 3,
+"k": "oregano",
+"f": []
+},
+{
+"n": "Skordalia (p. 509), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "Horiatiki Salad (p. 394), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Brown the pork",
+"x": "Heat the oven to 300\u00b0F. Warm 1 tablespoon of the olive oil in a Dutch oven over medium heat. Season {1} with salt and pepper and brown it in batches, turning as needed, about 10 minutes. Move to a paper towel-lined plate.",
+"s": 600
+},
+{
+"t": "Soften the vegetables",
+"x": "Add the remaining olive oil and {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4} and {5} and cook 3 minutes.",
+"s": 480
+},
+{
+"t": "Build the braise",
+"x": "Add {6} and {7} and cook, stirring, for 1 minute. Add {8} and cook 3 minutes, scraping up the browned bits. Add {9}, {10}, {11}, {12} and {13}, return the pork to the pot and bring to a simmer.",
+"s": 240
+},
+{
+"t": "Braise",
+"x": "Cover and braise in the oven until the pork is very tender and almost falling apart, about 2 hours.",
+"s": 7200
+},
+{
+"t": "Serve",
+"x": "Serve with the skordalia and horiatiki salad.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses \u00be cup white wine in step 3. Skordalia: p. 509. Horiatiki Salad: p. 394. Homemade chicken stock: p. 482.",
+"nut": {
+"kcal": 416.044,
+"prot": 30.279,
+"fat": 28.566,
+"sfa": 8.119,
+"mufa": 15.133,
+"pufa": 2.825,
+"n3": 0.14,
+"n6": 2.603,
+"chol": 110.74,
+"carb": 9.867,
+"fib": 2.484,
+"sug": 4.472,
+"na": 860.159,
+"k": 899.133,
+"ca": 76.41,
+"fe": 2.875,
+"mg": 51.495,
+"p": 387.349,
+"zn": 4.877,
+"vA": 107.493,
+"vC": 8.856,
+"vD": 1.058,
+"vE": 2.431,
+"vK": 11.924,
+"b1": 1.144,
+"b2": 0.514,
+"b3": 8.99,
+"b6": 0.777,
+"fol": 28.447,
+"b12": 1.304
+},
+"photo": null,
+"cz": [
+"greek"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "pork tenderloin, cut into 1-inch cubes",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "pork_tenderloin",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "onions, chopped",
+"q": 2,
+"u": "",
+"g": 220,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "celery stalk, chopped",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "celery",
+"f": []
+},
+{
+"n": "carrot, peeled and cut into thin half-moons",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "carrot",
+"f": []
+},
+{
+"n": "fresh thyme",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chicken stock, for deglazing",
+"q": 0.75,
+"u": "cup",
+"g": 180,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "diced tomatoes, drained",
+"q": 1,
+"u": "can (14 oz)",
+"g": 260,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "kalamata olives, pits removed",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "olives",
+"f": []
+},
+{
+"n": "chicken stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tbsp",
+"g": 3,
+"k": "oregano",
+"f": []
+},
+{
+"n": "Skordalia (p. 509), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "Horiatiki Salad (p. 394), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Brown the pork",
+"x": "Warm 1 tablespoon of the olive oil in a large, deep skillet over medium-high heat. Season {1} with salt and pepper and brown it, 6\u20138 minutes. Set aside on a plate.",
+"s": 480
+},
+{
+"t": "Soften the vegetables",
+"x": "Add the remaining olive oil and {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4} and {5} and cook 3 minutes.",
+"s": 480
+},
+{
+"t": "Build the braise",
+"x": "Add {6} and {7} and cook, stirring, for 1 minute. Add {8} and cook 3 minutes, scraping up the browned bits. Add {9}, {10}, {11}, {12} and {13}, return the pork to the pot and bring to a simmer.",
+"s": 240
+},
+{
+"t": "Simmer",
+"x": "Simmer uncovered until the pork is cooked through and the sauce has thickened, about 15 minutes.",
+"s": 900
+},
+{
+"t": "Serve",
+"x": "Serve with the skordalia and horiatiki salad.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 298.804,
+"prot": 33.916,
+"fat": 14.117,
+"sfa": 3.058,
+"mufa": 8.386,
+"pufa": 1.719,
+"n3": 0.095,
+"n6": 1.497,
+"chol": 98.958,
+"carb": 9.268,
+"fib": 2.484,
+"sug": 4.232,
+"na": 637.926,
+"k": 908.996,
+"ca": 56.493,
+"fe": 2.603,
+"mg": 59.677,
+"p": 426.933,
+"zn": 3.154,
+"vA": 105.981,
+"vC": 9.007,
+"vD": 0.756,
+"vE": 2.28,
+"vK": 12.831,
+"b1": 1.585,
+"b2": 0.583,
+"b3": 11.293,
+"b6": 1.343,
+"fol": 27.558,
+"b12": 0.791
+},
+"active": 25,
+"total": 45
+}
+]
+},
+{
+"id": "tiella-barese",
+"title": "Tiella Barese",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 50,
+"total": 120,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 147,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 7,
+"u": "tbsp",
+"g": 95,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "mussels, rinsed well and debearded",
+"q": 2.2,
+"u": "lb",
+"g": 998,
+"k": "mussels",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "onions, sliced thin",
+"q": 3,
+"u": "",
+"g": 330,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "potatoes, peeled and sliced thin",
+"q": 6,
+"u": "",
+"g": 1020,
+"k": "potato",
+"f": []
+},
+{
+"n": "cherry tomatoes, quartered",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "finely chopped fresh parsley, divided",
+"q": 6,
+"u": "tbsp",
+"g": 23,
+"k": "parsley",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "arborio rice",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "arborio",
+"f": [
+"grain"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 3,
+"u": "tbsp",
+"g": 21,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Steam the mussels",
+"x": "Warm 3 tablespoons of the olive oil in a deep pot over medium heat. Add {1}, cover and cook until most have opened, about 5 minutes. Throw out any that stay closed. Strain, saving the liquid, then strain the liquid again and set it aside.",
+"s": 300
+},
+{
+"t": "Split the mussels",
+"x": "Pull the shells apart and keep the halves with the mussels in them.",
+"s": 0
+},
+{
+"t": "Layer the base",
+"x": "Coat a Dutch oven with 2 tablespoons of the olive oil and cover the bottom with {2}. Layer half of {3}, half of {4}, {5} and half of {6} on top, and season with salt and pepper.",
+"s": 0
+},
+{
+"t": "Add the mussels",
+"x": "Arrange the mussels on top with the insides of the shells facing up.",
+"s": 0
+},
+{
+"t": "Add the rice",
+"x": "Cover the mussels with {8}, filling the shells and the gaps. Season with salt and pepper and drizzle with the remaining olive oil and the saved mussel liquid.",
+"s": 0
+},
+{
+"t": "Top",
+"x": "Layer the remaining potatoes and tomatoes on top. Add the remaining parsley, season with salt and pepper, and sprinkle with {9} and {10}.",
+"s": 0
+},
+{
+"t": "Add water",
+"x": "Pour in water until the rice is covered, keeping it below the top layer.",
+"s": 0
+},
+{
+"t": "Bake covered",
+"x": "Heat the oven to 360\u00b0F. Cover the pot, bring it to a boil over medium heat, then bake for 40 minutes.",
+"s": 2400
+},
+{
+"t": "Crisp the top",
+"x": "Uncover and bake 20 minutes more, until the top is crunchy. Serve.",
+"s": 1200
+}
+],
+"notes": "",
+"nut": {
+"kcal": 943.437,
+"prot": 29.296,
+"fat": 33.236,
+"sfa": 8.146,
+"mufa": 19.778,
+"pufa": 3.499,
+"n3": 0.593,
+"n6": 2.837,
+"chol": 43.24,
+"carb": 132.317,
+"fib": 9.666,
+"sug": 9.141,
+"na": 837.212,
+"k": 1837.68,
+"ca": 383.632,
+"fe": 9.59,
+"mg": 137.36,
+"p": 618.635,
+"zn": 3.851,
+"vA": 131.577,
+"vC": 84.769,
+"vD": 0.124,
+"vE": 4.611,
+"vK": 123.917,
+"b1": 0.942,
+"b2": 0.413,
+"b3": 8.474,
+"b6": 1.164,
+"fol": 309.873,
+"b12": 7.772
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 4,
+"u": "tbsp",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "frozen cooked mussel meat or seafood mix, thawed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "seafood_mix",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "onions, sliced thin",
+"q": 3,
+"u": "",
+"g": 330,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "potatoes, peeled and sliced thin",
+"q": 6,
+"u": "",
+"g": 1020,
+"k": "potato",
+"f": []
+},
+{
+"n": "cherry tomatoes, quartered",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "finely chopped fresh parsley, divided",
+"q": 6,
+"u": "tbsp",
+"g": 23,
+"k": "parsley",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "arborio rice",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "arborio",
+"f": [
+"grain"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 3,
+"u": "tbsp",
+"g": 21,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Layer the base",
+"x": "Coat a Dutch oven with 2 tablespoons of the olive oil and cover the bottom with {2}. Layer half of {3}, half of {4}, {5} and half of {6} on top, and season with salt and pepper.",
+"s": 0
+},
+{
+"t": "Add the seafood",
+"x": "Scatter {1} over the top.",
+"s": 0
+},
+{
+"t": "Add the rice",
+"x": "Cover with {8}, filling the gaps. Season with salt and pepper and drizzle with the remaining olive oil.",
+"s": 0
+},
+{
+"t": "Top",
+"x": "Layer the remaining potatoes and tomatoes on top. Add the remaining parsley, season with salt and pepper, and sprinkle with {9} and {10}.",
+"s": 0
+},
+{
+"t": "Add water",
+"x": "Pour in water until the rice is covered, keeping it below the top layer.",
+"s": 0
+},
+{
+"t": "Bake covered",
+"x": "Heat the oven to 360\u00b0F. Cover the pot, bring it to a boil over medium heat, then bake for 40 minutes.",
+"s": 2400
+},
+{
+"t": "Crisp the top",
+"x": "Uncover and bake 20 minutes more, until the top is crunchy. Serve.",
+"s": 1200
+}
+],
+"nut": {
+"kcal": 895.553,
+"prot": 38.883,
+"fat": 22.973,
+"sfa": 6.803,
+"mufa": 12.204,
+"pufa": 2.501,
+"n3": 0.574,
+"n6": 1.847,
+"chol": 161.94,
+"carb": 132.842,
+"fib": 9.666,
+"sug": 9.141,
+"na": 1055.508,
+"k": 1921.327,
+"ca": 412.68,
+"fe": 8.766,
+"mg": 155.835,
+"p": 722.51,
+"zn": 4.213,
+"vA": 124.278,
+"vC": 82.039,
+"vD": 0.124,
+"vE": 3.926,
+"vK": 117.818,
+"b1": 0.876,
+"b2": 0.395,
+"b3": 9.744,
+"b6": 1.246,
+"fol": 300.647,
+"b12": 3.677
+},
+"active": 25,
+"total": 90
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
