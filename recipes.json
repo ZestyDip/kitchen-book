@@ -8571,6 +8571,1509 @@
 ]
 },
 {
+"id": "coconut-curry-lentils-rice",
+"title": "Coconut Curry Lentils with Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 45,
+"icon": "pot",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "red lentils (dry)",
+"q": 0.75,
+"u": "cup",
+"g": 144,
+"k": "red_lentils",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "full-fat coconut milk",
+"q": 1,
+"u": "cup",
+"g": 226,
+"k": "coconut_milk",
+"f": [
+"liq"
+]
+},
+{
+"n": "water or vegetable broth",
+"q": 1.5,
+"u": "cup",
+"g": 355,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "frozen bell pepper and onion blend",
+"q": 1.5,
+"u": "cup",
+"g": 170,
+"k": "pepper_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "carrots, diced",
+"q": 2,
+"u": "",
+"g": 120,
+"k": "carrot",
+"f": []
+},
+{
+"n": "olive oil or coconut oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "curry powder",
+"q": 1.5,
+"u": "tsp",
+"g": 3,
+"k": "curry_powder",
+"f": []
+},
+{
+"n": "ground cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1.05,
+"k": "cumin",
+"f": []
+},
+{
+"n": "turmeric",
+"q": 0.25,
+"u": "tsp",
+"g": 0.75,
+"k": "turmeric",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "coarse sea salt",
+"q": 0.75,
+"u": "tsp",
+"g": 3.6,
+"k": "salt",
+"f": []
+},
+{
+"n": "white or brown rice (dry)",
+"q": 0.75,
+"u": "cup",
+"g": 139,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water, for the rice",
+"q": 1.5,
+"u": "cup",
+"g": 355,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the rice",
+"x": "Rinse {11} and add to a pot with {12}. Bring to a boil, then cover, lower the heat and cook 18 minutes. Set aside.",
+"s": 1080
+},
+{
+"t": "Soften the vegetables",
+"x": "Heat {5} in a medium pot over medium heat. Cook {4} for 5 minutes, until starting to soften. Add {3} straight from frozen and cook 3\u20134 minutes more, until most of the moisture is gone.",
+"s": 540
+},
+{
+"t": "Add the spices",
+"x": "Add {13}, {6}, {7}, {8} and {9}. Stir and cook for 1 minute.",
+"s": 60
+},
+{
+"t": "Simmer",
+"x": "Add {0}, {1} and {2}. Bring to a gentle boil, lower to a simmer and season with {10}. Cook uncovered 20\u201322 minutes, stirring occasionally, until the lentils break down and the curry is thick. Add a splash of water if it gets too thick.",
+"s": 1320
+},
+{
+"t": "Serve",
+"x": "Serve over the rice.",
+"s": 0
+}
+],
+"notes": "Freezing: cool completely and portion into flat freezer bags. Freeze the rice separately.",
+"nut": {
+"kcal": 932.74,
+"prot": 26.926,
+"fat": 40.164,
+"sfa": 23.778,
+"mufa": 11.514,
+"pufa": 2.642,
+"n3": 0.224,
+"n6": 2.424,
+"chol": 0.0,
+"carb": 120.891,
+"fib": 13.138,
+"sug": 11.556,
+"na": 1283.647,
+"k": 1196.728,
+"ca": 132.271,
+"fe": 13.749,
+"mg": 140.515,
+"p": 468.522,
+"zn": 4.672,
+"vA": 649.581,
+"vC": 84.953,
+"vD": 0.0,
+"vE": 4.258,
+"vK": 24.461,
+"b1": 0.889,
+"b2": 0.234,
+"b3": 6.181,
+"b6": 0.81,
+"fol": 369.99,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"indian"
+]
+},
+{
+"id": "green-lentil-carrot-quinoa-bowl",
+"title": "Green Lentil & Carrot Quinoa Bowl with Yogurt Sauce",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 40,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "green lentils (dry)",
+"q": 0.75,
+"u": "cup",
+"g": 144,
+"k": "lentils",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "water, for the lentils",
+"q": 2,
+"u": "cup",
+"g": 473,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "quinoa (dry)",
+"q": 0.5,
+"u": "cup",
+"g": 85,
+"k": "quinoa",
+"f": [
+"grain"
+]
+},
+{
+"n": "water, for the quinoa",
+"q": 1,
+"u": "cup",
+"g": 237,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "carrots, cut into coins",
+"q": 3,
+"u": "",
+"g": 180,
+"k": "carrot",
+"f": []
+},
+{
+"n": "olive oil, divided",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "paprika",
+"q": 0.75,
+"u": "tsp",
+"g": 1.7,
+"k": "paprika",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "coarse sea salt, divided",
+"q": 0.75,
+"u": "tsp",
+"g": 3.6,
+"k": "salt",
+"f": []
+},
+{
+"n": "plain yogurt",
+"q": 0.5,
+"u": "cup",
+"g": 122,
+"k": "yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "garlic clove, grated",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dried oregano",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "oregano",
+"f": []
+},
+{
+"n": "olive oil, for the sauce",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "green olives",
+"q": 0.25,
+"u": "cup",
+"g": 34,
+"k": "green_olives",
+"f": []
+},
+{
+"n": "pepitas or walnuts",
+"q": 3,
+"u": "tbsp",
+"g": 24,
+"k": "pepitas",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the lentils",
+"x": "Rinse {0} and add to a pot with {1}. Bring to a boil, then simmer uncovered 20\u201325 minutes, until tender but holding their shape. Drain and toss with a little of the olive oil and a pinch of the salt.",
+"s": 1500
+},
+{
+"t": "Roast the carrots",
+"x": "Heat the oven to 425\u00b0F. Toss {4} with the rest of the olive oil, {6}, {7}, {8} and the rest of the salt. Spread on a sheet pan and roast 25 minutes, until caramelised and tender.",
+"s": 1500
+},
+{
+"t": "Cook the quinoa",
+"x": "Rinse {2} and add to a pot with {3}. Bring to a boil, then cover, lower the heat and cook 15 minutes. Fluff with a fork.",
+"s": 900
+},
+{
+"t": "Toast the nuts",
+"x": "Toast {15} in a dry pan over medium heat for 3\u20134 minutes, until golden.",
+"s": 240
+},
+{
+"t": "Make the yogurt sauce",
+"x": "Stir together {10}, {11}, {12}, {13} and a pinch of salt. Thin with a splash of water if needed.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Divide the quinoa between bowls and top with the lentils, carrots, {14} and the toasted nuts. Spoon the yogurt sauce over.",
+"s": 0
+}
+],
+"notes": "Freezing: freeze the quinoa and lentils together and the carrots separately. Make the yogurt sauce fresh.",
+"nut": {
+"kcal": 823.865,
+"prot": 30.993,
+"fat": 41.212,
+"sfa": 6.839,
+"mufa": 24.932,
+"pufa": 7.612,
+"n3": 0.45,
+"n6": 7.13,
+"chol": 7.93,
+"carb": 88.506,
+"fib": 15.092,
+"sug": 8.944,
+"na": 1063.254,
+"k": 1270.163,
+"ca": 182.767,
+"fe": 9.269,
+"mg": 215.596,
+"p": 648.313,
+"zn": 5.354,
+"vA": 796.975,
+"vC": 9.651,
+"vD": 0.061,
+"vE": 7.099,
+"vK": 35.086,
+"b1": 0.913,
+"b2": 0.464,
+"b3": 4.243,
+"b6": 0.819,
+"fol": 453.431,
+"b12": 0.226
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+],
+"vars": [
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "green lentils (dry)",
+"q": 0.75,
+"u": "cup",
+"g": 144,
+"k": "lentils",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "water, for the lentils",
+"q": 2,
+"u": "cup",
+"g": 473,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "quinoa (dry)",
+"q": 0.5,
+"u": "cup",
+"g": 85,
+"k": "quinoa",
+"f": [
+"grain"
+]
+},
+{
+"n": "water, for the quinoa",
+"q": 1,
+"u": "cup",
+"g": 237,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "carrots, cut into coins",
+"q": 3,
+"u": "",
+"g": 180,
+"k": "carrot",
+"f": []
+},
+{
+"n": "olive oil, divided",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "paprika",
+"q": 0.75,
+"u": "tsp",
+"g": 1.7,
+"k": "paprika",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "coarse sea salt, divided",
+"q": 0.75,
+"u": "tsp",
+"g": 3.6,
+"k": "salt",
+"f": []
+},
+{
+"n": "plain unsweetened soy yogurt",
+"q": 0.5,
+"u": "cup",
+"g": 122,
+"k": "soy_yogurt",
+"f": [
+"legume"
+]
+},
+{
+"n": "garlic clove, grated",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dried oregano",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "oregano",
+"f": []
+},
+{
+"n": "olive oil, for the sauce",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "green olives",
+"q": 0.25,
+"u": "cup",
+"g": 34,
+"k": "green_olives",
+"f": []
+},
+{
+"n": "pepitas or walnuts",
+"q": 3,
+"u": "tbsp",
+"g": 24,
+"k": "pepitas",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the lentils",
+"x": "Rinse {0} and add to a pot with {1}. Bring to a boil, then simmer uncovered 20\u201325 minutes, until tender but holding their shape. Drain and toss with a little of the olive oil and a pinch of the salt.",
+"s": 1500
+},
+{
+"t": "Roast the carrots",
+"x": "Heat the oven to 425\u00b0F. Toss {4} with the rest of the olive oil, {6}, {7}, {8} and the rest of the salt. Spread on a sheet pan and roast 25 minutes, until caramelised and tender.",
+"s": 1500
+},
+{
+"t": "Cook the quinoa",
+"x": "Rinse {2} and add to a pot with {3}. Bring to a boil, then cover, lower the heat and cook 15 minutes. Fluff with a fork.",
+"s": 900
+},
+{
+"t": "Toast the nuts",
+"x": "Toast {15} in a dry pan over medium heat for 3\u20134 minutes, until golden.",
+"s": 240
+},
+{
+"t": "Make the yogurt sauce",
+"x": "Stir together {10}, {11}, {12}, {13} and a pinch of salt. Thin with a splash of water if needed.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Divide the quinoa between bowls and top with the lentils, carrots, {14} and the toasted nuts. Spoon the yogurt sauce over.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 817.154,
+"prot": 31.298,
+"fat": 40.724,
+"sfa": 5.802,
+"mufa": 24.688,
+"pufa": 8.344,
+"n3": 0.524,
+"n6": 7.758,
+"chol": 0.0,
+"carb": 87.774,
+"fib": 15.397,
+"sug": 6.687,
+"na": 1053.493,
+"k": 1267.113,
+"ca": 182.157,
+"fe": 9.604,
+"mg": 220.476,
+"p": 620.864,
+"zn": 5.171,
+"vA": 780.505,
+"vC": 9.346,
+"vD": 0.61,
+"vE": 7.124,
+"vK": 36.184,
+"b1": 0.925,
+"b2": 0.501,
+"b3": 4.316,
+"b6": 0.831,
+"fol": 455.262,
+"b12": 0.244
+}
+}
+]
+},
+{
+"id": "corn-broccoli-fried-rice",
+"title": "Corn & Broccoli Fried Rice with Egg",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 20,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "white rice, cooked and cooled",
+"q": 2,
+"u": "cup",
+"g": 316,
+"k": "rice_cooked",
+"f": [
+"grain"
+]
+},
+{
+"n": "frozen broccoli, roughly chopped if large",
+"q": 1.5,
+"u": "cup",
+"g": 140,
+"k": "broccoli_frozen",
+"f": []
+},
+{
+"n": "frozen corn",
+"q": 0.75,
+"u": "cup",
+"g": 100,
+"k": "corn_frozen",
+"f": []
+},
+{
+"n": "eggs",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "soy sauce",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "coconut oil or olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "coconut_oil",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground ginger",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "ginger_ground",
+"f": []
+},
+{
+"n": "sesame seeds, for garnish",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the rice",
+"x": "Use day-old rice if you have it. If the rice is freshly cooked, spread it on a tray and let it cool completely first.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Heat {6} in a large pan or wok over high heat. Add {1} and {2} straight from frozen and stir-fry 4\u20135 minutes, until the moisture cooks off and the edges colour. Add {10}, {7} and {8} and cook 1 minute more.",
+"s": 360
+},
+{
+"t": "Scramble the eggs",
+"x": "Push the vegetables to one side. Crack {3} into the empty side and scramble until just set, then mix into the vegetables.",
+"s": 0
+},
+{
+"t": "Add the rice",
+"x": "Add {0} and toss over high heat. Pour over {4} and {5} and stir-fry 2 minutes more, until coated and crisp in spots.",
+"s": 120
+},
+{
+"t": "Serve",
+"x": "Top with {9}.",
+"s": 0
+}
+],
+"notes": "Freezing: cool completely and portion into flat freezer bags. Reheat in a pan over medium heat with a splash of water.",
+"nut": {
+"kcal": 585.803,
+"prot": 19.862,
+"fat": 29.293,
+"sfa": 14.782,
+"mufa": 6.89,
+"pufa": 5.319,
+"n3": 0.216,
+"n6": 4.945,
+"chol": 279.0,
+"carb": 62.434,
+"fib": 4.263,
+"sug": 3.185,
+"na": 1444.886,
+"k": 559.067,
+"ca": 111.359,
+"fe": 4.59,
+"mg": 75.694,
+"p": 338.948,
+"zn": 2.54,
+"vA": 153.005,
+"vC": 30.691,
+"vD": 1.5,
+"vE": 1.561,
+"vK": 63.037,
+"b1": 0.375,
+"b2": 0.491,
+"b3": 4.609,
+"b6": 0.522,
+"fol": 189.837,
+"b12": 0.667
+},
+"photo": null,
+"cz": [
+"chinese"
+],
+"vars": [
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "white rice, cooked and cooled",
+"q": 2,
+"u": "cup",
+"g": 316,
+"k": "rice_cooked",
+"f": [
+"grain"
+]
+},
+{
+"n": "frozen broccoli, roughly chopped if large",
+"q": 1.5,
+"u": "cup",
+"g": 140,
+"k": "broccoli_frozen",
+"f": []
+},
+{
+"n": "frozen corn",
+"q": 0.75,
+"u": "cup",
+"g": 100,
+"k": "corn_frozen",
+"f": []
+},
+{
+"n": "firm tofu, crumbled",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "soy sauce",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "coconut oil or olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "coconut_oil",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground ginger",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "ginger_ground",
+"f": []
+},
+{
+"n": "sesame seeds, for garnish",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the rice",
+"x": "Use day-old rice if you have it. If the rice is freshly cooked, spread it on a tray and let it cool completely first.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Heat {6} in a large pan or wok over high heat. Add {1} and {2} straight from frozen and stir-fry 4\u20135 minutes, until the moisture cooks off and the edges colour. Add {10}, {7} and {8} and cook 1 minute more.",
+"s": 360
+},
+{
+"t": "Cook the tofu",
+"x": "Push the vegetables to one side. Add {3} to the empty side and cook 3 minutes, stirring, then mix into the vegetables.",
+"s": 180
+},
+{
+"t": "Add the rice",
+"x": "Add {0} and toss over high heat. Pour over {4} and {5} and stir-fry 2 minutes more, until coated and crisp in spots.",
+"s": 120
+},
+{
+"t": "Serve",
+"x": "Top with {9}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 621.113,
+"prot": 27.539,
+"fat": 30.781,
+"sfa": 13.704,
+"mufa": 5.996,
+"pufa": 8.745,
+"n3": 0.715,
+"n6": 8.002,
+"chol": 0.0,
+"carb": 64.681,
+"fib": 6.54,
+"sug": 3.479,
+"na": 1352.246,
+"k": 690.197,
+"ca": 745.529,
+"fe": 5.951,
+"mg": 124.114,
+"p": 378.548,
+"zn": 3.149,
+"vA": 33.005,
+"vC": 30.889,
+"vD": 0.0,
+"vE": 0.783,
+"vK": 65.188,
+"b1": 0.504,
+"b2": 0.245,
+"b3": 4.925,
+"b6": 0.483,
+"fol": 183.297,
+"b12": 0.0
+},
+"title": "Corn & Broccoli Fried Rice with Tofu"
+}
+]
+},
+{
+"id": "crispy-tofu-veg-quinoa-peanut",
+"title": "Crispy Baked Tofu & Roasted Veg over Quinoa with Peanut-Ginger Sauce",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 55,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "firm or extra-firm tofu",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "frozen broccoli",
+"q": 1.5,
+"u": "cup",
+"g": 140,
+"k": "broccoli_frozen",
+"f": []
+},
+{
+"n": "carrots, cut into sticks or coins",
+"q": 2,
+"u": "",
+"g": 120,
+"k": "carrot",
+"f": []
+},
+{
+"n": "quinoa (dry)",
+"q": 0.5,
+"u": "cup",
+"g": 85,
+"k": "quinoa",
+"f": [
+"grain"
+]
+},
+{
+"n": "water, for the quinoa",
+"q": 1,
+"u": "cup",
+"g": 237,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "soy sauce, divided",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "cornstarch",
+"q": 1.5,
+"u": "tbsp",
+"g": 12,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "creamy peanut butter",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "peanut_butter",
+"f": [
+"nut",
+"legume"
+]
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "ground ginger",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "ginger_ground",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "warm water",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sesame seeds, for garnish",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "coarse sea salt",
+"q": 0.5,
+"u": "tsp",
+"g": 2.4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Drain {0}, wrap it in a clean towel and set something heavy on top. Press for at least 20 minutes.",
+"s": 1200
+},
+{
+"t": "Coat the tofu",
+"x": "Heat the oven to 425\u00b0F. Cut the tofu into 1-inch cubes and toss with half the soy sauce, {6} and {8} until evenly coated.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Spread the tofu on one side of a large sheet pan. Toss {1} and {2} with {7} and {16} and spread on the other side. Roast 25\u201330 minutes, flipping the tofu halfway, until the tofu is golden and crisp and the vegetables are charred in spots.",
+"s": 1800
+},
+{
+"t": "Cook the quinoa",
+"x": "Rinse {3} and add to a pot with {4}. Bring to a boil, then cover, lower the heat and cook 15 minutes. Fluff with a fork.",
+"s": 900
+},
+{
+"t": "Make the peanut sauce",
+"x": "Whisk {9}, the remaining soy sauce, {10}, {11}, {12}, {14} and {13} until smooth and pourable. Add more water if it's too thick.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Divide the quinoa between bowls, top with the tofu and vegetables, drizzle with the peanut sauce and finish with {15}.",
+"s": 0
+}
+],
+"notes": "Freezing: freeze the tofu, vegetables and quinoa together and the sauce separately. Reheat the sauce on the stove with a splash of water.",
+"nut": {
+"kcal": 931.675,
+"prot": 50.894,
+"fat": 60.484,
+"sfa": 9.296,
+"mufa": 26.069,
+"pufa": 21.731,
+"n3": 1.508,
+"n6": 20.14,
+"chol": 0.0,
+"carb": 59.481,
+"fib": 13.144,
+"sug": 10.618,
+"na": 1983.888,
+"k": 1324.369,
+"ca": 1460.223,
+"fe": 9.194,
+"mg": 283.852,
+"p": 756.581,
+"zn": 5.818,
+"vA": 529.434,
+"vC": 32.897,
+"vD": 0.0,
+"vE": 6.324,
+"vK": 84.35,
+"b1": 0.61,
+"b2": 0.499,
+"b3": 6.529,
+"b6": 0.78,
+"fol": 213.591,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"asian"
+],
+"vars": [
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "firm or extra-firm tofu",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "frozen broccoli",
+"q": 1.5,
+"u": "cup",
+"g": 140,
+"k": "broccoli_frozen",
+"f": []
+},
+{
+"n": "carrots, cut into sticks or coins",
+"q": 2,
+"u": "",
+"g": 120,
+"k": "carrot",
+"f": []
+},
+{
+"n": "quinoa (dry)",
+"q": 0.5,
+"u": "cup",
+"g": 85,
+"k": "quinoa",
+"f": [
+"grain"
+]
+},
+{
+"n": "water, for the quinoa",
+"q": 1,
+"u": "cup",
+"g": 237,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "soy sauce, divided",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "cornstarch",
+"q": 1.5,
+"u": "tbsp",
+"g": 12,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "creamy peanut butter",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "peanut_butter",
+"f": [
+"nut",
+"legume"
+]
+},
+{
+"n": "maple syrup",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "ground ginger",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "ginger_ground",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "warm water",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sesame seeds, for garnish",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "coarse sea salt",
+"q": 0.5,
+"u": "tsp",
+"g": 2.4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Drain {0}, wrap it in a clean towel and set something heavy on top. Press for at least 20 minutes.",
+"s": 1200
+},
+{
+"t": "Coat the tofu",
+"x": "Heat the oven to 425\u00b0F. Cut the tofu into 1-inch cubes and toss with half the soy sauce, {6} and {8} until evenly coated.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Spread the tofu on one side of a large sheet pan. Toss {1} and {2} with {7} and {16} and spread on the other side. Roast 25\u201330 minutes, flipping the tofu halfway, until the tofu is golden and crisp and the vegetables are charred in spots.",
+"s": 1800
+},
+{
+"t": "Cook the quinoa",
+"x": "Rinse {3} and add to a pot with {4}. Bring to a boil, then cover, lower the heat and cook 15 minutes. Fluff with a fork.",
+"s": 900
+},
+{
+"t": "Make the peanut sauce",
+"x": "Whisk {9}, the remaining soy sauce, {10}, {11}, {12}, {14} and {13} until smooth and pourable. Add more water if it's too thick.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Divide the quinoa between bowls, top with the tofu and vegetables, drizzle with the peanut sauce and finish with {15}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 930.135,
+"prot": 50.884,
+"fat": 60.486,
+"sfa": 9.297,
+"mufa": 26.069,
+"pufa": 21.731,
+"n3": 1.508,
+"n6": 20.141,
+"chol": 0.0,
+"carb": 58.942,
+"fib": 13.137,
+"sug": 9.862,
+"na": 1984.168,
+"k": 1329.969,
+"ca": 1463.583,
+"fe": 9.184,
+"mg": 284.517,
+"p": 756.511,
+"zn": 5.862,
+"vA": 529.434,
+"vC": 32.879,
+"vD": 0.0,
+"vE": 6.324,
+"vK": 84.35,
+"b1": 0.612,
+"b2": 0.542,
+"b3": 6.527,
+"b6": 0.78,
+"fol": 213.521,
+"b12": 0.0
+}
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

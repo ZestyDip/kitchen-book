@@ -108,6 +108,13 @@
 "g": 85,
 "usd": 2.48
 },
+"broccoli_frozen": {
+"n": "frozen broccoli",
+"a": "Frozen",
+"p": "12 oz bag",
+"g": 340,
+"usd": 1.28
+},
 "brown_sugar": {
 "n": "brown sugar",
 "a": "Baking",
@@ -206,6 +213,13 @@
 "g": 25,
 "usd": 4.48
 },
+"coconut_milk": {
+"n": "coconut milk, full fat",
+"a": "Canned & jarred",
+"p": "13.5 oz can",
+"g": 400,
+"usd": 1.98
+},
 "coconut_oil": {
 "n": "coconut oil",
 "a": "Oils, vinegar & sauces",
@@ -219,6 +233,13 @@
 "p": "1.5 oz",
 "g": 42,
 "usd": 2.24
+},
+"corn_frozen": {
+"n": "frozen corn",
+"a": "Frozen",
+"p": "12 oz bag",
+"g": 340,
+"usd": 1.08
 },
 "cornstarch": {
 "n": "cornstarch",
@@ -247,6 +268,13 @@
 "p": "2.5 oz",
 "g": 71,
 "usd": 1.78
+},
+"curry_powder": {
+"n": "curry powder",
+"a": "Spices",
+"p": "1.75 oz",
+"g": 50,
+"usd": 1.98
 },
 "dates": {
 "n": "pitted dates",
@@ -344,6 +372,13 @@
 "a": "Produce",
 "p": "1 lb",
 "g": 454,
+"usd": 2.48
+},
+"green_olives": {
+"n": "green olives",
+"a": "Canned & jarred",
+"p": "10 oz jar",
+"g": 160,
 "usd": 2.48
 },
 "honey": {
@@ -575,6 +610,13 @@
 "a": "Grains, beans & pasta",
 "p": "2 lb bag (dry)",
 "g": 2720,
+"usd": 2.14
+},
+"rice_dry": {
+"n": "white or brown rice",
+"a": "Grains, beans & pasta",
+"p": "2 lb bag",
+"g": 907,
 "usd": 2.14
 },
 "salmon": {

@@ -90,6 +90,12 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "rice_dry":[365,7.1,0.66,0.18,0.21,0.18,0.03,0.15,0,80,1.3,0.12,5,115,28,4.3,25,115,1.1,0,0,0,0.11,0.1,0.58,0.05,4.2,0.16,231,0],
+ "coconut_milk":[197,2,21,18.9,0.9,0.2,0,0.2,0,2.8,0,2.8,13,220,18,3.3,46,96,0.7,0,1,0,0.15,0.1,0.02,0,0.6,0.03,14,0],
+ "curry_powder":[325,14,14,2.2,5.6,2.6,0.6,2.0,0,58,53,2.8,52,1170,525,19,255,367,4.7,48,0.7,0,22,100,0.18,0.28,3.3,0.1,56,0],
+ "broccoli_frozen":[28,3,0.3,0.05,0.02,0.15,0.1,0.04,0,5.4,3,1.5,24,212,33,0.6,17,50,0.3,40,40,0,0.8,88,0.06,0.08,0.45,0.13,56,0],
+ "corn_frozen":[88,3.0,0.8,0.12,0.2,0.4,0.01,0.4,0,20.7,2,3.2,1,233,3,0.5,22,80,0.6,10,3.5,0,0.06,0.3,0.03,0.06,1.6,0.1,35,0],
+ "green_olives":[145,1,15.3,2,11.3,1.3,0.1,1.2,0,3.8,3.3,0.5,1556,42,52,0.5,11,4,0.04,20,0,0,3.8,1.4,0.02,0.01,0.24,0.03,3,0],
  "white_wine_vinegar":[19,0.04,0,0,0,0,0,0,0,0.27,0,0,8,39,6,0.45,4,8,0.03,0,0.5,0,0,0,0,0,0,0,0,0],
  "mustard":[137,6,9,0.5,6,2,0.8,1.2,0,8,4,2,1100,140,90,1.5,50,120,0.6,3,0,0,0.5,1.4,0.1,0.05,0.5,0.06,7,0],
  "shallot":[72,2.5,0.1,0.02,0.01,0.04,0,0.04,0,16.8,3.2,7.9,12,334,37,1.2,21,60,0.4,60,8,0,0.04,0.8,0.06,0.02,0.2,0.35,34,0],
@@ -120,7 +126,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -697,6 +703,98 @@ add("spinach-fennel-apple-trout","Spinach, Fennel & Apple Salad with Smoked Trou
  ("Serve","Plate the salad and top each portion with some of {11}.",0)],
  src="The Encyclopedia of Mediterranean",page=168)
 
+add("coconut-curry-lentils-rice","Coconut Curry Lentils with Rice","entrees",2,20,45,"pot",[
+ I("red lentils (dry)",0.75,"cup",144,"red_lentils"),
+ I("full-fat coconut milk",1,"cup",226,"coconut_milk"),
+ I("water or vegetable broth",1.5,"cup",355,"veg_broth"),
+ I("frozen bell pepper and onion blend",1.5,"cup",170,"pepper_onion"),
+ I("carrots, diced",2,"",120,"carrot"),
+ I("olive oil or coconut oil",2,"tbsp",27,"olive_oil"),
+ I("curry powder",1.5,"tsp",3,"curry_powder"),
+ I("ground cumin",0.5,"tsp",1.05,"cumin"),
+ I("turmeric",0.25,"tsp",0.75,"turmeric"),
+ I("garlic powder",0.5,"tsp",1.5,"garlic_powder"),
+ I("coarse sea salt",0.75,"tsp",3.6,"salt"),
+ I("white or brown rice (dry)",0.75,"cup",139,"rice_dry"),
+ I("water, for the rice",1.5,"cup",355,"water"),
+ I("garlic cloves, minced",3,"",9,"garlic")],[
+ ("Cook the rice","Rinse {11} and add to a pot with {12}. Bring to a boil, then cover, lower the heat and cook 18 minutes. Set aside.",1080),
+ ("Soften the vegetables","Heat {5} in a medium pot over medium heat. Cook {4} for 5 minutes, until starting to soften. Add {3} straight from frozen and cook 3–4 minutes more, until most of the moisture is gone.",540),
+ ("Add the spices","Add {13}, {6}, {7}, {8} and {9}. Stir and cook for 1 minute.",60),
+ ("Simmer","Add {0}, {1} and {2}. Bring to a gentle boil, lower to a simmer and season with {10}. Cook uncovered 20–22 minutes, stirring occasionally, until the lentils break down and the curry is thick. Add a splash of water if it gets too thick.",1320),
+ ("Serve","Serve over the rice.",0)],
+ notes="Freezing: cool completely and portion into flat freezer bags. Freeze the rice separately.")
+
+add("green-lentil-carrot-quinoa-bowl","Green Lentil & Carrot Quinoa Bowl with Yogurt Sauce","entrees",2,20,40,"bowl",[
+ I("green lentils (dry)",0.75,"cup",144,"lentils"),
+ I("water, for the lentils",2,"cup",473,"water"),
+ I("quinoa (dry)",0.5,"cup",85,"quinoa"),
+ I("water, for the quinoa",1,"cup",237,"water"),
+ I("carrots, cut into coins",3,"",180,"carrot"),
+ I("olive oil, divided",3,"tbsp",40,"olive_oil"),
+ I("ground cumin",1,"tsp",2.1,"cumin"),
+ I("paprika",0.75,"tsp",1.7,"paprika"),
+ I("garlic powder",0.5,"tsp",1.5,"garlic_powder"),
+ I("coarse sea salt, divided",0.75,"tsp",3.6,"salt"),
+ I("plain yogurt",0.5,"cup",122,"yogurt"),
+ I("garlic clove, grated",1,"",3,"garlic"),
+ I("dried oregano",0.5,"tsp",0.5,"oregano"),
+ I("olive oil, for the sauce",1,"tbsp",13.5,"olive_oil"),
+ I("green olives",0.25,"cup",34,"green_olives"),
+ I("pepitas or walnuts",3,"tbsp",24,"pepitas")],[
+ ("Cook the lentils","Rinse {0} and add to a pot with {1}. Bring to a boil, then simmer uncovered 20–25 minutes, until tender but holding their shape. Drain and toss with a little of the olive oil and a pinch of the salt.",1500),
+ ("Roast the carrots","Heat the oven to 425°F. Toss {4} with the rest of the olive oil, {6}, {7}, {8} and the rest of the salt. Spread on a sheet pan and roast 25 minutes, until caramelised and tender.",1500),
+ ("Cook the quinoa","Rinse {2} and add to a pot with {3}. Bring to a boil, then cover, lower the heat and cook 15 minutes. Fluff with a fork.",900),
+ ("Toast the nuts","Toast {15} in a dry pan over medium heat for 3–4 minutes, until golden.",240),
+ ("Make the yogurt sauce","Stir together {10}, {11}, {12}, {13} and a pinch of salt. Thin with a splash of water if needed.",0),
+ ("Assemble","Divide the quinoa between bowls and top with the lentils, carrots, {14} and the toasted nuts. Spoon the yogurt sauce over.",0)],
+ notes="Freezing: freeze the quinoa and lentils together and the carrots separately. Make the yogurt sauce fresh.")
+
+add("corn-broccoli-fried-rice","Corn & Broccoli Fried Rice with Egg","entrees",2,15,20,"bowl",[
+ I("white rice, cooked and cooled",2,"cup",316,"rice_cooked"),
+ I("frozen broccoli, roughly chopped if large",1.5,"cup",140,"broccoli_frozen"),
+ I("frozen corn",0.75,"cup",100,"corn_frozen"),
+ I("eggs",3,"",150,"egg"),
+ I("soy sauce",3,"tbsp",48,"soy_sauce"),
+ I("toasted sesame oil",1,"tbsp",13.6,"sesame_oil"),
+ I("coconut oil or olive oil",2,"tbsp",27,"coconut_oil"),
+ I("garlic powder",0.5,"tsp",1.5,"garlic_powder"),
+ I("ground ginger",0.25,"tsp",0.45,"ginger_ground"),
+ I("sesame seeds, for garnish",1,"tsp",3,"sesame_seeds"),
+ I("garlic cloves, minced",2,"",6,"garlic")],[
+ ("Prep the rice","Use day-old rice if you have it. If the rice is freshly cooked, spread it on a tray and let it cool completely first.",0),
+ ("Cook the vegetables","Heat {6} in a large pan or wok over high heat. Add {1} and {2} straight from frozen and stir-fry 4–5 minutes, until the moisture cooks off and the edges colour. Add {10}, {7} and {8} and cook 1 minute more.",360),
+ ("Scramble the eggs","Push the vegetables to one side. Crack {3} into the empty side and scramble until just set, then mix into the vegetables.",0),
+ ("Add the rice","Add {0} and toss over high heat. Pour over {4} and {5} and stir-fry 2 minutes more, until coated and crisp in spots.",120),
+ ("Serve","Top with {9}.",0)],
+ notes="Freezing: cool completely and portion into flat freezer bags. Reheat in a pan over medium heat with a splash of water.")
+
+add("crispy-tofu-veg-quinoa-peanut","Crispy Baked Tofu & Roasted Veg over Quinoa with Peanut-Ginger Sauce","entrees",2,20,55,"skillet",[
+ I("firm or extra-firm tofu",14,"oz",397,"tofu"),
+ I("frozen broccoli",1.5,"cup",140,"broccoli_frozen"),
+ I("carrots, cut into sticks or coins",2,"",120,"carrot"),
+ I("quinoa (dry)",0.5,"cup",85,"quinoa"),
+ I("water, for the quinoa",1,"cup",237,"water"),
+ I("soy sauce, divided",3,"tbsp",48,"soy_sauce"),
+ I("toasted sesame oil",2,"tbsp",27,"sesame_oil"),
+ I("olive oil",2,"tbsp",27,"olive_oil"),
+ I("cornstarch",1.5,"tbsp",12,"cornstarch"),
+ I("creamy peanut butter",3,"tbsp",48,"peanut_butter"),
+ I("honey",1,"tsp",7,"honey"),
+ I("ground ginger",0.5,"tsp",0.9,"ginger_ground"),
+ I("garlic powder",0.5,"tsp",1.5,"garlic_powder"),
+ I("warm water",3,"tbsp",45,"water"),
+ I("garlic cloves, minced",2,"",6,"garlic"),
+ I("sesame seeds, for garnish",1,"tsp",3,"sesame_seeds"),
+ I("coarse sea salt",0.5,"tsp",2.4,"salt")],[
+ ("Press the tofu","Drain {0}, wrap it in a clean towel and set something heavy on top. Press for at least 20 minutes.",1200),
+ ("Coat the tofu","Heat the oven to 425°F. Cut the tofu into 1-inch cubes and toss with half the soy sauce, {6} and {8} until evenly coated.",0),
+ ("Roast","Spread the tofu on one side of a large sheet pan. Toss {1} and {2} with {7} and {16} and spread on the other side. Roast 25–30 minutes, flipping the tofu halfway, until the tofu is golden and crisp and the vegetables are charred in spots.",1800),
+ ("Cook the quinoa","Rinse {3} and add to a pot with {4}. Bring to a boil, then cover, lower the heat and cook 15 minutes. Fluff with a fork.",900),
+ ("Make the peanut sauce","Whisk {9}, the remaining soy sauce, {10}, {11}, {12}, {14} and {13} until smooth and pourable. Add more water if it's too thick.",0),
+ ("Assemble","Divide the quinoa between bowls, top with the tofu and vegetables, drizzle with the peanut sauce and finish with {15}.",0)],
+ notes="Freezing: freeze the tofu, vegetables and quinoa together and the sauce separately. Reheat the sauce on the stove with a splash of water.")
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -736,6 +834,13 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"green-lentil-carrot-quinoa-bowl":[
+ dict(k="vegan",label="Vegan",repl={10:I("plain unsweetened soy yogurt",0.5,"cup",122,"soy_yogurt")},steps={})],
+"corn-broccoli-fried-rice":[
+ dict(k="vegan",label="Vegan",title="Corn & Broccoli Fried Rice with Tofu",repl={3:I("firm tofu, crumbled",7,"oz",198,"tofu")},steps={
+  2:("Cook the tofu","Push the vegetables to one side. Add {3} to the empty side and cook 3 minutes, stirring, then mix into the vegetables.",180)})],
+"crispy-tofu-veg-quinoa-peanut":[
+ dict(k="vegan",label="Vegan",repl={10:I("maple syrup",1,"tsp",7,"maple_syrup")},steps={})],
 "chicken-tagine-couscous":[
  dict(k="vegan",label="Vegan",title="Chickpea Tagine with Warm Couscous Salad",repl={
   1:I("extra chickpeas, drained and rinsed",2,"cans (14 oz)",480,"chickpeas"),
@@ -822,7 +927,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re
