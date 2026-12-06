@@ -90,6 +90,11 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "cilantro":[23,2.1,0.5,0.01,0.28,0.04,0,0.04,0,3.7,2.8,0.9,46,521,67,1.8,26,48,0.5,337,27,0,2.5,310,0.07,0.16,1.1,0.15,62,0],
+ "powdered_sugar":[389,0,0,0,0,0,0,0,0,99.8,0,97.8,2,2,1,0.06,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+ "phyllo":[299,7.1,6,1.5,3.3,0.8,0.04,0.7,0,52.6,1.9,0.2,483,75,11,3.2,19,74,0.5,0,0,0,0.2,1.6,0.47,0.31,4.2,0.03,140,0],
+ "pie_crust":[462,3.3,26,10,11,3.7,0.4,3.2,8,52,1.4,3.4,456,70,15,2.1,10,42,0.25,0,0,0,0.4,6,0.36,0.25,3.4,0.03,85,0],
+ "rotisserie":[190,27,8.5,2.4,3.3,1.9,0.1,1.7,90,0,0,0,400,220,15,1.2,24,190,2,40,0,0.2,0.3,2,0.06,0.2,8,0.4,6,0.3],
  "raisins":[299,3.1,0.5,0.06,0.05,0.04,0.01,0.04,0,79,3.7,59,11,749,50,1.9,32,101,0.22,0,2.3,0,0.12,3.5,0.1,0.12,0.77,0.17,5,0],
  "pine_nuts":[673,13.7,68.4,4.9,18.8,34.1,0.1,33.2,0,13,3.7,3.6,2,597,16,5.5,251,575,6.5,1,0.8,0,9.3,53.9,0.36,0.23,4.4,0.09,34,0],
  "anchovies":[210,28.9,9.7,2.2,3.8,2.6,2.1,0.4,85,0,0,0,3668,544,232,4.6,69,252,2.4,12,0,1.7,3.3,12.1,0.08,0.36,19.9,0.2,13,0.9],
@@ -141,7 +146,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -909,6 +914,35 @@ add("scurdijata","Scurdijata","entrees",4,20,30,"pot",[
  ("Serve","Stir in the fried bread. Serve warm or cold.",0)],
  src="The Encyclopedia of Mediterranean",page=143)
 
+add("chicken-bstilla","Chicken B'stilla","entrees",4,60,150,"skillet",[
+ I("extra-virgin olive oil, divided",0.5,"cup",108,"olive_oil"),
+ I("chopped onions",1,"cup",160,"onion"),
+ I("kosher salt",0.5,"tsp",1.5,"salt"),
+ I("garlic clove, minced",1,"",3,"garlic"),
+ I("grated fresh ginger",2,"tsp",4,"ginger_fresh"),
+ I("turmeric",0.5,"tsp",1.5,"turmeric"),
+ I("paprika",0.5,"tsp",1.15,"paprika"),
+ I("water",2,"cup",473,"water"),
+ I("boneless, skinless chicken thighs, cut into ½-inch-wide strips",1,"lb",454,"chicken_thigh"),
+ I("eggs, beaten",4,"",200,"egg"),
+ I("chopped fresh cilantro",2,"tbsp",2,"cilantro"),
+ I("chopped fresh parsley",2,"tbsp",8,"parsley"),
+ I("slivered almonds, toasted",0.75,"cup",81,"almonds"),
+ I("confectioners' sugar, divided",2,"tbsp",15,"powdered_sugar"),
+ I("cinnamon, divided",2,"tsp",5.2,"cinnamon"),
+ I("frozen phyllo dough, thawed",0.5,"lb",227,"phyllo")],[
+ ("Soften the onions","Warm 1 tablespoon of the olive oil in a medium saucepan over medium heat. Add {1} and {2} and cook, stirring occasionally, until starting to soften, about 5 minutes.",300),
+ ("Add the spices","Add {3}, {4}, {5} and {6} and cook, stirring constantly, until fragrant, about 1 minute. Add {7} and bring to a boil.",60),
+ ("Poach the chicken","Lower the heat to a simmer and add {8}. Cook until the chicken can be shredded, about 15 minutes. Remove the chicken, shred it and let it cool.",900),
+ ("Set the eggs","Lower the heat to low, pour in {9} in a slow stream and cook until just set, 2–3 minutes. Take off the heat, fold in the chicken, {10} and {11}, and let cool.",180),
+ ("Make the almond layer","Heat the oven to 375°F. Stir together {12}, 1½ tablespoons of the confectioners' sugar and half of the cinnamon.",0),
+ ("Layer the phyllo","Brush a medium cast-iron skillet with olive oil. Lay 1 sheet of {15} in the pan, hanging over the sides, and brush with oil. Lay another sheet on top, 2 inches to the right of the first, and brush with oil. Repeat with 8 more sheets. Keep the sheets you aren't using covered so they don't dry out.",0),
+ ("Fill","Pour the chicken mixture over the phyllo, then spread the almond mixture on top in an even layer.",0),
+ ("Top","On a sheet of parchment, brush a sheet of phyllo with oil. Repeat with 3 more sheets, brushing each one, then fold the stack in half like a book. Lay it on the filling and fold the overhanging phyllo over the top.",0),
+ ("Bake","Mix the remaining confectioners' sugar and cinnamon and sprinkle over the top. Bake until crisp and golden, about 40 minutes. Let cool briefly before serving.",2400)],
+ notes="The book says 4 to 6 servings.",
+ src="The Encyclopedia of Mediterranean",page=144)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -948,6 +982,19 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"chicken-bstilla":[
+ dict(k="easy",label="Easy",active=25,total=60,repl={
+  0:I("olive oil",1,"tbsp",13.5,"olive_oil"),
+  7:None,
+  8:I("rotisserie chicken, shredded",3,"cup",420,"rotisserie"),
+  15:I("refrigerated pie crusts",2,"",400,"pie_crust")},steps={
+  0:("Soften the onions","Warm {0} in a large skillet over medium heat. Add {1} and {2} and cook, stirring occasionally, until starting to soften, about 5 minutes.",300),
+  1:("Add the spices","Add {3}, {4}, {5} and {6} and cook, stirring, about 1 minute.",60),
+  2:("Add the eggs","Lower the heat to low, pour in {9} and cook, stirring gently, until just set, 2–3 minutes. Take off the heat and fold in {8}, {10} and {11}.",180),
+  3:None,
+  5:("Line the pie plate","Fit 1 of the {15} into a 9-inch pie plate.",0),
+  7:("Top","Lay the second crust over the filling, pinch the edges to seal and cut a few slits in the top.",0),
+  8:("Bake","Mix the remaining confectioners' sugar and cinnamon and sprinkle over the top. Bake until golden, 30–35 minutes. Let cool briefly before serving.",2100)})],
 "sarde-a-beccafico":[
  dict(k="easy",label="Easy",active=15,total=35,repl={10:I("cans boneless sardines in olive oil, drained",4,"",340,"sardines_canned")},steps={
   2:("Layer","Arrange {10} in a single layer in the baking dish and spread the filling over them.",0),
@@ -1085,7 +1132,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

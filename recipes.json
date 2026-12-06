@@ -12298,6 +12298,474 @@
 ]
 },
 {
+"id": "chicken-bstilla",
+"title": "Chicken B'stilla",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 150,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 144,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "chopped onions",
+"q": 1,
+"u": "cup",
+"g": 160,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kosher salt",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "grated fresh ginger",
+"q": 2,
+"u": "tsp",
+"g": 4,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "turmeric",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "turmeric",
+"f": []
+},
+{
+"n": "paprika",
+"q": 0.5,
+"u": "tsp",
+"g": 1.15,
+"k": "paprika",
+"f": []
+},
+{
+"n": "water",
+"q": 2,
+"u": "cup",
+"g": 473,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "boneless, skinless chicken thighs, cut into \u00bd-inch-wide strips",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "chicken_thigh",
+"f": [
+"poultry"
+]
+},
+{
+"n": "eggs, beaten",
+"q": 4,
+"u": "",
+"g": 200,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "chopped fresh cilantro",
+"q": 2,
+"u": "tbsp",
+"g": 2,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "slivered almonds, toasted",
+"q": 0.75,
+"u": "cup",
+"g": 81,
+"k": "almonds",
+"f": [
+"nut"
+]
+},
+{
+"n": "confectioners' sugar, divided",
+"q": 2,
+"u": "tbsp",
+"g": 15,
+"k": "powdered_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "cinnamon, divided",
+"q": 2,
+"u": "tsp",
+"g": 5.2,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "frozen phyllo dough, thawed",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "phyllo",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Soften the onions",
+"x": "Warm 1 tablespoon of the olive oil in a medium saucepan over medium heat. Add {1} and {2} and cook, stirring occasionally, until starting to soften, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Add the spices",
+"x": "Add {3}, {4}, {5} and {6} and cook, stirring constantly, until fragrant, about 1 minute. Add {7} and bring to a boil.",
+"s": 60
+},
+{
+"t": "Poach the chicken",
+"x": "Lower the heat to a simmer and add {8}. Cook until the chicken can be shredded, about 15 minutes. Remove the chicken, shred it and let it cool.",
+"s": 900
+},
+{
+"t": "Set the eggs",
+"x": "Lower the heat to low, pour in {9} in a slow stream and cook until just set, 2\u20133 minutes. Take off the heat, fold in the chicken, {10} and {11}, and let cool.",
+"s": 180
+},
+{
+"t": "Make the almond layer",
+"x": "Heat the oven to 375\u00b0F. Stir together {12}, 1\u00bd tablespoons of the confectioners' sugar and half of the cinnamon.",
+"s": 0
+},
+{
+"t": "Layer the phyllo",
+"x": "Brush a medium cast-iron skillet with olive oil. Lay 1 sheet of {15} in the pan, hanging over the sides, and brush with oil. Lay another sheet on top, 2 inches to the right of the first, and brush with oil. Repeat with 8 more sheets. Keep the sheets you aren't using covered so they don't dry out.",
+"s": 0
+},
+{
+"t": "Fill",
+"x": "Pour the chicken mixture over the phyllo, then spread the almond mixture on top in an even layer.",
+"s": 0
+},
+{
+"t": "Top",
+"x": "On a sheet of parchment, brush a sheet of phyllo with oil. Repeat with 3 more sheets, brushing each one, then fold the stack in half like a book. Lay it on the filling and fold the overhanging phyllo over the top.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Mix the remaining confectioners' sugar and cinnamon and sprinkle over the top. Bake until crisp and golden, about 40 minutes. Let cool briefly before serving.",
+"s": 2400
+}
+],
+"notes": "The book says 4 to 6 servings.",
+"nut": {
+"kcal": 772.977,
+"prot": 37.687,
+"fat": 50.048,
+"sfa": 8.07,
+"mufa": 31.443,
+"pufa": 7.791,
+"n3": 0.337,
+"n6": 7.275,
+"chol": 292.69,
+"carb": 44.061,
+"fib": 5.281,
+"sug": 6.669,
+"na": 602.722,
+"k": 631.971,
+"ca": 125.184,
+"fe": 5.11,
+"mg": 105.386,
+"p": 471.391,
+"zn": 3.762,
+"vA": 107.596,
+"vC": 6.092,
+"vD": 1.113,
+"vE": 10.106,
+"vK": 54.624,
+"b1": 0.445,
+"b2": 0.862,
+"b3": 9.538,
+"b6": 0.768,
+"fol": 130.046,
+"b12": 1.126
+},
+"photo": null,
+"cz": [
+"north-african"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "chopped onions",
+"q": 1,
+"u": "cup",
+"g": 160,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kosher salt",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "grated fresh ginger",
+"q": 2,
+"u": "tsp",
+"g": 4,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "turmeric",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "turmeric",
+"f": []
+},
+{
+"n": "paprika",
+"q": 0.5,
+"u": "tsp",
+"g": 1.15,
+"k": "paprika",
+"f": []
+},
+{
+"n": "rotisserie chicken, shredded",
+"q": 3,
+"u": "cup",
+"g": 420,
+"k": "rotisserie",
+"f": [
+"poultry"
+]
+},
+{
+"n": "eggs, beaten",
+"q": 4,
+"u": "",
+"g": 200,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "chopped fresh cilantro",
+"q": 2,
+"u": "tbsp",
+"g": 2,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "slivered almonds, toasted",
+"q": 0.75,
+"u": "cup",
+"g": 81,
+"k": "almonds",
+"f": [
+"nut"
+]
+},
+{
+"n": "confectioners' sugar, divided",
+"q": 2,
+"u": "tbsp",
+"g": 15,
+"k": "powdered_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "cinnamon, divided",
+"q": 2,
+"u": "tsp",
+"g": 5.2,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "refrigerated pie crusts",
+"q": 2,
+"u": "",
+"g": 400,
+"k": "pie_crust",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Soften the onions",
+"x": "Warm {0} in a large skillet over medium heat. Add {1} and {2} and cook, stirring occasionally, until starting to soften, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Add the spices",
+"x": "Add {3}, {4}, {5} and {6} and cook, stirring, about 1 minute.",
+"s": 60
+},
+{
+"t": "Add the eggs",
+"x": "Lower the heat to low, pour in {8} and cook, stirring gently, until just set, 2\u20133 minutes. Take off the heat and fold in {7}, {9} and {10}.",
+"s": 180
+},
+{
+"t": "Make the almond layer",
+"x": "Heat the oven to 375\u00b0F. Stir together {11}, 1\u00bd tablespoons of the confectioners' sugar and half of the cinnamon.",
+"s": 0
+},
+{
+"t": "Line the pie plate",
+"x": "Fit 1 of the {14} into a 9-inch pie plate.",
+"s": 0
+},
+{
+"t": "Fill",
+"x": "Pour the chicken mixture over the phyllo, then spread the almond mixture on top in an even layer.",
+"s": 0
+},
+{
+"t": "Top",
+"x": "Lay the second crust over the filling, pinch the edges to seal and cut a few slits in the top.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Mix the remaining confectioners' sugar and cinnamon and sprinkle over the top. Bake until golden, 30\u201335 minutes. Let cool briefly before serving.",
+"s": 2100
+}
+],
+"nut": {
+"kcal": 918.614,
+"prot": 42.948,
+"fat": 53.289,
+"sfa": 15.344,
+"mufa": 25.2,
+"pufa": 9.53,
+"n3": 0.583,
+"n6": 8.64,
+"chol": 288.5,
+"carb": 66.211,
+"fib": 5.603,
+"sug": 9.956,
+"na": 1096.322,
+"k": 617.772,
+"ca": 141.511,
+"fe": 5.613,
+"mg": 103.698,
+"p": 455.246,
+"zn": 3.785,
+"vA": 139.381,
+"vC": 6.092,
+"vD": 1.21,
+"vE": 7.079,
+"vK": 45.485,
+"b1": 0.511,
+"b2": 0.941,
+"b3": 12.712,
+"b6": 0.633,
+"fol": 135.086,
+"b12": 0.76
+},
+"active": 25,
+"total": 60
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

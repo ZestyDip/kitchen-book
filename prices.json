@@ -248,6 +248,13 @@
 "g": 71,
 "usd": 1.48
 },
+"cilantro": {
+"n": "fresh cilantro",
+"a": "Produce",
+"p": "bunch",
+"g": 60,
+"usd": 0.78
+},
 "cinnamon": {
 "n": "ground cinnamon",
 "a": "Spices",
@@ -619,6 +626,20 @@
 "g": 340,
 "usd": 1.48
 },
+"phyllo": {
+"n": "frozen phyllo dough",
+"a": "Frozen",
+"p": "16 oz box",
+"g": 454,
+"usd": 4.48
+},
+"pie_crust": {
+"n": "refrigerated pie crusts",
+"a": "Dairy & eggs",
+"p": "2 crusts (14.1 oz)",
+"g": 400,
+"usd": 3.28
+},
 "pine_nuts": {
 "n": "pine nuts",
 "a": "Nuts, seeds & dried fruit",
@@ -653,6 +674,13 @@
 "p": "3 lb bag",
 "g": 1360,
 "usd": 3.97
+},
+"powdered_sugar": {
+"n": "powdered sugar",
+"a": "Baking",
+"p": "2 lb bag",
+"g": 907,
+"usd": 2.48
 },
 "provolone": {
 "n": "provolone cheese (block)",
@@ -702,6 +730,13 @@
 "p": "2 lb bag",
 "g": 907,
 "usd": 2.14
+},
+"rotisserie": {
+"n": "rotisserie chicken",
+"a": "Meat & seafood",
+"p": "1 chicken (about 3 cups meat)",
+"g": 420,
+"usd": 4.98
 },
 "salmon": {
 "n": "salmon fillets",
