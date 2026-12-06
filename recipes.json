@@ -10229,6 +10229,279 @@
 ]
 },
 {
+"id": "pampanella-molisana",
+"title": "Pampanella Molisana",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 140,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 138,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "chili powder",
+"q": 2,
+"u": "tbsp",
+"g": 16,
+"k": "chili_powder",
+"f": []
+},
+{
+"n": "sweet paprika",
+"q": 2,
+"u": "tbsp",
+"g": 14,
+"k": "paprika",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "pork tenderloin",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "pork_tenderloin",
+"f": [
+"meat"
+]
+},
+{
+"n": "white wine vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "white_wine_vinegar",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Mix the rub",
+"x": "Heat the oven to 350\u00b0F. Stir together {0}, {1}, {2} and salt in a bowl.",
+"s": 0
+},
+{
+"t": "Score and season",
+"x": "Cut into {4} every \u00bd inch without cutting all the way through, so the tenderloin stays in one piece. Rub the seasoning all over the pork, put it in a roasting pan and cover with foil.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Roast for 2 hours.",
+"s": 7200
+},
+{
+"t": "Brown",
+"x": "Take the pork out, drizzle with {5} and return it to the oven uncovered. Roast until nicely browned, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Rest",
+"x": "Let the pork rest for a few minutes before serving.",
+"s": 300
+}
+],
+"notes": "",
+"nut": {
+"kcal": 299.145,
+"prot": 48.846,
+"fat": 8.975,
+"sfa": 2.897,
+"mufa": 3.362,
+"pufa": 1.658,
+"n3": 0.082,
+"n6": 1.393,
+"chol": 147.387,
+"carb": 4.888,
+"fib": 2.676,
+"sug": 0.679,
+"na": 529.033,
+"k": 1077.547,
+"ca": 38.613,
+"fe": 3.785,
+"mg": 74.47,
+"p": 588.253,
+"zn": 4.669,
+"vA": 150.06,
+"vC": 2.387,
+"vD": 1.134,
+"vE": 2.768,
+"vK": 8.439,
+"b1": 2.295,
+"b2": 0.855,
+"b3": 16.031,
+"b6": 2.026,
+"fol": 14.262,
+"b12": 1.134
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "pasta-con-mollica-pepe-rosso",
+"title": "Pasta con Mollica e Pepe Rosso",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 25,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 138,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, halved",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cayenne pepper, to taste",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "stale bread, crusts removed, crumbled",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "bread",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Infuse the oil",
+"x": "Warm three-quarters of {0} in a large skillet over medium heat. Add {1} and cook, stirring often, for 2 minutes.",
+"s": 120
+},
+{
+"t": "Add the cayenne",
+"x": "Stir in a generous amount of cayenne, then take off the heat and set aside.",
+"s": 0
+},
+{
+"t": "Toast the bread crumbs",
+"x": "Warm the remaining olive oil in another large skillet over medium heat. Add {3} and cook, stirring, until browned.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, salt it, return to a full boil and add {5}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Drain the pasta and put it in a serving dish. Add the garlic oil and bread crumbs, toss quickly and serve.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 678.32,
+"prot": 19.27,
+"fat": 16.968,
+"sfa": 2.583,
+"mufa": 10.398,
+"pufa": 2.762,
+"n3": 0.176,
+"n6": 2.594,
+"chol": 0.0,
+"carb": 110.688,
+"fib": 5.05,
+"sug": 5.228,
+"na": 587.265,
+"k": 319.29,
+"ca": 67.017,
+"fe": 5.307,
+"mg": 74.28,
+"p": 269.309,
+"zn": 2.064,
+"vA": 2.601,
+"vC": 0.793,
+"vD": 0.0,
+"vE": 2.256,
+"vK": 8.55,
+"b1": 1.248,
+"b2": 0.601,
+"b3": 10.377,
+"b6": 0.215,
+"fol": 318.695,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

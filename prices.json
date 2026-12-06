@@ -108,6 +108,13 @@
 "g": 85,
 "usd": 2.48
 },
+"bread": {
+"n": "Italian or French bread",
+"a": "Bakery",
+"p": "1 loaf (14 oz)",
+"g": 397,
+"usd": 1.98
+},
 "breadcrumbs": {
 "n": "bread crumbs",
 "a": "Baking",
@@ -205,6 +212,13 @@
 "p": "8 oz jar",
 "g": 227,
 "usd": 3.48
+},
+"chili_powder": {
+"n": "chili powder",
+"a": "Spices",
+"p": "2.5 oz",
+"g": 71,
+"usd": 1.48
 },
 "cinnamon": {
 "n": "ground cinnamon",
@@ -576,6 +590,13 @@
 "p": "16 fl oz",
 "g": 473,
 "usd": 4.48
+},
+"pork_tenderloin": {
+"n": "pork tenderloin",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 3.47
 },
 "potato": {
 "n": "Yukon Gold potatoes",

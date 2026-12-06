@@ -90,6 +90,9 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "chili_powder":[282,13.5,14.3,2.5,3.2,6.1,0.5,5.6,0,49.7,34.8,7.2,2867,1950,330,17.3,149,300,4.3,1483,0.7,0,38,105.7,0.25,0.94,11.6,3.67,28,0],
+ "pork_tenderloin":[120,21,3.5,1.2,1.4,0.5,0.02,0.4,65,0,0,0,53,399,5,1,27,247,1.9,2,0.6,0.5,0.1,0.6,1,0.34,6.7,0.78,5,0.5],
+ "bread":[271,8.8,3.5,0.8,0.7,1.4,0.1,1.3,0,50,2.7,4.3,584,110,78,2.9,27,103,0.9,0,0,0,0.3,0.4,0.47,0.29,4.4,0.05,100,0],
  "breadcrumbs":[395,13.4,5.3,1.2,1,2.1,0.1,2,0,72,4.5,6.2,732,196,183,4.8,43,165,1.5,0,0,0,0.1,6,0.8,0.33,6.6,0.1,111,0],
  "rice_dry":[365,7.1,0.66,0.18,0.21,0.18,0.03,0.15,0,80,1.3,0.12,5,115,28,4.3,25,115,1.1,0,0,0,0.11,0.1,0.58,0.05,4.2,0.16,231,0],
  "coconut_milk":[197,2,21,18.9,0.9,0.2,0,0.2,0,2.8,0,2.8,13,220,18,3.3,46,96,0.7,0,1,0,0.15,0.1,0.02,0,0.6,0.03,14,0],
@@ -127,7 +130,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -812,6 +815,34 @@ add("frittata-di-zucchine","Frittata di Zucchine","entrees",4,20,30,"skillet",[
  ("Flip and finish","Lift one edge to check that the bottom is golden. When it is, put a large plate over the pan, turn the frittata out onto it, then slide it back into the pan. Cook until browned on the other side, 3–4 minutes. Serve right away.",240)],
  src="The Encyclopedia of Mediterranean",page=137)
 
+add("pampanella-molisana","Pampanella Molisana","entrees",4,15,140,"skillet",[
+ I("chili powder",2,"tbsp",16,"chili_powder"),
+ I("sweet paprika",2,"tbsp",14,"paprika"),
+ I("garlic cloves, minced",4,"",12,"garlic"),
+ I("salt, to taste",None,"",3,"salt"),
+ I("pork tenderloin",2,"lb",907,"pork_tenderloin"),
+ I("white wine vinegar",2,"tbsp",30,"white_wine_vinegar")],[
+ ("Mix the rub","Heat the oven to 350°F. Stir together {0}, {1}, {2} and salt in a bowl.",0),
+ ("Score and season","Cut into {4} every ½ inch without cutting all the way through, so the tenderloin stays in one piece. Rub the seasoning all over the pork, put it in a roasting pan and cover with foil.",0),
+ ("Roast","Roast for 2 hours.",7200),
+ ("Brown","Take the pork out, drizzle with {5} and return it to the oven uncovered. Roast until nicely browned, about 10 minutes.",600),
+ ("Rest","Let the pork rest for a few minutes before serving.",300)],
+ src="The Encyclopedia of Mediterranean",page=138)
+
+add("pasta-con-mollica-pepe-rosso","Pasta con Mollica e Pepe Rosso","entrees",4,15,25,"bowl",[
+ I("extra-virgin olive oil, divided",0.25,"cup",54,"olive_oil"),
+ I("garlic cloves, halved",3,"",9,"garlic"),
+ I("cayenne pepper, to taste",None,"",0.5,"cayenne"),
+ I("stale bread, crusts removed, crumbled",7,"oz",198,"bread"),
+ I("salt, to taste",None,"",3,"salt"),
+ I("spaghetti",1,"lb",454,"spaghetti")],[
+ ("Infuse the oil","Warm three-quarters of {0} in a large skillet over medium heat. Add {1} and cook, stirring often, for 2 minutes.",120),
+ ("Add the cayenne","Stir in a generous amount of cayenne, then take off the heat and set aside.",0),
+ ("Toast the bread crumbs","Warm the remaining olive oil in another large skillet over medium heat. Add {3} and cook, stirring, until browned.",0),
+ ("Cook the pasta","Bring a large saucepan of water to a boil, salt it, return to a full boil and add {5}. Cook until al dente.",0),
+ ("Toss","Drain the pasta and put it in a serving dish. Add the garlic oil and bread crumbs, toss quickly and serve.",0)],
+ src="The Encyclopedia of Mediterranean",page=138)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -944,7 +975,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re
