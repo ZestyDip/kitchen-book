@@ -38,6 +38,13 @@
 "g": 454,
 "usd": 5.98
 },
+"anchovies": {
+"n": "anchovies in olive oil",
+"a": "Canned & jarred",
+"p": "2 oz can",
+"g": 36,
+"usd": 2.48
+},
 "apple": {
 "n": "apples",
 "a": "Produce",
@@ -58,6 +65,13 @@
 "p": "24 oz jar",
 "g": 680,
 "usd": 1.98
+},
+"avocado_oil": {
+"n": "avocado oil",
+"a": "Oils, vinegar & sauces",
+"p": "16.9 fl oz",
+"g": 460,
+"usd": 6.48
 },
 "bacon": {
 "n": "bacon",
@@ -92,6 +106,13 @@
 "a": "Produce",
 "p": "0.75 oz",
 "g": 21,
+"usd": 1.98
+},
+"bay_leaf": {
+"n": "bay leaves",
+"a": "Spices",
+"p": "0.12 oz",
+"g": 3.4,
 "usd": 1.98
 },
 "bell_pepper": {
@@ -205,6 +226,13 @@
 "p": "15.5 oz can",
 "g": 240,
 "usd": 0.86
+},
+"chile_fresh": {
+"n": "hot chile pepper (jalape\u00f1o or serrano)",
+"a": "Produce",
+"p": "1 pepper",
+"g": 14,
+"usd": 0.15
 },
 "chili_garlic": {
 "n": "chili garlic sauce",
@@ -402,6 +430,13 @@
 "g": 160,
 "usd": 2.48
 },
+"greens": {
+"n": "turnip or collard greens",
+"a": "Frozen",
+"p": "16 oz bag",
+"g": 454,
+"usd": 1.48
+},
 "honey": {
 "n": "honey",
 "a": "Canned & jarred",
@@ -549,6 +584,13 @@
 "g": 60,
 "usd": 0.98
 },
+"passata": {
+"n": "tomato passata (strained tomatoes)",
+"a": "Canned & jarred",
+"p": "24 oz jar",
+"g": 680,
+"usd": 2.98
+},
 "peanut_butter": {
 "n": "creamy peanut butter",
 "a": "Canned & jarred",
@@ -576,6 +618,13 @@
 "p": "12 oz bag",
 "g": 340,
 "usd": 1.48
+},
+"pine_nuts": {
+"n": "pine nuts",
+"a": "Nuts, seeds & dried fruit",
+"p": "2 oz",
+"g": 57,
+"usd": 5.48
 },
 "pita": {
 "n": "pita bread",
@@ -626,6 +675,13 @@
 "g": 454,
 "usd": 3.44
 },
+"raisins": {
+"n": "raisins",
+"a": "Nuts, seeds & dried fruit",
+"p": "12 oz",
+"g": 340,
+"usd": 2.98
+},
 "red_lentils": {
 "n": "red lentils",
 "a": "Grains, beans & pasta",
@@ -660,6 +716,20 @@
 "p": "26.5 oz",
 "g": 750,
 "usd": 1.98
+},
+"sardines": {
+"n": "fresh sardines",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 4.99
+},
+"sardines_canned": {
+"n": "boneless sardines in olive oil",
+"a": "Canned & jarred",
+"p": "4.4 oz can",
+"g": 85,
+"usd": 1.48
 },
 "sesame_oil": {
 "n": "toasted sesame oil",
@@ -773,6 +843,13 @@
 "p": "14 oz block",
 "g": 397,
 "usd": 2.28
+},
+"tuna_oil": {
+"n": "tuna in olive oil",
+"a": "Canned & jarred",
+"p": "5 oz can",
+"g": 113,
+"usd": 2.48
 },
 "turkey": {
 "n": "ground turkey",

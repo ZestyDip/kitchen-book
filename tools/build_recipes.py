@@ -90,6 +90,17 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "raisins":[299,3.1,0.5,0.06,0.05,0.04,0.01,0.04,0,79,3.7,59,11,749,50,1.9,32,101,0.22,0,2.3,0,0.12,3.5,0.1,0.12,0.77,0.17,5,0],
+ "pine_nuts":[673,13.7,68.4,4.9,18.8,34.1,0.1,33.2,0,13,3.7,3.6,2,597,16,5.5,251,575,6.5,1,0.8,0,9.3,53.9,0.36,0.23,4.4,0.09,34,0],
+ "anchovies":[210,28.9,9.7,2.2,3.8,2.6,2.1,0.4,85,0,0,0,3668,544,232,4.6,69,252,2.4,12,0,1.7,3.3,12.1,0.08,0.36,19.9,0.2,13,0.9],
+ "sardines":[165,19.8,9.6,2.5,3.2,2.9,2.0,0.3,61,0,0,0,104,397,85,2.9,39,490,1.3,32,0,4.8,2,0.2,0.08,0.23,5.2,0.17,10,8.9],
+ "sardines_canned":[208,24.6,11.5,1.5,3.9,5.1,1.5,3.5,142,0,0,0,307,397,382,2.9,39,490,1.3,32,0,4.8,2,2.6,0.08,0.23,5.2,0.17,10,8.9],
+ "bay_leaf":[313,7.6,8.4,2.3,1.6,2.3,0.1,1.2,0,75,26,0,23,529,834,43,120,113,3.7,309,46.5,0,0,0,0.01,0.42,2,1.74,180,0],
+ "avocado_oil":[884,0,100,11.6,70.6,13.5,1,12.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14,0,0,0,0,0,0,0],
+ "passata":[32,1.6,0.3,0.04,0.04,0.11,0,0.1,0,7.3,1.9,4.4,130,293,34,1.3,20,32,0.27,34,9.2,0,1.25,2.8,0.08,0.05,1.2,0.15,13,0],
+ "tuna_oil":[198,29.1,8.2,1.5,2.9,2.9,0.2,2.6,18,0,0,0,354,207,13,1.4,31,311,0.9,23,0,6.7,0.9,44,0.04,0.08,12.4,0.11,5,2.2],
+ "greens":[20,1.1,0.2,0.05,0.01,0.09,0.07,0.03,0,4.4,3.5,0.5,29,203,137,0.8,22,29,0.14,381,27,0,1.9,518,0.05,0.07,0.41,0.18,118,0],
+ "chile_fresh":[29,0.9,0.4,0.09,0.03,0.2,0.04,0.16,0,6.5,2.8,4.1,3,248,12,0.25,15,26,0.14,54,119,0,3.6,18.5,0.04,0.07,1.3,0.42,27,0],
  "chili_powder":[282,13.5,14.3,2.5,3.2,6.1,0.5,5.6,0,49.7,34.8,7.2,2867,1950,330,17.3,149,300,4.3,1483,0.7,0,38,105.7,0.25,0.94,11.6,3.67,28,0],
  "pork_tenderloin":[120,21,3.5,1.2,1.4,0.5,0.02,0.4,65,0,0,0,53,399,5,1,27,247,1.9,2,0.6,0.5,0.1,0.6,1,0.34,6.7,0.78,5,0.5],
  "bread":[271,8.8,3.5,0.8,0.7,1.4,0.1,1.3,0,50,2.7,4.3,584,110,78,2.9,27,103,0.9,0,0,0,0.3,0.4,0.47,0.29,4.4,0.05,100,0],
@@ -130,7 +141,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -843,6 +854,61 @@ add("pasta-con-mollica-pepe-rosso","Pasta con Mollica e Pepe Rosso","entrees",4,
  ("Toss","Drain the pasta and put it in a serving dish. Add the garlic oil and bread crumbs, toss quickly and serve.",0)],
  src="The Encyclopedia of Mediterranean",page=138)
 
+add("sarde-a-beccafico","Sarde a Beccafico","entrees",4,20,60,"fish",[
+ I("extra-virgin olive oil, plus more as needed",7,"tbsp",95,"olive_oil"),
+ I("bread crumbs",1,"cup",108,"breadcrumbs"),
+ I("orange, juiced",0.5,"",40,"orange"),
+ I("raisins",0.33,"cup",48,"raisins"),
+ I("pine nuts",0.33,"cup",45,"pine_nuts"),
+ I("anchovies in olive oil, drained and chopped",7,"",28,"anchovies"),
+ I("chopped fresh parsley",2,"tbsp",8,"parsley"),
+ I("garlic clove, minced",1,"",3,"garlic"),
+ I("sugar",1,"tbsp",12.5,"sugar"),
+ I("salt and pepper, to taste",None,"",2,"salt"),
+ I("fresh sardines, cleaned, deboned and rinsed",2.2,"lb",998,"sardines"),
+ I("bay leaves",4,"",0.6,"bay_leaf"),
+ I("orange, sliced",0.5,"",65,"orange")],[
+ ("Toast the bread crumbs","Heat the oven to 350°F and coat a baking dish with olive oil. Warm 2 tablespoons of the olive oil in a large skillet over medium-high heat. Add {1} and cook, stirring occasionally, until golden, 5–7 minutes.",360),
+ ("Make the filling","Set aside 2 tablespoons of the toasted crumbs. Put the rest in a bowl with {2}, {3}, {4}, {5}, {6}, {7}, {8} and 2 tablespoons of the olive oil. Stir and season with salt and pepper.",0),
+ ("Fill and roll","Top {10} with the filling, roll them up from head to tail and pack them tightly in the baking dish so they don't open.",0),
+ ("Top","Tuck {11} and {12} between the sardines, drizzle with the remaining olive oil and sprinkle with the reserved crumbs.",0),
+ ("Bake","Bake until the sardines are cooked through and starting to brown, 10–15 minutes.",720)],
+ src="The Encyclopedia of Mediterranean",page=142)
+
+add("spaghetti-al-tonno","Spaghetti al Tonno","entrees",4,20,60,"bowl",[
+ I("avocado oil",2,"tbsp",27,"avocado_oil"),
+ I("garlic cloves, minced",3,"",9,"garlic"),
+ I("small yellow onion, minced",1,"",70,"onion"),
+ I("red pepper flakes",0.125,"tsp",0.25,"cayenne"),
+ I("tomato passata (strained tomatoes)",3,"cup",735,"passata"),
+ I("salt and pepper, to taste",None,"",2,"salt"),
+ I("spaghetti",1,"lb",454,"spaghetti"),
+ I("tuna in olive oil, drained",6,"oz",170,"tuna_oil"),
+ I("sprigs fresh parsley, chopped",4,"",4,"parsley"),
+ I("water, for the sauce",2,"cup",473,"water")],[
+ ("Soften the onion","Warm {0} in a medium saucepan over medium-low heat. Add {1} and {2} and cook, stirring often, until the onion starts to soften, about 5 minutes.",300),
+ ("Add the passata","Add {3} and {4}, season with salt and pepper and stir well.",0),
+ ("Simmer","Add {9} and bring to a boil. Cover, lower the heat to medium-low and cook until thickened, about 45 minutes.",2700),
+ ("Cook the pasta","While the sauce simmers, bring a large pot of water to a boil, salt it and cook {6} until al dente, 6–8 minutes.",480),
+ ("Add the tuna","Stir {7} into the sauce and simmer about 5 minutes.",300),
+ ("Serve","Drain the pasta and toss with some of the sauce. Top each portion with more sauce and {8}.",0)],
+ notes="The book says 4 to 6 servings.",
+ src="The Encyclopedia of Mediterranean",page=143)
+
+add("scurdijata","Scurdijata","entrees",4,20,30,"pot",[
+ I("extra-virgin olive oil",6,"tbsp",81,"olive_oil"),
+ I("stale bread, chopped",1,"lb",454,"bread"),
+ I("garlic cloves",2,"",6,"garlic"),
+ I("hot chile pepper, minced",0.5,"",5,"chile_fresh"),
+ I("cooked chickpeas or peas",1.5,"lb",680,"chickpeas"),
+ I("cooked leafy vegetables (chicory, beet greens, turnip greens or broccoli rabe)",2,"lb",907,"greens"),
+ I("salt and pepper, to taste",None,"",2,"salt")],[
+ ("Fry the bread","Cook {0} and {1} in a large skillet over medium heat, stirring occasionally, until the bread is golden. Lift out with a slotted spoon and drain on a paper towel-lined plate.",0),
+ ("Flavour the oil","Add {2} and {3} to the pan and cook, stirring often, for 2 minutes. Remove and discard them.",120),
+ ("Cook the greens","Add {4} and {5}, season with salt and pepper and cook, stirring hard and lightly mashing the chickpeas, for 10 minutes.",600),
+ ("Serve","Stir in the fried bread. Serve warm or cold.",0)],
+ src="The Encyclopedia of Mediterranean",page=143)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -882,6 +948,17 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"sarde-a-beccafico":[
+ dict(k="easy",label="Easy",active=15,total=35,repl={10:I("cans boneless sardines in olive oil, drained",4,"",340,"sardines_canned")},steps={
+  2:("Layer","Arrange {10} in a single layer in the baking dish and spread the filling over them.",0),
+  4:("Bake","Bake until the crumbs are golden and the sardines are hot, about 15 minutes.",900)})],
+"spaghetti-al-tonno":[
+ dict(k="easy",label="Easy",total=30,repl={9:None},steps={
+  2:("Simmer","Partly cover and simmer, stirring now and then, until thickened, about 15 minutes.",900)})],
+"scurdijata":[
+ dict(k="easy",label="Easy",active=15,total=25,repl={
+  4:I("cans chickpeas, drained and rinsed",3,"",720,"chickpeas"),
+  5:I("frozen turnip or collard greens, thawed and squeezed dry",2,"lb",907,"greens")},steps={})],
 "pampanella-molisana":[
  dict(k="easy",label="Easy",active=15,total=35,repl={6:I("olive oil",1,"tbsp",13.5,"olive_oil")},steps={
   0:("Mix the rub","Heat the oven to 425°F. Stir together {0}, {1}, {2} and salt in a bowl.",0),
@@ -1008,7 +1085,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re
