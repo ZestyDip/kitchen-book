@@ -549,6 +549,13 @@
 "g": 1190,
 "usd": 3.82
 },
+"octopus": {
+"n": "octopus",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 9.98
+},
 "olive_oil": {
 "n": "olive oil",
 "a": "Oils, vinegar & sauces",
@@ -576,6 +583,13 @@
 "p": "1 orange",
 "g": 150,
 "usd": 0.88
+},
+"orecchiette": {
+"n": "orecchiette",
+"a": "Grains, beans & pasta",
+"p": "16 oz box",
+"g": 454,
+"usd": 2.48
 },
 "oregano": {
 "n": "dried oregano",
@@ -1005,6 +1019,13 @@
 "p": "12 fl oz",
 "g": 355,
 "usd": 2.48
+},
+"whole_tomatoes": {
+"n": "whole peeled tomatoes",
+"a": "Canned & jarred",
+"p": "28 oz can",
+"g": 794,
+"usd": 1.68
 },
 "yeast": {
 "n": "active dry yeast",

@@ -13596,6 +13596,819 @@
 ]
 },
 {
+"id": "pasta-ragu-di-polpo",
+"title": "Pasta al Rag\u00f9 di Polpo",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 50,
+"total": 80,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 148,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "fresh octopus",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "octopus",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "yellow onion, finely diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "hot chile pepper, minced",
+"q": 0.5,
+"u": "",
+"g": 7,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "vegetable stock",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, lightly crushed",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "scialatielli (p. 229) or other long pasta",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Prep the octopus",
+"x": "Rinse {0} well under cold water and let it dry. Cut it into large pieces, leaving 4 tentacles whole.",
+"s": 0
+},
+{
+"t": "Soften the aromatics",
+"x": "Warm {1} in a large, deep skillet over medium heat. Add {2}, {3} and {4} and cook, stirring often, for 5 minutes.",
+"s": 300
+},
+{
+"t": "Brown the octopus",
+"x": "Add the octopus and cook, stirring often, until browned. Add {5}, raise the heat to medium-high and cook until it has evaporated.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Remove and discard the garlic. Add {6} and {7}, lower the heat to low and season with salt. Cook until the sauce has thickened and the octopus is tender, 30\u201335 minutes.",
+"s": 2100
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, salt it, return to a full boil and add {9}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Drain the pasta, add it to the sauce and toss to combine.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top each portion with a whole tentacle and some parsley.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses \u00bd cup dry white wine in step 3. Scialatielli: p. 229.",
+"nut": {
+"kcal": 808.061,
+"prot": 52.478,
+"fat": 18.217,
+"sfa": 2.812,
+"mufa": 10.516,
+"pufa": 2.841,
+"n3": 0.489,
+"n6": 2.199,
+"chol": 108.84,
+"carb": 108.677,
+"fib": 8.285,
+"sug": 13.827,
+"na": 1202.366,
+"k": 1750.53,
+"ca": 228.85,
+"fe": 18.947,
+"mg": 176.523,
+"p": 715.957,
+"zn": 6.104,
+"vA": 193.442,
+"vC": 36.884,
+"vD": 0.0,
+"vE": 7.698,
+"vK": 31.581,
+"b1": 1.27,
+"b2": 0.668,
+"b3": 15.743,
+"b6": 1.353,
+"fol": 339.77,
+"b12": 45.35
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "frozen seafood mix or squid rings, thawed and patted dry",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "seafood_mix",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "yellow onion, finely diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "hot chile pepper, minced",
+"q": 0.5,
+"u": "",
+"g": 7,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "vegetable stock",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, lightly crushed",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "scialatielli (p. 229) or other long pasta",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Soften the aromatics",
+"x": "Warm {1} in a large, deep skillet over medium heat. Add {2}, {3} and {4} and cook, stirring often, for 5 minutes.",
+"s": 300
+},
+{
+"t": "Add the stock",
+"x": "Add {5} and simmer until mostly evaporated, about 2 minutes.",
+"s": 120
+},
+{
+"t": "Simmer",
+"x": "Remove and discard the garlic. Add {6} and {7} and season with salt. Simmer until thickened, about 15 minutes. Stir in {0} and cook until heated through, 3\u20134 minutes.",
+"s": 1140
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, salt it, return to a full boil and add {9}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Drain the pasta, add it to the sauce and toss to combine.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top each portion with some parsley.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 766.626,
+"prot": 44.192,
+"fat": 17.989,
+"sfa": 2.801,
+"mufa": 10.493,
+"pufa": 2.999,
+"n3": 0.636,
+"n6": 2.227,
+"chol": 204.0,
+"carb": 107.938,
+"fib": 8.285,
+"sug": 13.827,
+"na": 1275.841,
+"k": 1381.904,
+"ca": 176.672,
+"fe": 9.479,
+"mg": 167.998,
+"p": 634.202,
+"zn": 4.289,
+"vA": 125.404,
+"vC": 28.947,
+"vD": 0.0,
+"vE": 6.677,
+"vK": 31.524,
+"b1": 1.253,
+"b2": 0.748,
+"b3": 14.382,
+"b6": 0.707,
+"fol": 328.99,
+"b12": 5.1
+},
+"active": 25,
+"total": 35
+}
+]
+},
+{
+"id": "orecchiette-cime-di-rapa",
+"title": "Orecchiette con Cime di Rapa",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 40,
+"total": 60,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 149,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "turnip greens, rinsed well, woody stems removed",
+"q": 2.2,
+"u": "lb",
+"g": 998,
+"k": "greens",
+"f": []
+},
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 0.25,
+"u": "cup",
+"g": 58,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, halved",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "hot chile pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "anchovies in olive oil, drained and chopped",
+"q": 8,
+"u": "",
+"g": 32,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "bread crumbs",
+"q": 0.25,
+"u": "cup",
+"g": 27,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "orecchiette (p. 221)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "orecchiette",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Blanch the greens",
+"x": "Bring a large saucepan of salted water to a boil. Add {1} and cook until just tender, about 5 minutes. Drain and set aside.",
+"s": 300
+},
+{
+"t": "Flavour the oil",
+"x": "Warm {2} in a large, deep skillet over medium heat. Add {3}, {4} and {5} and cook, stirring often, for 2 minutes. Take off the heat.",
+"s": 120
+},
+{
+"t": "Toast the bread crumbs",
+"x": "Lightly oil a small skillet and warm it over medium heat. Add {6} and cook, stirring occasionally, until browned, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, salt it, return to a full boil and add {7}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Add the greens",
+"x": "Add the greens to the garlic mixture and cook over medium heat for 2\u20133 minutes, tossing to combine.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Drain the pasta, add it to the sauce and toss. Top with the toasted bread crumbs.",
+"s": 0
+}
+],
+"notes": "Homemade orecchiette: p. 221.",
+"nut": {
+"kcal": 645.878,
+"prot": 20.843,
+"fat": 17.857,
+"sfa": 2.705,
+"mufa": 11.176,
+"pufa": 2.743,
+"n3": 0.484,
+"n6": 2.285,
+"chol": 6.8,
+"carb": 101.686,
+"fib": 12.798,
+"sug": 4.889,
+"na": 713.35,
+"k": 831.24,
+"ca": 400.022,
+"fe": 6.551,
+"mg": 124.375,
+"p": 321.373,
+"zn": 2.255,
+"vA": 953.445,
+"vC": 71.995,
+"vD": 0.136,
+"vE": 7.351,
+"vK": 1303.27,
+"b1": 1.2,
+"b2": 0.684,
+"b3": 11.288,
+"b6": 0.664,
+"fol": 572.928,
+"b12": 0.072
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "frozen turnip greens, thawed and squeezed dry",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "greens",
+"f": []
+},
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 0.25,
+"u": "cup",
+"g": 58,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, halved",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "hot chile pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "anchovies in olive oil, drained and chopped",
+"q": 8,
+"u": "",
+"g": 32,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "bread crumbs",
+"q": 0.25,
+"u": "cup",
+"g": 27,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "orecchiette (p. 221)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "orecchiette",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Flavour the oil",
+"x": "Warm {2} in a large, deep skillet over medium heat. Add {3}, {4} and {5} and cook, stirring often, for 2 minutes. Take off the heat.",
+"s": 120
+},
+{
+"t": "Toast the bread crumbs",
+"x": "Lightly oil a small skillet and warm it over medium heat. Add {6} and cook, stirring occasionally, until browned, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, salt it, return to a full boil and add {7}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Add the greens",
+"x": "Add {1} to the garlic mixture and cook over medium heat for 4\u20135 minutes, tossing to combine.",
+"s": 270
+},
+{
+"t": "Serve",
+"x": "Drain the pasta, add it to the sauce and toss. Top with the toasted bread crumbs.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 641.327,
+"prot": 20.593,
+"fat": 17.811,
+"sfa": 2.694,
+"mufa": 11.173,
+"pufa": 2.723,
+"n3": 0.468,
+"n6": 2.278,
+"chol": 6.8,
+"carb": 100.684,
+"fib": 12.002,
+"sug": 4.775,
+"na": 706.752,
+"k": 785.058,
+"ca": 368.855,
+"fe": 6.369,
+"mg": 119.37,
+"p": 314.775,
+"zn": 2.223,
+"vA": 866.768,
+"vC": 65.853,
+"vD": 0.136,
+"vE": 6.919,
+"vK": 1185.425,
+"b1": 1.188,
+"b2": 0.668,
+"b3": 11.195,
+"b6": 0.623,
+"fol": 546.082,
+"b12": 0.072
+},
+"active": 15,
+"total": 25
+},
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "turnip greens, rinsed well, woody stems removed",
+"q": 2.2,
+"u": "lb",
+"g": 998,
+"k": "greens",
+"f": []
+},
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 0.25,
+"u": "cup",
+"g": 58,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, halved",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "hot chile pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "bread crumbs",
+"q": 0.25,
+"u": "cup",
+"g": 27,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "orecchiette (p. 221)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "orecchiette",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Blanch the greens",
+"x": "Bring a large saucepan of salted water to a boil. Add {1} and cook until just tender, about 5 minutes. Drain and set aside.",
+"s": 300
+},
+{
+"t": "Flavour the oil",
+"x": "Warm {2} in a large, deep skillet over medium heat. Add {3} and {4} and cook, stirring often, for 2 minutes. Take off the heat.",
+"s": 120
+},
+{
+"t": "Toast the bread crumbs",
+"x": "Lightly oil a small skillet and warm it over medium heat. Add {5} and cook, stirring occasionally, until browned, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, salt it, return to a full boil and add {6}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Add the greens",
+"x": "Add the greens to the garlic mixture and cook over medium heat for 2\u20133 minutes, tossing to combine.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Drain the pasta, add it to the sauce and toss. Top with the toasted bread crumbs.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 629.077,
+"prot": 18.532,
+"fat": 17.081,
+"sfa": 2.529,
+"mufa": 10.872,
+"pufa": 2.535,
+"n3": 0.316,
+"n6": 2.253,
+"chol": 0.0,
+"carb": 101.686,
+"fib": 12.798,
+"sug": 4.889,
+"na": 419.91,
+"k": 787.72,
+"ca": 381.462,
+"fe": 6.183,
+"mg": 118.855,
+"p": 301.212,
+"zn": 2.063,
+"vA": 952.485,
+"vC": 71.995,
+"vD": 0.0,
+"vE": 7.087,
+"vK": 1302.302,
+"b1": 1.193,
+"b2": 0.655,
+"b3": 9.696,
+"b6": 0.648,
+"fol": 571.888,
+"b12": 0.0
+}
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
