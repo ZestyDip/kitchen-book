@@ -299,8 +299,8 @@ const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const rx=k=>new RegExp('(^|[^a-z])'+k,'i');
 const avoidItems=()=>[...AVOID.map(a=>({id:a[0],name:a[1],kw:a[2],tag:a[3],mode:settings.avoid[a[0]]||'off'})),...settings.custom.map(c=>({id:c.id,name:c.name,kw:[c.name.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')],mode:c.mode||'hide',custom:1}))];
 function hits(r){const out=[];for(const a of avoidItems()){if(a.mode==='off')continue;const res=a.kw.map(rx);
- const ingHit=r.ing.map((i,ix)=>res.some(x=>x.test(i.n))?ix:-1).filter(x=>x>=0);
- const t=(a.tag&&(r.tags||[]).includes(a.tag))||res.some(x=>x.test(r.title));
+ const sal=a.id==='salads';const ingHit=r.ing.map((i,ix)=>!i.o&&!(sal&&/for serving/i.test(i.n))&&res.some(x=>x.test(i.n))?ix:-1).filter(x=>x>=0);
+ const tt=sal?r.title.split(/ with /i)[0]:r.title;const t=(a.tag&&(r.tags||[]).includes(a.tag))||res.some(x=>x.test(tt));
  if(ingHit.length||t)out.push({a,ingHit})}return out}
 function diets(r){const f=new Set(r.ing.flatMap(i=>i.f||[]));const h=x=>f.has(x);const n=r.nut||{};const net=(n.carb||0)-(n.fib||0);const o=[];
  const meat=h('meat')||h('poultry'),sea=h('fish')||h('shellfish');
