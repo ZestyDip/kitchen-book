@@ -164,6 +164,13 @@
 "g": 946,
 "usd": 1.48
 },
+"chicken_skin_on": {
+"n": "bone-in chicken thighs or drumsticks",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 1.79
+},
 "chicken_thigh": {
 "n": "boneless skinless chicken thighs",
 "a": "Meat & seafood",
@@ -255,6 +262,13 @@
 "g": 21,
 "usd": 1.98
 },
+"dried_apricots": {
+"n": "dried apricots",
+"a": "Nuts, seeds & dried fruit",
+"p": "6 oz",
+"g": 170,
+"usd": 3.48
+},
 "dried_figs": {
 "n": "dried figs",
 "a": "Nuts, seeds & dried fruit",
@@ -297,6 +311,13 @@
 "g": 96,
 "usd": 1.58
 },
+"ginger_fresh": {
+"n": "fresh ginger",
+"a": "Produce",
+"p": "1 piece (about 3 oz)",
+"g": 85,
+"usd": 0.8
+},
 "ginger_ground": {
 "n": "ground ginger",
 "a": "Spices",
@@ -332,6 +353,13 @@
 "g": 45,
 "usd": 0.68
 },
+"lemon_zest": {
+"n": "lemons (for zest)",
+"a": "Produce",
+"p": "1 lemon",
+"g": 2,
+"usd": 0.68
+},
 "lentils": {
 "n": "green or brown lentils",
 "a": "Grains, beans & pasta",
@@ -352,6 +380,13 @@
 "p": "gallon",
 "g": 3900,
 "usd": 2.8
+},
+"mint": {
+"n": "fresh mint",
+"a": "Produce",
+"p": "0.75 oz",
+"g": 21,
+"usd": 1.98
 },
 "mixed_berries": {
 "n": "frozen mixed berries",
@@ -683,6 +718,13 @@
 "p": "15.5 oz can",
 "g": 240,
 "usd": 0.86
+},
+"white_wine": {
+"n": "dry white wine",
+"a": "Drinks & juice",
+"p": "750 ml bottle",
+"g": 750,
+"usd": 4.97
 },
 "yeast": {
 "n": "active dry yeast",

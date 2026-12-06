@@ -7712,6 +7712,522 @@
 ]
 },
 {
+"id": "chicken-tagine-couscous",
+"title": "Chicken Tagine with Warm Couscous Salad",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 25,
+"total": 40,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 130,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "bone-in, skin-on chicken drumsticks or thighs",
+"q": 8,
+"u": "",
+"g": 1360,
+"k": "chicken_skin_on",
+"f": [
+"poultry"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "onion, minced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "grated fresh ginger",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "lemon, zested",
+"q": 1,
+"u": "",
+"g": 2,
+"k": "lemon_zest",
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1.05,
+"k": "cumin",
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.2,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "coriander",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "coriander",
+"f": []
+},
+{
+"n": "cinnamon",
+"q": 0.25,
+"u": "tsp",
+"g": 0.65,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "white wine",
+"q": 0.5,
+"u": "cup",
+"g": 118,
+"k": "white_wine",
+"f": [
+"liq"
+]
+},
+{
+"n": "chicken stock",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "carrot, peeled and cut into thin half-moons",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "carrot",
+"f": []
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tbsp",
+"g": 21,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "halved dried apricots",
+"q": 0.75,
+"u": "cup",
+"g": 98,
+"k": "dried_apricots",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (14 oz)",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "fresh mint, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 3,
+"k": "mint",
+"f": []
+},
+{
+"n": "Warm Couscous Salad (p. 377), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Brown the chicken",
+"x": "Warm {0} in a Dutch oven over medium-high heat. Season {1} with salt and pepper, add to the pot and cook, stirring occasionally, until browned, about 6 minutes. Remove and set aside.",
+"s": 360
+},
+{
+"t": "Soften the onion",
+"x": "Lower the heat to medium. Add {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11} and cook, stirring constantly, for 1 minute.",
+"s": 300
+},
+{
+"t": "Add the wine",
+"x": "Pour in {12} and cook until the alcohol has cooked off, about 3 minutes, scraping up the browned bits from the bottom of the pot.",
+"s": 180
+},
+{
+"t": "Simmer",
+"x": "Add {13}, {14}, {15} and {16} and bring to a simmer. Nestle the chicken into the pot and cook until it reaches 165\u00b0F inside, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Add the chickpeas",
+"x": "Add {17}, cover and cook until heated through, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Serve",
+"x": "Garnish with {18} and serve over the couscous salad.",
+"s": 0
+}
+],
+"notes": "Warm Couscous Salad: p. 377. Homemade chicken stock: p. 482.",
+"nut": {
+"kcal": 516.224,
+"prot": 29.495,
+"fat": 30.943,
+"sfa": 8.021,
+"mufa": 14.007,
+"pufa": 6.461,
+"n3": 0.28,
+"n6": 5.782,
+"chol": 147.8,
+"carb": 26.973,
+"fib": 5.231,
+"sug": 13.281,
+"na": 555.451,
+"k": 725.363,
+"ca": 62.365,
+"fe": 2.734,
+"mg": 56.543,
+"p": 342.964,
+"zn": 2.866,
+"vA": 162.088,
+"vC": 3.379,
+"vD": 0.15,
+"vE": 2.048,
+"vK": 8.739,
+"b1": 0.167,
+"b2": 0.324,
+"b3": 8.085,
+"b6": 0.797,
+"fol": 41.995,
+"b12": 0.64
+},
+"photo": null,
+"cz": [
+"north-african"
+],
+"vars": [
+{
+"k": "vegan",
+"label": "Vegan",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra chickpeas, drained and rinsed",
+"q": 2,
+"u": "cans (14 oz)",
+"g": 480,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "onion, minced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "grated fresh ginger",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "lemon, zested",
+"q": 1,
+"u": "",
+"g": 2,
+"k": "lemon_zest",
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1.05,
+"k": "cumin",
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.2,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "coriander",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "coriander",
+"f": []
+},
+{
+"n": "cinnamon",
+"q": 0.25,
+"u": "tsp",
+"g": 0.65,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "white wine",
+"q": 0.5,
+"u": "cup",
+"g": 118,
+"k": "white_wine",
+"f": [
+"liq"
+]
+},
+{
+"n": "vegetable stock",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "carrot, peeled and cut into thin half-moons",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "carrot",
+"f": []
+},
+{
+"n": "maple syrup",
+"q": 1,
+"u": "tbsp",
+"g": 20,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "halved dried apricots",
+"q": 0.75,
+"u": "cup",
+"g": 98,
+"k": "dried_apricots",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (14 oz)",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "fresh mint, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 3,
+"k": "mint",
+"f": []
+},
+{
+"n": "Warm Couscous Salad (p. 377), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Soften the onion",
+"x": "Warm {0} in a Dutch oven over medium heat. Add {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11} and cook, stirring constantly, for 1 minute.",
+"s": 300
+},
+{
+"t": "Add the wine",
+"x": "Pour in {12} and cook until the alcohol has cooked off, about 3 minutes, scraping up the browned bits from the bottom of the pot.",
+"s": 180
+},
+{
+"t": "Simmer",
+"x": "Add {13}, {14}, {15}, {16}, {1} and {17} and bring to a simmer. Cover and cook until the carrot is tender, about 10 minutes. Season with salt and pepper.",
+"s": 600
+},
+{
+"t": "Serve",
+"x": "Garnish with {18} and serve over the couscous salad.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 292.351,
+"prot": 9.696,
+"fat": 8.205,
+"sfa": 1.037,
+"mufa": 4.097,
+"pufa": 2.005,
+"n3": 0.087,
+"n6": 1.847,
+"chol": 0.0,
+"carb": 44.642,
+"fib": 11.304,
+"sug": 12.584,
+"na": 725.711,
+"k": 519.209,
+"ca": 85.655,
+"fe": 2.563,
+"mg": 55.073,
+"p": 164.791,
+"zn": 1.337,
+"vA": 149.388,
+"vC": 3.441,
+"vD": 0.0,
+"vE": 1.913,
+"vK": 9.289,
+"b1": 0.065,
+"b2": 0.11,
+"b3": 0.904,
+"b6": 0.833,
+"fol": 78.525,
+"b12": 0.0
+},
+"title": "Chickpea Tagine with Warm Couscous Salad"
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

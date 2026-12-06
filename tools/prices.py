@@ -4,6 +4,7 @@
 # key: (grocery name, aisle, package label, grams in package as the recipes weigh it, USD)
 PRICES = {
  "chicken_thigh": ("boneless skinless chicken thighs","Meat & seafood","1 lb",454,3.40),
+ "chicken_skin_on":("bone-in chicken thighs or drumsticks","Meat & seafood","1 lb",454,1.79),
  "chicken_breast":("boneless skinless chicken breasts","Meat & seafood","1 lb",454,2.80),
  "salmon":        ("salmon fillets","Meat & seafood","1 lb",454,9.50),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
@@ -72,6 +73,7 @@ PRICES = {
  "walnuts":       ("walnuts","Nuts, seeds & dried fruit","8 oz",227,3.98),
  "pepitas":       ("pepitas","Nuts, seeds & dried fruit","8 oz",227,3.98),
  "sesame_seeds":  ("sesame seeds","Nuts, seeds & dried fruit","1.87 oz",53,3.48),
+ "dried_apricots":("dried apricots","Nuts, seeds & dried fruit","6 oz",170,3.48),
  "dates":         ("pitted dates","Nuts, seeds & dried fruit","8 oz",227,3.48),
  "dried_figs":    ("dried figs","Nuts, seeds & dried fruit","7 oz",198,3.98),
  "mixed_berries": ("frozen mixed berries","Frozen","16 oz bag",454,3.48),
@@ -83,6 +85,9 @@ PRICES = {
  "parsley":       ("fresh parsley","Produce","bunch",60,0.98),
  "dill":          ("fresh dill","Produce","0.75 oz",21,1.98),
  "basil":         ("fresh basil","Produce","0.75 oz",21,1.98),
+ "ginger_fresh":  ("fresh ginger","Produce","1 piece (about 3 oz)",85,0.80),
+ "lemon_zest":    ("lemons (for zest)","Produce","1 lemon",2,0.68),
+ "mint":          ("fresh mint","Produce","0.75 oz",21,1.98),
  "spinach":       ("baby spinach","Produce","10 oz",284,2.98),
  "cherry_tomatoes":("cherry tomatoes","Produce","10 oz",284,2.97),
  "zucchini":      ("zucchini","Produce","1 lb",454,1.48),
@@ -97,6 +102,7 @@ PRICES = {
  "apple":         ("apples","Produce","3 lb bag",1360,3.97),
  "banana":        ("bananas","Produce","1 lb (about 3)",454,0.58),
  "orange":        ("oranges","Produce","1 orange",150,0.88),
+ "white_wine":    ("dry white wine","Drinks & juice","750 ml bottle",750,4.97),
  "apple_cider":   ("apple cider","Drinks & juice","64 fl oz",1890,3.48),
  "pomegranate_juice":("pomegranate juice","Drinks & juice","16 fl oz",473,4.48),
 }

@@ -327,7 +327,8 @@ function amt(i,m){if(i.q==null)return '';const q=i.q*m,g=(i.g||0)*m,u=i.u||'';
  if(settings.units==='metric'){
   if(u==='cup'){if((i.f||[]).includes('liq')){const ml=q*VOL[u];return ml<20?frac(ml)+' ml':Math.round(ml/5)*5+' ml'}if(g)return g<10?(Math.round(g*10)/10)+' g':Math.round(g)+' g'}
   if(u==='lb'||u==='oz')return Math.round(g)+' g'}
- const n=frac(q);if(!u)return n;const pl=q>1&&(u==='cup'||u==='lb')?u+'s':u;return n+' '+pl}
+ let q2=q,u2=u;if(u2==='cup'&&q2<0.24){q2*=16;u2='tbsp'}if(u2==='tbsp'&&q2<0.95){q2*=3;u2='tsp'}if(u2==='tsp'&&q2<0.1)return 'pinch';if(!u2&&q2>=1)q2=Math.round(q2*2)/2;
+ const n=frac(q2);if(!u2)return n;const pl=q2>1&&(u2==='cup'||u2==='lb')?u2+'s':u2;return n+' '+pl}
 const stepText=(x,m,r)=>esc(x).replace(/\{(\d+)\}/g,(_,k)=>{const i=r.ing[+k];return i?`<span class="amt">${esc(amt(i,m))}</span> ${esc(i.n)}`:''});
 const defServ=r=>r.default||(r.cat==='appendix'?r.serves:2);
 const yuP=r=>r.yu==='tsp'?'teaspoons':(r.yu||'servings');

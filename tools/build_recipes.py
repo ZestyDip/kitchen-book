@@ -90,6 +90,12 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "chicken_skin_on":[221,16.5,16.6,4.8,6.9,3.6,0.15,3.2,98,0,0,0,84,198,9,0.8,19,163,1.5,25,0,0.1,0.25,1.5,0.08,0.17,4.6,0.29,6,0.4],
+ "white_wine":[82,0.1,0,0,0,0,0,0,0,2.6,0,1,5,71,9,0.27,10,18,0.12,0,0,0,0,0.4,0.005,0.015,0.1,0.05,1,0],
+ "dried_apricots":[241,3.4,0.5,0.02,0.07,0.07,0,0.07,0,62.6,7.3,53.4,10,1162,55,2.7,32,71,0.39,180,1,0,4.3,3.1,0.015,0.07,2.6,0.14,10,0],
+ "ginger_fresh":[80,1.8,0.75,0.2,0.15,0.15,0.03,0.12,0,17.8,2,1.7,13,415,16,0.6,43,34,0.34,0,5,0,0.26,0.1,0.025,0.034,0.75,0.16,11,0],
+ "lemon_zest":[47,1.5,0.3,0.04,0.01,0.09,0.03,0.06,0,16,10.6,4.2,6,160,134,0.8,15,12,0.25,3,129,0,0.25,0,0.06,0.08,0.4,0.17,13,0],
+ "mint":[44,3.3,0.7,0.19,0.03,0.4,0.33,0.07,0,8.4,6.8,0,30,458,199,11.9,63,60,1.1,203,13.3,0,0,0,0.08,0.18,0.95,0.16,105,0],
  "spaghetti":[371,13,1.5,0.28,0.17,0.56,0.02,0.54,0,75,3.2,2.7,6,223,21,3.3,53,189,1.4,0,0,0,0.11,0.1,0.89,0.4,7.2,0.14,237,0],
  "provolone":[351,25.6,26.6,17.1,7.4,0.77,0.24,0.53,69,2.1,0,0.6,876,138,756,0.52,28,496,3.2,237,0,0.5,0.23,2.2,0.02,0.32,0.16,0.07,10,1.46],
  "parmesan":[392,35.8,25.8,16.4,7.5,1.1,0.4,0.6,68,3.2,0,0.8,1529,92,1184,0.82,44,694,2.75,207,0,0.5,0.22,1.7,0.04,0.33,0.27,0.09,7,1.2],
@@ -106,7 +112,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -618,6 +624,36 @@ add("spaghetti-alla-nerano","Spaghetti alla Nerano","entrees",4,15,30,"bowl",[
  ("Finish","Add the fried zucchini, half of {8} and more pasta water if needed. Toss gently. Stir in the remaining basil and season with black pepper.",0)],
  src="The Encyclopedia of Mediterranean",page=95)
 
+add("chicken-tagine-couscous","Chicken Tagine with Warm Couscous Salad","entrees",6,25,40,"pot",[
+ I("extra-virgin olive oil",2,"tbsp",27,"olive_oil"),
+ I("bone-in, skin-on chicken drumsticks or thighs",8,"",1360,"chicken_skin_on",ng=900),
+ I("salt and pepper, to taste",None,"",3,"salt"),
+ I("onion, minced",1,"",110,"onion"),
+ I("garlic cloves, minced",4,"",12,"garlic"),
+ I("grated fresh ginger",1,"tsp",2,"ginger_fresh"),
+ I("lemon, zested",1,"",2,"lemon_zest"),
+ I("paprika",1,"tsp",2.3,"paprika"),
+ I("cumin",0.5,"tsp",1.05,"cumin"),
+ I("cayenne pepper",0.125,"tsp",0.2,"cayenne"),
+ I("coriander",0.5,"tsp",0.9,"coriander"),
+ I("cinnamon",0.25,"tsp",0.65,"cinnamon"),
+ I("white wine",0.5,"cup",118,"white_wine"),
+ I("chicken stock",2,"cup",480,"chicken_broth"),
+ I("carrot, peeled and cut into thin half-moons",1,"",60,"carrot"),
+ I("honey",1,"tbsp",21,"honey"),
+ I("halved dried apricots",0.75,"cup",98,"dried_apricots"),
+ I("chickpeas, drained and rinsed",1,"can (14 oz)",240,"chickpeas"),
+ I("fresh mint, chopped, for garnish",None,"",3,"mint"),
+ I("Warm Couscous Salad (p. 377), for serving",None,"",0,"water",opt=True)],[
+ ("Brown the chicken","Warm {0} in a Dutch oven over medium-high heat. Season {1} with salt and pepper, add to the pot and cook, stirring occasionally, until browned, about 6 minutes. Remove and set aside.",360),
+ ("Soften the onion","Lower the heat to medium. Add {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11} and cook, stirring constantly, for 1 minute.",300),
+ ("Add the wine","Pour in {12} and cook until the alcohol has cooked off, about 3 minutes, scraping up the browned bits from the bottom of the pot.",180),
+ ("Simmer","Add {13}, {14}, {15} and {16} and bring to a simmer. Nestle the chicken into the pot and cook until it reaches 165°F inside, about 10 minutes.",600),
+ ("Add the chickpeas","Add {17}, cover and cook until heated through, about 5 minutes.",300),
+ ("Serve","Garnish with {18} and serve over the couscous salad.",0)],
+ notes="Warm Couscous Salad: p. 377. Homemade chicken stock: p. 482.",
+ src="The Encyclopedia of Mediterranean",page=130)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -657,6 +693,15 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"chicken-tagine-couscous":[
+ dict(k="vegan",label="Vegan",title="Chickpea Tagine with Warm Couscous Salad",repl={
+  1:I("extra chickpeas, drained and rinsed",2,"cans (14 oz)",480,"chickpeas"),
+  13:I("vegetable stock",2,"cup",480,"veg_broth"),
+  15:I("maple syrup",1,"tbsp",20,"maple_syrup")},steps={
+  0:None,
+  1:("Soften the onion","Warm {0} in a Dutch oven over medium heat. Add {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11} and cook, stirring constantly, for 1 minute.",300),
+  3:("Simmer","Add {13}, {14}, {15}, {16}, {1} and {17} and bring to a simmer. Cover and cook until the carrot is tender, about 10 minutes. Season with salt and pepper.",600),
+  4:None})],
 "greek-chicken-lemon-potatoes":[
  dict(k="vegetarian",label="Vegetarian",title="Sheet-Pan Greek Chickpeas & Lemon Potatoes",repl={5:CHICKPEAS()},steps={
   2:("Season the chickpeas","While the potatoes roast, toss {5} with the rest of the oil, two-thirds of the {6}, {7}, {8} and the rest of the oregano and salt.",0),
@@ -733,7 +778,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],
 }
 
 import re
