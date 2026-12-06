@@ -882,6 +882,31 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"pampanella-molisana":[
+ dict(k="easy",label="Easy",active=15,total=35,repl={6:I("olive oil",1,"tbsp",13.5,"olive_oil")},steps={
+  0:("Mix the rub","Heat the oven to 425°F. Stir together {0}, {1}, {2} and salt in a bowl.",0),
+  1:("Season","Pat {4} dry and rub the seasoning all over it.",0),
+  2:("Sear","Heat {6} in an oven-safe skillet over medium-high heat. Brown the pork on all sides, about 5 minutes.",300),
+  3:("Roast","Drizzle with {5} and roast until the middle reaches 145°F, 15–20 minutes.",1200),
+  4:("Rest","Let rest 5 minutes, then slice.",300)})],
+"spaghetti-alla-nerano":[
+ dict(k="easy",label="Easy",repl={0:I("extra-virgin olive oil, for the zucchini",2,"tbsp",27,"olive_oil")},steps={
+  0:("Brown the zucchini","Heat {0} in a large skillet over medium-high heat. Cook {2} in a single layer, turning once, until golden, 8–10 minutes. Season with salt and set aside.",600),
+  2:("Make the garlic oil","Warm {1} in the same skillet over medium heat. Cook {5} for 2 minutes, then remove the garlic.",120)})],
+"frittata-di-zucchine":[
+ dict(k="easy",label="Easy",active=15,total=25,repl={0:I("extra-virgin olive oil, divided",3,"tbsp",40,"olive_oil")},steps={
+  0:("Soften the onions","Heat the broiler. Warm most of {0} in a 10-inch oven-safe skillet over medium heat. Add {1} and cook, stirring occasionally, until translucent, about 3 minutes.",180),
+  1:("Cook the zucchini","Add {2} and cook, stirring occasionally, until tender, about 10 minutes.",600),
+  2:("Mix the eggs","Whisk {3} in a bowl with salt and pepper, then whisk in {5}, {6} and {7}.",0),
+  3:("Cook","Drizzle the remaining oil around the pan and pour the eggs over the vegetables. Cook over medium-low heat without stirring until the edges are set, 6–8 minutes.",480),
+  4:("Finish under the broiler","Broil until the top is set and golden, 2–4 minutes. Slide onto a plate and cut into wedges.",180)})],
+"pasta-con-mollica-pepe-rosso":[
+ dict(k="easy",label="Easy",total=20,repl={3:I("plain dry bread crumbs",1,"cup",108,"breadcrumbs")},steps={
+  0:("Cook the pasta","Bring a large pot of water to a boil, salt it and cook {5} until al dente.",600),
+  1:("Toast the bread crumbs","Meanwhile, warm a quarter of {0} in a large skillet over medium heat. Toast {3}, stirring, until golden, 2–3 minutes. Tip into a bowl.",150),
+  2:("Make the garlic oil","Add the rest of the oil and {1} to the same skillet and cook, stirring, for 2 minutes. Stir in cayenne to taste and take off the heat.",120),
+  3:("Toss","Drain the pasta, add it to the skillet and toss with the garlic oil. Top with the bread crumbs and serve.",0),
+  4:None}),],
 "green-lentil-carrot-quinoa-bowl":[
  dict(k="vegan",label="Vegan",repl={10:I("plain unsweetened soy yogurt",0.5,"cup",122,"soy_yogurt")},steps={})],
 "corn-broccoli-fried-rice":[
@@ -898,6 +923,14 @@ VARS={
   0:None,
   1:("Soften the onion","Warm {0} in a Dutch oven over medium heat. Add {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11} and cook, stirring constantly, for 1 minute.",300),
   3:("Simmer","Add {13}, {14}, {15}, {16}, {1} and {17} and bring to a simmer. Cover and cook until the carrot is tender, about 10 minutes. Season with salt and pepper.",600),
+  4:None}),
+ dict(k="easy",label="Easy",active=15,total=30,repl={
+  1:I("boneless skinless chicken thighs, cut into bite-size pieces",2,"lb",907,"chicken_thigh"),
+  12:None},steps={
+  0:("Brown the chicken","Warm {0} in a large pot over medium-high heat. Season {1} with salt and pepper and cook until browned, about 5 minutes.",300),
+  1:("Add the onion and spices","Add {3} and cook until softened, about 5 minutes. Add {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11} and stir for 1 minute.",360),
+  2:None,
+  3:("Simmer","Add {13}, {14}, {15}, {16} and {17}, scraping up the browned bits. Simmer uncovered until the chicken is cooked through and the carrot is tender, 12–15 minutes.",900),
   4:None})],
 "greek-chicken-lemon-potatoes":[
  dict(k="vegetarian",label="Vegetarian",title="Sheet-Pan Greek Chickpeas & Lemon Potatoes",repl={5:CHICKPEAS()},steps={
@@ -1005,7 +1038,8 @@ for r in R:
         for ix,ing in enumerate(new):
             if ing is not None: remap[ix]=len(kept); kept.append(ing)
         vsteps=[]
-        for ix,st in enumerate(r["steps"]):
+        allsteps=list(r["steps"])+[v["steps"][k] for k in sorted(v["steps"]) if k>=len(r["steps"])]
+        for ix,st in enumerate(allsteps):
             st=v["steps"].get(ix,st) if ix in v["steps"] else st
             if st is None: continue
             t,x,sec=st
@@ -1018,6 +1052,8 @@ for r in R:
         vd=dict(k=v["k"],label=v["label"],ing=vings,steps=vsteps,nut=vnut)
         if v.get("title"): vd["title"]=v["title"]
         if v.get("notes") is not None: vd["notes"]=v["notes"]
+        for tk in ("active","total"):
+            if v.get(tk): vd[tk]=v[tk]
         vs.append(vd)
     if vs: doc["vars"]=vs
     out.append(doc)

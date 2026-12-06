@@ -7709,6 +7709,169 @@
 "photo": null,
 "cz": [
 "italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil, for the zucchini",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "zucchini, sliced thin",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "provolone cheese, grated",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Parmesan cheese, grated",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "fresh basil leaves",
+"q": 20,
+"u": "",
+"g": 10,
+"k": "basil",
+"f": []
+},
+{
+"n": "pasta cooking water, reserved",
+"q": 1.5,
+"u": "cup",
+"g": 355,
+"k": "water",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Brown the zucchini",
+"x": "Heat {0} in a large skillet over medium-high heat. Cook {2} in a single layer, turning once, until golden, 8\u201310 minutes. Season with salt and set aside.",
+"s": 600
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil and salt it. Return to a full boil, add {4} and cook until very al dente. Save {9}, then drain.",
+"s": 540
+},
+{
+"t": "Make the garlic oil",
+"x": "Warm {1} in the same skillet over medium heat. Cook {5} for 2 minutes, then remove the garlic.",
+"s": 120
+},
+{
+"t": "Add the cheese",
+"x": "Add the pasta to the garlic oil and toss. Add some of the pasta water, {6} and {7}, and toss until combined and the pasta is al dente.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Add the fried zucchini, half of {8} and more pasta water if needed. Toss gently. Stir in the remaining basil and season with black pepper.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 777.603,
+"prot": 32.892,
+"fat": 35.615,
+"sfa": 13.529,
+"mufa": 17.147,
+"pufa": 3.087,
+"n3": 0.416,
+"n6": 2.667,
+"chol": 43.845,
+"carb": 81.766,
+"fib": 4.948,
+"sug": 7.363,
+"na": 962.433,
+"k": 760.065,
+"ca": 598.47,
+"fe": 4.48,
+"mg": 105.315,
+"p": 600.293,
+"zn": 3.948,
+"vA": 170.412,
+"vC": 31.345,
+"vD": 0.319,
+"vE": 2.892,
+"vK": 29.191,
+"b1": 0.988,
+"b2": 0.759,
+"b3": 8.062,
+"b6": 0.481,
+"fol": 283.715,
+"b12": 0.894
+}
+}
 ]
 },
 {
@@ -8225,6 +8388,242 @@
 "b12": 0.0
 },
 "title": "Chickpea Tagine with Warm Couscous Salad"
+},
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "boneless skinless chicken thighs, cut into bite-size pieces",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "chicken_thigh",
+"f": [
+"poultry"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "onion, minced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "grated fresh ginger",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "lemon, zested",
+"q": 1,
+"u": "",
+"g": 2,
+"k": "lemon_zest",
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1.05,
+"k": "cumin",
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.2,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "coriander",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "coriander",
+"f": []
+},
+{
+"n": "cinnamon",
+"q": 0.25,
+"u": "tsp",
+"g": 0.65,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "chicken stock",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "carrot, peeled and cut into thin half-moons",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "carrot",
+"f": []
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tbsp",
+"g": 21,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "halved dried apricots",
+"q": 0.75,
+"u": "cup",
+"g": 98,
+"k": "dried_apricots",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (14 oz)",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "fresh mint, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 3,
+"k": "mint",
+"f": []
+},
+{
+"n": "Warm Couscous Salad (p. 377), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Brown the chicken",
+"x": "Warm {0} in a large pot over medium-high heat. Season {1} with salt and pepper and cook until browned, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Add the onion and spices",
+"x": "Add {3} and cook until softened, about 5 minutes. Add {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11} and stir for 1 minute.",
+"s": 360
+},
+{
+"t": "Simmer",
+"x": "Add {12}, {13}, {14}, {15} and {16}, scraping up the browned bits. Simmer uncovered until the chicken is cooked through and the carrot is tender, 12\u201315 minutes.",
+"s": 900
+},
+{
+"t": "Serve",
+"x": "Garnish with {17} and serve over the couscous salad.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 351.51,
+"prot": 34.505,
+"fat": 12.241,
+"sfa": 2.332,
+"mufa": 5.773,
+"pufa": 2.421,
+"n3": 0.13,
+"n6": 2.192,
+"chol": 142.897,
+"carb": 26.461,
+"fib": 5.231,
+"sug": 13.084,
+"na": 572.076,
+"k": 777.199,
+"ca": 57.677,
+"fe": 2.69,
+"mg": 60.845,
+"p": 382.141,
+"zn": 3.313,
+"vA": 138.193,
+"vC": 3.379,
+"vD": 0.151,
+"vE": 1.975,
+"vK": 9.283,
+"b1": 0.167,
+"b2": 0.338,
+"b3": 9.48,
+"b6": 1.108,
+"fol": 41.869,
+"b12": 0.947
+},
+"active": 15,
+"total": 30
 }
 ]
 },
@@ -10226,6 +10625,150 @@
 "photo": null,
 "cz": [
 "italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large onions, sliced thin",
+"q": 2,
+"u": "",
+"g": 300,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "zucchini, trimmed and chopped",
+"q": 1.25,
+"u": "lb",
+"g": 567,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "eggs",
+"q": 5,
+"u": "",
+"g": 250,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "pecorino or Parmesan cheese, grated",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 3,
+"u": "tbsp",
+"g": 21,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Soften the onions",
+"x": "Heat the broiler. Warm most of {0} in a 10-inch oven-safe skillet over medium heat. Add {1} and cook, stirring occasionally, until translucent, about 3 minutes.",
+"s": 180
+},
+{
+"t": "Cook the zucchini",
+"x": "Add {2} and cook, stirring occasionally, until tender, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Mix the eggs",
+"x": "Whisk {3} in a bowl with salt and pepper, then whisk in {5}, {6} and {7}.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Drizzle the remaining oil around the pan and pour the eggs over the vegetables. Cook over medium-low heat without stirring until the edges are set, 6\u20138 minutes.",
+"s": 480
+},
+{
+"t": "Finish under the broiler",
+"x": "Broil until the top is set and golden, 2\u20134 minutes. Slide onto a plate and cut into wedges.",
+"s": 180
+}
+],
+"nut": {
+"kcal": 349.99,
+"prot": 19.995,
+"fat": 23.11,
+"sfa": 7.584,
+"mufa": 11.546,
+"pufa": 2.82,
+"n3": 0.314,
+"n6": 2.356,
+"chol": 249.33,
+"carb": 16.442,
+"fib": 2.962,
+"sug": 7.476,
+"na": 714.497,
+"k": 604.457,
+"ca": 379.178,
+"fe": 2.343,
+"mg": 54.168,
+"p": 380.373,
+"zn": 2.164,
+"vA": 169.618,
+"vC": 32.253,
+"vD": 1.374,
+"vE": 2.349,
+"vK": 29.718,
+"b1": 0.186,
+"b2": 0.538,
+"b3": 1.204,
+"b6": 0.451,
+"fol": 86.725,
+"b12": 0.853
+},
+"active": 15,
+"total": 25
+}
 ]
 },
 {
@@ -10360,6 +10903,139 @@
 "photo": null,
 "cz": [
 "italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "chili powder",
+"q": 2,
+"u": "tbsp",
+"g": 16,
+"k": "chili_powder",
+"f": []
+},
+{
+"n": "sweet paprika",
+"q": 2,
+"u": "tbsp",
+"g": 14,
+"k": "paprika",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "pork tenderloin",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "pork_tenderloin",
+"f": [
+"meat"
+]
+},
+{
+"n": "white wine vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "white_wine_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Mix the rub",
+"x": "Heat the oven to 425\u00b0F. Stir together {0}, {1}, {2} and salt in a bowl.",
+"s": 0
+},
+{
+"t": "Season",
+"x": "Pat {4} dry and rub the seasoning all over it.",
+"s": 0
+},
+{
+"t": "Sear",
+"x": "Heat {6} in an oven-safe skillet over medium-high heat. Brown the pork on all sides, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Roast",
+"x": "Drizzle with {5} and roast until the middle reaches 145\u00b0F, 15\u201320 minutes.",
+"s": 1200
+},
+{
+"t": "Rest",
+"x": "Let rest 5 minutes, then slice.",
+"s": 300
+}
+],
+"nut": {
+"kcal": 328.98,
+"prot": 48.846,
+"fat": 12.35,
+"sfa": 3.363,
+"mufa": 5.826,
+"pufa": 2.013,
+"n3": 0.108,
+"n6": 1.724,
+"chol": 147.387,
+"carb": 4.888,
+"fib": 2.676,
+"sug": 0.679,
+"na": 529.1,
+"k": 1077.581,
+"ca": 38.646,
+"fe": 3.804,
+"mg": 74.47,
+"p": 588.253,
+"zn": 4.669,
+"vA": 150.06,
+"vC": 2.387,
+"vD": 1.134,
+"vE": 3.254,
+"vK": 10.464,
+"b1": 2.295,
+"b2": 0.855,
+"b3": 16.031,
+"b6": 2.026,
+"fol": 14.262,
+"b12": 1.134
+},
+"active": 15,
+"total": 35
+}
 ]
 },
 {
@@ -10499,6 +11175,128 @@
 "photo": null,
 "cz": [
 "italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, halved",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cayenne pepper, to taste",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "plain dry bread crumbs",
+"q": 1,
+"u": "cup",
+"g": 108,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the pasta",
+"x": "Bring a large pot of water to a boil, salt it and cook {5} until al dente.",
+"s": 600
+},
+{
+"t": "Toast the bread crumbs",
+"x": "Meanwhile, warm a quarter of {0} in a large skillet over medium heat. Toast {3}, stirring, until golden, 2\u20133 minutes. Tip into a bowl.",
+"s": 150
+},
+{
+"t": "Make the garlic oil",
+"x": "Add the rest of the oil and {1} to the same skillet and cook, stirring, for 2 minutes. Stir in cayenne to taste and take off the heat.",
+"s": 120
+},
+{
+"t": "Toss",
+"x": "Drain the pasta, add it to the skillet and toss with the garlic oil. Top with the bread crumbs and serve.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 650.825,
+"prot": 18.532,
+"fat": 16.666,
+"sfa": 2.511,
+"mufa": 10.322,
+"pufa": 2.636,
+"n3": 0.154,
+"n6": 2.491,
+"chol": 0.0,
+"carb": 105.378,
+"fib": 4.928,
+"sug": 4.774,
+"na": 495.825,
+"k": 317.76,
+"ca": 77.817,
+"fe": 5.168,
+"mg": 72.525,
+"p": 262.874,
+"zn": 2.024,
+"vA": 2.601,
+"vC": 0.793,
+"vD": 0.0,
+"vE": 2.135,
+"vK": 9.972,
+"b1": 1.231,
+"b2": 0.547,
+"b3": 9.981,
+"b6": 0.217,
+"fol": 299.165,
+"b12": 0.0
+},
+"total": 20
+}
 ]
 },
 {

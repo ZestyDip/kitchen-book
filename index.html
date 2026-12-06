@@ -343,7 +343,7 @@ function thumb(r,cls){const u=photoUrl(r);return `<div class="${cls}" style="bac
 /* versions */
 let openVar='';
 const versions=r=>[{k:'',label:'Original'},...(r.vars||[]).filter(v=>v&&v.k&&Array.isArray(v.ing)&&Array.isArray(v.steps)).map(v=>({k:v.k,label:v.label||v.k}))];
-function view(r,k){if(!r||!k||!r.vars)return r;const v=r.vars.find(x=>x.k===k);if(!v||!Array.isArray(v.ing)||!Array.isArray(v.steps))return r;return Object.assign({},r,{title:v.title||r.title,ing:v.ing,steps:v.steps,nut:v.nut||r.nut,notes:v.notes!=null?v.notes:r.notes,_k:k})}
+function view(r,k){if(!r||!k||!r.vars)return r;const v=r.vars.find(x=>x.k===k);if(!v||!Array.isArray(v.ing)||!Array.isArray(v.steps))return r;return Object.assign({},r,{title:v.title||r.title,ing:v.ing,steps:v.steps,nut:v.nut||r.nut,notes:v.notes!=null?v.notes:r.notes,active:v.active||r.active,total:v.total||r.total,_k:k})}
 const cur=()=>view(recipes.find(x=>x.id===openId),openVar);
 const tkey=ix=>openId+':'+(openVar||'o')+':'+ix;
 
