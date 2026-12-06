@@ -90,6 +90,10 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "spaghetti":[371,13,1.5,0.28,0.17,0.56,0.02,0.54,0,75,3.2,2.7,6,223,21,3.3,53,189,1.4,0,0,0,0.11,0.1,0.89,0.4,7.2,0.14,237,0],
+ "provolone":[351,25.6,26.6,17.1,7.4,0.77,0.24,0.53,69,2.1,0,0.6,876,138,756,0.52,28,496,3.2,237,0,0.5,0.23,2.2,0.02,0.32,0.16,0.07,10,1.46],
+ "parmesan":[392,35.8,25.8,16.4,7.5,1.1,0.4,0.6,68,3.2,0,0.8,1529,92,1184,0.82,44,694,2.75,207,0,0.5,0.22,1.7,0.04,0.33,0.27,0.09,7,1.2],
+ "basil":[23,3.2,0.6,0.04,0.09,0.39,0.32,0.07,0,2.7,1.6,0.3,4,295,177,3.2,64,56,0.81,264,18,0,0.8,415,0.03,0.08,0.9,0.16,68,0],
  "peanut_butter":[597,22.2,51.4,10.5,25.3,12.4,0.08,12.3,0,22.3,5.0,10.5,459,557,49,1.7,168,335,2.8,0,0,0,9.1,0.3,0.08,0.11,13.1,0.44,87,0],
  "lentils":[352,24.6,1.1,0.15,0.19,0.53,0.11,0.42,0,63.4,10.7,2.0,6,677,35,6.5,47,281,3.3,2,4.5,0,0.49,5,0.87,0.21,2.6,0.54,479,0],
  "pepitas":[559,30.2,49,8.7,16.2,21,0.12,20.7,0,10.7,6.0,1.4,7,809,46,8.8,592,1233,7.8,16,1.9,0,2.2,7.3,0.27,0.15,5.0,0.14,58,0],
@@ -102,14 +106,14 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
-def I(name,q,u,g,key,opt=False): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt)
+def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
 
 R = []
-def add(id,title,cat,serves,active,total,icon,ing,steps,notes="",yu="servings",src="Claude",med=True,url=None,default=None):
-    R.append(dict(id=id,title=title,cat=cat,serves=serves,active=active,total=total,icon=icon,ing=ing,steps=steps,notes=notes,yu=yu,src=src,med=med,url=url,default=default))
+def add(id,title,cat,serves,active,total,icon,ing,steps,notes="",yu="servings",src="Claude",med=True,url=None,default=None,page=None):
+    R.append(dict(id=id,title=title,cat=cat,serves=serves,active=active,total=total,icon=icon,ing=ing,steps=steps,notes=notes,yu=yu,src=src,med=med,url=url,default=default,page=page))
 
 add("lemon-chicken-chickpeas","Lemon Chicken with Chickpeas & Spinach","entrees",2,15,35,"skillet",[
  I("boneless skinless chicken thighs",0.75,"lb",340,"chicken_thigh"),
@@ -596,6 +600,24 @@ add("lentil-grain-bowl-yogurt-peppers","Mediterranean Lentil Bowl with Herby Yog
  ("Assemble","Divide the lentils between two bowls. Top with the peppers and onions, {14} and the toasted nuts and seeds. Spoon the yogurt sauce over the top and finish with {17}.",0)],
  notes="Can be served over rice or quinoa.")
 
+add("spaghetti-alla-nerano","Spaghetti alla Nerano","entrees",4,15,30,"bowl",[
+ I("extra-virgin olive oil, for frying",0.5,"cup",108,"olive_oil",ng=35),
+ I("extra-virgin olive oil",3,"tbsp",40,"olive_oil"),
+ I("zucchini, sliced thin",1.5,"lb",680,"zucchini"),
+ I("salt and pepper, to taste",None,"",3,"salt"),
+ I("spaghetti",14,"oz",397,"spaghetti"),
+ I("garlic cloves",2,"",6,"garlic"),
+ I("provolone cheese, grated",7,"oz",198,"provolone"),
+ I("Parmesan cheese, grated",2,"oz",57,"parmesan"),
+ I("fresh basil leaves",20,"",10,"basil"),
+ I("pasta cooking water, reserved",1.5,"cup",355,"water")],[
+ ("Fry the zucchini","Heat {0} in a large, deep skillet to 350°F. Fry {2} until it starts to brown, turning as needed. Drain on a paper towel-lined plate and season with salt.",600),
+ ("Cook the pasta","Bring a large saucepan of water to a boil and salt it. Return to a full boil, add {4} and cook until very al dente. Save {9}, then drain.",540),
+ ("Make the garlic oil","Warm {1} in a large skillet over medium heat. Cook {5} for 2 minutes, then remove the garlic.",120),
+ ("Add the cheese","Add the pasta to the garlic oil and toss. Add some of the pasta water, {6} and {7}, and toss until combined and the pasta is al dente.",0),
+ ("Finish","Add the fried zucchini, half of {8} and more pasta water if needed. Toss gently. Stir in the remaining basil and season with black pepper.",0)],
+ src="The Encyclopedia of Mediterranean",page=95)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -711,7 +733,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],
 }
 
 import re
@@ -719,7 +741,7 @@ def build(rec_ing, rec_steps, serves):
     tot=[0.0]*30
     for ing in rec_ing:
         if ing.get("opt"): continue
-        for j in range(30): tot[j]+=T[ing["k"]][j]*ing["g"]/100
+        for j in range(30): tot[j]+=T[ing["k"]][j]*(ing["ng"] if ing.get("ng") is not None else ing["g"])/100
     nut={K[j]: round(tot[j]/serves,3) for j in range(30)}
     ings=[dict(n=i["n"],q=i["q"],u=i["u"],g=i["g"],k=i["k"],f=F.get(i["k"],[]),**({"o":1} if i.get("opt") else {})) for i in rec_ing]
     return nut,ings
@@ -729,7 +751,7 @@ for r in R:
     nut,ings=build(r["ing"],r["steps"],r["serves"])
     steps = [dict(t=t,x=x,s=s) for t,x,s in r["steps"]]
     doc=dict(id=r["id"],title=r["title"],cat=r["cat"],serves=r["serves"],yu=r["yu"],active=r["active"],total=r["total"],
-        icon=r["icon"],src=r["src"],page=None,med=r["med"],tags=[],ing=ings,steps=steps,notes=r["notes"],nut=nut,photo=None,**({"url":r["url"]} if r["url"] else {}),**({"default":r["default"]} if r["default"] else {}))
+        icon=r["icon"],src=r["src"],page=r.get("page"),med=r["med"],tags=[],ing=ings,steps=steps,notes=r["notes"],nut=nut,photo=None,**({"url":r["url"]} if r["url"] else {}),**({"default":r["default"]} if r["default"] else {}))
     if CZ.get(r["id"]): doc["cz"]=CZ[r["id"]]
     vs=[]
     for v in VARS.get(r["id"],[]):

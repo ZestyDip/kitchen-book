@@ -87,6 +87,13 @@
 "g": 454,
 "usd": 0.58
 },
+"basil": {
+"n": "fresh basil",
+"a": "Produce",
+"p": "0.75 oz",
+"g": 21,
+"usd": 1.98
+},
 "bell_pepper": {
 "n": "bell peppers",
 "a": "Produce",
@@ -416,6 +423,13 @@
 "g": 71,
 "usd": 1.28
 },
+"parmesan": {
+"n": "Parmesan cheese (wedge)",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 4.98
+},
 "parsley": {
 "n": "fresh parsley",
 "a": "Produce",
@@ -471,6 +485,13 @@
 "p": "3 lb bag",
 "g": 1360,
 "usd": 3.97
+},
+"provolone": {
+"n": "provolone cheese (block)",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 2.98
 },
 "pumpkin": {
 "n": "canned pumpkin",
@@ -541,6 +562,13 @@
 "p": "24 oz tub",
 "g": 680,
 "usd": 4.98
+},
+"spaghetti": {
+"n": "spaghetti",
+"a": "Grains, beans & pasta",
+"p": "16 oz box",
+"g": 454,
+"usd": 1.18
 },
 "spinach": {
 "n": "baby spinach",

@@ -7536,6 +7536,182 @@
 ]
 },
 {
+"id": "spaghetti-alla-nerano",
+"title": "Spaghetti alla Nerano",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 95,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, for frying",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "zucchini, sliced thin",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "provolone cheese, grated",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Parmesan cheese, grated",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "fresh basil leaves",
+"q": 20,
+"u": "",
+"g": 10,
+"k": "basil",
+"f": []
+},
+{
+"n": "pasta cooking water, reserved",
+"q": 1.5,
+"u": "cup",
+"g": 355,
+"k": "water",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Fry the zucchini",
+"x": "Heat {0} in a large, deep skillet to 350\u00b0F. Fry {2} until it starts to brown, turning as needed. Drain on a paper towel-lined plate and season with salt.",
+"s": 600
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil and salt it. Return to a full boil, add {4} and cook until very al dente. Save {9}, then drain.",
+"s": 540
+},
+{
+"t": "Make the garlic oil",
+"x": "Warm {1} in a large skillet over medium heat. Cook {5} for 2 minutes, then remove the garlic.",
+"s": 120
+},
+{
+"t": "Add the cheese",
+"x": "Add the pasta to the garlic oil and toss. Add some of the pasta water, {6} and {7}, and toss until combined and the pasta is al dente.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Add the fried zucchini, half of {8} and more pasta water if needed. Toss gently. Stir in the remaining basil and season with black pepper.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 795.283,
+"prot": 32.892,
+"fat": 37.615,
+"sfa": 13.805,
+"mufa": 18.607,
+"pufa": 3.297,
+"n3": 0.431,
+"n6": 2.863,
+"chol": 43.845,
+"carb": 81.766,
+"fib": 4.948,
+"sug": 7.363,
+"na": 962.472,
+"k": 760.085,
+"ca": 598.49,
+"fe": 4.491,
+"mg": 105.315,
+"p": 600.293,
+"zn": 3.948,
+"vA": 170.412,
+"vC": 31.345,
+"vD": 0.319,
+"vE": 3.18,
+"vK": 30.391,
+"b1": 0.988,
+"b2": 0.759,
+"b3": 8.062,
+"b6": 0.481,
+"fol": 283.715,
+"b12": 0.894
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
