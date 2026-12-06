@@ -637,7 +637,7 @@ add("chicken-tagine-couscous","Chicken Tagine with Warm Couscous Salad","entrees
  I("cayenne pepper",0.125,"tsp",0.2,"cayenne"),
  I("coriander",0.5,"tsp",0.9,"coriander"),
  I("cinnamon",0.25,"tsp",0.65,"cinnamon"),
- I("white wine",0.5,"cup",118,"white_wine"),
+ I("chicken stock, for deglazing",0.5,"cup",120,"chicken_broth"),
  I("chicken stock",2,"cup",480,"chicken_broth"),
  I("carrot, peeled and cut into thin half-moons",1,"",60,"carrot"),
  I("honey",1,"tbsp",21,"honey"),
@@ -647,11 +647,11 @@ add("chicken-tagine-couscous","Chicken Tagine with Warm Couscous Salad","entrees
  I("Warm Couscous Salad (p. 377), for serving",None,"",0,"water",opt=True)],[
  ("Brown the chicken","Warm {0} in a Dutch oven over medium-high heat. Season {1} with salt and pepper, add to the pot and cook, stirring occasionally, until browned, about 6 minutes. Remove and set aside.",360),
  ("Soften the onion","Lower the heat to medium. Add {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11} and cook, stirring constantly, for 1 minute.",300),
- ("Add the wine","Pour in {12} and cook until the alcohol has cooked off, about 3 minutes, scraping up the browned bits from the bottom of the pot.",180),
+ ("Deglaze","Pour in {12} and simmer for 3 minutes, scraping up the browned bits from the bottom of the pot.",180),
  ("Simmer","Add {13}, {14}, {15} and {16} and bring to a simmer. Nestle the chicken into the pot and cook until it reaches 165°F inside, about 10 minutes.",600),
  ("Add the chickpeas","Add {17}, cover and cook until heated through, about 5 minutes.",300),
  ("Serve","Garnish with {18} and serve over the couscous salad.",0)],
- notes="Warm Couscous Salad: p. 377. Homemade chicken stock: p. 482.",
+ notes="Made without wine: the book uses ½ cup white wine in step 3. Warm Couscous Salad: p. 377. Homemade chicken stock: p. 482.",
  src="The Encyclopedia of Mediterranean",page=130)
 
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
@@ -696,6 +696,7 @@ VARS={
 "chicken-tagine-couscous":[
  dict(k="vegan",label="Vegan",title="Chickpea Tagine with Warm Couscous Salad",repl={
   1:I("extra chickpeas, drained and rinsed",2,"cans (14 oz)",480,"chickpeas"),
+  12:I("vegetable stock, for deglazing",0.5,"cup",120,"veg_broth"),
   13:I("vegetable stock",2,"cup",480,"veg_broth"),
   15:I("maple syrup",1,"tbsp",20,"maple_syrup")},steps={
   0:None,
