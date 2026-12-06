@@ -178,6 +178,20 @@
 "g": 907,
 "usd": 1.48
 },
+"cauliflower": {
+"n": "cauliflower",
+"a": "Produce",
+"p": "1 head",
+"g": 600,
+"usd": 2.98
+},
+"cauliflower_frozen": {
+"n": "frozen cauliflower florets",
+"a": "Frozen",
+"p": "12 oz bag",
+"g": 340,
+"usd": 1.28
+},
 "cayenne": {
 "n": "cayenne / crushed red pepper",
 "a": "Spices",
@@ -381,6 +395,13 @@
 "g": 600,
 "usd": 2.6
 },
+"egg_yolk": {
+"n": "eggs (for yolks)",
+"a": "Dairy & eggs",
+"p": "dozen (yolks)",
+"g": 204,
+"usd": 2.6
+},
 "fennel": {
 "n": "fennel bulb",
 "a": "Produce",
@@ -429,6 +450,13 @@
 "p": "1.62 oz",
 "g": 46,
 "usd": 1.98
+},
+"goat_cheese": {
+"n": "goat cheese",
+"a": "Dairy & eggs",
+"p": "4 oz log",
+"g": 113,
+"usd": 2.98
 },
 "greek_yogurt": {
 "n": "plain Greek yogurt",
@@ -499,6 +527,13 @@
 "p": "12.5 fl oz",
 "g": 490,
 "usd": 7.48
+},
+"mayo": {
+"n": "mayonnaise",
+"a": "Canned & jarred",
+"p": "30 oz jar",
+"g": 850,
+"usd": 3.98
 },
 "milk": {
 "n": "milk",
@@ -815,6 +850,13 @@
 "g": 85,
 "usd": 1.48
 },
+"scallion": {
+"n": "green onions",
+"a": "Produce",
+"p": "bunch",
+"g": 100,
+"usd": 0.78
+},
 "seafood_mix": {
 "n": "frozen seafood mix",
 "a": "Frozen",
@@ -842,6 +884,20 @@
 "p": "1 shallot",
 "g": 40,
 "usd": 0.6
+},
+"shrimp": {
+"n": "large shrimp, peeled and deveined (frozen)",
+"a": "Meat & seafood",
+"p": "2 lb bag",
+"g": 907,
+"usd": 13.97
+},
+"smoked_paprika": {
+"n": "smoked paprika",
+"a": "Spices",
+"p": "1.75 oz",
+"g": 50,
+"usd": 2.48
 },
 "smoked_trout": {
 "n": "smoked trout",
@@ -1013,6 +1069,13 @@
 "g": 240,
 "usd": 0.86
 },
+"white_vinegar": {
+"n": "white vinegar",
+"a": "Oils, vinegar & sauces",
+"p": "32 fl oz",
+"g": 946,
+"usd": 1.48
+},
 "white_wine_vinegar": {
 "n": "white wine vinegar",
 "a": "Oils, vinegar & sauces",
@@ -1026,6 +1089,13 @@
 "p": "28 oz can",
 "g": 794,
 "usd": 1.68
+},
+"wood_chips": {
+"n": "wood chips (for smoking)",
+"a": "Other",
+"p": "2 lb bag",
+"g": 907,
+"usd": 6.98
 },
 "yeast": {
 "n": "active dry yeast",

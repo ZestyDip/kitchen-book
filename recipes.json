@@ -14409,6 +14409,1210 @@
 ]
 },
 {
+"id": "seared-shrimp-skewers",
+"title": "Seared Shrimp Skewers",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 120,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 154,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.33,
+"u": "cup",
+"g": 72,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 5,
+"u": "",
+"g": 15,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "lime, zested and juiced",
+"q": 1,
+"u": "",
+"g": 32,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "ground ginger",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "ginger_ground",
+"f": []
+},
+{
+"n": "cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1.05,
+"k": "cumin",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "large shrimp, shells removed, deveined",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "fresh cilantro, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 2,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "Roasted Garlic Aioli (Appendix, p. 516), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "Cauliflower Cakes (Salads & Sides, p. 340), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "lime wedges, for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Make the marinade",
+"x": "Whisk together {0}, {1}, {2}, {3}, {4}, {5}, {6} and {7} in a mixing bowl.",
+"s": 0
+},
+{
+"t": "Marinate",
+"x": "Thread {8} onto skewers. Put the skewers in a large resealable bag, add the marinade and refrigerate for 1 hour.",
+"s": 3600
+},
+{
+"t": "Sear",
+"x": "Warm a cast-iron skillet over medium-high heat. Cook the skewers until just browned on both sides, 3\u20134 minutes.",
+"s": 240
+},
+{
+"t": "Serve",
+"x": "Divide the skewers between plates, garnish with cilantro and serve with the aioli, cauliflower cakes and lime wedges.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 267.015,
+"prot": 23.258,
+"fat": 18.756,
+"sfa": 2.627,
+"mufa": 13.273,
+"pufa": 2.136,
+"n3": 0.256,
+"n6": 1.857,
+"chol": 182.735,
+"carb": 2.579,
+"fib": 0.415,
+"sug": 0.262,
+"na": 282.721,
+"k": 349.892,
+"ca": 85.336,
+"fe": 0.758,
+"mg": 29.318,
+"p": 253.81,
+"zn": 1.577,
+"vA": 18.521,
+"vC": 3.81,
+"vD": 0.0,
+"vE": 4.31,
+"vK": 13.028,
+"b1": 0.036,
+"b2": 0.039,
+"b3": 0.712,
+"b6": 0.181,
+"fol": 5.084,
+"b12": 1.249
+},
+"photo": null,
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.33,
+"u": "cup",
+"g": 72,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 5,
+"u": "",
+"g": 15,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "lime, zested and juiced",
+"q": 1,
+"u": "",
+"g": 32,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "ground ginger",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "ginger_ground",
+"f": []
+},
+{
+"n": "cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1.05,
+"k": "cumin",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "large shrimp, shells removed, deveined",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "fresh cilantro, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 2,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "Roasted Garlic Aioli (Appendix, p. 516), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "Cauliflower Cakes (Salads & Sides, p. 340), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "lime wedges, for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Make the marinade",
+"x": "Whisk together {0}, {1}, {2}, {3}, {4}, {5}, {6} and {7} in a mixing bowl.",
+"s": 0
+},
+{
+"t": "Marinate",
+"x": "Toss {8} with the marinade in a glass bowl and let sit for 15 minutes.",
+"s": 900
+},
+{
+"t": "Sear",
+"x": "Warm a cast-iron skillet over medium-high heat. Cook the shrimp in a single layer until pink and just browned, 1\u20132 minutes per side.",
+"s": 240
+},
+{
+"t": "Serve",
+"x": "Divide the skewers between plates, garnish with cilantro and serve with the aioli, cauliflower cakes and lime wedges.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 267.015,
+"prot": 23.258,
+"fat": 18.756,
+"sfa": 2.627,
+"mufa": 13.273,
+"pufa": 2.136,
+"n3": 0.256,
+"n6": 1.857,
+"chol": 182.735,
+"carb": 2.579,
+"fib": 0.415,
+"sug": 0.262,
+"na": 282.721,
+"k": 349.892,
+"ca": 85.336,
+"fe": 0.758,
+"mg": 29.318,
+"p": 253.81,
+"zn": 1.577,
+"vA": 18.521,
+"vC": 3.81,
+"vD": 0.0,
+"vE": 4.31,
+"vK": 13.028,
+"b1": 0.036,
+"b2": 0.039,
+"b3": 0.712,
+"b6": 0.181,
+"fol": 5.084,
+"b12": 1.249
+},
+"active": 15,
+"total": 30
+}
+]
+},
+{
+"id": "cauliflower-cakes",
+"title": "Cauliflower Cakes",
+"cat": "sides",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 90,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 340,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "head of cauliflower, trimmed and cut into small florets",
+"q": 1,
+"u": "",
+"g": 600,
+"k": "cauliflower",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil, divided",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "turmeric",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "turmeric",
+"f": []
+},
+{
+"n": "coriander",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "coriander",
+"f": []
+},
+{
+"n": "ground ginger",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "ginger_ground",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "goat cheese",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "goat_cheese",
+"f": [
+"dairy"
+]
+},
+{
+"n": "scallions, trimmed and sliced thin",
+"q": 3,
+"u": "",
+"g": 45,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "egg, beaten",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "lemon, zested",
+"q": 1,
+"u": "",
+"g": 2,
+"k": "lemon_zest",
+"f": []
+},
+{
+"n": "all-purpose flour",
+"q": 0.33,
+"u": "cup",
+"g": 42,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Roast the cauliflower",
+"x": "Heat the oven to 425\u00b0F. Toss {0} with 2 tablespoons of the olive oil, {2}, {3}, {4}, {5} and {6}. Spread in a single layer on a baking sheet and roast until tender and lightly browned, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Mash",
+"x": "Transfer the cauliflower to a mixing bowl and mash until smooth. Let it cool.",
+"s": 0
+},
+{
+"t": "Mix",
+"x": "Gently fold in {7}, {8}, {9}, {10} and {11} until evenly mixed. Stir in {12}.",
+"s": 0
+},
+{
+"t": "Shape and chill",
+"x": "Divide the mixture into 4 pieces and shape each into a \u00bd-inch-thick patty. Put the patties on a plate, cover and refrigerate for 30 minutes.",
+"s": 1800
+},
+{
+"t": "Fry",
+"x": "Warm the remaining olive oil in a large skillet over medium heat. Cook the patties until golden brown on both sides, about 10 minutes. Serve right away.",
+"s": 600
+}
+],
+"notes": "",
+"nut": {
+"kcal": 334.969,
+"prot": 13.801,
+"fat": 24.273,
+"sfa": 8.693,
+"mufa": 12.451,
+"pufa": 1.964,
+"n3": 0.219,
+"n6": 1.729,
+"chol": 66.05,
+"carb": 17.798,
+"fib": 3.979,
+"sug": 3.252,
+"na": 551.417,
+"k": 548.024,
+"ca": 116.523,
+"fe": 2.902,
+"mg": 38.617,
+"p": 220.996,
+"zn": 1.145,
+"vA": 147.658,
+"vC": 75.278,
+"vD": 0.463,
+"vE": 2.377,
+"vK": 55.844,
+"b1": 0.204,
+"b2": 0.374,
+"b3": 1.662,
+"b6": 0.43,
+"fol": 123.19,
+"b12": 0.192
+},
+"photo": null,
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "frozen cauliflower florets",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "cauliflower_frozen",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "turmeric",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "turmeric",
+"f": []
+},
+{
+"n": "coriander",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "coriander",
+"f": []
+},
+{
+"n": "ground ginger",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "ginger_ground",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "goat cheese",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "goat_cheese",
+"f": [
+"dairy"
+]
+},
+{
+"n": "scallions, trimmed and sliced thin",
+"q": 3,
+"u": "",
+"g": 45,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "egg, beaten",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "lemon, zested",
+"q": 1,
+"u": "",
+"g": 2,
+"k": "lemon_zest",
+"f": []
+},
+{
+"n": "all-purpose flour",
+"q": 0.33,
+"u": "cup",
+"g": 42,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the cauliflower",
+"x": "Microwave {0} in a covered glass bowl until very tender, 5\u20136 minutes. Drain well and pat dry, then toss with {2}, {3}, {4}, {5} and {6}.",
+"s": 360
+},
+{
+"t": "Mash",
+"x": "Mash until smooth and let cool for 5 minutes.",
+"s": 300
+},
+{
+"t": "Mix",
+"x": "Gently fold in {7}, {8}, {9}, {10} and {11} until evenly mixed. Stir in {12}.",
+"s": 0
+},
+{
+"t": "Shape and chill",
+"x": "Divide the mixture into 4 pieces and shape each into a \u00bd-inch-thick patty. Freeze on a plate for 10 minutes.",
+"s": 600
+},
+{
+"t": "Fry",
+"x": "Warm {1} in a large skillet over medium heat. Cook the patties until golden brown on both sides, about 10 minutes. Serve right away.",
+"s": 600
+}
+],
+"nut": {
+"kcal": 266.174,
+"prot": 13.108,
+"fat": 17.414,
+"sfa": 7.714,
+"mufa": 7.513,
+"pufa": 1.248,
+"n3": 0.164,
+"n6": 1.064,
+"chol": 66.05,
+"carb": 15.973,
+"fib": 3.249,
+"sug": 2.558,
+"na": 540.332,
+"k": 438.822,
+"ca": 108.425,
+"fe": 2.71,
+"mg": 33.142,
+"p": 204.936,
+"zn": 1.047,
+"vA": 147.658,
+"vC": 57.758,
+"vD": 0.463,
+"vE": 1.376,
+"vK": 46.137,
+"b1": 0.186,
+"b2": 0.352,
+"b3": 1.479,
+"b6": 0.364,
+"fol": 102.385,
+"b12": 0.192
+},
+"active": 20,
+"total": 40
+}
+]
+},
+{
+"id": "roasted-garlic-aioli",
+"title": "Roasted Garlic Aioli",
+"cat": "appendix",
+"serves": 8,
+"yu": "tbsp",
+"active": 10,
+"total": 40,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 516,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "head of garlic",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "egg yolk",
+"q": 1,
+"u": "",
+"g": 17,
+"k": "egg_yolk",
+"f": [
+"egg"
+]
+},
+{
+"n": "fresh lemon juice",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the garlic",
+"x": "Heat the oven to 350\u00b0F. Cut \u00bd inch off the top of {0}. Set it on a piece of foil, drizzle with olive oil and season with salt.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Roast until the cloves are soft and caramelized, about 30 minutes. Squeeze the cloves out of their skins into a mixing bowl.",
+"s": 1800
+},
+{
+"t": "Emulsify",
+"x": "Add {3} and {4} and whisk. Whisking constantly, add the olive oil in a slow stream. When it has all emulsified, season with salt and pepper.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 135.632,
+"prot": 0.74,
+"fat": 14.096,
+"sfa": 2.073,
+"mufa": 10.104,
+"pufa": 1.522,
+"n3": 0.112,
+"n6": 1.412,
+"chol": 23.056,
+"carb": 2.182,
+"fib": 0.133,
+"sug": 0.091,
+"na": 75.03,
+"k": 28.173,
+"ca": 14.271,
+"fe": 0.24,
+"mg": 1.708,
+"p": 17.9,
+"zn": 0.122,
+"vA": 8.102,
+"vC": 2.179,
+"vD": 0.115,
+"vE": 2.005,
+"vK": 8.221,
+"b1": 0.016,
+"b2": 0.018,
+"b3": 0.045,
+"b6": 0.085,
+"fol": 3.415,
+"b12": 0.041
+},
+"photo": null,
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "head of garlic",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "mayonnaise",
+"q": 0.5,
+"u": "cup",
+"g": 110,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "fresh lemon juice",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil, for drizzling",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the garlic",
+"x": "Heat the oven to 350\u00b0F. Cut \u00bd inch off the top of {0}. Set it on a piece of foil, drizzle with {4} and season with salt.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Roast until the cloves are soft and caramelized, about 30 minutes. Squeeze the cloves out of their skins into a mixing bowl.",
+"s": 1800
+},
+{
+"t": "Mix",
+"x": "Mash the garlic, then stir in {1} and {3}. Season with salt and pepper.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 107.922,
+"prot": 0.54,
+"fat": 10.908,
+"sfa": 1.692,
+"mufa": 2.983,
+"pufa": 5.809,
+"n3": 0.666,
+"n6": 5.157,
+"chol": 5.775,
+"carb": 2.188,
+"fib": 0.133,
+"sug": 0.161,
+"na": 161.064,
+"k": 28.477,
+"ca": 12.501,
+"fe": 0.138,
+"mg": 1.739,
+"p": 12.5,
+"zn": 0.089,
+"vA": 2.756,
+"vC": 2.179,
+"vD": 0.028,
+"vE": 0.541,
+"vK": 22.856,
+"b1": 0.014,
+"b2": 0.01,
+"b3": 0.044,
+"b6": 0.089,
+"fol": 1.0,
+"b12": 0.017
+},
+"active": 5,
+"total": 35
+}
+]
+},
+{
+"id": "smoked-egg-aioli",
+"title": "Smoked Egg Aioli",
+"cat": "appendix",
+"serves": 16,
+"yu": "tbsp",
+"active": 20,
+"total": 45,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 516,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "egg yolks",
+"q": 2,
+"u": "",
+"g": 34,
+"k": "egg_yolk",
+"f": [
+"egg"
+]
+},
+{
+"n": "wood chips",
+"q": 0.33,
+"u": "cup",
+"g": 15,
+"k": "wood_chips",
+"f": []
+},
+{
+"n": "white vinegar",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "white_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "avocado oil",
+"q": 1,
+"u": "cup",
+"g": 218,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Set up",
+"x": "Put {0} in a metal bowl and set the bowl in a roasting pan.",
+"s": 0
+},
+{
+"t": "Smoke the yolks",
+"x": "Warm {1} in a cast-iron skillet over high heat. Take the pan off the heat, light the chips and set the skillet in the roasting pan next to the bowl. Cover the roasting pan with foil and let the smoke flavour the yolks for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Rest",
+"x": "Put the yolks and {2} in a bowl, gently break the yolks and let sit for 5 minutes.",
+"s": 300
+},
+{
+"t": "Emulsify",
+"x": "Add {3}. Slowly drizzle in {4} while beating with an electric mixer or immersion blender until thick and creamy. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 127.456,
+"prot": 0.338,
+"fat": 14.188,
+"sfa": 1.784,
+"mufa": 9.868,
+"pufa": 1.929,
+"n3": 0.145,
+"n6": 1.778,
+"chol": 23.056,
+"carb": 0.077,
+"fib": 0.0,
+"sug": 0.013,
+"na": 73.71,
+"k": 2.35,
+"ca": 2.842,
+"fe": 0.058,
+"mg": 0.117,
+"p": 8.325,
+"zn": 0.049,
+"vA": 8.096,
+"vC": 0.0,
+"vD": 0.115,
+"vE": 1.963,
+"vK": 0.015,
+"b1": 0.004,
+"b2": 0.011,
+"b3": 0.0,
+"b6": 0.007,
+"fol": 3.103,
+"b12": 0.041
+},
+"photo": null,
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "egg yolks",
+"q": 2,
+"u": "",
+"g": 34,
+"k": "egg_yolk",
+"f": [
+"egg"
+]
+},
+{
+"n": "smoked paprika",
+"q": 0.5,
+"u": "tsp",
+"g": 1.2,
+"k": "smoked_paprika",
+"f": []
+},
+{
+"n": "white vinegar",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "white_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "avocado oil",
+"q": 1,
+"u": "cup",
+"g": 218,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Rest",
+"x": "Put {0} and {2} in a bowl, gently break the yolks and let sit for 5 minutes.",
+"s": 300
+},
+{
+"t": "Emulsify",
+"x": "Add {3} and {1}. Slowly drizzle in {4} while beating with an electric mixer or immersion blender until thick and creamy. Use right away or refrigerate.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 127.668,
+"prot": 0.348,
+"fat": 14.198,
+"sfa": 1.786,
+"mufa": 9.869,
+"pufa": 1.934,
+"n3": 0.145,
+"n6": 1.783,
+"chol": 23.056,
+"carb": 0.117,
+"fib": 0.026,
+"sug": 0.021,
+"na": 73.761,
+"k": 4.06,
+"ca": 3.014,
+"fe": 0.074,
+"mg": 0.251,
+"p": 8.56,
+"zn": 0.052,
+"vA": 9.944,
+"vC": 0.001,
+"vD": 0.115,
+"vE": 1.985,
+"vK": 0.075,
+"b1": 0.004,
+"b2": 0.012,
+"b3": 0.008,
+"b6": 0.009,
+"fol": 3.139,
+"b12": 0.041
+},
+"active": 10,
+"total": 10
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

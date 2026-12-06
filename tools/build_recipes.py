@@ -90,6 +90,16 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "wood_chips":[0]*30,
+ "shrimp":[85,20.1,0.5,0.1,0.07,0.15,0.1,0.02,161,0,0,0,119,264,64,0.2,22,214,1.3,0,0,0,1.3,0,0.02,0.02,0.5,0.1,3,1.1],
+ "cauliflower":[25,1.9,0.3,0.13,0.03,0.02,0.01,0.01,0,5,2,1.9,30,299,22,0.42,15,44,0.27,0,48,0,0.08,15.5,0.05,0.06,0.5,0.18,57,0],
+ "cauliflower_frozen":[25,1.9,0.3,0.13,0.03,0.02,0.01,0.01,0,5,2,1.9,30,299,22,0.42,15,44,0.27,0,48,0,0.08,15.5,0.05,0.06,0.5,0.18,57,0],
+ "goat_cheese":[264,18.5,21,14.6,4.8,0.5,0.2,0.3,46,0,0,0,459,26,140,1.9,16,256,0.92,287,0,0.5,0.18,1.8,0.07,0.38,0.43,0.25,12,0.19],
+ "scallion":[32,1.8,0.2,0.03,0.03,0.07,0.01,0.06,0,7.3,2.6,2.3,16,276,72,1.5,20,37,0.39,50,18.8,0,0.55,207,0.06,0.08,0.53,0.06,64,0],
+ "egg_yolk":[322,15.9,26.5,9.6,11.7,4.2,0.4,3.5,1085,3.6,0,0.6,48,109,129,2.7,5,390,2.3,381,0,5.4,2.6,0.7,0.18,0.53,0.02,0.35,146,1.95],
+ "mayo":[680,1,75,11.7,18.7,41.7,4.8,37,42,0.6,0,0.6,635,20,8,0.2,1,21,0.12,20,0,0.2,3.3,163,0.01,0.02,0,0.08,5,0.12],
+ "white_vinegar":[18,0,0,0,0,0,0,0,0,0.04,0,0.04,2,2,6,0.03,1,4,0.01,0,0,0,0,0,0,0,0,0,0,0],
+ "smoked_paprika":[282,14.1,12.9,2.1,1.7,7.8,0.5,7.3,0,54,34.9,10.3,68,2280,229,21.1,178,314,4.3,2463,0.9,0,29.1,80.3,0.33,1.23,10.1,2.14,49,0],
  "octopus":[82,14.9,1,0.23,0.16,0.23,0.16,0.01,48,2.2,0,0,230,350,53,5.3,30,186,1.7,45,5,0,1.2,0.1,0.03,0.04,2.1,0.36,16,20],
  "whole_tomatoes":[32,1.6,0.3,0.04,0.04,0.11,0,0.1,0,7.3,1.9,4.4,130,293,34,1.3,20,32,0.27,34,9.2,0,1.25,2.8,0.08,0.05,1.2,0.15,13,0],
  "orecchiette":[371,13,1.5,0.28,0.17,0.56,0.02,0.54,0,75,3.2,2.7,6,223,21,3.3,53,189,1.4,0,0,0,0.11,0.1,0.89,0.4,7.2,0.14,237,0],
@@ -156,7 +166,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -1041,6 +1051,70 @@ add("orecchiette-cime-di-rapa","Orecchiette con Cime di Rapa","entrees",4,40,60,
  notes="Homemade orecchiette: p. 221.",
  src="The Encyclopedia of Mediterranean",page=149)
 
+add("seared-shrimp-skewers","Seared Shrimp Skewers","entrees",4,30,120,"fish",[
+ I("extra-virgin olive oil",0.33,"cup",72,"olive_oil"),
+ I("garlic cloves, minced",5,"",15,"garlic"),
+ I("lime, zested and juiced",1,"",32,"lime_juice"),
+ I("paprika",1,"tsp",2.3,"paprika"),
+ I("ground ginger",0.5,"tsp",0.9,"ginger_ground"),
+ I("cumin",0.5,"tsp",1.05,"cumin"),
+ I("kosher salt",0.5,"tsp",1.5,"salt"),
+ I("cayenne pepper",0.25,"tsp",0.45,"cayenne"),
+ I("large shrimp, shells removed, deveined",1,"lb",454,"shrimp"),
+ I("fresh cilantro, chopped, for garnish",None,"",2,"cilantro"),
+ I("Roasted Garlic Aioli (Appendix, p. 516), for serving",None,"",0,"water",opt=True),
+ I("Cauliflower Cakes (Salads & Sides, p. 340), for serving",None,"",0,"water",opt=True),
+ I("lime wedges, for serving",None,"",0,"water",opt=True)],[
+ ("Make the marinade","Whisk together {0}, {1}, {2}, {3}, {4}, {5}, {6} and {7} in a mixing bowl.",0),
+ ("Marinate","Thread {8} onto skewers. Put the skewers in a large resealable bag, add the marinade and refrigerate for 1 hour.",3600),
+ ("Sear","Warm a cast-iron skillet over medium-high heat. Cook the skewers until just browned on both sides, 3–4 minutes.",240),
+ ("Serve","Divide the skewers between plates, garnish with cilantro and serve with the aioli, cauliflower cakes and lime wedges.",0)],
+ src="The Encyclopedia of Mediterranean",page=154)
+
+add("cauliflower-cakes","Cauliflower Cakes","sides",4,30,90,"leaf",[
+ I("head of cauliflower, trimmed and cut into small florets",1,"",600,"cauliflower"),
+ I("extra-virgin olive oil, divided",0.25,"cup",54,"olive_oil"),
+ I("turmeric",1,"tsp",3,"turmeric"),
+ I("coriander",0.5,"tsp",0.9,"coriander"),
+ I("ground ginger",0.25,"tsp",0.45,"ginger_ground"),
+ I("kosher salt",1,"tsp",3,"salt"),
+ I("black pepper",0.25,"tsp",0.6,"black_pepper"),
+ I("goat cheese",6,"oz",170,"goat_cheese"),
+ I("scallions, trimmed and sliced thin",3,"",45,"scallion"),
+ I("egg, beaten",1,"",50,"egg"),
+ I("garlic cloves, minced",2,"",6,"garlic"),
+ I("lemon, zested",1,"",2,"lemon_zest"),
+ I("all-purpose flour",0.33,"cup",42,"flour")],[
+ ("Roast the cauliflower","Heat the oven to 425°F. Toss {0} with 2 tablespoons of the olive oil, {2}, {3}, {4}, {5} and {6}. Spread in a single layer on a baking sheet and roast until tender and lightly browned, about 10 minutes.",600),
+ ("Mash","Transfer the cauliflower to a mixing bowl and mash until smooth. Let it cool.",0),
+ ("Mix","Gently fold in {7}, {8}, {9}, {10} and {11} until evenly mixed. Stir in {12}.",0),
+ ("Shape and chill","Divide the mixture into 4 pieces and shape each into a ½-inch-thick patty. Put the patties on a plate, cover and refrigerate for 30 minutes.",1800),
+ ("Fry","Warm the remaining olive oil in a large skillet over medium heat. Cook the patties until golden brown on both sides, about 10 minutes. Serve right away.",600)],
+ src="The Encyclopedia of Mediterranean",page=340)
+
+add("roasted-garlic-aioli","Roasted Garlic Aioli","appendix",8,10,40,"jar",[
+ I("head of garlic",1,"",50,"garlic"),
+ I("extra-virgin olive oil, plus more as needed",0.5,"cup",108,"olive_oil"),
+ I("salt and pepper, to taste",None,"",1.5,"salt"),
+ I("egg yolk",1,"",17,"egg_yolk"),
+ I("fresh lemon juice",1,"tsp",5,"lemon_juice")],[
+ ("Prep the garlic","Heat the oven to 350°F. Cut ½ inch off the top of {0}. Set it on a piece of foil, drizzle with olive oil and season with salt.",0),
+ ("Roast","Roast until the cloves are soft and caramelized, about 30 minutes. Squeeze the cloves out of their skins into a mixing bowl.",1800),
+ ("Emulsify","Add {3} and {4} and whisk. Whisking constantly, add the olive oil in a slow stream. When it has all emulsified, season with salt and pepper.",0)],
+ yu="tbsp",src="The Encyclopedia of Mediterranean",page=516)
+
+add("smoked-egg-aioli","Smoked Egg Aioli","appendix",16,20,45,"jar",[
+ I("egg yolks",2,"",34,"egg_yolk"),
+ I("wood chips",0.33,"cup",15,"wood_chips"),
+ I("white vinegar",1,"tbsp",15,"white_vinegar"),
+ I("kosher salt",1,"tsp",3,"salt"),
+ I("avocado oil",1,"cup",218,"avocado_oil")],[
+ ("Set up","Put {0} in a metal bowl and set the bowl in a roasting pan.",0),
+ ("Smoke the yolks","Warm {1} in a cast-iron skillet over high heat. Take the pan off the heat, light the chips and set the skillet in the roasting pan next to the bowl. Cover the roasting pan with foil and let the smoke flavour the yolks for 20 minutes.",1200),
+ ("Rest","Put the yolks and {2} in a bowl, gently break the yolks and let sit for 5 minutes.",300),
+ ("Emulsify","Add {3}. Slowly drizzle in {4} while beating with an electric mixer or immersion blender until thick and creamy. Use right away or refrigerate.",0)],
+ yu="tbsp",src="The Encyclopedia of Mediterranean",page=516)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -1080,6 +1154,30 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"seared-shrimp-skewers":[
+ dict(k="easy",label="Easy",active=15,total=30,repl={},steps={
+  1:("Marinate","Toss {8} with the marinade in a glass bowl and let sit for 15 minutes.",900),
+  2:("Sear","Warm a cast-iron skillet over medium-high heat. Cook the shrimp in a single layer until pink and just browned, 1–2 minutes per side.",240)})],
+"cauliflower-cakes":[
+ dict(k="easy",label="Easy",active=20,total=40,repl={
+  0:I("frozen cauliflower florets",1,"lb",454,"cauliflower_frozen"),
+  1:I("extra-virgin olive oil",2,"tbsp",27,"olive_oil")},steps={
+  0:("Cook the cauliflower","Microwave {0} in a covered glass bowl until very tender, 5–6 minutes. Drain well and pat dry, then toss with {2}, {3}, {4}, {5} and {6}.",360),
+  1:("Mash","Mash until smooth and let cool for 5 minutes.",300),
+  3:("Shape and chill","Divide the mixture into 4 pieces and shape each into a ½-inch-thick patty. Freeze on a plate for 10 minutes.",600),
+  4:("Fry","Warm {1} in a large skillet over medium heat. Cook the patties until golden brown on both sides, about 10 minutes. Serve right away.",600)})],
+"roasted-garlic-aioli":[
+ dict(k="easy",label="Easy",active=5,total=35,repl={
+  1:I("mayonnaise",0.5,"cup",110,"mayo"),
+  3:None,
+  5:I("olive oil, for drizzling",1,"tsp",4.5,"olive_oil")},steps={
+  0:("Prep the garlic","Heat the oven to 350°F. Cut ½ inch off the top of {0}. Set it on a piece of foil, drizzle with {5} and season with salt.",0),
+  2:("Mix","Mash the garlic, then stir in {1} and {4}. Season with salt and pepper.",0)})],
+"smoked-egg-aioli":[
+ dict(k="easy",label="Easy",active=10,total=10,repl={1:I("smoked paprika",0.5,"tsp",1.2,"smoked_paprika")},steps={
+  0:None,1:None,
+  2:("Rest","Put {0} and {2} in a bowl, gently break the yolks and let sit for 5 minutes.",300),
+  3:("Emulsify","Add {3} and {1}. Slowly drizzle in {4} while beating with an electric mixer or immersion blender until thick and creamy. Use right away or refrigerate.",0)})],
 "pasta-ragu-di-polpo":[
  dict(k="easy",label="Easy",active=25,total=35,repl={0:I("frozen seafood mix or squid rings, thawed and patted dry",1.5,"lb",680,"seafood_mix")},steps={
   0:None,
