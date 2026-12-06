@@ -1,0 +1,681 @@
+{
+"updated": "December 2026",
+"aisles": [
+"Produce",
+"Meat & seafood",
+"Dairy & eggs",
+"Bakery",
+"Canned & jarred",
+"Grains, beans & pasta",
+"Frozen",
+"Baking",
+"Oils, vinegar & sauces",
+"Spices",
+"Nuts, seeds & dried fruit",
+"Drinks & juice",
+"Make ahead",
+"Other"
+],
+"items": {
+"allspice": {
+"n": "ground allspice",
+"a": "Spices",
+"p": "1 oz",
+"g": 28,
+"usd": 3.48
+},
+"almond_butter": {
+"n": "almond butter",
+"a": "Canned & jarred",
+"p": "12 oz jar",
+"g": 340,
+"usd": 5.48
+},
+"almonds": {
+"n": "almonds",
+"a": "Nuts, seeds & dried fruit",
+"p": "16 oz",
+"g": 454,
+"usd": 5.98
+},
+"apple": {
+"n": "apples",
+"a": "Produce",
+"p": "3 lb bag",
+"g": 1360,
+"usd": 3.97
+},
+"apple_cider": {
+"n": "apple cider",
+"a": "Drinks & juice",
+"p": "64 fl oz",
+"g": 1890,
+"usd": 3.48
+},
+"applesauce": {
+"n": "unsweetened applesauce",
+"a": "Canned & jarred",
+"p": "24 oz jar",
+"g": 680,
+"usd": 1.98
+},
+"bacon": {
+"n": "bacon",
+"a": "Meat & seafood",
+"p": "16 oz pack",
+"g": 454,
+"usd": 5.48
+},
+"baking_powder": {
+"n": "baking powder",
+"a": "Baking",
+"p": "8.1 oz",
+"g": 230,
+"usd": 1.38
+},
+"baking_soda": {
+"n": "baking soda",
+"a": "Baking",
+"p": "1 lb box",
+"g": 454,
+"usd": 0.98
+},
+"banana": {
+"n": "bananas",
+"a": "Produce",
+"p": "1 lb (about 3)",
+"g": 454,
+"usd": 0.58
+},
+"bell_pepper": {
+"n": "bell peppers",
+"a": "Produce",
+"p": "1 pepper",
+"g": 150,
+"usd": 1.18
+},
+"black_pepper": {
+"n": "black pepper",
+"a": "Spices",
+"p": "3 oz",
+"g": 85,
+"usd": 2.48
+},
+"brown_sugar": {
+"n": "brown sugar",
+"a": "Baking",
+"p": "2 lb bag",
+"g": 907,
+"usd": 2.24
+},
+"butter": {
+"n": "butter",
+"a": "Dairy & eggs",
+"p": "1 lb",
+"g": 454,
+"usd": 3.68
+},
+"carrot": {
+"n": "carrots",
+"a": "Produce",
+"p": "2 lb bag",
+"g": 907,
+"usd": 1.48
+},
+"cayenne": {
+"n": "cayenne / crushed red pepper",
+"a": "Spices",
+"p": "1.75 oz",
+"g": 50,
+"usd": 1.28
+},
+"celery": {
+"n": "celery",
+"a": "Produce",
+"p": "bunch",
+"g": 450,
+"usd": 1.97
+},
+"cherry_tomatoes": {
+"n": "cherry tomatoes",
+"a": "Produce",
+"p": "10 oz",
+"g": 284,
+"usd": 2.97
+},
+"chicken_breast": {
+"n": "boneless skinless chicken breasts",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 2.8
+},
+"chicken_broth": {
+"n": "chicken broth",
+"a": "Canned & jarred",
+"p": "32 oz carton",
+"g": 946,
+"usd": 1.48
+},
+"chicken_thigh": {
+"n": "boneless skinless chicken thighs",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 3.4
+},
+"chickpeas": {
+"n": "chickpeas",
+"a": "Canned & jarred",
+"p": "15.5 oz can",
+"g": 240,
+"usd": 0.86
+},
+"chili_garlic": {
+"n": "chili garlic sauce",
+"a": "Canned & jarred",
+"p": "8 oz jar",
+"g": 227,
+"usd": 3.48
+},
+"cinnamon": {
+"n": "ground cinnamon",
+"a": "Spices",
+"p": "2.37 oz",
+"g": 67,
+"usd": 1.38
+},
+"cloves": {
+"n": "ground cloves",
+"a": "Spices",
+"p": "0.9 oz",
+"g": 25,
+"usd": 4.48
+},
+"coconut_oil": {
+"n": "coconut oil",
+"a": "Oils, vinegar & sauces",
+"p": "14 fl oz",
+"g": 400,
+"usd": 4.48
+},
+"coriander": {
+"n": "ground coriander",
+"a": "Spices",
+"p": "1.5 oz",
+"g": 42,
+"usd": 2.24
+},
+"cornstarch": {
+"n": "cornstarch",
+"a": "Baking",
+"p": "16 oz",
+"g": 454,
+"usd": 1.48
+},
+"crushed_tomatoes": {
+"n": "crushed tomatoes",
+"a": "Canned & jarred",
+"p": "28 oz can",
+"g": 794,
+"usd": 1.68
+},
+"cucumber": {
+"n": "cucumber",
+"a": "Produce",
+"p": "1 cucumber",
+"g": 300,
+"usd": 0.68
+},
+"cumin": {
+"n": "ground cumin",
+"a": "Spices",
+"p": "2.5 oz",
+"g": 71,
+"usd": 1.78
+},
+"dates": {
+"n": "pitted dates",
+"a": "Nuts, seeds & dried fruit",
+"p": "8 oz",
+"g": 227,
+"usd": 3.48
+},
+"dill": {
+"n": "fresh dill",
+"a": "Produce",
+"p": "0.75 oz",
+"g": 21,
+"usd": 1.98
+},
+"dried_figs": {
+"n": "dried figs",
+"a": "Nuts, seeds & dried fruit",
+"p": "7 oz",
+"g": 198,
+"usd": 3.98
+},
+"egg": {
+"n": "eggs",
+"a": "Dairy & eggs",
+"p": "dozen",
+"g": 600,
+"usd": 2.6
+},
+"feta": {
+"n": "feta cheese",
+"a": "Dairy & eggs",
+"p": "6 oz",
+"g": 170,
+"usd": 3.24
+},
+"flour": {
+"n": "all-purpose flour",
+"a": "Baking",
+"p": "5 lb bag",
+"g": 2268,
+"usd": 2.74
+},
+"garlic": {
+"n": "garlic",
+"a": "Produce",
+"p": "3 bulbs",
+"g": 150,
+"usd": 1.47
+},
+"garlic_powder": {
+"n": "garlic powder",
+"a": "Spices",
+"p": "3.4 oz",
+"g": 96,
+"usd": 1.58
+},
+"ginger_ground": {
+"n": "ground ginger",
+"a": "Spices",
+"p": "1.62 oz",
+"g": 46,
+"usd": 1.98
+},
+"greek_yogurt": {
+"n": "plain Greek yogurt",
+"a": "Dairy & eggs",
+"p": "32 oz tub",
+"g": 907,
+"usd": 4.97
+},
+"green_beans": {
+"n": "green beans",
+"a": "Produce",
+"p": "1 lb",
+"g": 454,
+"usd": 2.48
+},
+"honey": {
+"n": "honey",
+"a": "Canned & jarred",
+"p": "12 oz",
+"g": 340,
+"usd": 3.48
+},
+"lemon_juice": {
+"n": "lemons",
+"a": "Produce",
+"p": "1 lemon (about 3 tbsp juice)",
+"g": 45,
+"usd": 0.68
+},
+"lentils": {
+"n": "green or brown lentils",
+"a": "Grains, beans & pasta",
+"p": "1 lb bag",
+"g": 454,
+"usd": 1.48
+},
+"maple_syrup": {
+"n": "pure maple syrup",
+"a": "Canned & jarred",
+"p": "12.5 fl oz",
+"g": 490,
+"usd": 7.48
+},
+"milk": {
+"n": "milk",
+"a": "Dairy & eggs",
+"p": "gallon",
+"g": 3900,
+"usd": 2.8
+},
+"mixed_berries": {
+"n": "frozen mixed berries",
+"a": "Frozen",
+"p": "16 oz bag",
+"g": 454,
+"usd": 3.48
+},
+"nutmeg": {
+"n": "ground nutmeg",
+"a": "Spices",
+"p": "1.1 oz",
+"g": 31,
+"usd": 3.28
+},
+"oats": {
+"n": "old-fashioned oats",
+"a": "Grains, beans & pasta",
+"p": "42 oz canister",
+"g": 1190,
+"usd": 3.82
+},
+"olive_oil": {
+"n": "olive oil",
+"a": "Oils, vinegar & sauces",
+"p": "51 fl oz",
+"g": 1390,
+"usd": 17.52
+},
+"olives": {
+"n": "kalamata olives",
+"a": "Canned & jarred",
+"p": "9.5 oz jar",
+"g": 270,
+"usd": 3.48
+},
+"onion": {
+"n": "yellow onions",
+"a": "Produce",
+"p": "3 lb bag",
+"g": 1360,
+"usd": 2.97
+},
+"orange": {
+"n": "oranges",
+"a": "Produce",
+"p": "1 orange",
+"g": 150,
+"usd": 0.88
+},
+"oregano": {
+"n": "dried oregano",
+"a": "Spices",
+"p": "0.87 oz",
+"g": 25,
+"usd": 1.24
+},
+"orzo": {
+"n": "orzo",
+"a": "Grains, beans & pasta",
+"p": "16 oz box",
+"g": 454,
+"usd": 1.48
+},
+"paprika": {
+"n": "paprika",
+"a": "Spices",
+"p": "2.5 oz",
+"g": 71,
+"usd": 1.28
+},
+"parsley": {
+"n": "fresh parsley",
+"a": "Produce",
+"p": "bunch",
+"g": 60,
+"usd": 0.98
+},
+"peanut_butter": {
+"n": "creamy peanut butter",
+"a": "Canned & jarred",
+"p": "16 oz jar",
+"g": 454,
+"usd": 2.18
+},
+"pear": {
+"n": "pears",
+"a": "Produce",
+"p": "1 lb",
+"g": 454,
+"usd": 1.48
+},
+"pepitas": {
+"n": "pepitas",
+"a": "Nuts, seeds & dried fruit",
+"p": "8 oz",
+"g": 227,
+"usd": 3.98
+},
+"pepper_onion": {
+"n": "frozen pepper & onion blend",
+"a": "Frozen",
+"p": "12 oz bag",
+"g": 340,
+"usd": 1.48
+},
+"pita": {
+"n": "pita bread",
+"a": "Bakery",
+"p": "6 count",
+"g": 340,
+"usd": 2.98
+},
+"pomegranate_juice": {
+"n": "pomegranate juice",
+"a": "Drinks & juice",
+"p": "16 fl oz",
+"g": 473,
+"usd": 4.48
+},
+"potato": {
+"n": "Yukon Gold potatoes",
+"a": "Produce",
+"p": "3 lb bag",
+"g": 1360,
+"usd": 3.97
+},
+"pumpkin": {
+"n": "canned pumpkin",
+"a": "Canned & jarred",
+"p": "15 oz can",
+"g": 425,
+"usd": 1.58
+},
+"quinoa": {
+"n": "quinoa",
+"a": "Grains, beans & pasta",
+"p": "16 oz bag",
+"g": 454,
+"usd": 3.44
+},
+"red_lentils": {
+"n": "red lentils",
+"a": "Grains, beans & pasta",
+"p": "1 lb bag",
+"g": 454,
+"usd": 2.98
+},
+"rice_cooked": {
+"n": "white rice",
+"a": "Grains, beans & pasta",
+"p": "2 lb bag (dry)",
+"g": 2720,
+"usd": 2.14
+},
+"salmon": {
+"n": "salmon fillets",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 9.5
+},
+"salt": {
+"n": "sea salt",
+"a": "Spices",
+"p": "26.5 oz",
+"g": 750,
+"usd": 1.98
+},
+"sesame_oil": {
+"n": "toasted sesame oil",
+"a": "Oils, vinegar & sauces",
+"p": "8.45 fl oz",
+"g": 240,
+"usd": 3.48
+},
+"sesame_seeds": {
+"n": "sesame seeds",
+"a": "Nuts, seeds & dried fruit",
+"p": "1.87 oz",
+"g": 53,
+"usd": 3.48
+},
+"soy_sauce": {
+"n": "soy sauce",
+"a": "Oils, vinegar & sauces",
+"p": "15 fl oz",
+"g": 470,
+"usd": 1.38
+},
+"soy_yogurt": {
+"n": "plain unsweetened soy yogurt",
+"a": "Dairy & eggs",
+"p": "24 oz tub",
+"g": 680,
+"usd": 4.98
+},
+"spinach": {
+"n": "baby spinach",
+"a": "Produce",
+"p": "10 oz",
+"g": 284,
+"usd": 2.98
+},
+"stirfry_veg": {
+"n": "frozen stir-fry vegetables",
+"a": "Frozen",
+"p": "12 oz bag",
+"g": 340,
+"usd": 1.68
+},
+"sugar": {
+"n": "sugar",
+"a": "Baking",
+"p": "4 lb bag",
+"g": 1814,
+"usd": 3.32
+},
+"sweet_potato": {
+"n": "sweet potatoes",
+"a": "Produce",
+"p": "1 lb",
+"g": 454,
+"usd": 1.08
+},
+"tahini": {
+"n": "tahini",
+"a": "Canned & jarred",
+"p": "16 oz jar",
+"g": 454,
+"usd": 6.98
+},
+"tahini_sauce": {
+"n": "lemon-tahini sauce",
+"a": "Make ahead",
+"p": "94 g batch",
+"g": 94.5,
+"usd": 1.41,
+"fixed": 1
+},
+"tofu": {
+"n": "firm tofu",
+"a": "Dairy & eggs",
+"p": "14 oz block",
+"g": 397,
+"usd": 2.28
+},
+"turkey": {
+"n": "ground turkey",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 4.5
+},
+"turmeric": {
+"n": "turmeric",
+"a": "Spices",
+"p": "1.75 oz",
+"g": 50,
+"usd": 2.28
+},
+"tzatziki": {
+"n": "tzatziki",
+"a": "Make ahead",
+"p": "416 g batch",
+"g": 416.0,
+"usd": 2.16,
+"fixed": 1
+},
+"vanilla": {
+"n": "pure vanilla extract",
+"a": "Baking",
+"p": "2 fl oz",
+"g": 59,
+"usd": 6.97
+},
+"veg_broth": {
+"n": "vegetable broth",
+"a": "Canned & jarred",
+"p": "32 oz carton",
+"g": 946,
+"usd": 1.98
+},
+"veg_oil": {
+"n": "vegetable oil",
+"a": "Oils, vinegar & sauces",
+"p": "48 fl oz",
+"g": 1330,
+"usd": 3.98
+},
+"vinegar": {
+"n": "red wine vinegar",
+"a": "Oils, vinegar & sauces",
+"p": "16.9 fl oz",
+"g": 500,
+"usd": 1.98
+},
+"walnuts": {
+"n": "walnuts",
+"a": "Nuts, seeds & dried fruit",
+"p": "8 oz",
+"g": 227,
+"usd": 3.98
+},
+"white_beans": {
+"n": "cannellini beans",
+"a": "Canned & jarred",
+"p": "15.5 oz can",
+"g": 240,
+"usd": 0.86
+},
+"yeast": {
+"n": "active dry yeast",
+"a": "Baking",
+"p": "3 packets",
+"g": 21,
+"usd": 1.48
+},
+"yogurt": {
+"n": "plain yogurt",
+"a": "Dairy & eggs",
+"p": "32 oz tub",
+"g": 907,
+"usd": 2.98
+},
+"zucchini": {
+"n": "zucchini",
+"a": "Produce",
+"p": "1 lb",
+"g": 454,
+"usd": 1.48
+}
+}
+}

@@ -721,7 +721,7 @@ def build(rec_ing, rec_steps, serves):
         if ing.get("opt"): continue
         for j in range(30): tot[j]+=T[ing["k"]][j]*ing["g"]/100
     nut={K[j]: round(tot[j]/serves,3) for j in range(30)}
-    ings=[dict(n=i["n"],q=i["q"],u=i["u"],g=i["g"],f=F.get(i["k"],[])) for i in rec_ing]
+    ings=[dict(n=i["n"],q=i["q"],u=i["u"],g=i["g"],k=i["k"],f=F.get(i["k"],[]),**({"o":1} if i.get("opt") else {})) for i in rec_ing]
     return nut,ings
 
 out = []
@@ -759,6 +759,15 @@ for r in R:
     out.append(doc)
 import os
 json.dump(out,open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","recipes.json"),"w"),indent=0)
+import sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from prices import table, AISLES
+PT=table()
+used={i["k"] for r in out for v in [r]+r.get("vars",[]) for i in v["ing"]}-{"water"}
+missing=used-set(PT)
+assert not missing, missing
+json.dump(dict(updated="December 2026",aisles=AISLES,items={k:PT[k] for k in sorted(used)}),open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","prices.json"),"w"),indent=0)
+def cost(ing,serves): return sum(PT[i["k"]]["usd"]*i["g"]/PT[i["k"]]["g"] for i in ing if i["k"] in PT and not i.get("o"))/serves
+for r in out: print(f'${cost(r["ing"],r["serves"]):.2f}/serving  {r["title"]}')
 for o in out:
     print(o["title"], round(o["nut"]["kcal"]), "kcal", round(o["nut"]["prot"],1),"P")
     for v in o.get("vars",[]): print("   ->",v["label"],v.get("title",""),round(v["nut"]["kcal"]),"kcal",round(v["nut"]["prot"],1),"P")
