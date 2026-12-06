@@ -987,13 +987,13 @@ VARS={
   0:I("olive oil",1,"tbsp",13.5,"olive_oil"),
   7:None,
   8:I("rotisserie chicken, shredded",3,"cup",420,"rotisserie"),
-  15:I("refrigerated pie crusts",2,"",400,"pie_crust")},steps={
+  15:I("refrigerated pie crust",1,"",200,"pie_crust")},steps={
   0:("Soften the onions","Warm {0} in a large skillet over medium heat. Add {1} and {2} and cook, stirring occasionally, until starting to soften, about 5 minutes.",300),
   1:("Add the spices","Add {3}, {4}, {5} and {6} and cook, stirring, about 1 minute.",60),
   2:("Add the eggs","Lower the heat to low, pour in {9} and cook, stirring gently, until just set, 2–3 minutes. Take off the heat and fold in {8}, {10} and {11}.",180),
   3:None,
-  5:("Line the pie plate","Fit 1 of the {15} into a 9-inch pie plate.",0),
-  7:("Top","Lay the second crust over the filling, pinch the edges to seal and cut a few slits in the top.",0),
+  5:("Grease the dish","Brush a 9-inch pie plate with oil.",0),
+  7:("Top","Lay {15} over the filling, tuck the edges in and cut a few slits in the top.",0),
   8:("Bake","Mix the remaining confectioners' sugar and cinnamon and sprinkle over the top. Bake until golden, 30–35 minutes. Let cool briefly before serving.",2100)})],
 "sarde-a-beccafico":[
  dict(k="easy",label="Easy",active=15,total=35,repl={10:I("cans boneless sardines in olive oil, drained",4,"",340,"sardines_canned")},steps={
