@@ -90,6 +90,7 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "breadcrumbs":[395,13.4,5.3,1.2,1,2.1,0.1,2,0,72,4.5,6.2,732,196,183,4.8,43,165,1.5,0,0,0,0.1,6,0.8,0.33,6.6,0.1,111,0],
  "rice_dry":[365,7.1,0.66,0.18,0.21,0.18,0.03,0.15,0,80,1.3,0.12,5,115,28,4.3,25,115,1.1,0,0,0,0.11,0.1,0.58,0.05,4.2,0.16,231,0],
  "coconut_milk":[197,2,21,18.9,0.9,0.2,0,0.2,0,2.8,0,2.8,13,220,18,3.3,46,96,0.7,0,1,0,0.15,0.1,0.02,0,0.6,0.03,14,0],
  "curry_powder":[325,14,14,2.2,5.6,2.6,0.6,2.0,0,58,53,2.8,52,1170,525,19,255,367,4.7,48,0.7,0,22,100,0.18,0.28,3.3,0.1,56,0],
@@ -126,7 +127,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -795,6 +796,22 @@ add("crispy-tofu-veg-quinoa-peanut","Crispy Baked Tofu & Roasted Veg over Quinoa
  ("Assemble","Divide the quinoa between bowls, top with the tofu and vegetables, drizzle with the peanut sauce and finish with {15}.",0)],
  notes="Freezing: freeze the tofu, vegetables and quinoa together and the sauce separately. Reheat the sauce on the stove with a splash of water.")
 
+add("frittata-di-zucchine","Frittata di Zucchine","entrees",4,20,30,"skillet",[
+ I("extra-virgin olive oil, divided",6,"tbsp",81,"olive_oil"),
+ I("large onions, sliced thin",2,"",300,"onion"),
+ I("zucchini, trimmed and chopped",1.25,"lb",567,"zucchini"),
+ I("eggs",5,"",250,"egg"),
+ I("salt and pepper, to taste",None,"",2,"salt"),
+ I("pecorino or Parmesan cheese, grated",3.5,"oz",99,"parmesan"),
+ I("bread crumbs",3,"tbsp",21,"breadcrumbs"),
+ I("chopped fresh parsley",1,"tbsp",4,"parsley")],[
+ ("Soften the onions","Warm half of {0} in a skillet over medium heat. Add {1} and cook, stirring occasionally, until translucent, about 3 minutes.",180),
+ ("Cook the zucchini","Add {2} and cook, stirring occasionally, until tender, about 10 minutes. Take off the heat and let cool.",600),
+ ("Mix the eggs","Whisk {3} in a bowl with salt and pepper. Whisk in {5}, {6} and {7}, then fold in the cooled vegetables.",0),
+ ("Cook the first side","Warm the remaining olive oil in a large skillet over medium-low heat. Add the egg mixture, cover and cook until the bottom is set, 5–8 minutes.",480),
+ ("Flip and finish","Lift one edge to check that the bottom is golden. When it is, put a large plate over the pan, turn the frittata out onto it, then slide it back into the pan. Cook until browned on the other side, 3–4 minutes. Serve right away.",240)],
+ src="The Encyclopedia of Mediterranean",page=137)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -927,7 +944,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

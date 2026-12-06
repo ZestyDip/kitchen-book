@@ -49,6 +49,7 @@ PRICES = {
  "flour":         ("all-purpose flour","Baking","5 lb bag",2268,2.74),
  "sugar":         ("sugar","Baking","4 lb bag",1814,3.32),
  "brown_sugar":   ("brown sugar","Baking","2 lb bag",907,2.24),
+ "breadcrumbs":   ("bread crumbs","Baking","15 oz",425,1.98),
  "baking_powder": ("baking powder","Baking","8.1 oz",230,1.38),
  "baking_soda":   ("baking soda","Baking","1 lb box",454,0.98),
  "cornstarch":    ("cornstarch","Baking","16 oz",454,1.48),

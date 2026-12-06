@@ -10074,6 +10074,161 @@
 ]
 },
 {
+"id": "frittata-di-zucchine",
+"title": "Frittata di Zucchine",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 137,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 6,
+"u": "tbsp",
+"g": 81,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large onions, sliced thin",
+"q": 2,
+"u": "",
+"g": 300,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "zucchini, trimmed and chopped",
+"q": 1.25,
+"u": "lb",
+"g": 567,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "eggs",
+"q": 5,
+"u": "",
+"g": 250,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "pecorino or Parmesan cheese, grated",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 3,
+"u": "tbsp",
+"g": 21,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Soften the onions",
+"x": "Warm half of {0} in a skillet over medium heat. Add {1} and cook, stirring occasionally, until translucent, about 3 minutes.",
+"s": 180
+},
+{
+"t": "Cook the zucchini",
+"x": "Add {2} and cook, stirring occasionally, until tender, about 10 minutes. Take off the heat and let cool.",
+"s": 600
+},
+{
+"t": "Mix the eggs",
+"x": "Whisk {3} in a bowl with salt and pepper. Whisk in {5}, {6} and {7}, then fold in the cooled vegetables.",
+"s": 0
+},
+{
+"t": "Cook the first side",
+"x": "Warm the remaining olive oil in a large skillet over medium-low heat. Add the egg mixture, cover and cook until the bottom is set, 5\u20138 minutes.",
+"s": 480
+},
+{
+"t": "Flip and finish",
+"x": "Lift one edge to check that the bottom is golden. When it is, put a large plate over the pan, turn the frittata out onto it, then slide it back into the pan. Cook until browned on the other side, 3\u20134 minutes. Serve right away.",
+"s": 240
+}
+],
+"notes": "",
+"nut": {
+"kcal": 440.6,
+"prot": 19.995,
+"fat": 33.36,
+"sfa": 8.999,
+"mufa": 19.028,
+"pufa": 3.897,
+"n3": 0.392,
+"n6": 3.36,
+"chol": 249.33,
+"carb": 16.442,
+"fib": 2.962,
+"sug": 7.476,
+"na": 714.702,
+"k": 604.56,
+"ca": 379.28,
+"fe": 2.4,
+"mg": 54.168,
+"p": 380.373,
+"zn": 2.164,
+"vA": 169.618,
+"vC": 32.253,
+"vD": 1.374,
+"vE": 3.825,
+"vK": 35.868,
+"b1": 0.186,
+"b2": 0.538,
+"b3": 1.204,
+"b6": 0.451,
+"fol": 86.725,
+"b12": 0.853
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
