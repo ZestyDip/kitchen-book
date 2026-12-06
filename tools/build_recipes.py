@@ -90,6 +90,12 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "white_wine_vinegar":[19,0.04,0,0,0,0,0,0,0,0.27,0,0,8,39,6,0.45,4,8,0.03,0,0.5,0,0,0,0,0,0,0,0,0],
+ "mustard":[137,6,9,0.5,6,2,0.8,1.2,0,8,4,2,1100,140,90,1.5,50,120,0.6,3,0,0,0.5,1.4,0.1,0.05,0.5,0.06,7,0],
+ "shallot":[72,2.5,0.1,0.02,0.01,0.04,0,0.04,0,16.8,3.2,7.9,12,334,37,1.2,21,60,0.4,60,8,0,0.04,0.8,0.06,0.02,0.2,0.35,34,0],
+ "tarragon":[50,4,1,0.25,0.05,0.5,0.1,0.4,0,8,2,0,10,400,150,4,45,40,0.5,20,10,0,0,0,0.05,0.2,1,0.4,40,0],
+ "fennel":[31,1.2,0.2,0.09,0.07,0.17,0.01,0.16,0,7.3,3.1,3.9,52,414,49,0.73,17,50,0.2,48,12,0,0.58,62.8,0.01,0.03,0.64,0.05,27,0],
+ "smoked_trout":[166,24,7.5,1.6,2.6,2.3,1.5,0.4,62,0,0,0,600,375,40,0.4,30,270,0.6,50,2,10,1.5,0.1,0.1,0.2,6,0.35,15,5.5],
  "squid":[92,15.6,1.4,0.36,0.11,0.52,0.49,0.02,233,3.1,0,0,44,246,32,0.68,33,221,1.5,10,4.7,0,1.2,0,0.02,0.41,2.2,0.06,5,1.3],
  "lime_juice":[25,0.4,0.07,0.01,0.01,0.02,0.01,0.01,0,8.4,0.4,1.7,2,117,14,0.09,8,14,0.08,2,30,0,0.22,0.6,0.02,0.02,0.14,0.04,10,0],
  "chicken_skin_on":[221,16.5,16.6,4.8,6.9,3.6,0.15,3.2,98,0,0,0,84,198,9,0.8,19,163,1.5,25,0,0.1,0.25,1.5,0.08,0.17,4.6,0.29,6,0.4],
@@ -114,7 +120,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -672,6 +678,25 @@ add("garlic-lime-calamari","Garlic & Lime Calamari","entrees",4,10,20,"fish",[
  notes="Made without wine: the book uses 3 tablespoons white wine in step 2. Cleaning squid: p. 199.",
  src="The Encyclopedia of Mediterranean",page=132)
 
+add("spinach-fennel-apple-trout","Spinach, Fennel & Apple Salad with Smoked Trout","entrees",4,15,30,"leaf",[
+ I("white wine vinegar",2,"tbsp",30,"white_wine_vinegar"),
+ I("fresh lemon juice",1,"tbsp",15,"lemon_juice"),
+ I("whole-grain mustard",1,"tbsp",15,"mustard"),
+ I("honey",1,"tsp",7,"honey"),
+ I("extra-virgin olive oil",0.5,"cup",108,"olive_oil"),
+ I("shallot, minced",1,"",40,"shallot"),
+ I("chopped fresh tarragon",2,"tsp",1,"tarragon"),
+ I("salt and pepper, to taste",None,"",2,"salt"),
+ I("baby spinach",4,"cup",120,"spinach"),
+ I("Granny Smith apples, halved, cores removed, sliced thin",2,"",360,"apple"),
+ I("fennel bulb, trimmed, core removed, and sliced thin",1,"",230,"fennel"),
+ I("smoked trout, skin removed, flaked",0.5,"lb",227,"smoked_trout")],[
+ ("Start the vinaigrette","Whisk {0}, {1}, {2} and {3} in a salad bowl.",0),
+ ("Finish the vinaigrette","Slowly drizzle in {4}, whisking constantly, until emulsified. Stir in {5} and {6} and season with salt and pepper.",0),
+ ("Toss","Add {8}, {9} and {10} to the bowl and toss to coat.",0),
+ ("Serve","Plate the salad and top each portion with some of {11}.",0)],
+ src="The Encyclopedia of Mediterranean",page=168)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -797,7 +822,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],
 }
 
 import re

@@ -283,6 +283,13 @@
 "g": 600,
 "usd": 2.6
 },
+"fennel": {
+"n": "fennel bulb",
+"a": "Produce",
+"p": "1 bulb",
+"g": 230,
+"usd": 2.48
+},
 "feta": {
 "n": "feta cheese",
 "a": "Dairy & eggs",
@@ -401,6 +408,13 @@
 "p": "16 oz bag",
 "g": 454,
 "usd": 3.48
+},
+"mustard": {
+"n": "whole-grain mustard",
+"a": "Oils, vinegar & sauces",
+"p": "8 oz jar",
+"g": 227,
+"usd": 2.48
 },
 "nutmeg": {
 "n": "ground nutmeg",
@@ -591,6 +605,20 @@
 "g": 53,
 "usd": 3.48
 },
+"shallot": {
+"n": "shallots",
+"a": "Produce",
+"p": "1 shallot",
+"g": 40,
+"usd": 0.6
+},
+"smoked_trout": {
+"n": "smoked trout",
+"a": "Meat & seafood",
+"p": "8 oz",
+"g": 227,
+"usd": 8.98
+},
 "soy_sauce": {
 "n": "soy sauce",
 "a": "Oils, vinegar & sauces",
@@ -662,6 +690,13 @@
 "usd": 1.41,
 "fixed": 1
 },
+"tarragon": {
+"n": "fresh tarragon",
+"a": "Produce",
+"p": "0.5 oz",
+"g": 14,
+"usd": 2.48
+},
 "tofu": {
 "n": "firm tofu",
 "a": "Dairy & eggs",
@@ -732,6 +767,13 @@
 "p": "15.5 oz can",
 "g": 240,
 "usd": 0.86
+},
+"white_wine_vinegar": {
+"n": "white wine vinegar",
+"a": "Oils, vinegar & sauces",
+"p": "12 fl oz",
+"g": 355,
+"usd": 2.48
 },
 "yeast": {
 "n": "active dry yeast",

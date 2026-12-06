@@ -8383,6 +8383,194 @@
 ]
 },
 {
+"id": "spinach-fennel-apple-trout",
+"title": "Spinach, Fennel & Apple Salad with Smoked Trout",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 168,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "white wine vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "white_wine_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole-grain mustard",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "mustard",
+"f": []
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "shallot, minced",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chopped fresh tarragon",
+"q": 2,
+"u": "tsp",
+"g": 1,
+"k": "tarragon",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "baby spinach",
+"q": 4,
+"u": "cup",
+"g": 120,
+"k": "spinach",
+"f": []
+},
+{
+"n": "Granny Smith apples, halved, cores removed, sliced thin",
+"q": 2,
+"u": "",
+"g": 360,
+"k": "apple",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fennel bulb, trimmed, core removed, and sliced thin",
+"q": 1,
+"u": "",
+"g": 230,
+"k": "fennel",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "smoked trout, skin removed, flaked",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "smoked_trout",
+"f": [
+"fish"
+]
+}
+],
+"steps": [
+{
+"t": "Start the vinaigrette",
+"x": "Whisk {0}, {1}, {2} and {3} in a salad bowl.",
+"s": 0
+},
+{
+"t": "Finish the vinaigrette",
+"x": "Slowly drizzle in {4}, whisking constantly, until emulsified. Stir in {5} and {6} and season with salt and pepper.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Add {8}, {9} and {10} to the bowl and toss to coat.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Plate the salad and top each portion with some of {11}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 420.842,
+"prot": 15.929,
+"fat": 31.967,
+"sfa": 4.745,
+"mufa": 21.464,
+"pufa": 4.406,
+"n3": 1.143,
+"n6": 3.052,
+"chol": 35.185,
+"carb": 20.518,
+"fib": 4.102,
+"sug": 13.848,
+"na": 631.612,
+"k": 746.92,
+"ca": 93.695,
+"fe": 1.903,
+"mg": 58.752,
+"p": 218.145,
+"zn": 0.723,
+"vA": 204.675,
+"vC": 22.358,
+"vD": 5.675,
+"vE": 5.746,
+"vK": 197.939,
+"b1": 0.115,
+"b2": 0.221,
+"b3": 4.117,
+"b6": 0.364,
+"fol": 86.785,
+"b12": 3.121
+},
+"photo": null,
+"cz": [
+"french"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
