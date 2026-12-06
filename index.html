@@ -209,10 +209,10 @@ main{padding-bottom:110px}
   <button class="pill" id="bFilt" aria-label="Filters">Filters <span class="n" id="fn" hidden></span></button>
   <button class="pill" id="bAvoid" aria-label="Avoid list">Avoid <span class="n" id="an" hidden></span></button>
  </div>
- <div class="search"><input id="q" type="search" placeholder="Search dishes or ingredients" autocomplete="off" aria-label="Search recipes"></div>
+ <div class="search"><input id="q" type="search" placeholder="Search dishes, ingredients or sources" autocomplete="off" aria-label="Search recipes"></div>
  <nav class="tabs" id="tabs" aria-label="Sections"></nav>
 </header>
-<main><div class="pickbar" id="pickbar" hidden><span id="pickt"></span><button data-act="pickcancel">Cancel</button></div><p class="hint" id="hint">Loading your recipes…</p><div class="grid" id="list"></div></main>
+<main><div class="pickbar" id="srcbar" hidden><span id="srct"></span><button data-act="srcclear">Show all</button></div><div class="pickbar" id="pickbar" hidden><span id="pickt"></span><button data-act="pickcancel">Cancel</button></div><p class="hint" id="hint">Loading your recipes…</p><div class="grid" id="list"></div></main>
 
 <section class="sheet" id="plan" aria-label="Meal plan"></section>
 <section class="sheet" id="groc" aria-label="Grocery list"></section>
@@ -274,7 +274,7 @@ const czLabel=r=>(r.cz||[]).map(c=>CZ_NAME[c]).filter(Boolean).join(', ');
 const RANGES=[['cal','Calories','max',100,1200,50,' cal','kcal'],['pro','Protein','min',0,60,5,'g','prot'],['carb','Carbs','max',0,120,5,'g','carb'],['fat','Fat','max',0,60,5,'g','fat'],['fib','Fiber','min',0,20,1,'g','fib'],['cost','Price','max',1,10,0.25,'','cost']];
 
 let recipes=[],settings={avoid:{},custom:[],units:'us',plan:[],groc:[],prices:{}},PR={items:{},aisles:[]};
-let cat='all',query='',fCz='',fDiets=new Set(),fR={},openId=null,serv=2,checked=new Set(),cookI=0,timers={},wake=null,actx=null;
+let cat='all',query='',fCz='',fSrc='',fDiets=new Set(),fR={},openId=null,serv=2,checked=new Set(),cookI=0,timers={},wake=null,actx=null;
 RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);
 try{const s=JSON.parse(localStorage.getItem('kb-settings')||'null');if(s)settings=Object.assign(settings,s)}catch(e){}
 ['plan','groc'].forEach(k=>{if(!Array.isArray(settings[k]))settings[k]=[]});if(!settings.prices||typeof settings.prices!=='object')settings.prices={};
@@ -334,6 +334,7 @@ const defServ=r=>r.default||(r.cat==='appendix'?r.serves:2);
 const yuP=r=>r.yu==='tsp'?'teaspoons':(r.yu||'servings');
 const yuS=r=>yuP(r)==='teaspoons'?'teaspoon':yuP(r).replace(/s$/,'');
 const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+const srcName=s=>!s||s==='Claude'?'Made with Claude':s;
 const srcText=r=>!r.src||r.src==='Claude'?'':(r.src+(r.page?', p. '+r.page:''));
 const mins=m=>m>=60?Math.floor(m/60)+' hr'+(m%60?' '+m%60+' min':''):m+' min';
 const photos={};
@@ -348,8 +349,8 @@ const cur=()=>view(recipes.find(x=>x.id===openId),openVar);
 const tkey=ix=>openId+':'+(openVar||'o')+':'+ix;
 
 /* list */
-function passes(v,terms){if(!czMatch(v,fCz))return null;const h=hits(v);if(h.some(x=>x.a.mode==='hide'))return null;
- let sc=0;for(const t of terms){if(v.title.toLowerCase().includes(t)||v.ing.some(i=>i.n.toLowerCase().includes(t)))sc++}
+function passes(v,terms){if(!czMatch(v,fCz))return null;if(fSrc&&(v.src||'Claude')!==fSrc)return null;const sn=srcName(v.src).toLowerCase();const h=hits(v);if(h.some(x=>x.a.mode==='hide'))return null;
+ let sc=0;for(const t of terms){if(v.title.toLowerCase().includes(t)||sn.includes(t)||v.ing.some(i=>i.n.toLowerCase().includes(t)))sc++}
  if(terms.length&&!sc)return null;
  const ds=diets(v);if([...fDiets].some(d=>!ds.includes(d)))return null;
  const n=Object.assign({cost:cost(v)||0},v.nut||{});for(const [k,,mm,lo,hi,,,key] of RANGES){const x=fR[k];if(mm==='max'&&x<hi&&(n[key]||0)>x)return null;if(mm==='min'&&x>lo&&(n[key]||0)<x)return null}
@@ -369,7 +370,7 @@ function renderList(){const {out,terms}=visible();
   <span class="meta">${src}${esc(mins(r.total||0))} · ${Math.round(n.kcal||0)} cal · ${Math.round(n.prot||0)}g protein${cost(r)!=null?' · '+money(cost(r)):''}</span>
   <span class="badges">${vl}${rare?`<span class="b warn">Rarely: ${esc(h.map(x=>x.a.name).join(', '))}</span>`:''}${show.map(d=>`<span class="b">${dName(d)}</span>`).join('')}</span></span></button>`}).join('')
  :`<div class="empty"><div class="ill">${ico('bowl')}</div>Nothing matches. Loosen a filter or the search.</div>`;
- const fc=(fCz?1:0)+fDiets.size+RANGES.filter(r=>fR[r[0]]!==(r[2]==='max'?r[4]:r[3])).length;$('#fn').hidden=!fc;$('#fn').textContent=fc;
+ const fc=(fCz?1:0)+(fSrc?1:0)+fDiets.size+RANGES.filter(r=>fR[r[0]]!==(r[2]==='max'?r[4]:r[3])).length;$('#fn').hidden=!fc;$('#fn').textContent=fc;
  const ac=avoidItems().filter(a=>a.mode!=='off').length;$('#an').hidden=!ac;$('#an').textContent=ac}
 function renderTabs(){$('#tabs').innerHTML=CATS.map(([id,nm,ic])=>`<button class="tab" data-cat="${id}" aria-pressed="${cat===id}"><i style="background:var(--c-${id})">${ico(ic)}</i>${nm}</button>`).join('')}
 
@@ -388,6 +389,7 @@ function renderRecipe(){const r=cur();const el=$('#rs');if(!r){el.classList.remo
  <button class="ph" data-act="photo">${photoUrl(r)?'Change photo':'Add photo'}</button></div>
  <h1 class="rt">${esc(r.title)}</h1>
  <div class="meta">${catName(r.cat)}${czLabel(r)?' · '+esc(czLabel(r)):''} · ${esc(mins(r.active||0))} active · ${esc(mins(r.total||0))} total · ${src}</div>
+ <button class="lnk" data-srcgo="${esc(r.src||'Claude')}">More from ${esc(srcName(r.src))}</button>
  <div class="row"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate)):'Add to meal plan'}</button></div>
  ${vs.length>1?`<div class="row"><span class="seg" role="group" aria-label="Version">${vs.map(v=>`<button data-v="${esc(v.k)}" aria-pressed="${(openVar||'')===v.k}">${esc(v.label)}</button>`).join('')}</span></div>`:''}
  ${h.length?`<div class="row"><span class="b warn">Contains ${esc(h.map(x=>x.a.name).join(', '))}</span></div>`:''}
@@ -427,7 +429,7 @@ function renderCook(){const r=cur();if(!r)return;const s=r.steps[cookI],m=serv/r
 
 /* filters + avoid */
 function renderFilters(){$('#fsheet').innerHTML=`<div class="bar"><button class="ib" data-act="sx" aria-label="Close">←</button><span class="t">Filters</span><button class="pill" data-act="freset">Reset</button></div>
- <div class="wrap">${czSection()}<div class="fs"><h3>Diets</h3><div class="chips">${DIETS.map(([k,n])=>`<button class="chip" data-diet="${k}" aria-pressed="${fDiets.has(k)}">${n}</button>`).join('')}</div></div>
+ <div class="wrap">${czSection()}<div class="fs"><h3>Source</h3><div class="chips"><button class="chip" data-fsrc="" aria-pressed="${!fSrc}">All</button>${[...new Set(recipes.map(r=>r.src||'Claude'))].sort().map(x=>`<button class="chip" data-fsrc="${esc(x)}" aria-pressed="${fSrc===x}">${esc(srcName(x))}</button>`).join('')}</div></div><div class="fs"><h3>Diets</h3><div class="chips">${DIETS.map(([k,n])=>`<button class="chip" data-diet="${k}" aria-pressed="${fDiets.has(k)}">${n}</button>`).join('')}</div></div>
  <div class="fs"><h3>Per serving</h3>${RANGES.map(([k,n,mm,lo,hi,st,u])=>`<div class="rg"><label for="r-${k}">${mm==='max'?'Max':'Min'} ${n.toLowerCase()}</label><output id="o-${k}">${rLabel(k)}</output><input id="r-${k}" type="range" min="${lo}" max="${hi}" step="${st}" value="${fR[k]}" data-r="${k}"></div>`).join('')}</div>
  <button class="btn" data-act="sx" style="width:100%">Show recipes</button></div>`}
 function czCount(f){return recipes.filter(r=>czMatch(r,f)).length}
@@ -453,6 +455,7 @@ function toast(t,undo){const el=$('#toast');undoFn=undo||null;el.innerHTML=esc(t
 function renderNav(){const g=gGroups().length;$('#bnav').innerHTML=[['recipes','Recipes','book'],['plan','Meal plan','cal'],['groc','Groceries','list']].map(([k,n,ic])=>`<button data-nav="${k}" aria-current="${tabView===k}">${ico(ic)}${n}${k==='groc'?`<span class="n"${g?'':' hidden'}>${g}</span>`:''}</button>`).join('')}
 function setView(v){tabView=v;$('#plan').classList.toggle('on',v==='plan');$('#groc').classList.toggle('on',v==='groc');
  if(v==='plan'){renderPlan();$('#plan').scrollTop=0}if(v==='groc'){clearArm=false;renderGroc();$('#groc').scrollTop=0}if(v==='recipes')renderPickbar();renderNav()}
+function renderSrcbar(){const b=$('#srcbar');b.hidden=!fSrc;if(fSrc)$('#srct').textContent='From: '+srcName(fSrc)}
 function renderPickbar(){const b=$('#pickbar');b.hidden=!pendingDate;if(pendingDate)$('#pickt').textContent='Choose a recipe for '+dayLabel(pendingDate)}
 const OVER=['#rs','#cook','#fsheet','#asheet','#psheet','#pick'];
 new MutationObserver(()=>document.body.classList.toggle('over',OVER.some(s=>$(s).classList.contains('on')))).observe(document.body,{subtree:true,attributes:true,attributeFilter:['class']});
@@ -529,6 +532,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing
  if(t.dataset.ing!==undefined){const i=+t.dataset.ing;checked.has(i)?checked.delete(i):checked.add(i);t.classList.toggle('done');return}
  if(t.dataset.tm!==undefined){toggleTimer(+t.dataset.tm);return}
  if(t.dataset.u){settings.units=t.dataset.u;saveSettings();renderRecipe();return}
+ if(t.dataset.fsrc!==undefined){fSrc=t.dataset.fsrc;renderFilters();renderList();renderSrcbar();return}
+ if(t.dataset.srcgo!==undefined){fSrc=t.dataset.srcgo;query='';const si=$('#q');if(si)si.value='';cat='all';closeRecipe();setView('recipes');renderTabs();renderList();renderSrcbar();window.scrollTo(0,0);return}
  if(t.dataset.cz!==undefined){fCz=t.dataset.cz;renderFilters();renderList();return}
  if(t.dataset.diet){const k=t.dataset.diet;fDiets.has(k)?fDiets.delete(k):fDiets.add(k);t.setAttribute('aria-pressed',fDiets.has(k));renderList();return}
  if(t.dataset.av){const id=t.dataset.av,md=t.dataset.md;const c=settings.custom.find(x=>x.id===id);if(c)c.mode=md;else settings.avoid[id]=md;saveSettings();renderAvoid();renderList();return}
@@ -540,6 +545,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing
  if(a==='pick-prev'||a==='pick-next'){pickGroc=$('#pgroc').checked;pickWeek=addDays(pickWeek,a==='pick-prev'?-7:7);renderPick();return}
  if(a==='plan-prev'||a==='plan-next'){planWeek=addDays(planWeek,a==='plan-prev'?-7:7);renderPlan();return}
  if(a==='plan-now'){planWeek=weekStart(new Date());renderPlan();return}
+ if(a==='srcclear'){fSrc='';renderSrcbar();renderList();return}
  if(a==='pickcancel'){pendingDate=null;renderPickbar();setView('plan');return}
  if(a==='gclear'){if(!clearArm){clearArm=true;renderGroc();setTimeout(()=>{if(clearArm){clearArm=false;if(tabView==='groc')renderGroc()}},4000);return}
   clearArm=false;const before=settings.groc.slice();settings.groc=[];saveSettings();renderGroc();toast('Grocery list cleared',()=>{settings.groc=before;saveSettings();renderGroc()});return}
@@ -555,7 +561,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing
  else if(a==='photo')$('#file').click();
  else if(a==='print'){try{window.print()}catch(e){toast('Printing is not available here')}}
  else if(a==='sx'){$('#fsheet').classList.remove('on');$('#asheet').classList.remove('on')}
- else if(a==='freset'){fDiets.clear();fCz='';RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);renderFilters();renderList()}
+ else if(a==='freset'){fDiets.clear();fCz='';fSrc='';renderSrcbar();RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);renderFilters();renderList()}
 });
 $('#bFilt').onclick=()=>{renderFilters();$('#fsheet').classList.add('on');$('#fsheet').scrollTop=0};
 $('#bAvoid').onclick=()=>{renderAvoid();$('#asheet').classList.add('on');$('#asheet').scrollTop=0};
