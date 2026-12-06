@@ -90,6 +90,8 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "squid":[92,15.6,1.4,0.36,0.11,0.52,0.49,0.02,233,3.1,0,0,44,246,32,0.68,33,221,1.5,10,4.7,0,1.2,0,0.02,0.41,2.2,0.06,5,1.3],
+ "lime_juice":[25,0.4,0.07,0.01,0.01,0.02,0.01,0.01,0,8.4,0.4,1.7,2,117,14,0.09,8,14,0.08,2,30,0,0.22,0.6,0.02,0.02,0.14,0.04,10,0],
  "chicken_skin_on":[221,16.5,16.6,4.8,6.9,3.6,0.15,3.2,98,0,0,0,84,198,9,0.8,19,163,1.5,25,0,0.1,0.25,1.5,0.08,0.17,4.6,0.29,6,0.4],
  "white_wine":[82,0.1,0,0,0,0,0,0,0,2.6,0,1,5,71,9,0.27,10,18,0.12,0,0,0,0,0.4,0.005,0.015,0.1,0.05,1,0],
  "dried_apricots":[241,3.4,0.5,0.02,0.07,0.07,0,0.07,0,62.6,7.3,53.4,10,1162,55,2.7,32,71,0.39,180,1,0,4.3,3.1,0.015,0.07,2.6,0.14,10,0],
@@ -112,7 +114,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -654,6 +656,22 @@ add("chicken-tagine-couscous","Chicken Tagine with Warm Couscous Salad","entrees
  notes="Made without wine: the book uses ½ cup white wine in step 3. Warm Couscous Salad: p. 377. Homemade chicken stock: p. 482.",
  src="The Encyclopedia of Mediterranean",page=130)
 
+add("garlic-lime-calamari","Garlic & Lime Calamari","entrees",4,10,20,"fish",[
+ I("squid, cleaned (see p. 199) and sliced into rings",1.5,"lb",680,"squid"),
+ I("extra-virgin olive oil",2,"tbsp",27,"olive_oil"),
+ I("unsalted butter",1,"tbsp",14,"butter"),
+ I("garlic cloves, chopped",10,"",30,"garlic"),
+ I("vegetable stock",3,"tbsp",45,"veg_broth"),
+ I("limes, juiced",1.5,"",45,"lime_juice"),
+ I("salt and pepper, to taste",None,"",2,"salt"),
+ I("pinch of cayenne pepper",None,"",0.2,"cayenne"),
+ I("chopped fresh dill",3,"tbsp",2,"dill")],[
+ ("Make the garlic butter","Pat {0} dry and set aside. Warm {1} and {2} in a large cast-iron skillet over medium-high heat. When the butter starts to foam, add {3} and cook, stirring constantly, until fragrant, about 1 minute.",60),
+ ("Cook the squid","Add the squid and cook for 2 minutes. Stir in {4} and {5} and cook 30 seconds more, until warmed through. Remove from the heat.",150),
+ ("Finish","Season with salt and pepper and stir in the {7} and {8}.",0)],
+ notes="Made without wine: the book uses 3 tablespoons white wine in step 2. Cleaning squid: p. 199.",
+ src="The Encyclopedia of Mediterranean",page=132)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -779,7 +797,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],
 }
 
 import re

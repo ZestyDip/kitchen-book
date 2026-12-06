@@ -8229,6 +8229,160 @@
 ]
 },
 {
+"id": "garlic-lime-calamari",
+"title": "Garlic & Lime Calamari",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 20,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 132,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "squid, cleaned (see p. 199) and sliced into rings",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "squid",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "unsalted butter",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "garlic cloves, chopped",
+"q": 10,
+"u": "",
+"g": 30,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "vegetable stock",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "limes, juiced",
+"q": 1.5,
+"u": "",
+"g": 45,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "pinch of cayenne pepper",
+"q": null,
+"u": "",
+"g": 0.2,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "chopped fresh dill",
+"q": 3,
+"u": "tbsp",
+"g": 2,
+"k": "dill",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Make the garlic butter",
+"x": "Pat {0} dry and set aside. Warm {1} and {2} in a large cast-iron skillet over medium-high heat. When the butter starts to foam, add {3} and cook, stirring constantly, until fragrant, about 1 minute.",
+"s": 60
+},
+{
+"t": "Cook the squid",
+"x": "Add the squid and cook for 2 minutes. Stir in {4} and {5} and cook 30 seconds more, until warmed through. Remove from the heat.",
+"s": 150
+},
+{
+"t": "Finish",
+"x": "Season with salt and pepper and stir in the {7} and {8}.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses 3 tablespoons white wine in step 2. Cleaning squid: p. 199.",
+"nut": {
+"kcal": 256.089,
+"prot": 27.121,
+"fat": 12.039,
+"sfa": 3.356,
+"mufa": 5.86,
+"pufa": 1.726,
+"n3": 0.898,
+"n6": 0.815,
+"chol": 403.625,
+"carb": 8.857,
+"fib": 0.227,
+"sug": 0.319,
+"na": 303.555,
+"k": 469.332,
+"ca": 72.029,
+"fe": 1.382,
+"mg": 59.526,
+"p": 390.404,
+"zn": 2.655,
+"vA": 47.511,
+"vC": 14.153,
+"vD": 0.0,
+"vE": 3.138,
+"vK": 4.53,
+"b1": 0.052,
+"b2": 0.712,
+"b3": 3.833,
+"b6": 0.203,
+"fol": 10.871,
+"b12": 2.216
+},
+"photo": null,
+"cz": [
+"greek"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

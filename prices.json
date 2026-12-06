@@ -367,6 +367,13 @@
 "g": 454,
 "usd": 1.48
 },
+"lime_juice": {
+"n": "limes",
+"a": "Produce",
+"p": "1 lime (about 2 tbsp juice)",
+"g": 30,
+"usd": 0.33
+},
 "maple_syrup": {
 "n": "pure maple syrup",
 "a": "Canned & jarred",
@@ -611,6 +618,13 @@
 "p": "10 oz",
 "g": 284,
 "usd": 2.98
+},
+"squid": {
+"n": "squid / calamari, cleaned",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 6.98
 },
 "stirfry_veg": {
 "n": "frozen stir-fry vegetables",

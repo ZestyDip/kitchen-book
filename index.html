@@ -486,7 +486,7 @@ function gGroups(){const map=new Map();for(const it of settings.groc){const key=
  return [...map.entries()].map(([key,items])=>{const k=items[0].k;const pi=k&&PR.items[k];return{key,items,name:pi?pi.n:items[0].n,aisle:pi?pi.a:'Other'}})}
 function gAmount(g){const by={};let grams=0;for(const it of g.items){grams+=it.g||0;if(it.q==null)continue;const u=it.u||'';if(!by[u])by[u]={q:0,g:0,u,f:it.f};by[u].q+=it.q;by[u].g+=it.g||0}
  const parts=Object.values(by).map(x=>amt(x,1)).filter(Boolean);
- if(g.items[0].k==='lemon_juice'&&grams){const n=Math.max(1,Math.ceil(grams/45));return n+' lemon'+(n>1?'s':'')+(parts.length?' ('+parts.join(' + ')+' juice)':'')}
+ if((g.items[0].k==='lemon_juice'||g.items[0].k==='lime_juice')&&grams){const lm=g.items[0].k==='lime_juice';const n=Math.max(1,Math.ceil(grams/(lm?30:45)));return n+(lm?' lime':' lemon')+(n>1?'s':'')}
  const k0=g.items[0].k;if(k0==='garlic')return parts.map(x=>/^[\d⅛¼⅓⅜½⅝⅔¾⅞]+$/.test(x)?x+(x==='1'?' clove':' cloves'):x).join(' + ');if(k0==='rice_cooked'&&parts.length)return parts.join(' + ')+' cooked';
  return parts.join(' + ')}
 function renderGroc(){const gs=gGroups();const order=PR.aisles&&PR.aisles.length?PR.aisles:['Other'];
