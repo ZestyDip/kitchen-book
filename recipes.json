@@ -19155,6 +19155,774 @@
 ]
 },
 {
+"id": "shakshuka-book",
+"title": "Shakshuka",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 60,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 100,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "green bell peppers, stems and seeds removed, chopped",
+"q": 2,
+"u": "",
+"g": 240,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "coriander",
+"q": 1,
+"u": "tsp",
+"g": 1.8,
+"k": "coriander",
+"f": []
+},
+{
+"n": "sweet paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "turmeric",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "turmeric",
+"f": []
+},
+{
+"n": "pinch of red pepper flakes",
+"q": null,
+"u": "",
+"g": 0.2,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "ripe tomatoes, chopped",
+"q": 5,
+"u": "",
+"g": 615,
+"k": "tomato",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "eggs",
+"q": 6,
+"u": "",
+"g": 300,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "crumbled feta cheese",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "feta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "chopped fresh parsley, for garnish",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "parsley",
+"f": []
+},
+{
+"n": "chopped fresh mint, for garnish",
+"q": 0.25,
+"u": "cup",
+"g": 5,
+"k": "mint",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Soften the vegetables",
+"x": "Warm {0} in a large cast-iron skillet over medium heat. Add {1} and cook, stirring occasionally, until softened, about 5 minutes. Add {2} and cook, stirring occasionally, until softened, about 5 minutes.",
+"s": 600
+},
+{
+"t": "Add the spices and tomatoes",
+"x": "Add {3}, {4}, {5}, {6}, {7}, the red pepper flakes and {9} and cook, stirring constantly, for 1 minute. Add {10} and bring to a boil. Lower the heat, cover and simmer for 15 minutes.",
+"s": 960
+},
+{
+"t": "Reduce",
+"x": "Uncover and cook until the sauce has reduced slightly, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Add the eggs",
+"x": "Season with salt and pepper. Use the back of a wooden spoon to make a well for each egg. Crack {12} into the wells and sprinkle {13} over the top.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Lower the heat to a simmer, cover and cook until the egg whites are set, 6\u20138 minutes. Garnish with {14} and {15}.",
+"s": 420
+}
+],
+"notes": "",
+"nut": {
+"kcal": 340.664,
+"prot": 17.915,
+"fat": 22.707,
+"sfa": 8.971,
+"mufa": 9.604,
+"pufa": 2.629,
+"n3": 0.255,
+"n6": 2.215,
+"chol": 312.375,
+"carb": 17.689,
+"fib": 4.74,
+"sug": 10.629,
+"na": 844.644,
+"k": 811.538,
+"ca": 274.449,
+"fe": 3.748,
+"mg": 54.452,
+"p": 354.493,
+"zn": 2.734,
+"vA": 365.418,
+"vC": 107.44,
+"vD": 1.65,
+"vE": 4.208,
+"vK": 83.198,
+"b1": 0.209,
+"b2": 0.783,
+"b3": 2.388,
+"b6": 0.672,
+"fol": 111.665,
+"b12": 1.301
+},
+"photo": null,
+"cz": [
+"north-african"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "frozen pepper & onion blend",
+"q": 3,
+"u": "cup",
+"g": 340,
+"k": "pepper_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "coriander",
+"q": 1,
+"u": "tsp",
+"g": 1.8,
+"k": "coriander",
+"f": []
+},
+{
+"n": "sweet paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "turmeric",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "turmeric",
+"f": []
+},
+{
+"n": "pinch of red pepper flakes",
+"q": null,
+"u": "",
+"g": 0.2,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "canned diced tomatoes, undrained",
+"q": 1,
+"u": "can (28 oz)",
+"g": 794,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "eggs",
+"q": 6,
+"u": "",
+"g": 300,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "crumbled feta cheese",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "feta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "chopped fresh parsley, for garnish",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "parsley",
+"f": []
+},
+{
+"n": "chopped fresh mint, for garnish",
+"q": 0.25,
+"u": "cup",
+"g": 5,
+"k": "mint",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Soften the vegetables",
+"x": "Warm {0} in a large cast-iron skillet over medium heat. Add {1} straight from frozen and cook, stirring occasionally, until softened and most of the moisture is gone, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Add the spices and tomatoes",
+"x": "Add {2}, {3}, {4}, {5}, {6}, the red pepper flakes and {8} and cook, stirring constantly, for 1 minute. Add {9} and bring to a boil. Lower the heat, cover and simmer for 15 minutes.",
+"s": 960
+},
+{
+"t": "Reduce",
+"x": "Uncover and cook until the sauce has reduced slightly, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Add the eggs",
+"x": "Season with salt and pepper. Use the back of a wooden spoon to make a well for each egg. Crack {11} into the wells and sprinkle {12} over the top.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Lower the heat to a simmer, cover and cook until the egg whites are set, 6\u20138 minutes. Garnish with {13} and {14}.",
+"s": 420
+}
+],
+"nut": {
+"kcal": 375.587,
+"prot": 19.681,
+"fat": 22.991,
+"sfa": 9.004,
+"mufa": 9.637,
+"pufa": 2.724,
+"n3": 0.255,
+"n6": 2.29,
+"chol": 312.375,
+"carb": 25.979,
+"fib": 6.621,
+"sug": 15.26,
+"na": 1094.906,
+"k": 1024.541,
+"ca": 326.128,
+"fe": 5.907,
+"mg": 76.972,
+"p": 380.414,
+"zn": 3.003,
+"vA": 366.968,
+"vC": 103.404,
+"vD": 1.65,
+"vE": 5.844,
+"vK": 76.56,
+"b1": 0.305,
+"b2": 0.851,
+"b3": 3.852,
+"b6": 0.842,
+"fol": 113.697,
+"b12": 1.301
+},
+"active": 15,
+"total": 40
+}
+]
+},
+{
+"id": "spaghetti-allo-scoglio",
+"title": "Spaghetti allo Scoglio",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 120,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 101,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "clams, rinsed well",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "clams",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "mussels, rinsed well and debearded",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "mussels",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "squid, cleaned (see p. 199) and cut into rings",
+"q": 10,
+"u": "oz",
+"g": 283,
+"k": "squid",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "vegetable stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "cherry tomatoes, halved",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "shrimp, deveined",
+"q": 10,
+"u": "oz",
+"g": 283,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "spaghetti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Flavour the oil",
+"x": "Warm half of {0} in a large skillet over medium heat. Add 1 garlic clove and cook, stirring occasionally, for 2 minutes.",
+"s": 120
+},
+{
+"t": "Steam the shellfish",
+"x": "Add {2} and {3}, raise the heat to medium-high and cover. Cook until most have opened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Pick the meat",
+"x": "Throw out any that stay closed. Lift out the rest, take the meat out of most of the shells and set it aside, keeping some in their shells for garnish. Strain the liquid in the pan and set it aside.",
+"s": 0
+},
+{
+"t": "Cook the squid",
+"x": "Add the remaining olive oil and warm it over medium heat. Cook the other garlic clove, stirring occasionally, for 2 minutes. Add {4}, season lightly with salt and cook for 2 minutes.",
+"s": 240
+},
+{
+"t": "Add the stock and tomatoes",
+"x": "Add {6} and cook until it has evaporated. Remove and discard the garlic, add {7} and cook for 5 minutes.",
+"s": 300
+},
+{
+"t": "Cook the shrimp",
+"x": "Add {8} and cook until pink, 2\u20133 minutes. Peel the shrimp, pressing on the heads to release their juices, and keep the juices.",
+"s": 180
+},
+{
+"t": "Combine",
+"x": "Return the shrimp, their juices, the mussels and the clams to the sauce. Season with salt and take off the heat.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, salt it, return to a full boil and add {9}. Cook until very al dente, drain and add to the skillet.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Toss the pasta and sauce over medium-high heat, gradually adding the saved shellfish liquid, until the pasta is al dente. Garnish with parsley and the shellfish in their shells.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses 1 cup dry white wine in step 5. Cleaning squid: p. 199.",
+"nut": {
+"kcal": 731.6,
+"prot": 46.61,
+"fat": 18.133,
+"sfa": 2.786,
+"mufa": 10.509,
+"pufa": 2.971,
+"n3": 0.836,
+"n6": 2.022,
+"chol": 259.222,
+"carb": 92.98,
+"fib": 4.147,
+"sug": 4.304,
+"na": 921.375,
+"k": 847.615,
+"ca": 113.9,
+"fe": 7.404,
+"mg": 118.525,
+"p": 653.63,
+"zn": 4.637,
+"vA": 102.635,
+"vC": 14.758,
+"vD": 0.0,
+"vE": 4.093,
+"vK": 27.726,
+"b1": 1.193,
+"b2": 0.955,
+"b3": 11.761,
+"b6": 0.348,
+"fol": 306.923,
+"b12": 11.979
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "frozen seafood mix (squid, mussels, shrimp, scallops), thawed",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "seafood_mix",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "vegetable stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "cherry tomatoes, halved",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Flavour the oil",
+"x": "Warm {0} in a large skillet over medium heat. Add {1} and cook, stirring occasionally, for 2 minutes.",
+"s": 120
+},
+{
+"t": "Cook the seafood",
+"x": "Add {2}, season lightly with salt and cook for 3 minutes.",
+"s": 180
+},
+{
+"t": "Add the stock and tomatoes",
+"x": "Add {4} and simmer until mostly evaporated. Remove and discard the garlic, add {5} and cook for 5 minutes.",
+"s": 300
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, salt it and cook {6} until very al dente. Save \u00bd cup of the pasta water, then drain and add the pasta to the skillet.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Toss over medium-high heat, adding splashes of the pasta water, until the pasta is al dente. Garnish with parsley.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 697.27,
+"prot": 40.839,
+"fat": 17.393,
+"sfa": 2.723,
+"mufa": 10.42,
+"pufa": 2.78,
+"n3": 0.636,
+"n6": 2.033,
+"chol": 204.0,
+"carb": 91.936,
+"fib": 4.147,
+"sug": 4.304,
+"na": 1069.455,
+"k": 790.73,
+"ca": 101.795,
+"fe": 6.622,
+"mg": 125.863,
+"p": 568.19,
+"zn": 3.722,
+"vA": 71.96,
+"vC": 10.332,
+"vD": 0.0,
+"vE": 3.98,
+"vK": 27.771,
+"b1": 1.08,
+"b2": 0.64,
+"b3": 11.88,
+"b6": 0.384,
+"fol": 302.285,
+"b12": 5.1
+},
+"active": 20,
+"total": 30
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

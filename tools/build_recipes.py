@@ -90,6 +90,7 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "clams":[86,14.7,1,0.1,0.1,0.3,0.2,0,30,3,0,0,601,46,46,1.6,1,198,1.3,90,0,0,0.3,0.2,0.15,0.2,1.8,0.06,5,11.3],
  "hemp_seeds":[553,31.6,48.8,4.6,5.4,38.1,8.7,28.7,0,8.7,4,1.5,5,1200,70,7.9,700,1650,9.9,1,0.5,0,0.8,0,1.3,0.29,9.2,0.6,110,0],
  "sunflower_seeds":[582,19.3,49.8,5.2,9.5,32.9,0.07,32.8,0,24.1,11.1,2.7,3,850,70,3.8,129,1155,5.3,1,1.4,0,26.1,2.7,0.1,0.25,7,0.8,237,0],
  "onion_powder":[341,10.4,1,0.2,0.2,0.3,0,0.3,0,79,15.2,6.6,73,985,384,3.9,122,321,2.3,0,23.4,0,0.3,4,0.46,0.08,0.3,0.7,165,0],
@@ -188,7 +189,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"hemp_seeds":["nut"],"sunflower_seeds":["nut"],"onion_powder":["fodmap"],"gnocchi":["grain","gluten"],"mozzarella":["dairy"],"crab":["shellfish"],"angel_hair":["grain","gluten","fodmap"],"mackerel":["fish"],"prosciutto":["meat"],"peas_frozen":["legume"],"ground_pork":["meat"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"clams":["shellfish"],"hemp_seeds":["nut"],"sunflower_seeds":["nut"],"onion_powder":["fodmap"],"gnocchi":["grain","gluten"],"mozzarella":["dairy"],"crab":["shellfish"],"angel_hair":["grain","gluten","fodmap"],"mackerel":["fish"],"prosciutto":["meat"],"peas_frozen":["legume"],"ground_pork":["meat"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -1448,6 +1449,54 @@ add("ras-el-hanout","Ras el Hanout","appendix",9,5,5,"jar",[
  ("Mix","Stir everything together in a bowl. Use right away or store in an airtight container.",0)],
  yu="tsp",src="The Encyclopedia of Mediterranean",page=505)
 
+add("shakshuka-book","Shakshuka","entrees",4,30,60,"skillet",[
+ I("extra-virgin olive oil",2,"tbsp",27,"olive_oil"),
+ I("onion, chopped",1,"",110,"onion"),
+ I("green bell peppers, stems and seeds removed, chopped",2,"",240,"bell_pepper"),
+ I("garlic cloves, minced",2,"",6,"garlic"),
+ I("coriander",1,"tsp",1.8,"coriander"),
+ I("sweet paprika",1,"tsp",2.3,"paprika"),
+ I("cumin",0.5,"tsp",1,"cumin"),
+ I("turmeric",1,"tsp",3,"turmeric"),
+ I("pinch of red pepper flakes",None,"",0.2,"cayenne"),
+ I("tomato paste",2,"tbsp",32,"tomato_paste"),
+ I("ripe tomatoes, chopped",5,"",615,"tomato"),
+ I("salt and pepper, to taste",None,"",3,"salt"),
+ I("eggs",6,"",300,"egg"),
+ I("crumbled feta cheese",1,"cup",150,"feta"),
+ I("chopped fresh parsley, for garnish",0.25,"cup",15,"parsley"),
+ I("chopped fresh mint, for garnish",0.25,"cup",5,"mint")],[
+ ("Soften the vegetables","Warm {0} in a large cast-iron skillet over medium heat. Add {1} and cook, stirring occasionally, until softened, about 5 minutes. Add {2} and cook, stirring occasionally, until softened, about 5 minutes.",600),
+ ("Add the spices and tomatoes","Add {3}, {4}, {5}, {6}, {7}, the red pepper flakes and {9} and cook, stirring constantly, for 1 minute. Add {10} and bring to a boil. Lower the heat, cover and simmer for 15 minutes.",960),
+ ("Reduce","Uncover and cook until the sauce has reduced slightly, about 5 minutes.",300),
+ ("Add the eggs","Season with salt and pepper. Use the back of a wooden spoon to make a well for each egg. Crack {12} into the wells and sprinkle {13} over the top.",0),
+ ("Cook","Lower the heat to a simmer, cover and cook until the egg whites are set, 6–8 minutes. Garnish with {14} and {15}.",420)],
+ src="The Encyclopedia of Mediterranean",page=100)
+
+add("spaghetti-allo-scoglio","Spaghetti allo Scoglio","entrees",4,60,120,"bowl",[
+ I("extra-virgin olive oil, divided",0.25,"cup",54,"olive_oil"),
+ I("garlic cloves",2,"",6,"garlic"),
+ I("clams, rinsed well",2,"lb",907,"clams",ng=136),
+ I("mussels, rinsed well and debearded",2,"lb",907,"mussels",ng=225),
+ I("squid, cleaned (see p. 199) and cut into rings",10,"oz",283,"squid"),
+ I("salt, to taste",None,"",3,"salt"),
+ I("vegetable stock",1,"cup",240,"veg_broth"),
+ I("cherry tomatoes, halved",1,"cup",150,"cherry_tomatoes"),
+ I("shrimp, deveined",10,"oz",283,"shrimp",ng=170),
+ I("spaghetti",1,"lb",454,"spaghetti"),
+ I("fresh parsley, chopped, for garnish",None,"",4,"parsley")],[
+ ("Flavour the oil","Warm half of {0} in a large skillet over medium heat. Add 1 garlic clove and cook, stirring occasionally, for 2 minutes.",120),
+ ("Steam the shellfish","Add {2} and {3}, raise the heat to medium-high and cover. Cook until most have opened, about 5 minutes.",300),
+ ("Pick the meat","Throw out any that stay closed. Lift out the rest, take the meat out of most of the shells and set it aside, keeping some in their shells for garnish. Strain the liquid in the pan and set it aside.",0),
+ ("Cook the squid","Add the remaining olive oil and warm it over medium heat. Cook the other garlic clove, stirring occasionally, for 2 minutes. Add {4}, season lightly with salt and cook for 2 minutes.",240),
+ ("Add the stock and tomatoes","Add {6} and cook until it has evaporated. Remove and discard the garlic, add {7} and cook for 5 minutes.",300),
+ ("Cook the shrimp","Add {8} and cook until pink, 2–3 minutes. Peel the shrimp, pressing on the heads to release their juices, and keep the juices.",180),
+ ("Combine","Return the shrimp, their juices, the mussels and the clams to the sauce. Season with salt and take off the heat.",0),
+ ("Cook the pasta","Bring a large saucepan of water to a boil, salt it, return to a full boil and add {9}. Cook until very al dente, drain and add to the skillet.",0),
+ ("Finish","Toss the pasta and sauce over medium-high heat, gradually adding the saved shellfish liquid, until the pasta is al dente. Garnish with parsley and the shellfish in their shells.",0)],
+ notes="Made without wine: the book uses 1 cup dry white wine in step 5. Cleaning squid: p. 199.",
+ src="The Encyclopedia of Mediterranean",page=101)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -1487,6 +1536,18 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"shakshuka-book":[
+ dict(k="easy",label="Easy",active=15,total=40,repl={1:None,2:I("frozen pepper & onion blend",3,"cup",340,"pepper_onion"),10:I("canned diced tomatoes, undrained",1,"can (28 oz)",794,"diced_tomatoes")},steps={
+  0:("Soften the vegetables","Warm {0} in a large cast-iron skillet over medium heat. Add {2} straight from frozen and cook, stirring occasionally, until softened and most of the moisture is gone, about 8 minutes.",480)})],
+"spaghetti-allo-scoglio":[
+ dict(k="easy",label="Easy",active=20,total=30,repl={2:None,3:None,4:I("frozen seafood mix (squid, mussels, shrimp, scallops), thawed",1.5,"lb",680,"seafood_mix"),8:None},steps={
+  0:("Flavour the oil","Warm {0} in a large skillet over medium heat. Add {1} and cook, stirring occasionally, for 2 minutes.",120),
+  1:None,2:None,
+  3:("Cook the seafood","Add {4}, season lightly with salt and cook for 3 minutes.",180),
+  4:("Add the stock and tomatoes","Add {6} and simmer until mostly evaporated. Remove and discard the garlic, add {7} and cook for 5 minutes.",300),
+  5:None,6:None,
+  7:("Cook the pasta","Bring a large saucepan of water to a boil, salt it and cook {9} until very al dente. Save ½ cup of the pasta water, then drain and add the pasta to the skillet.",0),
+  8:("Finish","Toss over medium-high heat, adding splashes of the pasta water, until the pasta is al dente. Garnish with parsley.",0)})],
 "spaghetti-alla-puttanesca":[
  dict(k="easy",label="Easy",active=10,total=20,repl={0:I("canned diced tomatoes, undrained",1,"can (14.5 oz)",411,"diced_tomatoes")},steps={0:None,
   3:("Simmer","Add {0} and half of the parsley and simmer, stirring occasionally, until slightly thickened, about 10 minutes.",600)})],
@@ -1697,7 +1758,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

@@ -20,6 +20,7 @@ PRICES = {
  "mackerel":      ("whole mackerel","Meat & seafood","1 lb",454,5.98),
  "prosciutto":    ("prosciutto","Meat & seafood","3 oz pack",85,3.98),
  "crab":          ("lump crabmeat (pasteurized)","Meat & seafood","16 oz tub",454,24.98),
+ "clams":         ("fresh clams","Meat & seafood","2 lb bag",907,9.98),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
