@@ -22895,6 +22895,521 @@
 ]
 },
 {
+"id": "paella-book",
+"title": "Paella",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 90,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 116,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "boneless, skinless chicken thighs, chopped into 1-inch cubes",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "chicken_thigh",
+"f": [
+"poultry"
+]
+},
+{
+"n": "chorizo, chopped",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "chorizo",
+"f": [
+"meat"
+]
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red bell pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 6,
+"u": "",
+"g": 18,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "can of diced tomatoes, drained",
+"q": 1,
+"u": "(14 oz)",
+"g": 280,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "bomba rice",
+"q": 2,
+"u": "cup",
+"g": 400,
+"k": "bomba",
+"f": [
+"grain"
+]
+},
+{
+"n": "chicken stock (see p. 482)",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "chicken stock (in place of wine)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "saffron",
+"q": 0.5,
+"u": "tsp",
+"g": 0.4,
+"k": "saffron",
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "bay leaves",
+"q": 2,
+"u": "",
+"g": 0.4,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "mussels, rinsed well and debearded",
+"q": 16,
+"u": "",
+"g": 480,
+"k": "mussels",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "jumbo shrimp, shells removed, deveined",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+},
+{
+"n": "lemon wedges, for serving",
+"q": null,
+"u": "",
+"g": 30,
+"k": "lemon_juice",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Brown the chicken",
+"x": "Preheat the oven to 350\u00b0F. Warm {0} in a Dutch oven over medium-high heat. Add {1} and cook until browned all over, about 6 minutes, stirring as needed. Lift the chicken out with a slotted spoon and put it in a bowl.",
+"s": 360
+},
+{
+"t": "Brown the chorizo",
+"x": "Add {2} to the pot and cook, stirring occasionally, until browned all over, about 6 minutes. Move it to the bowl with the chicken.",
+"s": 360
+},
+{
+"t": "Vegetables",
+"x": "Add {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4} and cook, stirring occasionally, for 3 minutes.",
+"s": 480
+},
+{
+"t": "Garlic, tomatoes and rice",
+"x": "Add {5} and cook, stirring often, for 1 minute. Stir in {6} and cook until the mixture thickens slightly, about 3 minutes. Add {7} and cook for 2 minutes.",
+"s": 360
+},
+{
+"t": "Add the liquid",
+"x": "Stir in {8}, {9}, {10}, {11} and {12} and bring to a boil, stirring often. Return the chicken and chorizo to the pot, season with salt and pepper, cover and put it in the oven.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until all the liquid has evaporated, about 15 minutes, stirring occasionally.",
+"s": 900
+},
+{
+"t": "Add the seafood",
+"x": "Take the pot out of the oven and put {14} and {15} on top of the rice, with the mussels hinge down. Cover and return to the oven. Bake until the shrimp is cooked through and most of the mussels have opened, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Serve",
+"x": "Take the paella out of the oven and throw out the bay leaves and any mussels that didn't open. Garnish with {16} and serve with {17}.",
+"s": 0
+}
+],
+"notes": "The book says this serves 4 to 6. Made without wine: the book uses \u00bd cup white wine in step 5.",
+"nut": {
+"kcal": 1113.607,
+"prot": 87.178,
+"fat": 41.014,
+"sfa": 12.465,
+"mufa": 19.744,
+"pufa": 5.274,
+"n3": 0.619,
+"n6": 4.493,
+"chol": 409.735,
+"carb": 95.127,
+"fib": 4.112,
+"sug": 6.59,
+"na": 2089.481,
+"k": 1749.286,
+"ca": 180.848,
+"fe": 9.82,
+"mg": 139.424,
+"p": 964.374,
+"zn": 8.824,
+"vA": 119.481,
+"vC": 52.062,
+"vD": 0.489,
+"vE": 4.728,
+"vK": 27.936,
+"b1": 1.293,
+"b2": 0.798,
+"b3": 20.75,
+"b6": 1.807,
+"fol": 294.162,
+"b12": 7.279
+},
+"photo": null,
+"cz": [
+"spanish"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "boneless, skinless chicken thighs, chopped into 1-inch cubes",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "chicken_thigh",
+"f": [
+"poultry"
+]
+},
+{
+"n": "chorizo, chopped",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "chorizo",
+"f": [
+"meat"
+]
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red bell pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 6,
+"u": "",
+"g": 18,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "can of diced tomatoes, drained",
+"q": 1,
+"u": "(14 oz)",
+"g": 280,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "arborio rice",
+"q": 2,
+"u": "cup",
+"g": 400,
+"k": "arborio",
+"f": [
+"grain"
+]
+},
+{
+"n": "chicken stock (see p. 482)",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "chicken stock (in place of wine)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "saffron",
+"q": 0.5,
+"u": "tsp",
+"g": 0.4,
+"k": "saffron",
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "bay leaves",
+"q": 2,
+"u": "",
+"g": 0.4,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "mussels, rinsed well and debearded",
+"q": 16,
+"u": "",
+"g": 480,
+"k": "mussels",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "jumbo shrimp, shells removed, deveined",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+},
+{
+"n": "lemon wedges, for serving",
+"q": null,
+"u": "",
+"g": 30,
+"k": "lemon_juice",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Brown the chicken",
+"x": "Preheat the oven to 350\u00b0F. Warm {0} in a Dutch oven over medium-high heat. Add {1} and cook until browned all over, about 6 minutes, stirring as needed. Lift the chicken out with a slotted spoon and put it in a bowl.",
+"s": 360
+},
+{
+"t": "Brown the chorizo",
+"x": "Add {2} to the pot and cook, stirring occasionally, until browned all over, about 6 minutes. Move it to the bowl with the chicken.",
+"s": 360
+},
+{
+"t": "Vegetables",
+"x": "Add {3} and cook, stirring occasionally, until softened, about 5 minutes. Add {4} and cook, stirring occasionally, for 3 minutes.",
+"s": 480
+},
+{
+"t": "Garlic, tomatoes and rice",
+"x": "Add {5} and cook, stirring often, for 1 minute. Stir in {6} and cook until the mixture thickens slightly, about 3 minutes. Add {7} and cook for 2 minutes.",
+"s": 360
+},
+{
+"t": "Add the liquid",
+"x": "Stir in {8}, {9}, {10}, {11} and {12} and bring to a boil, stirring often. Return the chicken and chorizo to the pot, season with salt and pepper, cover and put it in the oven.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until all the liquid has evaporated, about 15 minutes, stirring occasionally.",
+"s": 900
+},
+{
+"t": "Add the seafood",
+"x": "Take the pot out of the oven and put {14} and {15} on top of the rice, with the mussels hinge down. Cover and return to the oven. Bake until the shrimp is cooked through and most of the mussels have opened, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Serve",
+"x": "Take the paella out of the oven and throw out the bay leaves and any mussels that didn't open. Garnish with {16} and serve with {17}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 1113.607,
+"prot": 87.178,
+"fat": 41.014,
+"sfa": 12.465,
+"mufa": 19.744,
+"pufa": 5.274,
+"n3": 0.619,
+"n6": 4.493,
+"chol": 409.735,
+"carb": 95.127,
+"fib": 4.112,
+"sug": 6.59,
+"na": 2089.481,
+"k": 1749.286,
+"ca": 180.848,
+"fe": 9.82,
+"mg": 139.424,
+"p": 964.374,
+"zn": 8.824,
+"vA": 119.481,
+"vC": 52.062,
+"vD": 0.489,
+"vE": 4.728,
+"vK": 27.936,
+"b1": 1.293,
+"b2": 0.798,
+"b3": 20.75,
+"b6": 1.807,
+"fol": 294.162,
+"b12": 7.279
+}
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

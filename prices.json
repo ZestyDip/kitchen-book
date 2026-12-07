@@ -171,6 +171,13 @@
 "g": 85,
 "usd": 2.48
 },
+"bomba": {
+"n": "bomba rice (paella rice)",
+"a": "Grains, beans & pasta",
+"p": "1 kg bag",
+"g": 1000,
+"usd": 9.98
+},
 "bread": {
 "n": "Italian or French bread",
 "a": "Bakery",
@@ -310,6 +317,13 @@
 "p": "2.5 oz",
 "g": 71,
 "usd": 1.48
+},
+"chorizo": {
+"n": "Spanish chorizo (cured)",
+"a": "Meat & seafood",
+"p": "9 oz",
+"g": 255,
+"usd": 5.98
 },
 "cilantro": {
 "n": "fresh cilantro",

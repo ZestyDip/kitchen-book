@@ -1806,7 +1806,7 @@ TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce
 
 VARS={
 "paella-book":[
- dict(k="easy",label="Easy",repl={7:I("arborio rice",2,"cup",400,"arborio")})],
+ dict(k="easy",label="Easy",repl={7:I("arborio rice",2,"cup",400,"arborio")},steps={})],
 "seppie-con-i-piselli":[
  dict(k="easy",label="Easy",active=10,total=40,repl={0:I("cleaned squid tubes and tentacles (frozen or from the seafood counter), tubes cut into wide strips",1.65,"lb",750,"squid")},steps={0:None})],
 "pasta-fagioli-e-cozze":[
