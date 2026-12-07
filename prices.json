@@ -80,6 +80,13 @@
 "g": 454,
 "usd": 2.98
 },
+"asparagus": {
+"n": "asparagus",
+"a": "Produce",
+"p": "1 lb bunch",
+"g": 454,
+"usd": 3.48
+},
 "avocado_oil": {
 "n": "avocado oil",
 "a": "Oils, vinegar & sauces",
@@ -955,6 +962,13 @@
 "g": 907,
 "usd": 2.14
 },
+"roasted_red_peppers": {
+"n": "roasted red peppers (jar)",
+"a": "Canned & jarred",
+"p": "12 oz jar",
+"g": 340,
+"usd": 3.28
+},
 "rosemary": {
 "n": "fresh rosemary",
 "a": "Produce",
@@ -1207,6 +1221,13 @@
 "p": "5 oz can",
 "g": 113,
 "usd": 2.48
+},
+"tuna_steak": {
+"n": "tuna steaks (fresh or frozen)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 12.98
 },
 "turkey": {
 "n": "ground turkey",

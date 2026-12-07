@@ -20384,6 +20384,351 @@
 ]
 },
 {
+"id": "honey-glazed-tuna-asparagus",
+"title": "Honey-Glazed Tuna with Romesco & Warm Asparagus Salad",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 30,
+"total": 90,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 106,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "honey",
+"q": 1,
+"u": "tbsp",
+"g": 21,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 5,
+"u": "tbsp",
+"g": 68,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "tuna steak",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "tuna_steak",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cherry tomatoes, halved",
+"q": 10,
+"u": "oz",
+"g": 283,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "asparagus, trimmed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "asparagus",
+"f": []
+},
+{
+"n": "kalamata olives, pits removed, chopped",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "olives",
+"f": []
+},
+{
+"n": "chopped fresh basil",
+"q": 2,
+"u": "tbsp",
+"g": 3,
+"k": "basil",
+"f": []
+},
+{
+"n": "grated Parmesan cheese",
+"q": 0.25,
+"u": "cup",
+"g": 25,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Romesco Sauce (Appendix, p. 496), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Marinate the tuna",
+"x": "Whisk {0} and 3 tablespoons of the olive oil together in a mixing bowl. Add {2}, season with salt and pepper and put the bowl in the refrigerator. Let the tuna marinate for 1 hour, flipping it every 15 minutes.",
+"s": 3600
+},
+{
+"t": "Cook the tomatoes",
+"x": "While the tuna marinates, warm 1 tablespoon of the olive oil in a large skillet over medium heat. Add {4} and {5} and cook, stirring continually, until the tomatoes start to collapse, about 3 minutes. Move the mixture to a bowl and set it aside.",
+"s": 180
+},
+{
+"t": "Cook the asparagus",
+"x": "Warm the remaining olive oil in the skillet over medium heat. Add {6} in a single layer, cover and cook until bright green, about 5 minutes. Uncover and cook until well browned on one side, about 5 minutes.",
+"s": 600
+},
+{
+"t": "Make the salad",
+"x": "Add the asparagus to the garlic and tomatoes and season with salt and pepper. Add {7}, toss to combine, top with {8} and {9} and set aside.",
+"s": 0
+},
+{
+"t": "Sear the tuna",
+"x": "Warm a medium skillet over high heat. Add the marinade, then put the tuna in the center of the pan. Lower the heat to medium and cook until browned on each side, about 1 minute per side.",
+"s": 120
+},
+{
+"t": "Serve",
+"x": "Take the tuna out of the pan and let it rest for 2 minutes. Slice it and serve with the asparagus salad and the Romesco Sauce.",
+"s": 120
+}
+],
+"notes": "The book says this serves 2 to 4. Romesco Sauce (p. 496) is in the Appendix.",
+"nut": {
+"kcal": 743.945,
+"prot": 65.498,
+"fat": 44.226,
+"sfa": 7.942,
+"mufa": 29.961,
+"pufa": 4.715,
+"n3": 0.589,
+"n6": 4.039,
+"chol": 97.03,
+"carb": 23.561,
+"fib": 6.531,
+"sug": 15.839,
+"na": 1431.39,
+"k": 1728.4,
+"ca": 239.645,
+"fe": 6.384,
+"mg": 130.1,
+"p": 847.42,
+"zn": 2.428,
+"vA": 201.725,
+"vC": 30.158,
+"vD": 3.921,
+"vE": 9.498,
+"vK": 109.504,
+"b1": 1.289,
+"b2": 0.592,
+"b3": 44.448,
+"b6": 2.441,
+"fol": 117.41,
+"b12": 4.917
+},
+"photo": null,
+"cz": [
+"spanish"
+]
+},
+{
+"id": "romesco-sauce",
+"title": "Romesco Sauce",
+"cat": "appendix",
+"serves": 2,
+"yu": "cups",
+"active": 5,
+"total": 20,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 496,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "day-old bread pieces (\u00bd-inch cubes), crust removed",
+"q": 0.75,
+"u": "cup",
+"g": 25,
+"k": "bread",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "slivered almonds",
+"q": 2,
+"u": "tbsp",
+"g": 14,
+"k": "almonds",
+"f": [
+"nut"
+]
+},
+{
+"n": "roasted red peppers in olive oil, drained and chopped",
+"q": 0.75,
+"u": "cup",
+"g": 110,
+"k": "roasted_red_peppers",
+"f": []
+},
+{
+"n": "plum tomato, seeded and chopped",
+"q": 1,
+"u": "",
+"g": 55,
+"k": "tomato",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "red wine vinegar",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "pinches of cayenne pepper",
+"q": 2,
+"u": "",
+"g": 0.4,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Toast",
+"x": "Preheat the oven to 350\u00b0F. Put {0} and {1} on separate sections of a baking sheet and toast until golden brown, 5\u20137 minutes. Take them out of the oven and let them cool.",
+"s": 420
+},
+{
+"t": "Grind",
+"x": "Put the toasted bread and almonds in a food processor and pulse until finely ground.",
+"s": 0
+},
+{
+"t": "Blend",
+"x": "Add {2} and pulse until combined. Add {3}, {4}, {5}, {6} and {7} and blitz until smooth.",
+"s": 0
+},
+{
+"t": "Season",
+"x": "Taste and season with salt and pepper.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 156.596,
+"prot": 3.504,
+"fat": 10.943,
+"sfa": 1.341,
+"mufa": 7.241,
+"pufa": 1.842,
+"n3": 0.065,
+"n6": 1.781,
+"chol": 0.0,
+"carb": 12.096,
+"fib": 2.288,
+"sug": 3.246,
+"na": 434.085,
+"k": 238.585,
+"ca": 39.778,
+"fe": 1.074,
+"mg": 31.684,
+"p": 68.526,
+"zn": 0.511,
+"vA": 98.212,
+"vC": 37.41,
+"vD": 0.0,
+"vE": 3.836,
+"vK": 8.658,
+"b1": 0.116,
+"b2": 0.169,
+"b3": 1.542,
+"b6": 0.199,
+"fol": 28.212,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"spanish"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
