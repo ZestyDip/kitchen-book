@@ -40,7 +40,12 @@ button{cursor:pointer;border:0;background:none}
 .brand .sp{flex:1}
 .pill{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:15px}
 .pill .n[hidden]{display:none}.pill .n{background:var(--acc);color:var(--bg);border-radius:999px;min-width:20px;height:20px;font-size:12px;display:inline-grid;place-items:center;padding:0 6px}
-.search{display:flex;gap:8px}
+.search{display:flex;gap:8px;position:relative}
+.search input{padding-right:46px!important}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.search .clr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;display:none;align-items:center;justify-content:center;color:var(--mut);font-size:15px;font-weight:800;background:var(--soft)}
+.search.has .clr{display:flex}
+.padd{width:100%;text-align:left;margin:4px 0 10px}
 .search input{flex:1;height:46px;border-radius:14px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:16px}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
@@ -512,8 +517,10 @@ function panUniverse(){const u=Object.entries(PR.items).filter(([k,it])=>!it.fix
 function panList(){const q=($('#panq')&&$('#panq').value||'').toLowerCase().trim();const all=panUniverse();
  const mine=all.filter(x=>inPantry(x.key)).sort((x,y)=>x.name.localeCompare(y.name));const rest=all.filter(x=>!inPantry(x.key)&&(!q||x.name.toLowerCase().includes(q)));
  const order=[...new Set([...(PR.aisles||[]),...rest.map(x=>x.a)])];
- return `<div class="fs"><h3>In your pantry${mine.length?' ('+mine.length+')':''}</h3>${mine.length?`<p class="meta">Tap something you've run out of. It comes off the pantry and goes on your grocery list.</p><div class="chips">${mine.map(x=>`<button class="chip" data-pan="${esc(x.key)}" aria-pressed="true">${esc(x.name)}</button>`).join('')}</div>`:`<p class="meta">Nothing yet. Tap things below that you already have at home.</p>`}</div>
- <div class="fs"><h3>Add to pantry</h3>${order.map(a=>{const xs=rest.filter(x=>x.a===a).sort((x,y)=>x.name.localeCompare(y.name));return xs.length?`<div class="aisle"><h3>${esc(a)}</h3><div class="chips">${xs.map(x=>`<button class="chip" data-pan="${esc(x.key)}" aria-pressed="false">${esc(x.name)}</button>`).join('')}</div></div>`:''}).join('')||'<p class="meta">No matches.</p>'}</div>`}
+ const haveHit=q?mine.filter(x=>x.name.toLowerCase().includes(q)):[];const exact=q&&all.some(x=>x.name.toLowerCase()===q);
+ const results=q?`<div class="fs"><h3>Results for “${esc(q)}”</h3>${haveHit.length?`<p class="meta">Already in your pantry: ${esc(haveHit.map(x=>x.name).join(', '))}</p>`:''}${order.map(a=>{const xs=rest.filter(x=>x.a===a).sort((x,y)=>x.name.localeCompare(y.name));return xs.length?`<div class="chips">${xs.map(x=>`<button class="chip" data-pan="${esc(x.key)}" aria-pressed="false">${esc(x.name)}</button>`).join('')}</div>`:''}).join('')}${!exact?`<button class="chip padd" data-panadd="${esc($('#panq').value.trim())}">+ Add “${esc($('#panq').value.trim())}” as your own item</button>`:''}</div>`:'';
+ return results+`<div class="fs"><h3>In your pantry${mine.length?' ('+mine.length+')':''}</h3>${mine.length?`<p class="meta">Tap something you've run out of. It comes off the pantry and goes on your grocery list.</p><div class="chips">${mine.map(x=>`<button class="chip" data-pan="${esc(x.key)}" aria-pressed="true">${esc(x.name)}</button>`).join('')}</div>`:`<p class="meta">Nothing yet. Tap things below that you already have at home.</p>`}</div>
+ ${q?'':`<div class="fs"><h3>Add to pantry</h3>`+order.map(a=>{const xs=rest.filter(x=>x.a===a).sort((x,y)=>x.name.localeCompare(y.name));return xs.length?`<div class="aisle"><h3>${esc(a)}</h3><div class="chips">${xs.map(x=>`<button class="chip" data-pan="${esc(x.key)}" aria-pressed="false">${esc(x.name)}</button>`).join('')}</div></div>`:''}).join('')+'</div>'}`}
 function renderPantry(){$('#pantry').innerHTML=`<div class="bar"><span class="t" style="padding-left:6px">Pantry</span></div>
  <div class="wrap"><p class="meta" style="margin-top:14px">Things in your pantry stay off your grocery list when you plan meals.</p>
  <form class="add" id="panaddf" style="margin-top:10px"><input id="panaddi" placeholder="Add something else, e.g. jasmine rice" maxlength="60" aria-label="Pantry item"><button class="btn">Add</button></form>
@@ -522,7 +529,7 @@ function panToggle(key){const u=panUniverse().find(x=>x.key===key);if(!u)return;
  if(inPantry(key)){const before={pantry:settings.pantry.slice(),groc:settings.groc.slice()};settings.pantry=settings.pantry.filter(p=>p.key!==key);
   if(!settings.groc.some(g=>(g.k&&PR.items[g.k]?'k:'+g.k:'n:'+String(g.n).toLowerCase().trim())===key))settings.groc.push({id:uid(),k:key.startsWith('k:')?key.slice(2):null,n:u.name,q:null,u:'',g:0,f:[],src:null});
   saveSettings();$('#panlist').innerHTML=panList();renderNav();toast('Out of '+u.name+' · added to your grocery list',()=>{settings.pantry=before.pantry;settings.groc=before.groc;saveSettings();$('#panlist').innerHTML=panList();renderNav()})}
- else{settings.pantry.push({key,name:u.name,a:u.a});saveSettings();const q=$('#panq');if(q&&q.value){q.value='';q.blur()}$('#panlist').innerHTML=panList();renderNav();toast('Added '+u.name+' to your pantry')}}
+ else{settings.pantry.push({key,name:u.name,a:u.a});saveSettings();const q=$('#panq');if(q&&q.value){q.value='';q.blur();q.closest('.search').classList.remove('has')}$('#panlist').innerHTML=panList();renderNav();toast('Added '+u.name+' to your pantry')}}
 
 /* price editor */
 function renderPrices(){const q=($('#pq')&&$('#pq').value||'').toLowerCase();const its=Object.entries(PR.items).filter(([k,it])=>!it.fixed);
@@ -548,6 +555,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing
   toast('Checked off '+g.name,()=>{settings.groc=before;saveSettings();renderGroc()});return}
  if(t.dataset.preset){delete settings.prices[t.dataset.preset];saveSettings();$('#plist').innerHTML=renderPrices();refreshAll();return}
  if(t.dataset.pan!==undefined){panToggle(t.dataset.pan);return}
+ if(t.dataset.panadd!==undefined){const v=t.dataset.panadd.trim();if(v){const key='n:'+v.toLowerCase();if(!inPantry(key))settings.pantry.push({key,name:v,a:'Other'});saveSettings();const q=$('#panq');q.value='';q.closest('.search').classList.remove('has');$('#panlist').innerHTML=panList();renderNav();toast('Added '+v+' to your pantry')}return}
+ if(t.classList.contains('clr')){const i=t.parentElement.querySelector('input');i.value='';t.parentElement.classList.remove('has');i.dispatchEvent(new Event('input',{bubbles:true}));i.focus();return}
  if(t.dataset.cat){cat=t.dataset.cat;renderTabs();renderList();return}
  if(t.classList.contains('card')){openRecipe(t.dataset.id,true,t.dataset.k||'');return}
  if(t.dataset.v!==undefined){openVar=t.dataset.v;checked=new Set();renderRecipe();return}
@@ -629,6 +638,10 @@ renderNav();
   const h=location.hash.slice(1);if(h&&recipes.some(r=>r.id===h))openRecipe(h,false)}
  catch(e){$('#hint').textContent='Recipes could not be loaded. Check your connection and reopen the app.'}})();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+/* clear (x) buttons on every search box */
+function addClears(){document.querySelectorAll('.search').forEach(w=>{if(!w.querySelector('.clr')){const b=document.createElement('button');b.type='button';b.className='clr';b.setAttribute('aria-label','Clear search');b.textContent='✕';w.appendChild(b)}const i=w.querySelector('input');if(i)w.classList.toggle('has',!!i.value)})}
+new MutationObserver(addClears).observe(document.body,{childList:true,subtree:true});addClears();
+document.addEventListener('input',e=>{const w=e.target.closest&&e.target.closest('.search');if(w)w.classList.toggle('has',!!e.target.value)},true);
 /* auto-update: when the app comes back to the screen, check for a new version and reload */
 let appVer=null;const getVer=()=>fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(t=>(t.match(/const C='([^']+)'/)||[])[1]||null).catch(()=>null);
 getVer().then(v=>{appVer=v});
