@@ -1578,7 +1578,7 @@ TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce
 
 VARS={
 "cicelievitati":[
- dict(k="easy",label="Easy",active=10,total=20,repl={0:I("store-bought potato gnocchi",1,"lb",454,"gnocchi"),1:None,2:None,4:None,5:None},steps={
+ dict(k="easy",label="Easy",active=10,total=20,repl={0:I("store-bought potato gnocchi",2,"lb",907,"gnocchi"),1:None,2:None,4:None,5:None},steps={
   0:("Heat the sauce","Warm {6} in a small saucepan over low heat.",0),
   1:None,2:None,
   3:("Cook the gnocchi","Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {0}. Cook until they float, 2–3 minutes.",180),
