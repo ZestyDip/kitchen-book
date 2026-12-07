@@ -16,6 +16,7 @@ PRICES = {
  "mussels":       ("fresh mussels","Meat & seafood","2 lb bag",907,7.98),
  "octopus":       ("octopus","Meat & seafood","1 lb",454,9.98),
  "shrimp":        ("large shrimp, peeled and deveined (frozen)","Meat & seafood","2 lb bag",907,13.97),
+ "ground_pork":   ("ground pork","Meat & seafood","1 lb",454,3.47),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),

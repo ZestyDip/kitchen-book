@@ -486,6 +486,13 @@
 "g": 454,
 "usd": 1.48
 },
+"ground_pork": {
+"n": "ground pork",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 3.47
+},
 "honey": {
 "n": "honey",
 "a": "Canned & jarred",

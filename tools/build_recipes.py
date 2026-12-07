@@ -90,6 +90,7 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "ground_pork":[263,16.9,21.2,7.9,9.4,1.9,0.07,1.7,72,0,0,0,56,287,14,0.88,19,175,2.2,2,0.7,0.5,0.2,0,0.73,0.24,4.3,0.33,5,0.5],
  "wood_chips":[0]*30,
  "shrimp":[85,20.1,0.5,0.1,0.07,0.15,0.1,0.02,161,0,0,0,119,264,64,0.2,22,214,1.3,0,0,0,1.3,0,0.02,0.02,0.5,0.1,3,1.1],
  "cauliflower":[25,1.9,0.3,0.13,0.03,0.02,0.01,0.01,0,5,2,1.9,30,299,22,0.42,15,44,0.27,0,48,0,0.08,15.5,0.05,0.06,0.5,0.18,57,0],
@@ -166,7 +167,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"ground_pork":["meat"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -1115,6 +1116,61 @@ add("smoked-egg-aioli","Smoked Egg Aioli","appendix",16,20,45,"jar",[
  ("Emulsify","Add {3}. Slowly drizzle in {4} while beating with an electric mixer or immersion blender until thick and creamy. Use right away or refrigerate.",0)],
  yu="tbsp",src="The Encyclopedia of Mediterranean",page=516)
 
+add("salmon-dill-yogurt-sweet-potatoes","Baked Salmon with Dill Yogurt, Sweet Potatoes & Green Beans","entrees",2,15,40,"fish",[
+ I("sweet potatoes, cut into ¾-inch cubes",1,"lb",454,"sweet_potato"),
+ I("green beans, trimmed (fresh or frozen)",8,"oz",227,"green_beans"),
+ I("olive oil, divided",2,"tbsp",27,"olive_oil"),
+ I("dried oregano",1,"tsp",1,"oregano"),
+ I("garlic powder",0.5,"tsp",1.5,"garlic_powder"),
+ I("salt, divided",0.75,"tsp",4.5,"salt"),
+ I("salmon fillets (about 6 oz each)",2,"",340,"salmon"),
+ I("plain Greek yogurt",0.5,"cup",120,"greek_yogurt"),
+ I("chopped fresh dill (or 1 tsp dried)",1,"tbsp",3,"dill"),
+ I("garlic clove, grated",1,"",3,"garlic")],[
+ ("Roast the sweet potatoes","Heat the oven to 425°F. Toss {0} on a sheet pan with 1 tablespoon of the olive oil, half the oregano, {4} and a pinch of salt. Roast for 15 minutes.",900),
+ ("Add the beans and salmon","Push the sweet potatoes to one side. Toss {1} on the pan with a little of the olive oil and a pinch of salt. Rub {6} with the rest of the olive oil, the rest of the oregano and a pinch of salt and lay them on the pan. Roast 10–12 minutes, until the salmon flakes easily.",720),
+ ("Make the dill yogurt","Stir together {7}, {8}, {9} and a pinch of salt.",0),
+ ("Serve","Plate the salmon and vegetables and spoon the dill yogurt over the salmon.",0)])
+
+add("greek-pork-rice-bowls","Greek Pork & Rice Bowls with Cucumber Yogurt","entrees",2,20,30,"bowl",[
+ I("jasmine or basmati rice (dry)",0.5,"cup",93,"rice_dry"),
+ I("water, for the rice",1,"cup",237,"water"),
+ I("ground pork",0.75,"lb",340,"ground_pork"),
+ I("olive oil",1,"tsp",4.5,"olive_oil"),
+ I("dried oregano",1.5,"tsp",1.5,"oregano"),
+ I("ground cumin",0.5,"tsp",1,"cumin"),
+ I("ground coriander",0.5,"tsp",0.9,"coriander"),
+ I("garlic powder",1,"tsp",3,"garlic_powder"),
+ I("cinnamon",0.25,"tsp",0.65,"cinnamon"),
+ I("salt, divided",0.75,"tsp",4.5,"salt"),
+ I("baby spinach",3,"cup",90,"spinach"),
+ I("cucumber, diced",0.5,"",150,"cucumber"),
+ I("plain Greek yogurt",0.5,"cup",120,"greek_yogurt"),
+ I("chopped fresh dill (or ½ tsp dried)",1,"tbsp",3,"dill"),
+ I("kalamata olives",0.25,"cup",35,"olives")],[
+ ("Cook the rice","Rinse {0} and add to a pot with {1}. Bring to a boil, then cover, lower the heat and cook 15–18 minutes. Leave covered off the heat.",1080),
+ ("Brown the pork","Heat {3} in a large skillet over medium-high heat. Add {2} and cook, breaking it up, until browned and cooked through, 7–8 minutes. Spoon off and discard the fat.",480),
+ ("Season","Stir in {4}, {5}, {6}, {7}, {8} and most of the salt and cook for 1 minute. Add {10} and stir until wilted, 1–2 minutes.",120),
+ ("Make the cucumber yogurt","Stir together {12}, {11}, {13} and the rest of the salt.",0),
+ ("Assemble","Divide the rice between bowls and top with the pork and spinach, the cucumber yogurt and {14}.",0)])
+
+add("spinach-feta-orzo-chickpeas","One-Pot Spinach & Feta Orzo with Chickpeas","entrees",2,15,25,"pot",[
+ I("olive oil",1,"tbsp",13.5,"olive_oil"),
+ I("garlic cloves, minced",2,"",6,"garlic"),
+ I("orzo (dry)",0.5,"cup",90,"orzo"),
+ I("water",1.25,"cup",296,"water"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("dried oregano",1,"tsp",1,"oregano"),
+ I("chickpeas, drained and rinsed",1,"can (15 oz)",240,"chickpeas"),
+ I("baby spinach",4,"cup",120,"spinach"),
+ I("crumbled feta, divided",3,"oz",85,"feta"),
+ I("chopped fresh dill (or 1 tsp dried)",1,"tbsp",3,"dill"),
+ I("pepitas or chopped walnuts",3,"tbsp",24,"pepitas")],[
+ ("Toast the orzo","Warm {0} in a medium pot over medium heat. Add {1} and {2} and stir for 2 minutes, until the orzo smells toasty.",120),
+ ("Simmer","Add {3}, {4} and {5}. Bring to a boil, then cover and cook on low, stirring once or twice, until the orzo is tender and most of the water is absorbed, about 10 minutes.",600),
+ ("Add the chickpeas and spinach","Stir in {6} and {7} until the spinach wilts and the chickpeas are hot, 2–3 minutes.",180),
+ ("Finish","Take off the heat and stir in half of the feta and {9}. Top with the rest of the feta and {10}.",0)])
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -1353,7 +1409,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re
