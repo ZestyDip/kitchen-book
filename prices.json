@@ -570,6 +570,13 @@
 "g": 340,
 "usd": 3.48
 },
+"lard": {
+"n": "lard",
+"a": "Meat & seafood",
+"p": "1 lb tub",
+"g": 454,
+"usd": 3.48
+},
 "lemon_juice": {
 "n": "lemons",
 "a": "Produce",
@@ -772,6 +779,13 @@
 "p": "24 oz jar",
 "g": 680,
 "usd": 2.98
+},
+"pasta_short": {
+"n": "short pasta (penne, ditalini, etc.)",
+"a": "Grains, beans & pasta",
+"p": "16 oz box",
+"g": 454,
+"usd": 1.18
 },
 "peanut_butter": {
 "n": "creamy peanut butter",
@@ -1003,6 +1017,13 @@
 "p": "20 oz bag",
 "g": 567,
 "usd": 12.84
+},
+"semolina": {
+"n": "semolina flour",
+"a": "Baking",
+"p": "24 oz bag",
+"g": 680,
+"usd": 4.98
 },
 "sesame_oil": {
 "n": "toasted sesame oil",

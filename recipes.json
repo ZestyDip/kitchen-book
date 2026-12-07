@@ -19923,6 +19923,467 @@
 ]
 },
 {
+"id": "pasta-e-patate",
+"title": "Pasta e Patate",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 60,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 104,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lard, diced",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "lard",
+"f": [
+"meat"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "medium white onion, finely diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "large carrot, peeled and finely diced",
+"q": 1,
+"u": "",
+"g": 72,
+"k": "carrot",
+"f": []
+},
+{
+"n": "celery stalk, finely diced",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "celery",
+"f": []
+},
+{
+"n": "cherry tomatoes, diced",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "potatoes, peeled and diced",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "potato",
+"f": []
+},
+{
+"n": "vegetable stock (see p. 484)",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "Parmesan rinds",
+"q": 2,
+"u": "",
+"g": 60,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "water",
+"q": 1.5,
+"u": "cup",
+"g": 360,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "short-format pasta",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "kosher salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "provola cheese, cubed",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "provolone",
+"f": [
+"dairy"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Soften the vegetables",
+"x": "Put {0} and {1} in a medium saucepan and warm over low heat. Add {2}, {3}, {4} and {5} and cook, stirring occasionally, until softened, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Add the potatoes",
+"x": "Add {6} and cook, stirring occasionally, for 6 minutes.",
+"s": 360
+},
+{
+"t": "Simmer",
+"x": "Add {7}, raise the heat to medium and bring to a boil. Lower the heat, cover and cook until the potatoes are tender, about 40 minutes, stirring gently now and then.",
+"s": 2400
+},
+{
+"t": "Cook the pasta",
+"x": "Add {8}, {9} and {10}, raise the heat to medium and cook until the pasta is al dente. If there is too much liquid, raise the heat to reduce it to how you like it.",
+"s": 0
+},
+{
+"t": "Season",
+"x": "Remove and discard the Parmesan rinds, season with salt and take the pan off the heat.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Stir in {12}, if using.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 513.61,
+"prot": 10.781,
+"fat": 22.721,
+"sfa": 7.161,
+"mufa": 11.667,
+"pufa": 2.725,
+"n3": 0.229,
+"n6": 2.495,
+"chol": 15.237,
+"carb": 67.554,
+"fib": 6.278,
+"sug": 5.536,
+"na": 712.64,
+"k": 1036.253,
+"ca": 79.625,
+"fe": 3.146,
+"mg": 73.892,
+"p": 219.863,
+"zn": 1.333,
+"vA": 209.425,
+"vC": 41.017,
+"vD": 0.369,
+"vE": 1.478,
+"vK": 15.859,
+"b1": 0.552,
+"b2": 0.27,
+"b3": 5.422,
+"b6": 0.662,
+"fol": 142.857,
+"b12": 0.03
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "cicelievitati",
+"title": "Cicelievitati",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 180,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 105,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "all-purpose flour",
+"q": 17.6,
+"u": "oz",
+"g": 500,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "packet active dry yeast",
+"q": 1,
+"u": "",
+"g": 7,
+"k": "yeast",
+"f": []
+},
+{
+"n": "eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "pinches fine sea salt, plus more to taste",
+"q": 2,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+},
+{
+"n": "water",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "semolina flour, as needed",
+"q": null,
+"u": "",
+"g": 20,
+"k": "semolina",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "tomato sauce (see p. 504) or rag\u00f9 napoletano (see p. 206)",
+"q": 2,
+"u": "cup",
+"g": 500,
+"k": "tomato_sauce",
+"f": []
+},
+{
+"n": "pecorino cheese, grated",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Make the dough",
+"x": "Put {0}, {1} and {2} in the bowl of a stand mixer fitted with the dough hook and mix until combined. Add the salt and mix until it's worked in, then add {4} 1 tablespoon at a time. Keep mixing until it comes together as a dry dough.",
+"s": 0
+},
+{
+"t": "Let it rise",
+"x": "Cover the bowl with plastic wrap and let the dough rise until doubled in size, about 1\u00bd hours.",
+"s": 5400
+},
+{
+"t": "Shape",
+"x": "Dust a work surface with {5}, put the dough on it and tear off a small piece. Roll it into a 3-inch-long stick about as thick as a ballpoint pen. Repeat with the rest of the dough.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add the pasta. Cook until it's like properly cooked gnocchi, light and slightly chewy.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Drain the pasta and put it in a serving dish. Top with {6} and {7}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 632.085,
+"prot": 23.649,
+"fat": 9.519,
+"sfa": 3.687,
+"mufa": 2.548,
+"pufa": 1.832,
+"n3": 0.119,
+"n6": 1.713,
+"chol": 107.82,
+"carb": 110.424,
+"fib": 6.416,
+"sug": 6.801,
+"na": 856.837,
+"k": 600.288,
+"ca": 217.055,
+"fe": 7.56,
+"mg": 62.14,
+"p": 348.248,
+"zn": 2.026,
+"vA": 94.6,
+"vC": 7.505,
+"vD": 0.571,
+"vE": 2.379,
+"vK": 9.485,
+"b1": 1.286,
+"b2": 0.954,
+"b3": 9.91,
+"b6": 0.287,
+"fol": 306.597,
+"b12": 0.38
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "store-bought potato gnocchi",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "gnocchi",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "pinches fine sea salt, plus more to taste",
+"q": 2,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+},
+{
+"n": "tomato sauce (see p. 504) or rag\u00f9 napoletano (see p. 206)",
+"q": 2,
+"u": "cup",
+"g": 500,
+"k": "tomato_sauce",
+"f": []
+},
+{
+"n": "pecorino cheese, grated",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Heat the sauce",
+"x": "Warm {2} in a small saucepan over low heat.",
+"s": 0
+},
+{
+"t": "Cook the gnocchi",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {0}. Cook until they float, 2\u20133 minutes.",
+"s": 180
+},
+{
+"t": "Serve",
+"x": "Drain the gnocchi and put them in a serving dish. Top with the sauce and {3}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 287.897,
+"prot": 10.027,
+"fat": 6.162,
+"sfa": 2.8,
+"mufa": 1.543,
+"pufa": 0.949,
+"n3": 0.068,
+"n6": 0.906,
+"chol": 14.82,
+"carb": 46.833,
+"fib": 4.077,
+"sug": 6.931,
+"na": 1271.895,
+"k": 689.775,
+"ca": 194.28,
+"fe": 1.796,
+"mg": 45.37,
+"p": 202.55,
+"zn": 0.975,
+"vA": 54.6,
+"vC": 13.175,
+"vD": 0.071,
+"vE": 2.142,
+"vK": 10.17,
+"b1": 0.147,
+"b2": 0.162,
+"b3": 2.987,
+"b6": 0.39,
+"fol": 27.348,
+"b12": 0.157
+},
+"active": 10,
+"total": 20
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
