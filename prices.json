@@ -255,6 +255,13 @@
 "g": 450,
 "usd": 1.97
 },
+"cheddar": {
+"n": "mild cheddar cheese (block)",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 2.48
+},
 "cherry_tomatoes": {
 "n": "cherry tomatoes",
 "a": "Produce",
@@ -464,6 +471,13 @@
 "p": "7 oz",
 "g": 198,
 "usd": 3.98
+},
+"edamame": {
+"n": "frozen shelled edamame",
+"a": "Frozen",
+"p": "12 oz bag",
+"g": 340,
+"usd": 2.48
 },
 "egg": {
 "n": "eggs",
@@ -1369,6 +1383,13 @@
 "p": "32 fl oz",
 "g": 946,
 "usd": 1.48
+},
+"white_wine": {
+"n": "dry white wine",
+"a": "Drinks & juice",
+"p": "750 ml bottle",
+"g": 750,
+"usd": 4.97
 },
 "white_wine_vinegar": {
 "n": "white wine vinegar",

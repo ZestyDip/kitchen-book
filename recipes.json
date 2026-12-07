@@ -23410,6 +23410,360 @@
 ]
 },
 {
+"id": "cold-sesame-peanut-noodles",
+"title": "Cold Sesame Peanut Noodles with Edamame",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 20,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "spaghetti",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "frozen shelled edamame",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "edamame",
+"f": [
+"legume"
+]
+},
+{
+"n": "creamy peanut butter",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "peanut_butter",
+"f": [
+"nut",
+"legume"
+]
+},
+{
+"n": "reduced-sodium soy sauce",
+"q": 1.5,
+"u": "tbsp",
+"g": 24,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "pure maple syrup",
+"q": 1,
+"u": "tbsp",
+"g": 20,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "garlic powder",
+"q": 0.25,
+"u": "tsp",
+"g": 0.8,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "warm water",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "carrot, shredded",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "carrot",
+"f": []
+},
+{
+"n": "cucumber, cut into matchsticks",
+"q": 0.5,
+"u": "",
+"g": 150,
+"k": "cucumber",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the noodles",
+"x": "Cook {0} in boiling salted water until al dente. Add {1} for the last 3 minutes.",
+"s": 600
+},
+{
+"t": "Cool",
+"x": "Drain and rinse under cold water until cool. Shake off as much water as you can.",
+"s": 0
+},
+{
+"t": "Make the sauce",
+"x": "Whisk {2}, {3}, {4}, {5}, {6} and {7} together in a large bowl until smooth.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Add the noodles, edamame, {8} and {9} and toss until coated.",
+"s": 0
+},
+{
+"t": "Pack",
+"x": "Divide between 2 containers and refrigerate. Eat cold. Keeps 3 days.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 546.694,
+"prot": 23.507,
+"fat": 17.924,
+"sfa": 3.02,
+"mufa": 6.955,
+"pufa": 6.148,
+"n3": 0.322,
+"n6": 5.796,
+"chol": 0.0,
+"carb": 76.652,
+"fib": 8.319,
+"sug": 14.04,
+"na": 765.0,
+"k": 858.872,
+"ca": 106.376,
+"fe": 4.848,
+"mg": 137.148,
+"p": 359.896,
+"zn": 2.921,
+"vA": 261.0,
+"vC": 8.45,
+"vD": 0.0,
+"vE": 2.345,
+"vK": 37.018,
+"b1": 0.854,
+"b2": 0.608,
+"b3": 8.737,
+"b6": 0.347,
+"fol": 428.738,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"chinese"
+]
+},
+{
+"id": "soy-maple-chicken-rice-bowls",
+"title": "Soy-Maple Chicken Rice Bowls",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 10,
+"total": 25,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "jasmine or basmati rice (dry)",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water, for the rice",
+"q": 1,
+"u": "cup",
+"g": 237,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "shredded rotisserie chicken, skin removed",
+"q": 2,
+"u": "cup",
+"g": 250,
+"k": "rotisserie",
+"f": [
+"poultry"
+]
+},
+{
+"n": "frozen corn",
+"q": 1,
+"u": "cup",
+"g": 140,
+"k": "corn_frozen",
+"f": []
+},
+{
+"n": "carrot, shredded",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "carrot",
+"f": []
+},
+{
+"n": "cucumber, diced",
+"q": 0.5,
+"u": "",
+"g": 150,
+"k": "cucumber",
+"f": []
+},
+{
+"n": "reduced-sodium soy sauce",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "pure maple syrup",
+"q": 1,
+"u": "tbsp",
+"g": 20,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the rice",
+"x": "Bring {0} and {1} to a boil with a pinch of salt. Cover, lower the heat and simmer for 15 minutes. Let it sit, covered, for 5 minutes, then fluff.",
+"s": 1200
+},
+{
+"t": "Warm the corn",
+"x": "Microwave {3} with a splash of water until hot, about 2 minutes. Drain.",
+"s": 120
+},
+{
+"t": "Make the sauce",
+"x": "Stir {6}, {7}, {8} and {9} together in a small bowl.",
+"s": 0
+},
+{
+"t": "Pack",
+"x": "Divide the rice between 2 containers. Top with {2}, the corn, {4} and {5}. Drizzle the sauce over the top. Refrigerate; eat cold or warm. Keeps 3 days.",
+"s": 0
+}
+],
+"notes": "One rotisserie chicken gives about 3 cups of meat; the rest works for sandwiches.",
+"nut": {
+"kcal": 569.117,
+"prot": 41.333,
+"fat": 16.254,
+"sfa": 3.863,
+"mufa": 6.179,
+"pufa": 4.716,
+"n3": 0.172,
+"n6": 4.429,
+"chol": 112.5,
+"carb": 65.299,
+"fib": 3.415,
+"sug": 11.113,
+"na": 1405.755,
+"k": 797.573,
+"ca": 71.843,
+"fe": 4.435,
+"mg": 84.892,
+"p": 398.78,
+"zn": 3.887,
+"vA": 311.25,
+"vC": 6.329,
+"vD": 0.25,
+"vE": 0.757,
+"vK": 19.631,
+"b1": 0.429,
+"b2": 0.508,
+"b3": 14.088,
+"b6": 0.761,
+"fol": 153.597,
+"b12": 0.375
+},
+"photo": null,
+"cz": [
+"japanese"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

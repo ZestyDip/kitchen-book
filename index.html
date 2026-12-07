@@ -634,6 +634,13 @@ renderNav();
  if(!settings.grocSeed1){for(const id of ['salmon-dill-yogurt-sweet-potatoes','greek-pork-rice-bowls','spinach-feta-orzo-chickpeas']){const r=recipes.find(x=>x.id===id);if(!r)continue;const m=2/r.serves;
   for(const i of r.ing){if(i.o||i.k==='water')continue;settings.groc.push({id:uid(),k:i.k||null,n:i.n,q:i.q==null?null:i.q*m,u:i.u||'',g:(i.g||0)*m,f:i.f||[],src:null,r:r.title})}}
   settings.grocSeed1='2026-12-06';saveSettings()}
+ if(!settings.pantrySeed3){settings.pantry=settings.pantry.filter(p=>p.key!=='n:frozen edamame');
+  const add=[['k:edamame'],['k:cheddar','mild cheddar cheese'],['k:soy_sauce','reduced-sodium soy sauce'],['k:maple_syrup'],['k:sesame_oil'],['k:coconut_oil'],['k:honey'],['k:avocado_oil'],['k:cornstarch'],['k:baking_powder'],['k:vinegar'],['k:black_pepper'],['k:coriander'],['k:allspice'],['k:peanut_butter'],['n:rice vinegar','rice vinegar','Oils, vinegar & sauces'],['n:balsamic vinegar','balsamic vinegar','Oils, vinegar & sauces'],['n:cajun seasoning','Cajun seasoning','Spices'],['n:garlic pepper seasoning','garlic pepper seasoning','Spices'],['n:olive oil cooking spray','olive oil cooking spray','Oils, vinegar & sauces']];
+  for(const [key,name,a] of add){if(settings.pantry.some(p=>p.key===key))continue;const it=key.startsWith('k:')?PR.items[key.slice(2)]:null;if(key.startsWith('k:')&&!it)continue;settings.pantry.push({key,name:name||it.n,a:a||it.a})}
+  settings.pantrySeed3='2026-12-07';saveSettings()}
+ if(!settings.grocSeed2){for(const id of ['cold-sesame-peanut-noodles','soy-maple-chicken-rice-bowls']){const r=recipes.find(x=>x.id===id);if(!r)continue;const m=2/r.serves;
+  for(const i of r.ing){if(i.o||i.k==='water')continue;settings.groc.push({id:uid(),k:i.k||null,n:i.n,q:i.q==null?null:i.q*m,u:i.u||'',g:(i.g||0)*m,f:i.f||[],src:null,r:r.title})}}
+  settings.grocSeed2='2026-12-07';saveSettings()}
  renderList();renderNav();
   const h=location.hash.slice(1);if(h&&recipes.some(r=>r.id===h))openRecipe(h,false)}
  catch(e){$('#hint').textContent='Recipes could not be loaded. Check your connection and reopen the app.'}})();
