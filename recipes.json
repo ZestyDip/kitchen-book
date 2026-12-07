@@ -18257,6 +18257,160 @@
 "photo": null
 },
 {
+"id": "chermoula-sauce",
+"title": "Chermoula Sauce",
+"cat": "appendix",
+"serves": 5,
+"yu": "cups",
+"active": 5,
+"total": 10,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 504,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "saffron threads",
+"q": 1,
+"u": "tbsp",
+"g": 2,
+"k": "saffron",
+"f": []
+},
+{
+"n": "water, for the saffron",
+"q": 0.25,
+"u": "cup",
+"g": 59,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "mayonnaise",
+"q": 4,
+"u": "cup",
+"g": 880,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "ras el hanout (p. 505)",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "ras_el_hanout",
+"f": []
+},
+{
+"n": "berbere seasoning",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "berbere",
+"f": []
+},
+{
+"n": "za'atar (p. 501)",
+"q": 2,
+"u": "tbsp",
+"g": 12,
+"k": "zaatar",
+"f": []
+},
+{
+"n": "sumac",
+"q": 1,
+"u": "tbsp",
+"g": 7,
+"k": "sumac",
+"f": []
+},
+{
+"n": "chopped fresh herbs (tarragon, parsley, chives and cilantro)",
+"q": 2,
+"u": "cup",
+"g": 60,
+"k": "herbs_mixed",
+"f": []
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tbsp",
+"g": 3,
+"k": "oregano",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 1,
+"u": "tbsp",
+"g": 7,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Bloom the saffron",
+"x": "Put {0} in {1} and let it bloom. Lift out the saffron and save the liquid for another use, such as a tomato sauce.",
+"s": 0
+},
+{
+"t": "Mix",
+"x": "Stir the saffron and {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9} and {10} together in a large bowl until thoroughly combined. Use right away or refrigerate in an airtight container.",
+"s": 0
+}
+],
+"notes": "Ras el hanout: p. 505. Za'atar: p. 501.",
+"nut": {
+"kcal": 1226.024,
+"prot": 3.112,
+"fat": 132.828,
+"sfa": 20.703,
+"mufa": 33.159,
+"pufa": 73.627,
+"n3": 8.475,
+"n6": 65.314,
+"chol": 73.92,
+"carb": 6.752,
+"fib": 2.985,
+"sug": 1.396,
+"na": 1825.694,
+"k": 226.99,
+"ca": 73.256,
+"fe": 2.779,
+"mg": 21.692,
+"p": 60.22,
+"zn": 0.576,
+"vA": 99.808,
+"vC": 16.634,
+"vD": 0.352,
+"vE": 6.352,
+"vK": 493.008,
+"b1": 0.051,
+"b2": 0.079,
+"b3": 0.463,
+"b6": 0.195,
+"fol": 31.34,
+"b12": 0.211
+},
+"photo": null
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

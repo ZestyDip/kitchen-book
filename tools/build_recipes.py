@@ -90,6 +90,8 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "saffron":[300,12,10,1,3,3,0.3,2.5,0,55,30,3,50,1500,400,20,150,200,3,200,10,0,5,50,0.3,0.4,4,0.5,40,0],"ras_el_hanout":[300,12,10,1,3,3,0.3,2.5,0,55,30,3,50,1500,400,20,150,200,3,200,10,0,5,50,0.3,0.4,4,0.5,40,0],"berbere":[300,12,10,1,3,3,0.3,2.5,0,55,30,3,50,1500,400,20,150,200,3,200,10,0,5,50,0.3,0.4,4,0.5,40,0],"zaatar":[300,12,10,1,3,3,0.3,2.5,0,55,30,3,50,1500,400,20,150,200,3,200,10,0,5,50,0.3,0.4,4,0.5,40,0],"sumac":[300,12,10,1,3,3,0.3,2.5,0,55,30,3,50,1500,400,20,150,200,3,200,10,0,5,50,0.3,0.4,4,0.5,40,0],
+ "herbs_mixed":[36,3,0.8,0.13,0.29,0.12,0.01,0.11,0,6.3,3.3,0.9,56,554,138,6.2,50,58,1.1,421,133,0,0.75,1640,0.09,0.1,1.3,0.09,152,0],
  "cinnamon_stick":[247,4,1.2,0.35,0.25,0.07,0.01,0.04,0,80.6,53.1,2.2,10,431,1002,8.3,60,64,1.8,15,3.8,0,2.3,31.2,0.02,0.04,1.3,0.16,6,0],
  "tomato_paste":[82,4.3,0.5,0.1,0.07,0.2,0.01,0.2,0,18.9,4.1,12.2,59,1014,36,3,42,83,0.6,76,22,0,4.3,11.4,0.06,0.15,3.1,0.22,12,0],
  "herbes":[276,9.1,7.4,2.7,0.5,1.2,0.2,0.4,0,63.9,37,1.7,55,814,1890,124,220,201,6.2,190,50,0,7.5,1715,0.5,0.4,4.9,0.55,274,0],
@@ -1348,6 +1350,23 @@ add("tomato-sauce","Tomato Sauce","appendix",4,15,45,"jar",[
  ("Bring to a boil","Add {3} and cook for 30 seconds. Add {4}, {5}, {6} and {7} and bring to a boil.",30),
  ("Simmer","Lower the heat and simmer until the flavour has developed to your liking, about 30 minutes.",1800),
  ("Finish","Remove the cinnamon stick before using.",0)],
+ yu="cups",src="The Encyclopedia of Mediterranean",page=504)
+
+add("chermoula-sauce","Chermoula Sauce","appendix",5,5,10,"jar",[
+ I("saffron threads",1,"tbsp",2,"saffron"),
+ I("water, for the saffron",0.25,"cup",59,"water"),
+ I("mayonnaise",4,"cup",880,"mayo"),
+ I("ras el hanout (p. 505)",1,"tbsp",6,"ras_el_hanout"),
+ I("berbere seasoning",1,"tbsp",6,"berbere"),
+ I("za'atar (p. 501)",2,"tbsp",12,"zaatar"),
+ I("sumac",1,"tbsp",7,"sumac"),
+ I("chopped fresh herbs (tarragon, parsley, chives and cilantro)",2,"cup",60,"herbs_mixed"),
+ I("dried oregano",1,"tbsp",3,"oregano"),
+ I("kosher salt",1,"tbsp",9,"salt"),
+ I("black pepper",1,"tbsp",7,"black_pepper")],[
+ ("Bloom the saffron","Put {0} in {1} and let it bloom. Lift out the saffron and save the liquid for another use, such as a tomato sauce.",0),
+ ("Mix","Stir the saffron and {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9} and {10} together in a large bowl until thoroughly combined. Use right away or refrigerate in an airtight container.",0)],
+ notes="Ras el hanout: p. 505. Za'atar: p. 501.",
  yu="cups",src="The Encyclopedia of Mediterranean",page=504)
 
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------

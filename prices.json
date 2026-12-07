@@ -136,6 +136,13 @@
 "g": 150,
 "usd": 1.18
 },
+"berbere": {
+"n": "berbere seasoning",
+"a": "Spices",
+"p": "1.7 oz",
+"g": 48,
+"usd": 5.98
+},
 "black_pepper": {
 "n": "black pepper",
 "a": "Spices",
@@ -535,6 +542,13 @@
 "g": 17,
 "usd": 3.48
 },
+"herbs_mixed": {
+"n": "fresh herbs (tarragon, parsley, chives, cilantro)",
+"a": "Produce",
+"p": "bunch",
+"g": 60,
+"usd": 0.98
+},
 "honey": {
 "n": "honey",
 "a": "Canned & jarred",
@@ -871,6 +885,13 @@
 "g": 340,
 "usd": 2.98
 },
+"ras_el_hanout": {
+"n": "ras el hanout",
+"a": "Spices",
+"p": "1.7 oz",
+"g": 48,
+"usd": 5.98
+},
 "red_lentils": {
 "n": "red lentils",
 "a": "Grains, beans & pasta",
@@ -898,6 +919,13 @@
 "p": "1 chicken (about 3 cups meat)",
 "g": 420,
 "usd": 4.98
+},
+"saffron": {
+"n": "saffron threads",
+"a": "Spices",
+"p": "0.06 oz",
+"g": 1.7,
+"usd": 8.98
 },
 "salmon": {
 "n": "salmon fillets",
@@ -1031,6 +1059,13 @@
 "p": "4 lb bag",
 "g": 1814,
 "usd": 3.32
+},
+"sumac": {
+"n": "sumac",
+"a": "Spices",
+"p": "1.7 oz",
+"g": 48,
+"usd": 4.98
 },
 "sweet_potato": {
 "n": "sweet potatoes",
@@ -1208,6 +1243,13 @@
 "p": "32 oz tub",
 "g": 907,
 "usd": 2.98
+},
+"zaatar": {
+"n": "za'atar",
+"a": "Spices",
+"p": "1.5 oz",
+"g": 42,
+"usd": 4.98
 },
 "zucchini": {
 "n": "zucchini",
