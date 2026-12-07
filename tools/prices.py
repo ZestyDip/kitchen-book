@@ -35,6 +35,8 @@ PRICES = {
  "beef_broth":    ("beef broth","Canned & jarred","32 oz carton",946,2.48),
  "meatballs_frozen":("frozen Italian meatballs","Frozen","26 oz bag",737,6.98),
  "white_beans_dry":("dried cannellini beans","Grains, beans & pasta","1 lb bag",454,2.48),
+ "chorizo":       ("Spanish chorizo (cured)","Meat & seafood","9 oz",255,5.98),
+ "bomba":         ("bomba rice (paella rice)","Grains, beans & pasta","1 kg bag",1000,9.98),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
