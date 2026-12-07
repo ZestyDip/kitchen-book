@@ -34,6 +34,7 @@ PRICES = {
  "salami":        ("Italian salami","Meat & seafood","4 oz",113,3.98),
  "beef_broth":    ("beef broth","Canned & jarred","32 oz carton",946,2.48),
  "meatballs_frozen":("frozen Italian meatballs","Frozen","26 oz bag",737,6.98),
+ "white_beans_dry":("dried cannellini beans","Grains, beans & pasta","1 lb bag",454,2.48),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
