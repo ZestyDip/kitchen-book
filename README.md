@@ -45,4 +45,4 @@ codes are set per recipe in the `CZ` map in `tools/build_recipes.py`. Filtering 
 
 ## Prices, meal plan, groceries
 - `tools/prices.py` holds store-brand package prices per ingredient key (`k`). The build writes `prices.json`; cost per serving counts only the grams each recipe uses (optional ingredients and water excluded). Price edits made in the app are stored on the device.
-- Meal plan entries and the grocery list live in localStorage (`kb-settings` → `plan`, `groc`). Adding a recipe to the plan copies its scaled ingredients to the list; checking an item removes it (with Undo).
+- Meal plan entries, the grocery list and the pantry live in localStorage (`kb-settings` → `plan`, `groc`, `pantry`). Pantry items are hidden from the grocery list; marking one as run out adds it back. Adding a recipe to the plan copies its scaled ingredients to the list; checking an item removes it (with Undo).

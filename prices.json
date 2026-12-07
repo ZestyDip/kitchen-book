@@ -802,14 +802,14 @@
 "usd": 2.98
 },
 "rice_cooked": {
-"n": "white rice",
+"n": "rice (for cooked rice)",
 "a": "Grains, beans & pasta",
 "p": "2 lb bag (dry)",
 "g": 2720,
 "usd": 2.14
 },
 "rice_dry": {
-"n": "white or brown rice",
+"n": "rice (jasmine, basmati or brown)",
 "a": "Grains, beans & pasta",
 "p": "2 lb bag",
 "g": 907,

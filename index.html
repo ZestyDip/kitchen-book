@@ -160,7 +160,7 @@ h2.sec{font-size:22px;margin:26px 0 10px}
 .bnav .n[hidden]{display:none}
 body.over .bnav{display:none}
 main{padding-bottom:110px}
-#plan .wrap,#groc .wrap{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+#plan .wrap,#groc .wrap,#pantry .wrap{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
 .pickbar{display:flex;align-items:center;gap:10px;background:var(--c-entrees);color:#2b2633;border-radius:14px;padding:8px 8px 8px 14px;margin-bottom:12px;font-weight:700}
 .pickbar span{flex:1}.pickbar button{min-height:40px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.7);font-weight:800}
 .pickbar[hidden]{display:none}
@@ -198,7 +198,7 @@ main{padding-bottom:110px}
 .toast{display:none;align-items:center;gap:12px}
 .toast button{color:var(--bg);font-weight:800;text-decoration:underline;min-height:32px}
 @media(max-width:600px){.nut{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.nut b{font-size:16px}.nut span{font-size:11px}.thumb{width:80px;height:80px;padding:14px}.brand h1{font-size:21px}.brand{gap:8px}.brand .mark{width:34px;height:34px}.pill{padding:0 12px}}
-@media print{body{background:#fff;color:#000}.top,main,.bar,.acts,.hero,#cook,#fsheet,#asheet,#plan,#groc,#psheet,#pick,.bnav,.pickbar,.price .lnk,details.full,.tm,.toast,.row .seg,.step button{display:none!important}#rs{position:static;display:block!important;overflow:visible;background:#fff}.wrap{padding:0}.ings li{padding:4px 0}.nut div{border-color:#ccc}.rt{margin-top:0}}
+@media print{body{background:#fff;color:#000}.top,main,.bar,.acts,.hero,#cook,#fsheet,#asheet,#plan,#groc,#pantry,#psheet,#pick,.bnav,.pickbar,.price .lnk,details.full,.tm,.toast,.row .seg,.step button{display:none!important}#rs{position:static;display:block!important;overflow:visible;background:#fff}.wrap{padding:0}.ings li{padding:4px 0}.nut div{border-color:#ccc}.rt{margin-top:0}}
 @media(prefers-reduced-motion:no-preference){.sheet.on{animation:up .22s ease-out}@keyframes up{from{transform:translateY(16px);opacity:.4}}}
 </style>
 </head>
@@ -216,6 +216,7 @@ main{padding-bottom:110px}
 
 <section class="sheet" id="plan" aria-label="Meal plan"></section>
 <section class="sheet" id="groc" aria-label="Grocery list"></section>
+<section class="sheet" id="pantry" aria-label="Pantry"></section>
 <section class="sheet" id="rs" aria-label="Recipe"></section>
 <section class="sheet" id="fsheet" aria-label="Filters"></section>
 <section class="sheet" id="asheet" aria-label="Avoid list"></section>
@@ -277,7 +278,7 @@ let recipes=[],settings={avoid:{},custom:[],units:'us',plan:[],groc:[],prices:{}
 let cat='all',query='',fCz='',fSrc='',fDiets=new Set(),fR={},openId=null,serv=2,checked=new Set(),cookI=0,timers={},wake=null,actx=null;
 RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);
 try{const s=JSON.parse(localStorage.getItem('kb-settings')||'null');if(s)settings=Object.assign(settings,s)}catch(e){}
-['plan','groc'].forEach(k=>{if(!Array.isArray(settings[k]))settings[k]=[]});if(!settings.prices||typeof settings.prices!=='object')settings.prices={};
+['plan','groc','pantry'].forEach(k=>{if(!Array.isArray(settings[k]))settings[k]=[]});if(!settings.prices||typeof settings.prices!=='object')settings.prices={};
 let tabView='recipes',planWeek=null,pickWeek=null,pendingDate=null,pickGroc=true,clearArm=false;
 
 /* prices */
@@ -452,8 +453,8 @@ let undoFn=null;
 function toast(t,undo){const el=$('#toast');undoFn=undo||null;el.innerHTML=esc(t)+(undo?'<button data-act="undo">Undo</button>':'');el.style.display='flex';clearTimeout(el._t);el._t=setTimeout(()=>{el.style.display='none';undoFn=null},undo?6000:3500)}
 
 /* nav + views */
-function renderNav(){const g=gGroups().length;$('#bnav').innerHTML=[['recipes','Recipes','book'],['plan','Meal plan','cal'],['groc','Groceries','list']].map(([k,n,ic])=>`<button data-nav="${k}" aria-current="${tabView===k}">${ico(ic)}${n}${k==='groc'?`<span class="n"${g?'':' hidden'}>${g}</span>`:''}</button>`).join('')}
-function setView(v){tabView=v;$('#plan').classList.toggle('on',v==='plan');$('#groc').classList.toggle('on',v==='groc');
+function renderNav(){const g=gGroups().filter(x=>!inPantry(x.key)).length;$('#bnav').innerHTML=[['recipes','Recipes','book'],['plan','Meal plan','cal'],['groc','Groceries','list'],['pantry','Pantry','jar']].map(([k,n,ic])=>`<button data-nav="${k}" aria-current="${tabView===k}">${ico(ic)}${n}${k==='groc'?`<span class="n"${g?'':' hidden'}>${g}</span>`:''}</button>`).join('')}
+function setView(v){tabView=v;$('#plan').classList.toggle('on',v==='plan');$('#groc').classList.toggle('on',v==='groc');$('#pantry').classList.toggle('on',v==='pantry');if(v==='pantry'){renderPantry();$('#pantry').scrollTop=0}
  if(v==='plan'){renderPlan();$('#plan').scrollTop=0}if(v==='groc'){clearArm=false;renderGroc();$('#groc').scrollTop=0}if(v==='recipes')renderPickbar();renderNav()}
 function renderSrcbar(){const b=$('#srcbar');b.hidden=!fSrc;if(fSrc)$('#srct').textContent='From: '+srcName(fSrc)}
 function renderPickbar(){const b=$('#pickbar');b.hidden=!pendingDate;if(pendingDate)$('#pickt').textContent='Choose a recipe for '+dayLabel(pendingDate)}
@@ -492,16 +493,36 @@ function gAmount(g){const by={};let grams=0;for(const it of g.items){grams+=it.g
  if((g.items[0].k==='lemon_juice'||g.items[0].k==='lime_juice')&&grams){const lm=g.items[0].k==='lime_juice';const n=Math.max(1,Math.ceil(grams/(lm?30:45)));return n+(lm?' lime':' lemon')+(n>1?'s':'')}
  const k0=g.items[0].k;if(k0==='garlic')return parts.map(x=>/^[\d⅛¼⅓⅜½⅝⅔¾⅞]+$/.test(x)?x+(x==='1'?' clove':' cloves'):x).join(' + ');if(k0==='rice_cooked'&&parts.length)return parts.join(' + ')+' cooked';
  return parts.join(' + ')}
-function renderGroc(){const gs=gGroups();const order=PR.aisles&&PR.aisles.length?PR.aisles:['Other'];
+function renderGroc(){const all=gGroups();const gs=all.filter(g=>!inPantry(g.key));const have=all.filter(g=>inPantry(g.key));const order=PR.aisles&&PR.aisles.length?PR.aisles:['Other'];
  const aisles=[...new Set([...order,...gs.map(g=>g.aisle)])].filter(a=>gs.some(g=>g.aisle===a));
  $('#groc').innerHTML=`<div class="bar"><span class="t" style="padding-left:6px">Groceries</span>${gs.length?`<button class="pill" data-act="gclear">${clearArm?'Tap again to clear':'Clear all'}</button>`:''}</div>
  <div class="wrap"><form class="add" id="gaddf" style="margin-top:14px"><input id="gaddi" placeholder="Add an item, e.g. paper towels" maxlength="60" aria-label="Grocery item"><button class="btn">Add</button></form>
  ${gs.length?aisles.map(a=>`<div class="aisle"><h3>${esc(a)}</h3>${gs.filter(g=>g.aisle===a).sort((x,y)=>x.name.localeCompare(y.name)).map(g=>{const am=gAmount(g);
   const from=[...new Set(g.items.map(it=>{const e=settings.plan.find(p=>p.id===it.src);const v=e&&entryView(e);return v?v.title:''}).filter(Boolean))];
   return `<button class="gi" data-gk="${esc(g.key)}"><span class="bx" aria-hidden="true"></span><span class="tx"><b>${esc(g.name)}</b>${am?` · <span class="q">${esc(am)}</span>`:''}${from.length?`<small>${esc(from.join(', '))}</small>`:''}</span></button>`}).join('')}</div>`).join('')
- :`<div class="empty"><div class="ill">${ico('list')}</div>Your list is empty. Add a recipe to your meal plan and its ingredients land here.</div>`}
+ :`<div class="empty"><div class="ill">${ico('list')}</div>${have.length?'Nothing to buy. Everything is already in your pantry.':'Your list is empty.'} Add a recipe to your meal plan and its ingredients land here.</div>`}
+ ${have.length?`<details class="full" style="margin-top:18px"><summary>Already in your pantry (${have.length})</summary>${have.sort((x,y)=>x.name.localeCompare(y.name)).map(g=>{const am=gAmount(g);return `<button class="gi" data-gk="${esc(g.key)}"><span class="bx" aria-hidden="true"></span><span class="tx"><b>${esc(g.name)}</b>${am?` · <span class="q">${esc(am)}</span>`:''}<small>In your pantry, so it's not on your list</small></span></button>`}).join('')}</details>`:''}
  <p class="meta" style="margin-top:22px">Tap an item to check it off. It disappears from the list.</p>
  <button class="lnk" data-act="prices">Edit ingredient prices</button></div>`;renderNav()}
+
+/* pantry */
+const inPantry=key=>settings.pantry.some(p=>p.key===key);
+function panUniverse(){const u=Object.entries(PR.items).filter(([k,it])=>!it.fixed&&k!=='water').map(([k,it])=>({key:'k:'+k,name:it.n,a:it.a}));
+ for(const p of settings.pantry)if(!u.some(x=>x.key===p.key))u.push({key:p.key,name:p.name,a:p.a||'Other'});return u}
+function panList(){const q=($('#panq')&&$('#panq').value||'').toLowerCase().trim();const u=panUniverse().filter(x=>!q||x.name.toLowerCase().includes(q));
+ const mine=u.filter(x=>inPantry(x.key)).sort((x,y)=>x.name.localeCompare(y.name));const rest=u.filter(x=>!inPantry(x.key));
+ const order=[...new Set([...(PR.aisles||[]),...rest.map(x=>x.a)])];
+ return `<div class="fs"><h3>In your pantry${mine.length?' ('+mine.length+')':''}</h3>${mine.length?`<p class="meta">Tap something you've run out of. It comes off the pantry and goes on your grocery list.</p><div class="chips">${mine.map(x=>`<button class="chip" data-pan="${esc(x.key)}" aria-pressed="true">${esc(x.name)}</button>`).join('')}</div>`:`<p class="meta">${q?'No matches.':'Nothing yet. Tap things below that you already have at home.'}</p>`}</div>
+ <div class="fs"><h3>Add to pantry</h3>${order.map(a=>{const xs=rest.filter(x=>x.a===a).sort((x,y)=>x.name.localeCompare(y.name));return xs.length?`<div class="aisle"><h3>${esc(a)}</h3><div class="chips">${xs.map(x=>`<button class="chip" data-pan="${esc(x.key)}" aria-pressed="false">${esc(x.name)}</button>`).join('')}</div></div>`:''}).join('')||'<p class="meta">No matches.</p>'}</div>`}
+function renderPantry(){$('#pantry').innerHTML=`<div class="bar"><span class="t" style="padding-left:6px">Pantry</span></div>
+ <div class="wrap"><p class="meta" style="margin-top:14px">Things in your pantry stay off your grocery list when you plan meals.</p>
+ <form class="add" id="panaddf" style="margin-top:10px"><input id="panaddi" placeholder="Add something else, e.g. jasmine rice" maxlength="60" aria-label="Pantry item"><button class="btn">Add</button></form>
+ <div class="search" style="margin:10px 0"><input id="panq" type="search" placeholder="Find an ingredient" autocomplete="off" aria-label="Find an ingredient"></div><div id="panlist">${panList()}</div></div>`;renderNav()}
+function panToggle(key){const u=panUniverse().find(x=>x.key===key);if(!u)return;
+ if(inPantry(key)){const before={pantry:settings.pantry.slice(),groc:settings.groc.slice()};settings.pantry=settings.pantry.filter(p=>p.key!==key);
+  if(!settings.groc.some(g=>(g.k&&PR.items[g.k]?'k:'+g.k:'n:'+String(g.n).toLowerCase().trim())===key))settings.groc.push({id:uid(),k:key.startsWith('k:')?key.slice(2):null,n:u.name,q:null,u:'',g:0,f:[],src:null});
+  saveSettings();$('#panlist').innerHTML=panList();renderNav();toast('Out of '+u.name+' · added to your grocery list',()=>{settings.pantry=before.pantry;settings.groc=before.groc;saveSettings();$('#panlist').innerHTML=panList();renderNav()})}
+ else{settings.pantry.push({key,name:u.name,a:u.a});saveSettings();$('#panlist').innerHTML=panList();renderNav()}}
 
 /* price editor */
 function renderPrices(){const q=($('#pq')&&$('#pq').value||'').toLowerCase();const its=Object.entries(PR.items).filter(([k,it])=>!it.fixed);
@@ -511,7 +532,7 @@ function renderPrices(){const q=($('#pq')&&$('#pq').value||'').toLowerCase();con
 function openPrices(){$('#psheet').innerHTML=`<div class="bar"><button class="ib" data-act="px" aria-label="Back">←</button><span class="t">Ingredient prices</span></div>
  <div class="wrap"><p class="meta" style="margin-top:14px">Typical store-brand prices${PR.updated?' ('+esc(PR.updated)+')':''}. Change any to match your store. Recipes count only the amount they use.</p>
  <div class="search" style="margin:10px 0"><input id="pq" type="search" placeholder="Find an ingredient" autocomplete="off" aria-label="Find an ingredient"></div><div id="plist">${renderPrices()}</div></div>`;$('#psheet').classList.add('on');$('#psheet').scrollTop=0}
-function refreshAll(){renderList();if(openId)renderRecipe();if(tabView==='plan')renderPlan();if(tabView==='groc')renderGroc()}
+function refreshAll(){renderList();if(openId)renderRecipe();if(tabView==='plan')renderPlan();if(tabView==='groc')renderGroc();if(tabView==='pantry')renderPantry()}
 
 /* events */
 document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing]');if(!t)return;
@@ -526,6 +547,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing
   t.classList.add('going');setTimeout(()=>{settings.groc=settings.groc.filter(x=>!ids.has(x.id));saveSettings();renderGroc()},220);
   toast('Checked off '+g.name,()=>{settings.groc=before;saveSettings();renderGroc()});return}
  if(t.dataset.preset){delete settings.prices[t.dataset.preset];saveSettings();$('#plist').innerHTML=renderPrices();refreshAll();return}
+ if(t.dataset.pan!==undefined){panToggle(t.dataset.pan);return}
  if(t.dataset.cat){cat=t.dataset.cat;renderTabs();renderList();return}
  if(t.classList.contains('card')){openRecipe(t.dataset.id,true,t.dataset.k||'');return}
  if(t.dataset.v!==undefined){openVar=t.dataset.v;checked=new Set();renderRecipe();return}
@@ -569,9 +591,11 @@ let pt=null;document.addEventListener('input',e=>{const pk=e.target.dataset&&e.t
  if(pk){const v=parseFloat(e.target.value);const it=PR.items[pk];if(isFinite(v)&&v>=0&&Math.abs(v-it.usd)>0.004)settings.prices[pk]=v;else if(isFinite(v)&&Math.abs(v-it.usd)<=0.004)delete settings.prices[pk];saveSettings();
   $('#pr-'+pk).classList.toggle('chg',settings.prices[pk]!=null);clearTimeout(pt);pt=setTimeout(renderList,300);return}
  if(e.target.id==='pq'){$('#plist').innerHTML=renderPrices();return}
+ if(e.target.id==='panq'){$('#panlist').innerHTML=panList();return}
  if(e.target.id==='pgroc'){pickGroc=e.target.checked;return}
  const k=e.target.dataset&&e.target.dataset.r;if(k){fR[k]=+e.target.value;$('#o-'+k).textContent=rLabel(k);renderList()}});
-document.addEventListener('submit',e=>{if(e.target.id==='gaddf'){e.preventDefault();const v=$('#gaddi').value.trim();if(!v)return;settings.groc.push({id:uid(),k:null,n:v,q:null,u:'',g:0,f:[],src:null});saveSettings();renderGroc();$('#gaddi').focus();return}
+document.addEventListener('submit',e=>{if(e.target.id==='panaddf'){e.preventDefault();const v=$('#panaddi').value.trim();if(!v)return;const key='n:'+v.toLowerCase();if(!inPantry(key))settings.pantry.push({key,name:v,a:'Other'});saveSettings();$('#panaddi').value='';$('#panlist').innerHTML=panList();return}
+ if(e.target.id==='gaddf'){e.preventDefault();const v=$('#gaddi').value.trim();if(!v)return;settings.groc.push({id:uid(),k:null,n:v,q:null,u:'',g:0,f:[],src:null});saveSettings();renderGroc();$('#gaddi').focus();return}
  if(e.target.id!=='addf')return;e.preventDefault();const v=$('#addi').value.trim();if(!v)return;
  if(!settings.custom.some(c=>c.name.toLowerCase()===v.toLowerCase()))settings.custom.push({id:'c'+Date.now().toString(36),name:v,mode:'hide'});saveSettings();renderAvoid();renderList()});
 let qt=null;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{query=e.target.value;renderList()},120)});
