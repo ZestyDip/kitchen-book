@@ -1264,10 +1264,7 @@ VARS={
   4:("Serve","Serve with the braised green beans.",0)})],
 "risi-e-bisi":[
  dict(k="easy",label="Easy",active=15,total=35,repl={6:I("chicken stock, warmed",3.5,"cup",830,"chicken_broth")},steps={
-  3:("Simmer","Add {6} and bring to a boil. Cover, lower the heat and simmer, stirring once or twice, until the rice is tender, about 18 minutes.",1080)}),
- dict(k="veg",label="No prosciutto",title="Risi e Bisi without Prosciutto",repl={1:None,5:I("vegetable stock, for deglazing",0.5,"cup",120,"veg_broth"),6:I("vegetable stock, warmed, as needed",None,"",960,"veg_broth")},steps={
-  0:("Warm the oil","Warm {0} in a large saucepan over medium heat.",0),
-  5:("Finish","Stir in {8} and {9}, season with salt and pepper and top with parsley.",0)})],
+  3:("Simmer","Add {6} and bring to a boil. Cover, lower the heat and simmer, stirring once or twice, until the rice is tender, about 18 minutes.",1080)})],
 "seared-shrimp-skewers":[
  dict(k="easy",label="Easy",active=15,total=30,repl={},steps={
   1:("Marinate","Toss {8} with the marinade in a glass bowl and let sit for 15 minutes.",900),
