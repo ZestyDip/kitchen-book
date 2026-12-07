@@ -90,6 +90,7 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "cinnamon_stick":[247,4,1.2,0.35,0.25,0.07,0.01,0.04,0,80.6,53.1,2.2,10,431,1002,8.3,60,64,1.8,15,3.8,0,2.3,31.2,0.02,0.04,1.3,0.16,6,0],
  "tomato_paste":[82,4.3,0.5,0.1,0.07,0.2,0.01,0.2,0,18.9,4.1,12.2,59,1014,36,3,42,83,0.6,76,22,0,4.3,11.4,0.06,0.15,3.1,0.22,12,0],
  "herbes":[276,9.1,7.4,2.7,0.5,1.2,0.2,0.4,0,63.9,37,1.7,55,814,1890,124,220,201,6.2,190,50,0,7.5,1715,0.5,0.4,4.9,0.55,274,0],
  "gnocchi":[150,3.3,0.4,0.1,0.1,0.1,0,0.1,0,32,1.5,0.5,400,250,10,0.6,15,50,0.3,0,5,0,0.1,1,0.08,0.03,1.3,0.2,10,0],
@@ -1302,6 +1303,53 @@ add("spaghetti-alla-puttanesca","Spaghetti alla Puttanesca","entrees",4,10,25,"b
  ("Serve","Stir in the remaining parsley.",0)],
  src="The Encyclopedia of Mediterranean",page=99)
 
+add("braised-green-beans","Braised Green Beans","sides",2,20,45,"leaf",[
+ I("extra-virgin olive oil, divided",2,"tbsp",27,"olive_oil"),
+ I("onion, chopped",1,"",110,"onion"),
+ I("dried oregano",1,"tsp",1,"oregano"),
+ I("garlic cloves, minced",2,"",6,"garlic"),
+ I("green beans, trimmed and cut into 2-inch pieces",0.5,"lb",227,"green_beans"),
+ I("baby potatoes",0.5,"lb",227,"potato"),
+ I("diced tomatoes, drained",1,"can (14 oz)",260,"diced_tomatoes"),
+ I("tomato paste",1,"tbsp",16,"tomato_paste"),
+ I("salt and pepper, to taste",None,"",2,"salt"),
+ I("fresh lemon juice",1,"tsp",5,"lemon_juice"),
+ I("fresh basil leaves, torn, for garnish",0.25,"cup",6,"basil"),
+ I("water",1,"cup",237,"water")],[
+ ("Soften the onion","Heat the oven to 450°F. Warm 1 tablespoon of the olive oil in a Dutch oven over medium-high heat. Add {1} and cook, stirring occasionally, until softened, about 5 minutes.",300),
+ ("Simmer","Add {2} and {3} and cook, stirring constantly, for 1 minute. Add {4}, {5} and {11} and bring to a boil. Lower the heat and simmer for 10 minutes.",660),
+ ("Braise","Stir in {6} and {7}, cover and braise in the oven until the potatoes are tender and the sauce has thickened, 15–20 minutes.",1080),
+ ("Finish","Season with salt and pepper and stir in {9}. Drizzle with the remaining olive oil and garnish with {10}.",0)],
+ notes="The book says 2 to 4 servings.",
+ src="The Encyclopedia of Mediterranean",page=382)
+
+add("gnocchi-di-patate","Gnocchi di Patate","entrees",8,60,120,"bowl",[
+ I("starchy potatoes, peeled",2.2,"lb",998,"potato"),
+ I("all-purpose flour, plus more as needed",10.6,"oz",300,"flour"),
+ I("medium egg",1,"",44,"egg"),
+ I("salt, to taste",None,"",3,"salt")],[
+ ("Boil the potatoes","Put {0} in a large saucepan and cover with cold water. Bring to a boil and cook until a knife slides easily into the centres. Drain.",0),
+ ("Mash","Sift {1} onto a work surface, put the potatoes on top and mash them.",0),
+ ("Make the dough","Beat {2} with salt in a small bowl and add it to the potatoes. Work the mixture with your hands until it comes together as a soft, smooth dough. Use as little extra flour as you can, or the gnocchi will turn hard when cooked.",0),
+ ("Shape","Cut the dough into pieces and roll each into a long log about ⅗ inch thick. Cut into 1-inch pieces. Roll each piece over a floured fork or gnocchi board, pressing gently, and set on a floured baking sheet.",0),
+ ("Cook","Bring a large saucepan of water to a boil, salt it and return to a boil. Add the gnocchi and cook until they rise to the surface.",0)],
+ src="The Encyclopedia of Mediterranean",page=243)
+
+add("tomato-sauce","Tomato Sauce","appendix",4,15,45,"jar",[
+ I("avocado oil",2,"tbsp",27,"avocado_oil"),
+ I("large garlic clove, chopped",1,"",5,"garlic"),
+ I("grated fresh ginger",1,"tsp",2,"ginger_fresh"),
+ I("cinnamon stick",1,"",3,"cinnamon_stick"),
+ I("chopped San Marzano tomatoes, with their liquid",1,"can (28 oz)",794,"whole_tomatoes"),
+ I("cumin",0.5,"tsp",1,"cumin"),
+ I("coriander",0.25,"tsp",0.45,"coriander"),
+ I("cayenne pepper",0.125,"tsp",0.25,"cayenne")],[
+ ("Cook the garlic and ginger","Warm {0} in a large saucepan over medium heat. Add {1} and {2} and cook, stirring often, until fragrant, about 1 minute.",60),
+ ("Bring to a boil","Add {3} and cook for 30 seconds. Add {4}, {5}, {6} and {7} and bring to a boil.",30),
+ ("Simmer","Lower the heat and simmer until the flavour has developed to your liking, about 30 minutes.",1800),
+ ("Finish","Remove the cinnamon stick before using.",0)],
+ yu="cups",src="The Encyclopedia of Mediterranean",page=504)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -1551,7 +1599,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

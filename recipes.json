@@ -17821,6 +17821,442 @@
 ]
 },
 {
+"id": "braised-green-beans",
+"title": "Braised Green Beans",
+"cat": "sides",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 45,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 382,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "oregano",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "green beans, trimmed and cut into 2-inch pieces",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "green_beans",
+"f": []
+},
+{
+"n": "baby potatoes",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "potato",
+"f": []
+},
+{
+"n": "diced tomatoes, drained",
+"q": 1,
+"u": "can (14 oz)",
+"g": 260,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "fresh lemon juice",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh basil leaves, torn, for garnish",
+"q": 0.25,
+"u": "cup",
+"g": 6,
+"k": "basil",
+"f": []
+},
+{
+"n": "water",
+"q": 1,
+"u": "cup",
+"g": 237,
+"k": "water",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Soften the onion",
+"x": "Heat the oven to 450\u00b0F. Warm 1 tablespoon of the olive oil in a Dutch oven over medium-high heat. Add {1} and cook, stirring occasionally, until softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Simmer",
+"x": "Add {2} and {3} and cook, stirring constantly, for 1 minute. Add {4}, {5} and {11} and bring to a boil. Lower the heat and simmer for 10 minutes.",
+"s": 660
+},
+{
+"t": "Braise",
+"x": "Stir in {6} and {7}, cover and braise in the oven until the potatoes are tender and the sauce has thickened, 15\u201320 minutes.",
+"s": 1080
+},
+{
+"t": "Finish",
+"x": "Season with salt and pepper and stir in {9}. Drizzle with the remaining olive oil and garnish with {10}.",
+"s": 0
+}
+],
+"notes": "The book says 2 to 4 servings.",
+"nut": {
+"kcal": 319.115,
+"prot": 7.684,
+"fat": 14.386,
+"sfa": 2.049,
+"mufa": 9.936,
+"pufa": 1.784,
+"n3": 0.173,
+"n6": 1.59,
+"chol": 0.0,
+"carb": 45.513,
+"fib": 9.512,
+"sug": 13.782,
+"na": 578.17,
+"k": 1294.15,
+"ca": 134.595,
+"fe": 4.529,
+"mg": 93.52,
+"p": 179.225,
+"zn": 1.18,
+"vA": 98.375,
+"vC": 56.445,
+"vD": 0.0,
+"vE": 4.522,
+"vK": 79.558,
+"b1": 0.326,
+"b2": 0.25,
+"b3": 3.968,
+"b6": 0.826,
+"fol": 86.605,
+"b12": 0.0
+},
+"photo": null
+},
+{
+"id": "gnocchi-di-patate",
+"title": "Gnocchi di Patate",
+"cat": "entrees",
+"serves": 8,
+"yu": "servings",
+"active": 60,
+"total": 120,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 243,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "starchy potatoes, peeled",
+"q": 2.2,
+"u": "lb",
+"g": 998,
+"k": "potato",
+"f": []
+},
+{
+"n": "all-purpose flour, plus more as needed",
+"q": 10.6,
+"u": "oz",
+"g": 300,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "medium egg",
+"q": 1,
+"u": "",
+"g": 44,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Boil the potatoes",
+"x": "Put {0} in a large saucepan and cover with cold water. Bring to a boil and cook until a knife slides easily into the centres. Drain.",
+"s": 0
+},
+{
+"t": "Mash",
+"x": "Sift {1} onto a work surface, put the potatoes on top and mash them.",
+"s": 0
+},
+{
+"t": "Make the dough",
+"x": "Beat {2} with salt in a small bowl and add it to the potatoes. Work the mixture with your hands until it comes together as a soft, smooth dough. Use as little extra flour as you can, or the gnocchi will turn hard when cooked.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Cut the dough into pieces and roll each into a long log about \u2157 inch thick. Cut into 1-inch pieces. Roll each piece over a floured fork or gnocchi board, pressing gently, and set on a floured baking sheet.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Bring a large saucepan of water to a boil, salt it and return to a boil. Add the gnocchi and cook until they rise to the surface.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 240.423,
+"prot": 7.05,
+"fat": 1.022,
+"sfa": 0.268,
+"mufa": 0.237,
+"pufa": 0.304,
+"n3": 0.025,
+"n6": 0.275,
+"chol": 20.46,
+"carb": 50.482,
+"fib": 3.632,
+"sug": 1.121,
+"na": 161.387,
+"k": 577.933,
+"ca": 23.765,
+"fe": 2.82,
+"mg": 37.606,
+"p": 122.498,
+"zn": 0.709,
+"vA": 8.8,
+"vC": 24.576,
+"vD": 0.11,
+"vE": 0.093,
+"vK": 2.624,
+"b1": 0.398,
+"b2": 0.246,
+"b3": 3.527,
+"b6": 0.399,
+"fol": 89.922,
+"b12": 0.049
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "tomato-sauce",
+"title": "Tomato Sauce",
+"cat": "appendix",
+"serves": 4,
+"yu": "cups",
+"active": 15,
+"total": 45,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 504,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "avocado oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large garlic clove, chopped",
+"q": 1,
+"u": "",
+"g": 5,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "grated fresh ginger",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "cinnamon stick",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "cinnamon_stick",
+"f": []
+},
+{
+"n": "chopped San Marzano tomatoes, with their liquid",
+"q": 1,
+"u": "can (28 oz)",
+"g": 794,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "coriander",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "coriander",
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "cayenne",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the garlic and ginger",
+"x": "Warm {0} in a large saucepan over medium heat. Add {1} and {2} and cook, stirring often, until fragrant, about 1 minute.",
+"s": 60
+},
+{
+"t": "Bring to a boil",
+"x": "Add {3} and cook for 30 seconds. Add {4}, {5}, {6} and {7} and bring to a boil.",
+"s": 30
+},
+{
+"t": "Simmer",
+"x": "Lower the heat and simmer until the flavour has developed to your liking, about 30 minutes.",
+"s": 1800
+},
+{
+"t": "Finish",
+"x": "Remove the cinnamon stick before using.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 128.776,
+"prot": 3.361,
+"fat": 7.451,
+"sfa": 0.874,
+"mufa": 4.9,
+"pufa": 1.149,
+"n3": 0.069,
+"n6": 1.061,
+"chol": 0.0,
+"carb": 15.804,
+"fib": 4.296,
+"sug": 8.784,
+"na": 258.881,
+"k": 599.079,
+"ca": 80.565,
+"fe": 2.856,
+"mg": 42.059,
+"p": 67.973,
+"zn": 0.585,
+"vA": 69.063,
+"vC": 18.794,
+"vD": 0.0,
+"vE": 3.473,
+"vK": 5.877,
+"b1": 0.164,
+"b2": 0.103,
+"b3": 2.424,
+"b6": 0.318,
+"fol": 26.034,
+"b12": 0.0
+},
+"photo": null
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

@@ -108,6 +108,7 @@ PRICES = {
  "smoked_paprika":("smoked paprika","Spices","1.75 oz",50,2.48),
  "wood_chips":    ("wood chips (for smoking)","Other","2 lb bag",907,6.98),
  "herbes":        ("herbes de Provence","Spices","0.6 oz",17,3.48),
+ "cinnamon_stick":("cinnamon sticks","Spices","0.75 oz",21,2.98),
  "turmeric":      ("turmeric","Spices","1.75 oz",50,2.28),
  "cayenne":       ("cayenne / crushed red pepper","Spices","1.75 oz",50,1.28),
  "coriander":     ("ground coriander","Spices","1.5 oz",42,2.24),
