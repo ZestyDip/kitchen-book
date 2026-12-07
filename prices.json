@@ -45,6 +45,13 @@
 "g": 36,
 "usd": 2.48
 },
+"angel_hair": {
+"n": "angel hair pasta",
+"a": "Grains, beans & pasta",
+"p": "16 oz box",
+"g": 454,
+"usd": 1.18
+},
 "apple": {
 "n": "apples",
 "a": "Produce",
@@ -324,6 +331,13 @@
 "p": "16 oz",
 "g": 454,
 "usd": 1.48
+},
+"crab": {
+"n": "lump crabmeat (pasteurized)",
+"a": "Meat & seafood",
+"p": "16 oz tub",
+"g": 454,
+"usd": 24.98
 },
 "crushed_tomatoes": {
 "n": "crushed tomatoes",

@@ -16953,6 +16953,200 @@
 ]
 },
 {
+"id": "toasted-pasta-crab",
+"title": "Toasted Pasta with Crab",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 45,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 94,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "angel hair pasta, broken into 2-inch pieces",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "angel_hair",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chicken stock, for deglazing",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "chicken stock (p. 482)",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "diced tomatoes, drained",
+"q": 1,
+"u": "can (14 oz)",
+"g": 260,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "lump crabmeat",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "crab",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Toast the pasta",
+"x": "Heat the oven to 425\u00b0F. Put 1 tablespoon of the olive oil and {1} in a large cast-iron skillet and toast over medium-high heat until browned, about 8 minutes. Move the pasta to a bowl.",
+"s": 480
+},
+{
+"t": "Soften the onion",
+"x": "Wipe out the skillet, add the remaining olive oil and warm it over medium heat. Add {2} and cook, stirring occasionally, until softened, about 5 minutes. Add {3} and cook, stirring constantly, for 1 minute.",
+"s": 360
+},
+{
+"t": "Simmer the pasta",
+"x": "Add {4} and cook 2\u20133 minutes, scraping up the browned bits. Add {5}, {6}, {7} and {8} and bring to a boil. Lower the heat, add the pasta and simmer until tender, about 10 minutes.",
+"s": 780
+},
+{
+"t": "Bake",
+"x": "Season with salt and pepper, add {10}, then put the pan in the oven and bake until the pasta is crisp, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Serve",
+"x": "Garnish with parsley.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses \u00bc cup white wine in step 3. Homemade chicken stock: p. 482.",
+"nut": {
+"kcal": 479.228,
+"prot": 31.845,
+"fat": 15.976,
+"sfa": 2.455,
+"mufa": 10.311,
+"pufa": 2.308,
+"n3": 0.458,
+"n6": 1.848,
+"chol": 88.81,
+"carb": 52.294,
+"fib": 3.812,
+"sug": 6.148,
+"na": 1068.095,
+"k": 895.979,
+"ca": 161.269,
+"fe": 4.256,
+"mg": 90.534,
+"p": 452.227,
+"zn": 5.181,
+"vA": 42.897,
+"vC": 13.362,
+"vD": 0.0,
+"vE": 5.158,
+"vK": 27.212,
+"b1": 0.694,
+"b2": 0.412,
+"b3": 8.106,
+"b6": 0.473,
+"fol": 205.172,
+"b12": 8.413
+},
+"photo": null,
+"cz": [
+"spanish"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
