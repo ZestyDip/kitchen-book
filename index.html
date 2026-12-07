@@ -498,7 +498,7 @@ function renderGroc(){const all=gGroups();const gs=all.filter(g=>!inPantry(g.key
  $('#groc').innerHTML=`<div class="bar"><span class="t" style="padding-left:6px">Groceries</span>${gs.length?`<button class="pill" data-act="gclear">${clearArm?'Tap again to clear':'Clear all'}</button>`:''}</div>
  <div class="wrap"><form class="add" id="gaddf" style="margin-top:14px"><input id="gaddi" placeholder="Add an item, e.g. paper towels" maxlength="60" aria-label="Grocery item"><button class="btn">Add</button></form>
  ${gs.length?aisles.map(a=>`<div class="aisle"><h3>${esc(a)}</h3>${gs.filter(g=>g.aisle===a).sort((x,y)=>x.name.localeCompare(y.name)).map(g=>{const am=gAmount(g);
-  const from=[...new Set(g.items.map(it=>{const e=settings.plan.find(p=>p.id===it.src);const v=e&&entryView(e);return v?v.title:''}).filter(Boolean))];
+  const from=[...new Set(g.items.map(it=>{if(it.r)return it.r;const e=settings.plan.find(p=>p.id===it.src);const v=e&&entryView(e);return v?v.title:''}).filter(Boolean))];
   return `<button class="gi" data-gk="${esc(g.key)}"><span class="bx" aria-hidden="true"></span><span class="tx"><b>${esc(g.name)}</b>${am?` · <span class="q">${esc(am)}</span>`:''}${from.length?`<small>${esc(from.join(', '))}</small>`:''}</span></button>`}).join('')}</div>`).join('')
  :`<div class="empty"><div class="ill">${ico('list')}</div>${have.length?'Nothing to buy. Everything is already in your pantry.':'Your list is empty.'} Add a recipe to your meal plan and its ingredients land here.</div>`}
  ${have.length?`<details class="full" style="margin-top:18px"><summary>Already in your pantry (${have.length})</summary>${have.sort((x,y)=>x.name.localeCompare(y.name)).map(g=>{const am=gAmount(g);return `<button class="gi" data-gk="${esc(g.key)}"><span class="bx" aria-hidden="true"></span><span class="tx"><b>${esc(g.name)}</b>${am?` · <span class="q">${esc(am)}</span>`:''}<small>In your pantry, so it's not on your list</small></span></button>`}).join('')}</details>`:''}
@@ -621,7 +621,11 @@ renderNav();
  if(!settings.pantrySeed2){for(const k of ['oregano','cumin','garlic_powder','cinnamon']){const key='k:'+k;if(!settings.pantry.some(p=>p.key===key)&&PR.items[k])settings.pantry.push({key,name:PR.items[k].n,a:PR.items[k].a})}settings.pantrySeed2='2026-12-06b';saveSettings()}
  try{const res=await fetch('recipes.json',{cache:'no-cache'});if(!res.ok)throw 0;const data=await res.json();
   recipes=(Array.isArray(data)?data:[]).filter(r=>r&&r.id&&r.title&&Array.isArray(r.ing)&&Array.isArray(r.steps));
-  if(!recipes.length)$('#hint').textContent='No recipes yet.';renderList();renderNav();
+  if(!recipes.length)$('#hint').textContent='No recipes yet.';
+ if(!settings.grocSeed1){for(const id of ['salmon-dill-yogurt-sweet-potatoes','greek-pork-rice-bowls','spinach-feta-orzo-chickpeas']){const r=recipes.find(x=>x.id===id);if(!r)continue;const m=2/r.serves;
+  for(const i of r.ing){if(i.o||i.k==='water')continue;settings.groc.push({id:uid(),k:i.k||null,n:i.n,q:i.q==null?null:i.q*m,u:i.u||'',g:(i.g||0)*m,f:i.f||[],src:null,r:r.title})}}
+  settings.grocSeed1='2026-12-06';saveSettings()}
+ renderList();renderNav();
   const h=location.hash.slice(1);if(h&&recipes.some(r=>r.id===h))openRecipe(h,false)}
  catch(e){$('#hint').textContent='Recipes could not be loaded. Check your connection and reopen the app.'}})();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});

@@ -16168,6 +16168,968 @@
 ]
 },
 {
+"id": "stuffed-mackerel",
+"title": "Stuffed Mackerel",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 30,
+"total": 75,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 92,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "red onion, chopped",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red bell pepper, chopped",
+"q": 0.5,
+"u": "",
+"g": 60,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "green bell pepper, chopped",
+"q": 0.5,
+"u": "",
+"g": 60,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh thyme",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "chopped green olives",
+"q": 0.25,
+"u": "cup",
+"g": 34,
+"k": "green_olives",
+"f": []
+},
+{
+"n": "lemon, zested and juiced",
+"q": 1,
+"u": "",
+"g": 45,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"k": "parsley",
+"f": []
+},
+{
+"n": "panko, toasted",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "mackerel (10 oz each), gutted, cleaned and butterflied",
+"q": 2,
+"u": "",
+"g": 567,
+"k": "mackerel",
+"f": [
+"fish"
+]
+},
+{
+"n": "Braised Green Beans (p. 382), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Cook the vegetables",
+"x": "Heat the oven to 450\u00b0F. Warm 1 tablespoon of the olive oil in a large skillet over medium-high heat. Add {1}, {2} and {3} and cook, stirring occasionally, until browned, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Make the stuffing",
+"x": "Add {4} and {5} and cook, stirring constantly, for 1 minute. Take off the heat and fold in {6}, {7}, {8} and {9}. Season with salt and pepper.",
+"s": 60
+},
+{
+"t": "Stuff the fish",
+"x": "Coat a baking sheet with the remaining olive oil. Lay {11} on it and season the insides with salt and pepper. Fill with the stuffing and tie closed with kitchen twine.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Season the outside with salt and pepper and roast until the fish reaches 135\u00b0F inside, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Serve",
+"x": "Cut off the twine and serve with the braised green beans.",
+"s": 0
+}
+],
+"notes": "Braised Green Beans: p. 382.",
+"nut": {
+"kcal": 562.36,
+"prot": 34.056,
+"fat": 40.429,
+"sfa": 7.949,
+"mufa": 21.212,
+"pufa": 7.641,
+"n3": 4.736,
+"n6": 2.057,
+"chol": 119.0,
+"carb": 14.994,
+"fib": 2.892,
+"sug": 4.835,
+"na": 865.67,
+"k": 771.935,
+"ca": 65.43,
+"fe": 3.837,
+"mg": 148.155,
+"p": 413.61,
+"zn": 1.413,
+"vA": 192.435,
+"vC": 92.613,
+"vD": 27.37,
+"vE": 6.152,
+"vK": 53.189,
+"b1": 0.426,
+"b2": 0.628,
+"b3": 16.715,
+"b6": 0.952,
+"fol": 51.215,
+"b12": 14.79
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil, divided",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "red onion, chopped",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red bell pepper, chopped",
+"q": 0.5,
+"u": "",
+"g": 60,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "green bell pepper, chopped",
+"q": 0.5,
+"u": "",
+"g": 60,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh thyme",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "chopped green olives",
+"q": 0.25,
+"u": "cup",
+"g": 34,
+"k": "green_olives",
+"f": []
+},
+{
+"n": "lemon, zested and juiced",
+"q": 1,
+"u": "",
+"g": 45,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"k": "parsley",
+"f": []
+},
+{
+"n": "panko, toasted",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "salmon fillets (about 6 oz each)",
+"q": 2,
+"u": "",
+"g": 340,
+"k": "salmon",
+"f": [
+"fish"
+]
+},
+{
+"n": "Braised Green Beans (p. 382), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Cook the vegetables",
+"x": "Heat the oven to 450\u00b0F. Warm 1 tablespoon of the olive oil in a large skillet over medium-high heat. Add {1}, {2} and {3} and cook, stirring occasionally, until browned, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Make the stuffing",
+"x": "Add {4} and {5} and cook, stirring constantly, for 1 minute. Take off the heat and fold in {6}, {7}, {8} and {9}. Season with salt and pepper.",
+"s": 60
+},
+{
+"t": "Top the fish",
+"x": "Coat a baking sheet with the remaining olive oil. Lay {11} on it, season with salt and pepper and press the stuffing on top.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Roast until the salmon flakes easily, 10\u201312 minutes.",
+"s": 660
+},
+{
+"t": "Serve",
+"x": "Serve with the braised green beans.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 567.46,
+"prot": 37.116,
+"fat": 39.579,
+"sfa": 7.609,
+"mufa": 18.323,
+"pufa": 8.491,
+"n3": 4.566,
+"n6": 3.247,
+"chol": 93.5,
+"carb": 14.994,
+"fib": 2.892,
+"sug": 4.835,
+"na": 812.97,
+"k": 855.235,
+"ca": 60.33,
+"fe": 1.627,
+"mg": 64.855,
+"p": 452.71,
+"zn": 1.074,
+"vA": 206.035,
+"vC": 91.933,
+"vD": 18.7,
+"vE": 9.722,
+"vK": 44.859,
+"b1": 0.477,
+"b2": 0.373,
+"b3": 16.035,
+"b6": 1.36,
+"fol": 93.715,
+"b12": 5.44
+},
+"title": "Salmon with Pepper & Olive Stuffing",
+"active": 15,
+"total": 30
+}
+]
+},
+{
+"id": "risi-e-bisi",
+"title": "Risi e Bisi",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 60,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 93,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "thinly sliced prosciutto, cut into \u00bc-inch-wide strips",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "prosciutto",
+"f": [
+"meat"
+]
+},
+{
+"n": "shallots, minced",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "arborio rice",
+"q": 1,
+"u": "cup",
+"g": 200,
+"k": "arborio",
+"f": [
+"grain"
+]
+},
+{
+"n": "chicken stock, for deglazing",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "chicken stock (p. 482), warmed, as needed",
+"q": null,
+"u": "",
+"g": 960,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "frozen peas",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "peas_frozen",
+"f": [
+"legume"
+]
+},
+{
+"n": "grated Parmesan cheese",
+"q": 1,
+"u": "cup",
+"g": 100,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "lemon, juiced",
+"q": 0.5,
+"u": "",
+"g": 22,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Crisp the prosciutto",
+"x": "Warm {0} in a large saucepan over medium-high heat. Add {1} and cook, stirring often, until golden and crisp, about 5 minutes. Lift out with a slotted spoon onto a paper towel-lined plate.",
+"s": 300
+},
+{
+"t": "Soften the shallots",
+"x": "Add {2} and cook, stirring occasionally, until they start to soften, about 3 minutes.",
+"s": 180
+},
+{
+"t": "Toast the rice",
+"x": "Add {3} and {4} and cook, stirring often, for 2 minutes. Add {5} and stir until the rice has absorbed it.",
+"s": 120
+},
+{
+"t": "Add the stock",
+"x": "Stirring constantly, add the warm stock \u00bc cup at a time, letting each addition absorb before adding more, until the rice is tender, about 15 minutes. This usually takes 3\u20134 cups.",
+"s": 900
+},
+{
+"t": "Add the peas",
+"x": "Add {7} and cook, stirring often, until warmed through, 4\u20135 minutes.",
+"s": 300
+},
+{
+"t": "Finish",
+"x": "Stir in {8} and {9} and season with salt and pepper. Top with the crispy prosciutto and parsley.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses \u00bd cup white wine in step 3. Homemade chicken stock: p. 482.",
+"nut": {
+"kcal": 569.803,
+"prot": 32.707,
+"fat": 21.326,
+"sfa": 7.624,
+"mufa": 10.404,
+"pufa": 2.345,
+"n3": 0.243,
+"n6": 1.996,
+"chol": 56.25,
+"carb": 61.764,
+"fib": 6.463,
+"sug": 8.436,
+"na": 2156.398,
+"k": 739.025,
+"ca": 360.675,
+"fe": 5.111,
+"mg": 67.592,
+"p": 498.562,
+"zn": 3.332,
+"vA": 187.19,
+"vC": 25.721,
+"vD": 0.38,
+"vE": 1.225,
+"vK": 49.246,
+"b1": 0.966,
+"b2": 0.394,
+"b3": 8.784,
+"b6": 0.534,
+"fol": 199.907,
+"b12": 0.775
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "thinly sliced prosciutto, cut into \u00bc-inch-wide strips",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "prosciutto",
+"f": [
+"meat"
+]
+},
+{
+"n": "shallots, minced",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "arborio rice",
+"q": 1,
+"u": "cup",
+"g": 200,
+"k": "arborio",
+"f": [
+"grain"
+]
+},
+{
+"n": "chicken stock, for deglazing",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "chicken stock, warmed",
+"q": 3.5,
+"u": "cup",
+"g": 830,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "frozen peas",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "peas_frozen",
+"f": [
+"legume"
+]
+},
+{
+"n": "grated Parmesan cheese",
+"q": 1,
+"u": "cup",
+"g": 100,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "lemon, juiced",
+"q": 0.5,
+"u": "",
+"g": 22,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Crisp the prosciutto",
+"x": "Warm {0} in a large saucepan over medium-high heat. Add {1} and cook, stirring often, until golden and crisp, about 5 minutes. Lift out with a slotted spoon onto a paper towel-lined plate.",
+"s": 300
+},
+{
+"t": "Soften the shallots",
+"x": "Add {2} and cook, stirring occasionally, until they start to soften, about 3 minutes.",
+"s": 180
+},
+{
+"t": "Toast the rice",
+"x": "Add {3} and {4} and cook, stirring often, for 2 minutes. Add {5} and stir until the rice has absorbed it.",
+"s": 120
+},
+{
+"t": "Simmer",
+"x": "Add {6} and bring to a boil. Cover, lower the heat and simmer, stirring once or twice, until the rice is tender, about 18 minutes.",
+"s": 1080
+},
+{
+"t": "Add the peas",
+"x": "Add {7} and cook, stirring often, until warmed through, 4\u20135 minutes.",
+"s": 300
+},
+{
+"t": "Finish",
+"x": "Stir in {8} and {9} and season with salt and pepper. Top with the crispy prosciutto and parsley.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 567.528,
+"prot": 32.382,
+"fat": 21.261,
+"sfa": 7.604,
+"mufa": 10.378,
+"pufa": 2.332,
+"n3": 0.243,
+"n6": 1.983,
+"chol": 55.925,
+"carb": 61.601,
+"fib": 6.463,
+"sug": 8.371,
+"na": 2104.398,
+"k": 711.4,
+"ca": 359.375,
+"fe": 5.079,
+"mg": 66.942,
+"p": 488.812,
+"zn": 3.316,
+"vA": 187.19,
+"vC": 25.721,
+"vD": 0.38,
+"vE": 1.225,
+"vK": 49.246,
+"b1": 0.963,
+"b2": 0.384,
+"b3": 8.589,
+"b6": 0.528,
+"fol": 199.257,
+"b12": 0.759
+},
+"active": 15,
+"total": 35
+},
+{
+"k": "veg",
+"label": "No prosciutto",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "shallots, minced",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "arborio rice",
+"q": 1,
+"u": "cup",
+"g": 200,
+"k": "arborio",
+"f": [
+"grain"
+]
+},
+{
+"n": "vegetable stock, for deglazing",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "vegetable stock, warmed, as needed",
+"q": null,
+"u": "",
+"g": 960,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "frozen peas",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "peas_frozen",
+"f": [
+"legume"
+]
+},
+{
+"n": "grated Parmesan cheese",
+"q": 1,
+"u": "cup",
+"g": 100,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "lemon, juiced",
+"q": 0.5,
+"u": "",
+"g": 22,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Warm the oil",
+"x": "Warm {0} in a large saucepan over medium heat.",
+"s": 0
+},
+{
+"t": "Soften the shallots",
+"x": "Add {1} and cook, stirring occasionally, until they start to soften, about 3 minutes.",
+"s": 180
+},
+{
+"t": "Toast the rice",
+"x": "Add {2} and {3} and cook, stirring often, for 2 minutes. Add {4} and stir until the rice has absorbed it.",
+"s": 120
+},
+{
+"t": "Add the stock",
+"x": "Stirring constantly, add the warm stock \u00bc cup at a time, letting each addition absorb before adding more, until the rice is tender, about 15 minutes. This usually takes 3\u20134 cups.",
+"s": 900
+},
+{
+"t": "Add the peas",
+"x": "Add {6} and cook, stirring often, until warmed through, 4\u20135 minutes.",
+"s": 300
+},
+{
+"t": "Finish",
+"x": "Stir in {7} and {8}, season with salt and pepper and top with parsley.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 458.152,
+"prot": 19.539,
+"fat": 14.299,
+"sfa": 5.29,
+"mufa": 7.039,
+"pufa": 1.356,
+"n3": 0.201,
+"n6": 1.134,
+"chol": 17.0,
+"carb": 62.716,
+"fib": 6.463,
+"sug": 8.976,
+"na": 1487.398,
+"k": 389.275,
+"ca": 353.725,
+"fe": 4.686,
+"mg": 59.093,
+"p": 340.663,
+"zn": 2.135,
+"vA": 268.19,
+"vC": 25.721,
+"vD": 0.125,
+"vE": 1.14,
+"vK": 49.246,
+"b1": 0.599,
+"b2": 0.255,
+"b3": 4.884,
+"b6": 0.337,
+"fol": 196.358,
+"b12": 0.3
+},
+"title": "Risi e Bisi without Prosciutto"
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

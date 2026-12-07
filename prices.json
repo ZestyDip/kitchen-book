@@ -528,6 +528,13 @@
 "g": 30,
 "usd": 0.33
 },
+"mackerel": {
+"n": "whole mackerel",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 5.98
+},
 "maple_syrup": {
 "n": "pure maple syrup",
 "a": "Canned & jarred",
@@ -689,6 +696,13 @@
 "g": 454,
 "usd": 1.48
 },
+"peas_frozen": {
+"n": "frozen peas",
+"a": "Frozen",
+"p": "12 oz bag",
+"g": 340,
+"usd": 1.18
+},
 "pecorino": {
 "n": "pecorino romano (wedge)",
 "a": "Dairy & eggs",
@@ -772,6 +786,13 @@
 "p": "2 lb bag",
 "g": 907,
 "usd": 2.48
+},
+"prosciutto": {
+"n": "prosciutto",
+"a": "Meat & seafood",
+"p": "3 oz pack",
+"g": 85,
+"usd": 3.98
 },
 "provolone": {
 "n": "provolone cheese (block)",
