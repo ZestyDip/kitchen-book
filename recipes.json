@@ -17147,6 +17147,680 @@
 ]
 },
 {
+"id": "ratatouille-poached-eggs",
+"title": "Ratatouille with Poached Eggs",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 30,
+"total": 60,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 98,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "chopped onion",
+"q": 1,
+"u": "cup",
+"g": 160,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "chopped red bell pepper",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "chopped yellow bell pepper",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "chopped zucchini",
+"q": 1,
+"u": "cup",
+"g": 124,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "water",
+"q": 0.5,
+"u": "cup",
+"g": 118,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "dried herbes de Provence",
+"q": 2,
+"u": "tbsp",
+"g": 5,
+"k": "herbes",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "eggs",
+"q": 6,
+"u": "",
+"g": 300,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "fresh basil leaves",
+"q": 0.25,
+"u": "cup",
+"g": 6,
+"k": "basil",
+"f": []
+},
+{
+"n": "shaved Parmesan cheese",
+"q": 0.5,
+"u": "cup",
+"g": 40,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Soften the onion",
+"x": "Warm {0} in a Dutch oven over medium heat. Add {1} and cook, stirring occasionally, until softened, about 5 minutes. Add {2} and {3} and cook, stirring constantly, for 1 minute.",
+"s": 360
+},
+{
+"t": "Add the peppers",
+"x": "Add {4} and {5} and cook, stirring occasionally, until softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Simmer",
+"x": "Add {6}, {7} and {8}. Cover and cook for 10 minutes, then uncover and cook until the liquid has reduced, about 5 minutes.",
+"s": 900
+},
+{
+"t": "Poach the eggs",
+"x": "Season with salt and pepper. Use the back of a wooden spoon to make a well for each egg. Crack {10} gently into the wells, lower the heat to a simmer and cover. Cook until the whites are set, 6\u20138 minutes.",
+"s": 420
+},
+{
+"t": "Serve",
+"x": "Spoon the ratatouille and eggs into bowls and top with {11} and {12}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 216.757,
+"prot": 10.193,
+"fat": 15.813,
+"sfa": 3.958,
+"mufa": 8.934,
+"pufa": 2.065,
+"n3": 0.176,
+"n6": 1.78,
+"chol": 190.533,
+"carb": 8.912,
+"fib": 2.295,
+"sug": 4.678,
+"na": 375.608,
+"k": 345.47,
+"ca": 143.143,
+"fe": 2.586,
+"mg": 26.538,
+"p": 183.575,
+"zn": 1.185,
+"vA": 182.643,
+"vC": 72.063,
+"vD": 1.033,
+"vE": 2.957,
+"vK": 28.192,
+"b1": 0.083,
+"b2": 0.338,
+"b3": 0.912,
+"b6": 0.344,
+"fol": 60.657,
+"b12": 0.525
+},
+"photo": null,
+"cz": [
+"french"
+]
+},
+{
+"id": "gnocchi-alla-sorrentina",
+"title": "Gnocchi alla Sorrentina",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 20,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 98,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "gnocchi di patate (p. 243)",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "gnocchi",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "tomato sauce (p. 504)",
+"q": 3,
+"u": "cup",
+"g": 735,
+"k": "tomato_sauce",
+"f": []
+},
+{
+"n": "fresh mozzarella cheese, drained and torn",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "mozzarella",
+"f": [
+"dairy"
+]
+},
+{
+"n": "grated Parmesan cheese",
+"q": 0.67,
+"u": "cup",
+"g": 67,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the gnocchi",
+"x": "Bring a large saucepan of water to a boil. Add {0} and cook until they float.",
+"s": 0
+},
+{
+"t": "Sauce the gnocchi",
+"x": "Drain the gnocchi and gently stir them into {1} in a large bowl.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Spread half of the gnocchi in a deep baking dish and top with half of {2} and half of {3}. Repeat with the rest of the gnocchi and cheeses.",
+"s": 0
+},
+{
+"t": "Broil",
+"x": "Heat the broiler to high. Broil until the mozzarella has melted, 5\u20138 minutes. Serve right away.",
+"s": 420
+}
+],
+"notes": "Homemade gnocchi: p. 243. Tomato sauce: p. 504. Store-bought gnocchi and jarred sauce work too.",
+"nut": {
+"kcal": 735.66,
+"prot": 34.752,
+"fat": 26.685,
+"sfa": 14.391,
+"mufa": 7.134,
+"pufa": 2.194,
+"n3": 0.189,
+"n6": 2.025,
+"chol": 78.54,
+"carb": 89.666,
+"fib": 6.893,
+"sug": 11.305,
+"na": 2311.608,
+"k": 1225.697,
+"ca": 696.183,
+"fe": 3.342,
+"mg": 91.458,
+"p": 585.645,
+"zn": 3.973,
+"vA": 241.947,
+"vC": 22.363,
+"vD": 0.424,
+"vE": 3.365,
+"vK": 17.37,
+"b1": 0.287,
+"b2": 0.472,
+"b3": 5.283,
+"b6": 0.723,
+"fol": 51.848,
+"b12": 2.156
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "spaghetti-alla-puttanesca",
+"title": "Spaghetti alla Puttanesca",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 25,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 99,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "tomatoes",
+"q": 1.1,
+"u": "lb",
+"g": 500,
+"k": "tomato",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, chopped",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "anchovies packed in kosher salt, rinsed and chopped",
+"q": 8,
+"u": "",
+"g": 32,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "red pepper flakes, to taste",
+"q": null,
+"u": "",
+"g": 0.3,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "pitted Gaeta olives, chopped (heaping)",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "olives",
+"f": []
+},
+{
+"n": "capers packed in kosher salt, soaked, drained, squeezed dry and chopped",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "capers",
+"f": []
+},
+{
+"n": "finely chopped fresh Italian parsley, divided",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pasta cooking water, reserved",
+"q": 0.25,
+"u": "cup",
+"g": 59,
+"k": "water",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Peel the tomatoes",
+"x": "Bring a large saucepan of water to a boil. Boil {0} for 2 minutes, then drain and let cool. Peel them, remove the seeds and chop the flesh.",
+"s": 120
+},
+{
+"t": "Start the sauce",
+"x": "Warm {1} in a large skillet over medium-low heat. Cook {2} for 2 minutes. Add {3} and red pepper flakes and cook for 1 minute.",
+"s": 180
+},
+{
+"t": "Add the olives and capers",
+"x": "Stir in {5} and {6} and cook, stirring often, for 3 minutes.",
+"s": 180
+},
+{
+"t": "Simmer",
+"x": "Add the tomatoes and half of the parsley and cook, stirring occasionally, until the tomatoes start to break down, about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, salt it, return to a full boil and add {9}. Cook until very al dente. Save {10}, then drain.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Add the spaghetti and pasta water to the skillet, raise the heat to medium-high and toss. Cook until the pasta is al dente.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Stir in the remaining parsley.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 583.826,
+"prot": 16.886,
+"fat": 21.805,
+"sfa": 3.115,
+"mufa": 14.612,
+"pufa": 2.786,
+"n3": 0.327,
+"n6": 2.455,
+"chol": 6.8,
+"carb": 81.264,
+"fib": 6.088,
+"sug": 6.159,
+"na": 1234.2,
+"k": 593.54,
+"ca": 76.846,
+"fe": 4.427,
+"mg": 78.049,
+"p": 241.995,
+"zn": 1.848,
+"vA": 71.098,
+"vC": 20.172,
+"vD": 0.136,
+"vE": 4.475,
+"vK": 52.993,
+"b1": 0.951,
+"b2": 0.461,
+"b3": 9.618,
+"b6": 0.28,
+"fol": 259.797,
+"b12": 0.072
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "canned diced tomatoes, undrained",
+"q": 1,
+"u": "can (14.5 oz)",
+"g": 411,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, chopped",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "anchovies packed in kosher salt, rinsed and chopped",
+"q": 8,
+"u": "",
+"g": 32,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "red pepper flakes, to taste",
+"q": null,
+"u": "",
+"g": 0.3,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "pitted Gaeta olives, chopped (heaping)",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "olives",
+"f": []
+},
+{
+"n": "capers packed in kosher salt, soaked, drained, squeezed dry and chopped",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "capers",
+"f": []
+},
+{
+"n": "finely chopped fresh Italian parsley, divided",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pasta cooking water, reserved",
+"q": 0.25,
+"u": "cup",
+"g": 59,
+"k": "water",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Start the sauce",
+"x": "Warm {1} in a large skillet over medium-low heat. Cook {2} for 2 minutes. Add {3} and red pepper flakes and cook for 1 minute.",
+"s": 180
+},
+{
+"t": "Add the olives and capers",
+"x": "Stir in {5} and {6} and cook, stirring often, for 3 minutes.",
+"s": 180
+},
+{
+"t": "Simmer",
+"x": "Add {0} and half of the parsley and simmer, stirring occasionally, until slightly thickened, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, salt it, return to a full boil and add {9}. Cook until very al dente. Save {10}, then drain.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Add the spaghetti and pasta water to the skillet, raise the heat to medium-high and toss. Cook until the pasta is al dente.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Stir in the remaining parsley.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 594.206,
+"prot": 17.404,
+"fat": 21.863,
+"sfa": 3.119,
+"mufa": 14.616,
+"pufa": 2.799,
+"n3": 0.327,
+"n6": 2.458,
+"chol": 6.8,
+"carb": 83.889,
+"fib": 6.54,
+"sug": 7.43,
+"na": 1361.525,
+"k": 598.348,
+"ca": 99.281,
+"fe": 5.425,
+"mg": 84.849,
+"p": 244.875,
+"zn": 1.913,
+"vA": 53.533,
+"vC": 12.5,
+"vD": 0.136,
+"vE": 5.085,
+"vK": 45.995,
+"b1": 0.983,
+"b2": 0.488,
+"b3": 10.113,
+"b6": 0.334,
+"fol": 254.404,
+"b12": 0.072
+},
+"active": 10,
+"total": 20
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
