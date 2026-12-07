@@ -20729,6 +20729,965 @@
 ]
 },
 {
+"id": "pasta-alla-genovese",
+"title": "Pasta alla Genovese",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 40,
+"total": 300,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 108,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "beef for braising (best to use a mix of different cuts)",
+"q": 2.5,
+"u": "lb",
+"g": 1134,
+"k": "beef_chuck",
+"f": [
+"meat"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.75,
+"u": "cup",
+"g": 162,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow or white onions, sliced thin",
+"q": 5,
+"u": "lb",
+"g": 2268,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kosher salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "ziti spezzati or rigatoni",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pecorino cheese, grated",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Cut the beef",
+"x": "Leave one piece of {0} whole and cut the rest into chunks.",
+"s": 0
+},
+{
+"t": "Sear",
+"x": "Warm some of {1} in a large saucepan over medium-high heat. Working in batches so the pan isn't crowded, sear the beef until browned all over, turning it as needed. Add more oil if the pan starts to look dry.",
+"s": 0
+},
+{
+"t": "Add the onions",
+"x": "Put all of the beef in the pan and cover it with {2}. Lower the heat, cover and cook, stirring occasionally, until the onions start to soften.",
+"s": 0
+},
+{
+"t": "Braise",
+"x": "Uncover and cook until the meat is tender but not yet falling apart, 2\u20133 hours.",
+"s": 9000
+},
+{
+"t": "Finish the sauce",
+"x": "Season with salt. Take the biggest piece of beef out of the pan and set it aside. Cover and keep cooking the sauce until the onions have almost dissolved and the sauce is juicy, 1\u20132 hours.",
+"s": 5400
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {4}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Drain the pasta, put it in a serving dish and add some of the sauce and half of {5}. Toss to combine and top with the rest of the pecorino.",
+"s": 0
+},
+{
+"t": "Serve the beef",
+"x": "Pour the remaining sauce over the large piece of beef and serve it after the pasta.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 1617.71,
+"prot": 76.402,
+"fat": 89.481,
+"sfa": 25.824,
+"mufa": 49.556,
+"pufa": 6.708,
+"n3": 0.512,
+"n6": 6.022,
+"chol": 213.27,
+"carb": 127.681,
+"fib": 12.815,
+"sug": 26.608,
+"na": 775.135,
+"k": 1912.387,
+"ca": 329.033,
+"fe": 10.14,
+"mg": 166.185,
+"p": 942.262,
+"zn": 16.347,
+"vA": 17.1,
+"vC": 41.958,
+"vD": 0.355,
+"vE": 6.65,
+"vK": 30.921,
+"b1": 1.371,
+"b2": 1.073,
+"b3": 18.611,
+"b6": 1.683,
+"fol": 363.795,
+"b12": 6.961
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "pasta-al-forno-napoletana",
+"title": "Pasta al Forno Napoletana",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 40,
+"total": 90,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 109,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "ground pork (meatballs)",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground beef (meatballs)",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "eggs (meatballs)",
+"q": 4,
+"u": "",
+"g": 200,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "fresh bread crumbs (meatballs)",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "bread",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "grated pecorino or Parmesan cheese (meatballs)",
+"q": 1,
+"u": "cup",
+"g": 100,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil, as needed",
+"q": null,
+"u": "",
+"g": 60,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, to taste (pasta)",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "ziti or rigatoni",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "ricotta cheese",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ricotta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Rag\u00f9 Napoletano (see p. 206)",
+"q": 6,
+"u": "cup",
+"g": 1500,
+"k": "tomato_sauce",
+"f": []
+},
+{
+"n": "provola cheese, cubed",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "hard-boiled eggs, sliced",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+],
+"o": 1
+},
+{
+"n": "Italian salami, chopped",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "salami",
+"f": [
+"meat"
+],
+"o": 1
+},
+{
+"n": "fresh mozzarella cheese, drained and torn",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "mozzarella",
+"f": [
+"dairy"
+]
+},
+{
+"n": "grated pecorino or Parmesan cheese",
+"q": 1.33,
+"u": "cup",
+"g": 133,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Make the meatballs",
+"x": "Put {0}, {1}, {2}, {3}, {4} and the salt and pepper in a mixing bowl and work the mixture until well combined. Form it into small, walnut-sized meatballs.",
+"s": 0
+},
+{
+"t": "Fry the meatballs",
+"x": "Add olive oil to a large, deep skillet until it's about 1 inch deep and warm it over medium heat. Add the meatballs and cook until browned all over, turning them as needed. Drain them on paper towel\u2013lined plates.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Preheat the oven to 360\u00b0F. Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {8}. Cook until al dente, drain and set aside.",
+"s": 0
+},
+{
+"t": "Mix",
+"x": "Stir {9} and 1 cup of {10} together in a large mixing bowl. Add this to the pasta with 2 more cups of rag\u00f9 and stir to combine.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Spread some rag\u00f9 over the bottom of a 13 x 9\u2013inch baking dish. Layer in half of the pasta, half of {11}, half of the meatballs, half of {12} and {13} (if using), half of {14} and half of {15}. Repeat with the rest of the ingredients.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until the top is crispy, about 30 minutes.",
+"s": 1800
+},
+{
+"t": "Rest",
+"x": "Take the dish out of the oven and let it rest for 10\u201315 minutes before serving.",
+"s": 600
+}
+],
+"notes": "Rag\u00f9 Napoletano is on p. 206.",
+"nut": {
+"kcal": 1438.703,
+"prot": 82.193,
+"fat": 78.198,
+"sfa": 38.627,
+"mufa": 26.233,
+"pufa": 5.988,
+"n3": 0.593,
+"n6": 5.317,
+"chol": 346.18,
+"carb": 102.125,
+"fib": 8.193,
+"sug": 17.83,
+"na": 2946.587,
+"k": 1483.705,
+"ca": 1412.157,
+"fe": 8.412,
+"mg": 164.225,
+"p": 1342.31,
+"zn": 10.236,
+"vA": 502.658,
+"vC": 15.265,
+"vD": 1.754,
+"vE": 5.813,
+"vK": 25.792,
+"b1": 1.31,
+"b2": 1.506,
+"b3": 13.606,
+"b6": 0.845,
+"fol": 288.715,
+"b12": 4.326
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "frozen Italian meatballs, thawed and halved",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "meatballs_frozen",
+"f": [
+"meat",
+"grain",
+"gluten",
+"dairy",
+"egg"
+]
+},
+{
+"n": "salt, to taste (pasta)",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "ziti or rigatoni",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "ricotta cheese",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ricotta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "jarred marinara sauce",
+"q": 6,
+"u": "cup",
+"g": 1500,
+"k": "tomato_sauce",
+"f": []
+},
+{
+"n": "provola cheese, cubed",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "hard-boiled eggs, sliced",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+],
+"o": 1
+},
+{
+"n": "Italian salami, chopped",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "salami",
+"f": [
+"meat"
+],
+"o": 1
+},
+{
+"n": "fresh mozzarella cheese, drained and torn",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "mozzarella",
+"f": [
+"dairy"
+]
+},
+{
+"n": "grated pecorino or Parmesan cheese",
+"q": 1.33,
+"u": "cup",
+"g": 133,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Thaw the meatballs",
+"x": "Thaw {0} and cut them in half.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Preheat the oven to 360\u00b0F. Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {2}. Cook until al dente, drain and set aside.",
+"s": 0
+},
+{
+"t": "Mix",
+"x": "Stir {3} and 1 cup of {4} together in a large mixing bowl. Add this to the pasta with 2 more cups of sauce and stir to combine.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Spread some sauce over the bottom of a 13 x 9\u2013inch baking dish. Layer in half of the pasta, half of {5}, half of the meatballs, half of {6} and {7} (if using), half of {8} and half of {9}. Repeat with the rest of the ingredients.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until the top is crispy, about 30 minutes.",
+"s": 1800
+},
+{
+"t": "Rest",
+"x": "Take the dish out of the oven and let it rest for 10\u201315 minutes before serving.",
+"s": 600
+}
+],
+"nut": {
+"kcal": 1312.877,
+"prot": 72.329,
+"fat": 73.569,
+"sfa": 36.954,
+"mufa": 23.128,
+"pufa": 4.992,
+"n3": 0.498,
+"n6": 4.43,
+"chol": 207.412,
+"carb": 92.575,
+"fib": 8.078,
+"sug": 17.636,
+"na": 3031.593,
+"k": 1454.267,
+"ca": 1242.37,
+"fe": 7.33,
+"mg": 149.952,
+"p": 1154.69,
+"zn": 9.424,
+"vA": 451.235,
+"vC": 15.0,
+"vD": 1.004,
+"vE": 4.792,
+"vK": 23.793,
+"b1": 0.991,
+"b2": 1.261,
+"b3": 12.085,
+"b6": 0.743,
+"fol": 246.508,
+"b12": 4.109
+},
+"active": 20,
+"total": 75
+}
+]
+},
+{
+"id": "pasta-al-ragu-napoletano",
+"title": "Pasta al Rag\u00f9 Napoletano",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 60,
+"total": 450,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 206,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 1,
+"u": "cup",
+"g": 216,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onions, finely diced",
+"q": 2,
+"u": "",
+"g": 220,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "(1 lb) pieces of stew beef",
+"q": 3,
+"u": "",
+"g": 1361,
+"k": "beef_chuck",
+"f": [
+"meat"
+]
+},
+{
+"n": "pork ribs",
+"q": 6,
+"u": "",
+"g": 900,
+"k": "pork_ribs",
+"f": [
+"meat"
+]
+},
+{
+"n": "beef stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "tomato paste",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "whole peeled tomatoes, lightly crushed",
+"q": 4,
+"u": "lb",
+"g": 1814,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "ziti or rigatoni",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pecorino or Parmesan cheese, grated",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "handful of fresh basil",
+"q": null,
+"u": "",
+"g": 10,
+"k": "basil",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Brown",
+"x": "Warm {0} in a large saucepan over medium heat. Add {1}, {2} and {3} and cook until the onions are caramelized and the meat is browned all over, about 1\u00bd hours. Stay close to the pan, turning the meat as needed and raising or lowering the heat.",
+"s": 5400
+},
+{
+"t": "Deglaze",
+"x": "Add {4} and cook until it has nearly evaporated. Take the meat out of the pan and set it aside.",
+"s": 0
+},
+{
+"t": "Tomato paste",
+"x": "Lower the heat, add {5} and cook, stirring occasionally, for 2 minutes.",
+"s": 120
+},
+{
+"t": "Simmer",
+"x": "Add {6} and season with salt. Partially cover the pan and cook for 3 hours, stirring every 15 minutes.",
+"s": 10800
+},
+{
+"t": "Add the meat",
+"x": "Return the meat to the pan and cook until the sauce changes from bright red to a deep maroon and the flavor develops to your liking, 3\u20134 hours.",
+"s": 12600
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {8}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Drain the pasta and put it in a serving dish. Add some of the sauce and the smaller pieces of meat, half of {9} and {10}. Toss to combine and top with the rest of the cheese.",
+"s": 0
+},
+{
+"t": "Serve the meat",
+"x": "Serve the larger pieces of meat and the remaining sauce after the pasta.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses 1 cup red wine in step 2.",
+"nut": {
+"kcal": 1610.78,
+"prot": 78.711,
+"fat": 95.281,
+"sfa": 27.176,
+"mufa": 51.065,
+"pufa": 8.018,
+"n3": 0.527,
+"n6": 7.282,
+"chol": 235.33,
+"carb": 111.411,
+"fib": 10.13,
+"sug": 18.309,
+"na": 1133.257,
+"k": 2138.81,
+"ca": 275.452,
+"fe": 13.297,
+"mg": 184.418,
+"p": 906.043,
+"zn": 15.723,
+"vA": 122.287,
+"vC": 31.415,
+"vD": 0.774,
+"vE": 9.904,
+"vK": 40.912,
+"b1": 1.85,
+"b2": 1.194,
+"b3": 24.38,
+"b6": 1.695,
+"fol": 337.0,
+"b12": 6.089
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy (slow cooker)",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onions, finely diced",
+"q": 2,
+"u": "",
+"g": 220,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "(1 lb) pieces of stew beef",
+"q": 3,
+"u": "",
+"g": 1361,
+"k": "beef_chuck",
+"f": [
+"meat"
+]
+},
+{
+"n": "pork ribs",
+"q": 6,
+"u": "",
+"g": 900,
+"k": "pork_ribs",
+"f": [
+"meat"
+]
+},
+{
+"n": "beef stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "tomato paste",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "whole peeled tomatoes, lightly crushed",
+"q": 4,
+"u": "lb",
+"g": 1814,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "ziti or rigatoni",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pecorino or Parmesan cheese, grated",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "handful of fresh basil",
+"q": null,
+"u": "",
+"g": 10,
+"k": "basil",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Brown the meat",
+"x": "Warm {0} in a large skillet over medium-high heat. Brown {2} and {3} all over, about 10 minutes, then move them to a slow cooker.",
+"s": 600
+},
+{
+"t": "Onions",
+"x": "Cook {1} in the same skillet until soft, about 5 minutes. Add {4} and scrape up the browned bits, then pour everything into the slow cooker.",
+"s": 300
+},
+{
+"t": "Slow cook",
+"x": "Stir {5} and {6} into the slow cooker and season with salt. Cover and cook on low for 8 hours.",
+"s": 28800
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {8}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Drain the pasta and put it in a serving dish. Add some of the sauce and the smaller pieces of meat, half of {9} and {10}. Toss to combine and top with the rest of the cheese.",
+"s": 0
+},
+{
+"t": "Serve the meat",
+"x": "Serve the larger pieces of meat and the remaining sauce after the pasta.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 1372.1,
+"prot": 78.711,
+"fat": 68.281,
+"sfa": 23.45,
+"mufa": 31.355,
+"pufa": 5.183,
+"n3": 0.322,
+"n6": 4.636,
+"chol": 235.33,
+"carb": 111.411,
+"fib": 10.13,
+"sug": 18.309,
+"na": 1132.717,
+"k": 2138.54,
+"ca": 275.182,
+"fe": 13.145,
+"mg": 184.418,
+"p": 906.043,
+"zn": 15.723,
+"vA": 122.287,
+"vC": 31.415,
+"vD": 0.774,
+"vE": 6.016,
+"vK": 24.712,
+"b1": 1.85,
+"b2": 1.194,
+"b3": 24.38,
+"b6": 1.695,
+"fol": 337.0,
+"b12": 6.089
+},
+"active": 25,
+"total": 510
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

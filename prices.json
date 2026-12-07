@@ -136,6 +136,20 @@
 "g": 3.4,
 "usd": 1.98
 },
+"beef_broth": {
+"n": "beef broth",
+"a": "Canned & jarred",
+"p": "32 oz carton",
+"g": 946,
+"usd": 2.48
+},
+"beef_chuck": {
+"n": "beef chuck roast / stew beef",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 7.48
+},
 "bell_pepper": {
 "n": "bell peppers",
 "a": "Produce",
@@ -542,6 +556,13 @@
 "g": 454,
 "usd": 1.48
 },
+"ground_beef": {
+"n": "ground beef (80/20)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 5.48
+},
 "ground_pork": {
 "n": "ground pork",
 "a": "Meat & seafood",
@@ -632,6 +653,13 @@
 "p": "30 oz jar",
 "g": 850,
 "usd": 3.98
+},
+"meatballs_frozen": {
+"n": "frozen Italian meatballs",
+"a": "Frozen",
+"p": "26 oz bag",
+"g": 737,
+"usd": 6.98
 },
 "milk": {
 "n": "milk",
@@ -871,6 +899,13 @@
 "g": 473,
 "usd": 4.48
 },
+"pork_ribs": {
+"n": "pork spareribs",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 3.98
+},
 "pork_shoulder": {
 "n": "boneless pork shoulder",
 "a": "Meat & seafood",
@@ -962,6 +997,13 @@
 "g": 907,
 "usd": 2.14
 },
+"ricotta": {
+"n": "ricotta cheese",
+"a": "Dairy & eggs",
+"p": "15 oz tub",
+"g": 425,
+"usd": 3.48
+},
 "roasted_red_peppers": {
 "n": "roasted red peppers (jar)",
 "a": "Canned & jarred",
@@ -989,6 +1031,13 @@
 "p": "0.06 oz",
 "g": 1.7,
 "usd": 8.98
+},
+"salami": {
+"n": "Italian salami",
+"a": "Meat & seafood",
+"p": "4 oz",
+"g": 113,
+"usd": 3.98
 },
 "salmon": {
 "n": "salmon fillets",
