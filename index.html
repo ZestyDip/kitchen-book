@@ -624,6 +624,12 @@ renderNav();
   const h=location.hash.slice(1);if(h&&recipes.some(r=>r.id===h))openRecipe(h,false)}
  catch(e){$('#hint').textContent='Recipes could not be loaded. Check your connection and reopen the app.'}})();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+/* auto-update: when the app comes back to the screen, check for a new version and reload */
+let appVer=null;const getVer=()=>fetch('sw.js',{cache:'no-store'}).then(r=>r.text()).then(t=>(t.match(/const C='([^']+)'/)||[])[1]||null).catch(()=>null);
+getVer().then(v=>{appVer=v});
+async function checkUpdate(){const v=await getVer();if(!v||!appVer)return;if(v!==appVer){try{const reg=await navigator.serviceWorker.getRegistration();if(reg)await reg.update()}catch(e){}location.reload()}}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkUpdate()});
+window.addEventListener('pageshow',e=>{if(e.persisted)checkUpdate()});
 }
 </script>
 </body>
