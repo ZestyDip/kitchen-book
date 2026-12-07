@@ -1715,6 +1715,25 @@ add("scialatielli-amalfitana","Scialatielli all'Amalfitana","entrees",4,40,75,"b
  notes="Made without wine: the book uses ½ cup dry white wine in step 5. Cleaning squid: p. 199. Scialatielli: p. 229.",
  src="The Encyclopedia of Mediterranean",page=115)
 
+add("seppie-con-i-piselli","Seppie con i Piselli","entrees",4,30,70,"pot",[
+ I("squid",2.2,"lb",1000,"squid",ng=750),
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
+ I("white onion, finely diced",1,"",110,"onion"),
+ I("vegetable stock (see p. 484)",1,"cup",240,"veg_broth"),
+ I("salt and pepper, to taste",None,"",3,"salt"),
+ I("vegetable stock (in place of wine)",0.25,"cup",60,"veg_broth"),
+ I("peas",1,"lb",454,"peas_frozen"),
+ I("whole peeled tomatoes, crushed",1,"lb",454,"whole_tomatoes"),
+ I("chopped fresh parsley",2,"tbsp",8,"parsley")],[
+ ("Clean the squid","Find the bone and make a cut across to remove it. Pull out the internal organs and the ink sac (if there is one). Separate the head from the body and remove the innards of the head. Remove the tentacles and the beak in the center of them. Make a small cut on the back and peel off the skin. Remove the eyes, rinse the squid and cut the body into wide strips. Set the strips and tentacles aside.",0),
+ ("Soften the onion","Warm {1} in a large skillet over low heat. Add {2} and cook, stirring occasionally, until softened, about 6 minutes.",360),
+ ("Cook the squid","Add half of {3} and the squid, season with salt and pepper and raise the heat to medium. Cook until the liquid has evaporated.",0),
+ ("Reduce","Add {5} and cook until it has evaporated.",0),
+ ("Simmer","Add {6}, {7} and the remaining stock, cover and lower the heat. Cook for 15 minutes.",900),
+ ("Finish","Stir in {8} and serve.",0)],
+ notes="Made without wine: the book uses ¼ cup white wine in step 4.",
+ src="The Encyclopedia of Mediterranean",page=199)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -1754,6 +1773,8 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"seppie-con-i-piselli":[
+ dict(k="easy",label="Easy",active=10,total=40,repl={0:I("cleaned squid tubes and tentacles (frozen or from the seafood counter), tubes cut into wide strips",1.65,"lb",750,"squid")},steps={0:None})],
 "pasta-fagioli-e-cozze":[
  dict(k="easy",label="Easy",active=20,total=40,repl={1:I("canned cannellini beans, undrained",3,"can (15 oz)",1275,"white_beans")},steps={
   0:("Prep the beans","Pour {1} into a bowl with their liquid. Strain the liquid into a measuring cup, add water to make 3 cups and set the beans and liquid aside.",0)})],
@@ -2005,7 +2026,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

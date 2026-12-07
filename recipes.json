@@ -22573,6 +22573,328 @@
 ]
 },
 {
+"id": "seppie-con-i-piselli",
+"title": "Seppie con i Piselli",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 70,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 199,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "squid",
+"q": 2.2,
+"u": "lb",
+"g": 1000,
+"k": "squid",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "white onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "vegetable stock (see p. 484)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "vegetable stock (in place of wine)",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "peas",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "peas_frozen",
+"f": [
+"legume"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Clean the squid",
+"x": "Find the bone and make a cut across to remove it. Pull out the internal organs and the ink sac (if there is one). Separate the head from the body and remove the innards of the head. Remove the tentacles and the beak in the center of them. Make a small cut on the back and peel off the skin. Remove the eyes, rinse the squid and cut the body into wide strips. Set the strips and tentacles aside.",
+"s": 0
+},
+{
+"t": "Soften the onion",
+"x": "Warm {1} in a large skillet over low heat. Add {2} and cook, stirring occasionally, until softened, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Cook the squid",
+"x": "Add half of {3} and the squid, season with salt and pepper and raise the heat to medium. Cook until the liquid has evaporated.",
+"s": 0
+},
+{
+"t": "Reduce",
+"x": "Add {5} and cook until it has evaporated.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {6}, {7} and the remaining stock, cover and lower the heat. Cook for 15 minutes.",
+"s": 900
+},
+{
+"t": "Finish",
+"x": "Stir in {8} and serve.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses \u00bc cup white wine in step 4.",
+"nut": {
+"kcal": 431.025,
+"prot": 37.481,
+"fat": 17.038,
+"sfa": 2.699,
+"mufa": 10.183,
+"pufa": 2.756,
+"n3": 1.056,
+"n6": 1.676,
+"chol": 436.875,
+"carb": 32.892,
+"fib": 7.798,
+"sug": 12.369,
+"na": 863.305,
+"k": 1033.885,
+"ca": 135.21,
+"fe": 4.785,
+"mg": 114.802,
+"p": 549.475,
+"zn": 3.982,
+"vA": 207.435,
+"vC": 44.379,
+"vD": 0.0,
+"vE": 5.667,
+"vK": 72.336,
+"b1": 0.428,
+"b2": 0.957,
+"b3": 8.005,
+"b6": 0.45,
+"fol": 100.11,
+"b12": 2.438
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "cleaned squid tubes and tentacles (frozen or from the seafood counter), tubes cut into wide strips",
+"q": 1.65,
+"u": "lb",
+"g": 750,
+"k": "squid",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "white onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "vegetable stock (see p. 484)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "vegetable stock (in place of wine)",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "peas",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "peas_frozen",
+"f": [
+"legume"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Soften the onion",
+"x": "Warm {1} in a large skillet over low heat. Add {2} and cook, stirring occasionally, until softened, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Cook the squid",
+"x": "Add half of {3} and the squid, season with salt and pepper and raise the heat to medium. Cook until the liquid has evaporated.",
+"s": 0
+},
+{
+"t": "Reduce",
+"x": "Add {5} and cook until it has evaporated.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {6}, {7} and the remaining stock, cover and lower the heat. Cook for 15 minutes.",
+"s": 900
+},
+{
+"t": "Finish",
+"x": "Stir in {8} and serve.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 431.025,
+"prot": 37.481,
+"fat": 17.038,
+"sfa": 2.699,
+"mufa": 10.183,
+"pufa": 2.756,
+"n3": 1.056,
+"n6": 1.676,
+"chol": 436.875,
+"carb": 32.892,
+"fib": 7.798,
+"sug": 12.369,
+"na": 863.305,
+"k": 1033.885,
+"ca": 135.21,
+"fe": 4.785,
+"mg": 114.802,
+"p": 549.475,
+"zn": 3.982,
+"vA": 207.435,
+"vC": 44.379,
+"vD": 0.0,
+"vE": 5.667,
+"vK": 72.336,
+"b1": 0.428,
+"b2": 0.957,
+"b3": 8.005,
+"b6": 0.45,
+"fol": 100.11,
+"b12": 2.438
+},
+"active": 10,
+"total": 40
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
