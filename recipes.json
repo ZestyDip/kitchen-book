@@ -18375,7 +18375,7 @@
 "s": 0
 }
 ],
-"notes": "Ras el hanout: p. 505. Za'atar: p. 501.",
+"notes": "Ras el hanout (p. 505) and za'atar (p. 501) are in the Appendix.",
 "nut": {
 "kcal": 1226.024,
 "prot": 3.112,
@@ -18409,6 +18409,750 @@
 "b12": 0.211
 },
 "photo": null
+},
+{
+"id": "green-zhug",
+"title": "Green Zhug",
+"cat": "appendix",
+"serves": 40,
+"yu": "tbsp",
+"active": 10,
+"total": 10,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 500,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "jalape\u00f1o chile peppers, stems and seeds removed, roughly chopped",
+"q": 4,
+"u": "",
+"g": 56,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "fresh parsley",
+"q": 2,
+"u": "cup",
+"g": 120,
+"k": "parsley",
+"f": []
+},
+{
+"n": "fresh cilantro",
+"q": 0.25,
+"u": "cup",
+"g": 4,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "fresh mint leaves",
+"q": 6,
+"u": "",
+"g": 1,
+"k": "mint",
+"f": []
+},
+{
+"n": "onion, quartered",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves",
+"q": 5,
+"u": "",
+"g": 15,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "lemon, juiced",
+"q": 1,
+"u": "",
+"g": 45,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Pulse",
+"x": "Pulse {0}, {1}, {2}, {3}, {4}, {5} and {6} in a food processor until combined.",
+"s": 0
+},
+{
+"t": "Emulsify",
+"x": "Add {7}. With the processor on high, slowly pour in {8} and blitz until emulsified, adding water as needed to get the texture you want. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about 2\u00bd cups.",
+"nut": {
+"kcal": 27.294,
+"prot": 0.164,
+"fat": 2.738,
+"sfa": 0.38,
+"mufa": 1.981,
+"pufa": 0.292,
+"n3": 0.022,
+"n6": 0.272,
+"chol": 0.0,
+"carb": 0.743,
+"fib": 0.201,
+"sug": 0.233,
+"na": 89.22,
+"k": 27.45,
+"ca": 5.885,
+"fe": 0.223,
+"mg": 2.19,
+"p": 3.628,
+"zn": 0.045,
+"vA": 13.785,
+"vC": 6.441,
+"vD": 0.0,
+"vE": 0.467,
+"vK": 51.406,
+"b1": 0.006,
+"b2": 0.006,
+"b3": 0.065,
+"b6": 0.017,
+"fol": 5.785,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"israeli"
+]
+},
+{
+"id": "tahini-sauce-book",
+"title": "Tahini Sauce",
+"cat": "appendix",
+"serves": 12,
+"yu": "tbsp",
+"active": 10,
+"total": 10,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 500,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "tahini paste",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "tahini",
+"f": [
+"sesame"
+]
+},
+{
+"n": "water",
+"q": 0.5,
+"u": "cup",
+"g": 118,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "lemon, juiced",
+"q": 1,
+"u": "",
+"g": 45,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "pinch of cumin",
+"q": null,
+"u": "",
+"g": 0.3,
+"k": "cumin",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Combine",
+"x": "Pulse {0} and {1} in a food processor to combine. Let sit for 30 seconds.",
+"s": 30
+},
+{
+"t": "Blend",
+"x": "Add {2}, {3}, {4} and the cumin. Blitz on high for 2\u20133 minutes, until creamy and smooth. Use right away or refrigerate.",
+"s": 150
+}
+],
+"notes": "Makes about \u00be cup.",
+"nut": {
+"kcal": 72.445,
+"prot": 2.077,
+"fat": 6.385,
+"sfa": 0.89,
+"mufa": 2.406,
+"pufa": 2.796,
+"n3": 0.048,
+"n6": 2.749,
+"chol": 0.0,
+"carb": 3.026,
+"fib": 1.13,
+"sug": 0.161,
+"na": 110.71,
+"k": 56.327,
+"ca": 52.285,
+"fe": 1.092,
+"mg": 11.748,
+"p": 88.192,
+"zn": 0.556,
+"vA": 0.409,
+"vC": 1.686,
+"vD": 0.0,
+"vE": 0.037,
+"vK": 0.014,
+"b1": 0.147,
+"b2": 0.057,
+"b3": 0.655,
+"b6": 0.029,
+"fol": 12.372,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "zaatar",
+"title": "Za'atar",
+"cat": "appendix",
+"serves": 18,
+"yu": "tbsp",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 501,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "cumin",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "cumin",
+"f": []
+},
+{
+"n": "sumac",
+"q": 1,
+"u": "tbsp",
+"g": 7,
+"k": "sumac",
+"f": []
+},
+{
+"n": "dried thyme",
+"q": 1,
+"u": "tbsp",
+"g": 3,
+"k": "thyme_dried",
+"f": []
+},
+{
+"n": "hemp seeds",
+"q": 2,
+"u": "tsp",
+"g": 6,
+"k": "hemp_seeds",
+"f": [
+"nut"
+]
+},
+{
+"n": "crushed toasted sunflower seeds",
+"q": 2,
+"u": "tsp",
+"g": 6,
+"k": "sunflower_seeds",
+"f": [
+"nut"
+]
+},
+{
+"n": "sesame seeds",
+"q": 2,
+"u": "tbsp",
+"g": 18,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "kosher salt",
+"q": 2,
+"u": "tbsp",
+"g": 18,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 1,
+"u": "tbsp",
+"g": 7,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "chopped fresh oregano",
+"q": 2,
+"u": "tbsp",
+"g": 4,
+"k": "oregano_fresh",
+"f": []
+},
+{
+"n": "chopped fresh basil",
+"q": 2,
+"u": "tbsp",
+"g": 4,
+"k": "basil",
+"f": []
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "onion powder",
+"q": 1,
+"u": "tbsp",
+"g": 7,
+"k": "onion_powder",
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Stir everything together in a large bowl until thoroughly combined. Use right away or store in an airtight container.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 16.638,
+"prot": 0.659,
+"fat": 0.978,
+"sfa": 0.124,
+"mufa": 0.303,
+"pufa": 0.487,
+"n3": 0.037,
+"n6": 0.446,
+"chol": 0.0,
+"carb": 1.779,
+"fib": 0.61,
+"sug": 0.086,
+"na": 389.607,
+"k": 44.056,
+"ca": 23.19,
+"fe": 0.824,
+"mg": 10.453,
+"p": 22.86,
+"zn": 0.205,
+"vA": 4.813,
+"vC": 1.178,
+"vD": 0.0,
+"vE": 0.15,
+"vK": 15.591,
+"b1": 0.022,
+"b2": 0.01,
+"b3": 0.158,
+"b6": 0.03,
+"fol": 4.879,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "salsa-verde",
+"title": "Salsa Verde",
+"cat": "appendix",
+"serves": 16,
+"yu": "tbsp",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 505,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "fresh parsley",
+"q": 1,
+"u": "cup",
+"g": 60,
+"k": "parsley",
+"f": []
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "chopped fresh rosemary",
+"q": 1,
+"u": "tbsp",
+"g": 2,
+"k": "rosemary",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "strip of lemon zest",
+"q": 1,
+"u": "",
+"g": 1,
+"k": "lemon_zest",
+"f": []
+},
+{
+"n": "capers, drained",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "capers",
+"f": []
+},
+{
+"n": "red pepper flakes",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "black pepper, to taste",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Blend",
+"x": "Blitz everything except the olive oil in a food processor until nearly smooth, scraping down the bowl as needed.",
+"s": 0
+},
+{
+"t": "Emulsify",
+"x": "With the processor running, slowly drizzle in {9} and blitz until emulsified.",
+"s": 0
+},
+{
+"t": "Store",
+"x": "If not using right away, refrigerate, then let it come to room temperature before serving.",
+"s": 0
+}
+],
+"notes": "Makes about 1 cup.",
+"nut": {
+"kcal": 32.27,
+"prot": 0.157,
+"fat": 3.433,
+"sfa": 0.478,
+"mufa": 2.479,
+"pufa": 0.368,
+"n3": 0.027,
+"n6": 0.343,
+"chol": 0.0,
+"carb": 0.482,
+"fib": 0.198,
+"sug": 0.071,
+"na": 88.149,
+"k": 25.375,
+"ca": 6.585,
+"fe": 0.282,
+"mg": 2.437,
+"p": 2.916,
+"zn": 0.048,
+"vA": 17.331,
+"vC": 5.588,
+"vD": 0.0,
+"vE": 0.54,
+"vK": 63.768,
+"b1": 0.004,
+"b2": 0.006,
+"b3": 0.062,
+"b6": 0.008,
+"fol": 6.238,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "ras-el-hanout",
+"title": "Ras el Hanout",
+"cat": "appendix",
+"serves": 9,
+"yu": "tsp",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 505,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "turmeric",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "turmeric",
+"f": []
+},
+{
+"n": "ground ginger",
+"q": 1,
+"u": "tsp",
+"g": 1.8,
+"k": "ginger_ground",
+"f": []
+},
+{
+"n": "cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "cinnamon",
+"q": 0.75,
+"u": "tsp",
+"g": 2,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "coriander",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "coriander",
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "allspice",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "allspice",
+"f": []
+},
+{
+"n": "freshly grated nutmeg",
+"q": 0.5,
+"u": "tsp",
+"g": 1.1,
+"k": "nutmeg",
+"f": []
+},
+{
+"n": "ground cloves",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "cloves",
+"f": []
+},
+{
+"n": "fine sea salt",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Stir everything together in a bowl. Use right away or store in an airtight container.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 5.477,
+"prot": 0.169,
+"fat": 0.179,
+"sfa": 0.06,
+"mufa": 0.059,
+"pufa": 0.03,
+"n3": 0.002,
+"n6": 0.028,
+"chol": 0.0,
+"carb": 1.101,
+"fib": 0.448,
+"sug": 0.045,
+"na": 259.32,
+"k": 23.588,
+"ca": 8.647,
+"fe": 0.466,
+"mg": 3.552,
+"p": 4.189,
+"zn": 0.053,
+"vA": 2.377,
+"vC": 0.175,
+"vD": 0.0,
+"vE": 0.065,
+"vK": 0.706,
+"b1": 0.003,
+"b2": 0.004,
+"b3": 0.057,
+"b6": 0.007,
+"fol": 0.426,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"north-african"
+]
 },
 {
 "id": "greek-chicken-lemon-potatoes",

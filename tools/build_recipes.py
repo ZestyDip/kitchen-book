@@ -90,6 +90,12 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "hemp_seeds":[553,31.6,48.8,4.6,5.4,38.1,8.7,28.7,0,8.7,4,1.5,5,1200,70,7.9,700,1650,9.9,1,0.5,0,0.8,0,1.3,0.29,9.2,0.6,110,0],
+ "sunflower_seeds":[582,19.3,49.8,5.2,9.5,32.9,0.07,32.8,0,24.1,11.1,2.7,3,850,70,3.8,129,1155,5.3,1,1.4,0,26.1,2.7,0.1,0.25,7,0.8,237,0],
+ "onion_powder":[341,10.4,1,0.2,0.2,0.3,0,0.3,0,79,15.2,6.6,73,985,384,3.9,122,321,2.3,0,23.4,0,0.3,4,0.46,0.08,0.3,0.7,165,0],
+ "thyme_dried":[276,9.1,7.4,2.7,0.5,1.2,0.2,0.4,0,63.9,37,1.7,55,814,1890,124,220,201,6.2,190,50,0,7.5,1715,0.5,0.4,4.9,0.55,274,0],
+ "rosemary":[131,3.3,5.9,2.8,1.2,0.9,0.06,0.8,0,20.7,14.1,0,26,668,317,6.6,91,66,0.9,147,21.8,0,0,0,0.04,0.15,0.9,0.34,109,0],
+ "oregano_fresh":[36,3,0.8,0.13,0.29,0.12,0.01,0.11,0,6.3,3.3,0.9,56,554,138,6.2,50,58,1.1,421,133,0,0.75,1640,0.09,0.1,1.3,0.09,152,0],
  "saffron":[300,12,10,1,3,3,0.3,2.5,0,55,30,3,50,1500,400,20,150,200,3,200,10,0,5,50,0.3,0.4,4,0.5,40,0],"ras_el_hanout":[300,12,10,1,3,3,0.3,2.5,0,55,30,3,50,1500,400,20,150,200,3,200,10,0,5,50,0.3,0.4,4,0.5,40,0],"berbere":[300,12,10,1,3,3,0.3,2.5,0,55,30,3,50,1500,400,20,150,200,3,200,10,0,5,50,0.3,0.4,4,0.5,40,0],"zaatar":[300,12,10,1,3,3,0.3,2.5,0,55,30,3,50,1500,400,20,150,200,3,200,10,0,5,50,0.3,0.4,4,0.5,40,0],"sumac":[300,12,10,1,3,3,0.3,2.5,0,55,30,3,50,1500,400,20,150,200,3,200,10,0,5,50,0.3,0.4,4,0.5,40,0],
  "herbs_mixed":[36,3,0.8,0.13,0.29,0.12,0.01,0.11,0,6.3,3.3,0.9,56,554,138,6.2,50,58,1.1,421,133,0,0.75,1640,0.09,0.1,1.3,0.09,152,0],
  "cinnamon_stick":[247,4,1.2,0.35,0.25,0.07,0.01,0.04,0,80.6,53.1,2.2,10,431,1002,8.3,60,64,1.8,15,3.8,0,2.3,31.2,0.02,0.04,1.3,0.16,6,0],
@@ -182,7 +188,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"gnocchi":["grain","gluten"],"mozzarella":["dairy"],"crab":["shellfish"],"angel_hair":["grain","gluten","fodmap"],"mackerel":["fish"],"prosciutto":["meat"],"peas_frozen":["legume"],"ground_pork":["meat"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"hemp_seeds":["nut"],"sunflower_seeds":["nut"],"onion_powder":["fodmap"],"gnocchi":["grain","gluten"],"mozzarella":["dairy"],"crab":["shellfish"],"angel_hair":["grain","gluten","fodmap"],"mackerel":["fish"],"prosciutto":["meat"],"peas_frozen":["legume"],"ground_pork":["meat"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -1366,8 +1372,81 @@ add("chermoula-sauce","Chermoula Sauce","appendix",5,5,10,"jar",[
  I("black pepper",1,"tbsp",7,"black_pepper")],[
  ("Bloom the saffron","Put {0} in {1} and let it bloom. Lift out the saffron and save the liquid for another use, such as a tomato sauce.",0),
  ("Mix","Stir the saffron and {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9} and {10} together in a large bowl until thoroughly combined. Use right away or refrigerate in an airtight container.",0)],
- notes="Ras el hanout: p. 505. Za'atar: p. 501.",
+ notes="Ras el hanout (p. 505) and za'atar (p. 501) are in the Appendix.",
  yu="cups",src="The Encyclopedia of Mediterranean",page=504)
+
+add("green-zhug","Green Zhug","appendix",40,10,10,"jar",[
+ I("jalapeño chile peppers, stems and seeds removed, roughly chopped",4,"",56,"chile_fresh"),
+ I("fresh parsley",2,"cup",120,"parsley"),
+ I("fresh cilantro",0.25,"cup",4,"cilantro"),
+ I("fresh mint leaves",6,"",1,"mint"),
+ I("onion, quartered",1,"",110,"onion"),
+ I("garlic cloves",5,"",15,"garlic"),
+ I("lemon, juiced",1,"",45,"lemon_juice"),
+ I("kosher salt",1,"tbsp",9,"salt"),
+ I("extra-virgin olive oil",0.5,"cup",108,"olive_oil")],[
+ ("Pulse","Pulse {0}, {1}, {2}, {3}, {4}, {5} and {6} in a food processor until combined.",0),
+ ("Emulsify","Add {7}. With the processor on high, slowly pour in {8} and blitz until emulsified, adding water as needed to get the texture you want. Use right away or refrigerate.",0)],
+ notes="Makes about 2½ cups.",yu="tbsp",src="The Encyclopedia of Mediterranean",page=500)
+
+add("tahini-sauce-book","Tahini Sauce","appendix",12,10,10,"jar",[
+ I("tahini paste",5,"oz",142,"tahini"),
+ I("water",0.5,"cup",118,"water"),
+ I("garlic cloves",3,"",9,"garlic"),
+ I("kosher salt",1,"tsp",3,"salt"),
+ I("lemon, juiced",1,"",45,"lemon_juice"),
+ I("pinch of cumin",None,"",0.3,"cumin")],[
+ ("Combine","Pulse {0} and {1} in a food processor to combine. Let sit for 30 seconds.",30),
+ ("Blend","Add {2}, {3}, {4} and the cumin. Blitz on high for 2–3 minutes, until creamy and smooth. Use right away or refrigerate.",150)],
+ notes="Makes about ¾ cup.",yu="tbsp",src="The Encyclopedia of Mediterranean",page=500)
+
+add("zaatar","Za'atar","appendix",18,5,5,"jar",[
+ I("cumin",1,"tbsp",6,"cumin"),
+ I("sumac",1,"tbsp",7,"sumac"),
+ I("dried thyme",1,"tbsp",3,"thyme_dried"),
+ I("hemp seeds",2,"tsp",6,"hemp_seeds"),
+ I("crushed toasted sunflower seeds",2,"tsp",6,"sunflower_seeds"),
+ I("sesame seeds",2,"tbsp",18,"sesame_seeds"),
+ I("kosher salt",2,"tbsp",18,"salt"),
+ I("black pepper",1,"tbsp",7,"black_pepper"),
+ I("chopped fresh oregano",2,"tbsp",4,"oregano_fresh"),
+ I("chopped fresh basil",2,"tbsp",4,"basil"),
+ I("chopped fresh parsley",2,"tbsp",8,"parsley"),
+ I("garlic powder",1,"tbsp",9,"garlic_powder"),
+ I("onion powder",1,"tbsp",7,"onion_powder")],[
+ ("Mix","Stir everything together in a large bowl until thoroughly combined. Use right away or store in an airtight container.",0)],
+ yu="tbsp",src="The Encyclopedia of Mediterranean",page=501)
+
+add("salsa-verde","Salsa Verde","appendix",16,5,5,"jar",[
+ I("fresh parsley",1,"cup",60,"parsley"),
+ I("garlic clove",1,"",3,"garlic"),
+ I("fresh lemon juice",1,"tbsp",15,"lemon_juice"),
+ I("chopped fresh rosemary",1,"tbsp",2,"rosemary"),
+ I("kosher salt",1,"tsp",3,"salt"),
+ I("strip of lemon zest",1,"",1,"lemon_zest"),
+ I("capers, drained",1,"tbsp",9,"capers"),
+ I("red pepper flakes",0.5,"tsp",1,"cayenne"),
+ I("black pepper, to taste",None,"",0.5,"black_pepper"),
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil")],[
+ ("Blend","Blitz everything except the olive oil in a food processor until nearly smooth, scraping down the bowl as needed.",0),
+ ("Emulsify","With the processor running, slowly drizzle in {9} and blitz until emulsified.",0),
+ ("Store","If not using right away, refrigerate, then let it come to room temperature before serving.",0)],
+ notes="Makes about 1 cup.",yu="tbsp",src="The Encyclopedia of Mediterranean",page=505)
+
+add("ras-el-hanout","Ras el Hanout","appendix",9,5,5,"jar",[
+ I("turmeric",1,"tsp",3,"turmeric"),
+ I("ground ginger",1,"tsp",1.8,"ginger_ground"),
+ I("cumin",1,"tsp",2.1,"cumin"),
+ I("cinnamon",0.75,"tsp",2,"cinnamon"),
+ I("black pepper",1,"tsp",2.3,"black_pepper"),
+ I("coriander",0.5,"tsp",0.9,"coriander"),
+ I("cayenne pepper",0.5,"tsp",0.9,"cayenne"),
+ I("allspice",0.5,"tsp",1,"allspice"),
+ I("freshly grated nutmeg",0.5,"tsp",1.1,"nutmeg"),
+ I("ground cloves",0.25,"tsp",0.5,"cloves"),
+ I("fine sea salt",1,"tsp",6,"salt")],[
+ ("Mix","Stir everything together in a bowl. Use right away or store in an airtight container.",0)],
+ yu="tsp",src="The Encyclopedia of Mediterranean",page=505)
 
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
@@ -1618,7 +1697,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

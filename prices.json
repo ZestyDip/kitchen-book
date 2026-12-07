@@ -535,6 +535,13 @@
 "g": 454,
 "usd": 3.47
 },
+"hemp_seeds": {
+"n": "hemp seeds",
+"a": "Nuts, seeds & dried fruit",
+"p": "8 oz",
+"g": 227,
+"usd": 6.98
+},
 "herbes": {
 "n": "herbes de Provence",
 "a": "Spices",
@@ -689,6 +696,13 @@
 "g": 1360,
 "usd": 2.97
 },
+"onion_powder": {
+"n": "onion powder",
+"a": "Spices",
+"p": "2.6 oz",
+"g": 74,
+"usd": 1.58
+},
 "orange": {
 "n": "oranges",
 "a": "Produce",
@@ -709,6 +723,13 @@
 "p": "0.87 oz",
 "g": 25,
 "usd": 1.24
+},
+"oregano_fresh": {
+"n": "fresh oregano",
+"a": "Produce",
+"p": "0.75 oz",
+"g": 21,
+"usd": 1.98
 },
 "orzo": {
 "n": "orzo",
@@ -913,6 +934,13 @@
 "g": 907,
 "usd": 2.14
 },
+"rosemary": {
+"n": "fresh rosemary",
+"a": "Produce",
+"p": "0.75 oz",
+"g": 21,
+"usd": 1.98
+},
 "rotisserie": {
 "n": "rotisserie chicken",
 "a": "Meat & seafood",
@@ -1067,6 +1095,13 @@
 "g": 48,
 "usd": 4.98
 },
+"sunflower_seeds": {
+"n": "sunflower seeds (shelled)",
+"a": "Nuts, seeds & dried fruit",
+"p": "8 oz",
+"g": 227,
+"usd": 2.48
+},
 "sweet_potato": {
 "n": "sweet potatoes",
 "a": "Produce",
@@ -1102,6 +1137,13 @@
 "p": "0.75 oz",
 "g": 21,
 "usd": 1.98
+},
+"thyme_dried": {
+"n": "dried thyme",
+"a": "Spices",
+"p": "0.75 oz",
+"g": 21,
+"usd": 1.48
 },
 "tofu": {
 "n": "firm tofu",
