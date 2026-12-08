@@ -45,6 +45,13 @@
 "g": 36,
 "usd": 2.48
 },
+"anchovies_salt": {
+"n": "salt-packed anchovies",
+"a": "Canned & jarred",
+"p": "3.5 oz",
+"g": 100,
+"usd": 6.99
+},
 "angel_hair": {
 "n": "angel hair pasta",
 "a": "Grains, beans & pasta",
@@ -185,12 +192,33 @@
 "g": 1000,
 "usd": 9.98
 },
+"bone_in_meat": {
+"n": "bone-in beef or pork",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 5.48
+},
+"bone_in_pork": {
+"n": "bone-in pork (chops or shoulder)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 3.98
+},
 "bread": {
 "n": "Italian or French bread",
 "a": "Bakery",
 "p": "1 loaf (14 oz)",
 "g": 397,
 "usd": 1.98
+},
+"bread_flour": {
+"n": "bread flour",
+"a": "Baking",
+"p": "5 lb bag",
+"g": 2268,
+"usd": 4.48
 },
 "breadcrumbs": {
 "n": "bread crumbs",
@@ -213,12 +241,26 @@
 "g": 907,
 "usd": 2.24
 },
+"bucatini": {
+"n": "bucatini",
+"a": "Grains, beans & pasta",
+"p": "1 lb",
+"g": 454,
+"usd": 2.48
+},
 "butter": {
 "n": "butter",
 "a": "Dairy & eggs",
 "p": "1 lb",
 "g": 454,
 "usd": 3.68
+},
+"caciocavallo": {
+"n": "caciocavallo cheese",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 8.99
 },
 "capers": {
 "n": "capers",
@@ -247,6 +289,14 @@
 "p": "12 oz bag",
 "g": 340,
 "usd": 1.28
+},
+"cavatelli_home": {
+"n": "Cavatelli (p. 203)",
+"a": "Make ahead",
+"p": "674 g batch",
+"g": 674,
+"usd": 3.29,
+"fixed": 1
 },
 "cayenne": {
 "n": "cayenne / crushed red pepper",
@@ -319,7 +369,7 @@
 "usd": 1.68
 },
 "chile_fresh": {
-"n": "hot chile pepper (jalape\u00f1o or serrano)",
+"n": "fresh chile peppers",
 "a": "Produce",
 "p": "1 pepper",
 "g": 14,
@@ -431,7 +481,7 @@
 "usd": 24.98
 },
 "crepes": {
-"n": "crepes (ready-made)",
+"n": "scrippelle (thin crepes)",
 "a": "Bakery",
 "p": "5 oz (10 crepes)",
 "g": 142,
@@ -450,6 +500,14 @@
 "p": "1 cucumber",
 "g": 300,
 "usd": 0.68
+},
+"culurgiones_home": {
+"n": "Culurgiones (p. 211)",
+"a": "Make ahead",
+"p": "1425 g batch",
+"g": 1425,
+"usd": 9.05,
+"fixed": 1
 },
 "cumin": {
 "n": "ground cumin",
@@ -549,6 +607,13 @@
 "g": 2268,
 "usd": 2.74
 },
+"gaeta_olives": {
+"n": "Gaeta olives",
+"a": "Canned & jarred",
+"p": "6 oz jar",
+"g": 170,
+"usd": 5.98
+},
 "garlic": {
 "n": "garlic",
 "a": "Produce",
@@ -583,6 +648,14 @@
 "p": "16 oz pack",
 "g": 454,
 "usd": 2.98
+},
+"gnocchi_home": {
+"n": "Gnocchi di Patate (p. 243)",
+"a": "Make ahead",
+"p": "1345 g batch",
+"g": 1345,
+"usd": 3.47,
+"fixed": 1
 },
 "goat_cheese": {
 "n": "goat cheese",
@@ -675,6 +748,13 @@
 "g": 340,
 "usd": 3.48
 },
+"instant_yeast": {
+"n": "instant yeast",
+"a": "Baking",
+"p": "3 packets",
+"g": 21,
+"usd": 1.98
+},
 "italian_sausage": {
 "n": "Italian sausage",
 "a": "Meat & seafood",
@@ -731,12 +811,27 @@
 "g": 30,
 "usd": 0.33
 },
+"maccheroni_home": {
+"n": "maccheroni al ferretto (homemade, p. 188)",
+"a": "Make ahead",
+"p": "600 g batch",
+"g": 600,
+"usd": 2.93,
+"fixed": 1
+},
 "mackerel": {
 "n": "whole mackerel",
 "a": "Meat & seafood",
 "p": "1 lb",
 "g": 454,
 "usd": 5.98
+},
+"maldon": {
+"n": "Maldon sea salt flakes",
+"a": "Spices",
+"p": "8.5 oz",
+"g": 240,
+"usd": 7.98
 },
 "maple_syrup": {
 "n": "pure maple syrup",
@@ -1040,7 +1135,7 @@
 "usd": 3.47
 },
 "potato": {
-"n": "Yukon Gold potatoes",
+"n": "potatoes",
 "a": "Produce",
 "p": "3 lb bag",
 "g": 1360,
@@ -1059,6 +1154,13 @@
 "p": "3 oz pack",
 "g": 85,
 "usd": 3.98
+},
+"provola": {
+"n": "provola cheese",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 6.99
 },
 "provolone": {
 "n": "provolone cheese (block)",
@@ -1080,6 +1182,14 @@
 "p": "16 oz bag",
 "g": 454,
 "usd": 3.44
+},
+"ragu_home": {
+"n": "Rag\u00f9 Napoletano (p. 206)",
+"a": "Make ahead",
+"p": "2310 g batch",
+"g": 2310,
+"usd": 16.58,
+"fixed": 1
 },
 "raisins": {
 "n": "raisins",
@@ -1108,6 +1218,13 @@
 "p": "1 lb bag",
 "g": 454,
 "usd": 2.98
+},
+"red_onion": {
+"n": "red onions",
+"a": "Produce",
+"p": "each",
+"g": 200,
+"usd": 0.98
 },
 "rice_cooked": {
 "n": "rice (for cooked rice)",
@@ -1179,6 +1296,13 @@
 "g": 750,
 "usd": 1.98
 },
+"san_marzano": {
+"n": "San Marzano tomatoes (whole peeled)",
+"a": "Canned & jarred",
+"p": "28 oz can",
+"g": 794,
+"usd": 4.48
+},
 "sardines": {
 "n": "fresh sardines",
 "a": "Meat & seafood",
@@ -1200,6 +1324,14 @@
 "g": 100,
 "usd": 0.78
 },
+"scialatielli_home": {
+"n": "scialatielli (homemade, p. 229)",
+"a": "Make ahead",
+"p": "505 g batch",
+"g": 505,
+"usd": 3.62,
+"fixed": 1
+},
 "seafood_mix": {
 "n": "frozen seafood mix",
 "a": "Frozen",
@@ -1208,7 +1340,7 @@
 "usd": 12.84
 },
 "semolina": {
-"n": "semolina flour",
+"n": "semolina flour (finely ground durum wheat)",
 "a": "Baking",
 "p": "24 oz bag",
 "g": 680,
@@ -1262,6 +1394,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 11.98
+},
+"soppressata": {
+"n": "soppressata",
+"a": "Meat & seafood",
+"p": "4 oz",
+"g": 113,
+"usd": 5.98
 },
 "soy_sauce": {
 "n": "soy sauce",
@@ -1333,6 +1472,13 @@
 "g": 454,
 "usd": 1.08
 },
+"tagliatelle": {
+"n": "tagliatelle or fettuccine",
+"a": "Grains, beans & pasta",
+"p": "1 lb",
+"g": 454,
+"usd": 2.28
+},
 "tahini": {
 "n": "tahini",
 "a": "Canned & jarred",
@@ -1396,6 +1542,14 @@
 "p": "24 oz jar",
 "g": 680,
 "usd": 1.98
+},
+"tomato_sauce_home": {
+"n": "Tomato Sauce (Appendix, p. 504)",
+"a": "Make ahead",
+"p": "835 g batch",
+"g": 835,
+"usd": 5.39,
+"fixed": 1
 },
 "tuna_oil": {
 "n": "tuna in olive oil",
@@ -1461,6 +1615,13 @@
 "g": 1330,
 "usd": 3.98
 },
+"ventricina": {
+"n": "ventricina (spicy Abruzzese salami)",
+"a": "Meat & seafood",
+"p": "4 oz",
+"g": 113,
+"usd": 8.99
+},
 "vinegar": {
 "n": "red wine vinegar",
 "a": "Oils, vinegar & sauces",
@@ -1488,6 +1649,13 @@
 "p": "1 lb bag",
 "g": 454,
 "usd": 2.48
+},
+"white_onion": {
+"n": "white onions",
+"a": "Produce",
+"p": "each",
+"g": 200,
+"usd": 0.98
 },
 "white_vinegar": {
 "n": "white vinegar",

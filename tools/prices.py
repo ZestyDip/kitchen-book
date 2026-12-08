@@ -22,7 +22,7 @@ PRICES = {
  "crab":          ("lump crabmeat (pasteurized)","Meat & seafood","16 oz tub",454,24.98),
  "clams":         ("fresh clams","Meat & seafood","2 lb bag",907,9.98),
  "lard":          ("lard","Meat & seafood","1 lb tub",454,3.48),
- "semolina":      ("semolina flour","Baking","24 oz bag",680,4.98),
+ "semolina":      ("semolina flour (finely ground durum wheat)","Baking","24 oz bag",680,4.98),
  "pasta_short":   ("short pasta (penne, ditalini, etc.)","Grains, beans & pasta","16 oz box",454,1.18),
  "tuna_steak":    ("tuna steaks (fresh or frozen)","Meat & seafood","1 lb",454,12.98),
  "asparagus":     ("asparagus","Produce","1 lb bunch",454,3.48),
@@ -42,7 +42,7 @@ PRICES = {
  "beef_liver":    ("beef liver (frozen, sliced)","Meat & seafood","1 lb (4 slices)",454,2.82),
  "eggplant":      ("eggplant","Produce","each",450,1.98),
  "ground_veal":   ("ground veal","Meat & seafood","1 lb",454,8.98),
- "crepes":        ("crepes (ready-made)","Bakery","5 oz (10 crepes)",142,4.48),
+ "crepes":        ("scrippelle (thin crepes)","Bakery","5 oz (10 crepes)",142,4.48),
  "lasagna_noodles":("no-boil lasagna noodles","Grains, beans & pasta","9 oz box",255,2.28),
  "pizza_dough":   ("pizza dough (refrigerated ball)","Bakery","1 lb",454,2.98),
  "cod":           ("cod fillets","Meat & seafood","1 lb",454,8.98),
@@ -55,6 +55,22 @@ PRICES = {
  "guanciale":     ("guanciale (cured pork jowl)","Meat & seafood","4 oz",113,7.99),
  "nduja":         ("'nduja (spreadable spicy salami)","Meat & seafood","5 oz",142,7.99),
  "chickpeas_dry": ("dried chickpeas","Grains, beans & pasta","1 lb bag",454,1.68),
+ "provola":       ("provola cheese","Dairy & eggs","8 oz",227,6.99),
+ "caciocavallo":  ("caciocavallo cheese","Dairy & eggs","8 oz",227,8.99),
+ "ventricina":    ("ventricina (spicy Abruzzese salami)","Meat & seafood","4 oz",113,8.99),
+ "soppressata":   ("soppressata","Meat & seafood","4 oz",113,5.98),
+ "gaeta_olives":  ("Gaeta olives","Canned & jarred","6 oz jar",170,5.98),
+ "anchovies_salt":("salt-packed anchovies","Canned & jarred","3.5 oz",100,6.99),
+ "red_onion":     ("red onions","Produce","each",200,0.98),
+ "white_onion":   ("white onions","Produce","each",200,0.98),
+ "san_marzano":   ("San Marzano tomatoes (whole peeled)","Canned & jarred","28 oz can",794,4.48),
+ "bucatini":      ("bucatini","Grains, beans & pasta","1 lb",454,2.48),
+ "tagliatelle":   ("tagliatelle or fettuccine","Grains, beans & pasta","1 lb",454,2.28),
+ "bread_flour":   ("bread flour","Baking","5 lb bag",2268,4.48),
+ "maldon":        ("Maldon sea salt flakes","Spices","8.5 oz",240,7.98),
+ "instant_yeast": ("instant yeast","Baking","3 packets",21,1.98),
+ "bone_in_pork":  ("bone-in pork (chops or shoulder)","Meat & seafood","1 lb",454,3.98),
+ "bone_in_meat":  ("bone-in beef or pork","Meat & seafood","1 lb",454,5.48),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
@@ -194,7 +210,7 @@ PRICES = {
  "ginger_fresh":  ("fresh ginger","Produce","1 piece (about 3 oz)",85,0.80),
  "lemon_zest":    ("lemons (for zest)","Produce","1 lemon",2,0.68),
  "mint":          ("fresh mint","Produce","0.75 oz",21,1.98),
- "chile_fresh":   ("hot chile pepper (jalapeño or serrano)","Produce","1 pepper",14,0.15),
+ "chile_fresh":   ("fresh chile peppers","Produce","1 pepper",14,0.15),
  "cilantro":      ("fresh cilantro","Produce","bunch",60,0.78),
  "thyme":         ("fresh thyme","Produce","0.75 oz",21,1.98),
  "cauliflower":   ("cauliflower","Produce","1 head",600,2.98),
@@ -210,7 +226,7 @@ PRICES = {
  "carrot":        ("carrots","Produce","2 lb bag",907,1.48),
  "celery":        ("celery","Produce","bunch",450,1.97),
  "sweet_potato":  ("sweet potatoes","Produce","1 lb",454,1.08),
- "potato":        ("Yukon Gold potatoes","Produce","3 lb bag",1360,3.97),
+ "potato":        ("potatoes","Produce","3 lb bag",1360,3.97),
  "green_beans":   ("green beans","Produce","1 lb",454,2.48),
  "cucumber":      ("cucumber","Produce","1 cucumber",300,0.68),
  "pear":          ("pears","Produce","1 lb",454,1.48),
@@ -224,12 +240,19 @@ PRICES = {
 COMPOSITE = {  # homemade Appendix items: priced from their parts
  "tzatziki":     ("tzatziki","Make ahead",[("greek_yogurt",240),("cucumber",150),("garlic",3),("dill",2),("lemon_juice",15),("olive_oil",4.5),("salt",1.5)]),
  "tahini_sauce": ("lemon-tahini sauce","Make ahead",[("tahini",60),("lemon_juice",30),("garlic",3),("salt",1.5)]),
+ "tomato_sauce_home":("Tomato Sauce (Appendix, p. 504)","Make ahead",[("san_marzano",794),("avocado_oil",27),("garlic",5),("ginger_fresh",2),("cinnamon_stick",3),("cumin",1),("salt",3)]),
+ "ragu_home":     ("Ragù Napoletano (p. 206)","Make ahead",[("beef_chuck",600),("pork_ribs",300),("whole_tomatoes",1200),("olive_oil",100),("onion",100),("tomato_paste",10)]),
+ "gnocchi_home":  ("Gnocchi di Patate (p. 243)","Make ahead",[("potato",998),("flour",300),("egg",44),("salt",3)]),
+ "cavatelli_home":("Cavatelli (p. 203)","Make ahead",[("semolina",448),("water",224),("salt",2)]),
+ "culurgiones_home":("Culurgiones (p. 211)","Make ahead",[("potato",680),("pecorino",150),("semolina",250),("flour",128),("water",165),("olive_oil",40),("mint",6),("garlic",6)]),
+ "scialatielli_home":("scialatielli (homemade, p. 229)","Make ahead",[("semolina",300),("egg",50),("milk",120),("pecorino",20),("basil",5),("olive_oil",10)]),
+ "maccheroni_home":("maccheroni al ferretto (homemade, p. 188)","Make ahead",[("semolina",400),("water",200)]),
 }
 AISLES = ["Produce","Meat & seafood","Dairy & eggs","Bakery","Canned & jarred","Grains, beans & pasta","Frozen","Baking","Oils, vinegar & sauces","Spices","Nuts, seeds & dried fruit","Drinks & juice","Make ahead","Other"]
 
 def table():
     out = {k: dict(n=n, a=a, p=p, g=g, usd=u) for k,(n,a,p,g,u) in PRICES.items()}
     for k,(n,a,parts) in COMPOSITE.items():
-        tot_g = sum(w for _,w in parts); usd = sum(PRICES[p][4]*w/PRICES[p][3] for p,w in parts)
+        tot_g = sum(w for _,w in parts); usd = sum(PRICES[p][4]*w/PRICES[p][3] for p,w in parts if p in PRICES)
         out[k] = dict(n=n, a=a, p=f"{tot_g:.0f} g batch", g=tot_g, usd=round(usd,2), fixed=1)
     return out

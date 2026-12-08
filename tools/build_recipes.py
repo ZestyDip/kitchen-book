@@ -226,6 +226,16 @@ F = {
  "lemon_juice":["liq"],"clams":["shellfish"],"guanciale":["meat"],"nduja":["meat"],"chickpeas_dry":["legume","fodmap"],"ravioli":["grain","gluten","dairy","egg"],"cod":["fish"],"monkfish":["fish"],"turbot":["fish"],"sole":["fish"],"langoustine":["shellfish"],"italian_sausage":["meat"],"pizza_dough":["grain","gluten"],"ground_veal":["meat"],"crepes":["dairy","egg","gluten","grain"],"lasagna_noodles":["grain","gluten"],"beef_liver":["meat"],"edamame":["legume"],"cheddar":["dairy"],"chorizo":["meat"],"bomba":["grain"],"white_beans_dry":["legume","fodmap"],"beef_chuck":["meat"],"ground_beef":["meat"],"pork_ribs":["meat"],"ricotta":["dairy"],"salami":["meat"],"beef_broth":["liq"],"meatballs_frozen":["meat","grain","gluten","dairy","egg"],"tuna_steak":["fish"],"lard":["meat"],"semolina":["grain","gluten"],"pasta_short":["grain","gluten","fodmap"],"hemp_seeds":["nut"],"sunflower_seeds":["nut"],"onion_powder":["fodmap"],"gnocchi":["grain","gluten"],"mozzarella":["dairy"],"crab":["shellfish"],"angel_hair":["grain","gluten","fodmap"],"mackerel":["fish"],"prosciutto":["meat"],"peas_frozen":["legume"],"ground_pork":["meat"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
+# ---------- keys that copy another key's nutrition, and homemade "make ahead" items computed from their parts
+for _k,_src in {'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
+    T.setdefault(_k,T[_src]); F.setdefault(_k,F.get(_src,[]))
+from prices import COMPOSITE as _COMP
+for _k,(_n,_a,_parts) in _COMP.items():
+    if _k in T: continue
+    _tg=sum(w for _,w in _parts)
+    T[_k]=[sum(T[q][i]*w for q,w in _parts)/_tg for i in range(30)]
+    F[_k]=sorted({f for q,_ in _parts for f in F.get(q,[])})
+
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
 
 R = []
@@ -1229,7 +1239,7 @@ add("spinach-feta-orzo-chickpeas","One-Pot Spinach & Feta Orzo with Chickpeas","
 
 add("stuffed-mackerel","Stuffed Mackerel","entrees",2,30,75,"fish",[
  I("extra-virgin olive oil, divided",2,"tbsp",27,"olive_oil"),
- I("red onion, chopped",0.5,"",55,"onion"),
+ I("red onion, chopped",0.5,"",55,"red_onion"),
  I("red bell pepper, chopped",0.5,"",60,"bell_pepper"),
  I("green bell pepper, chopped",0.5,"",60,"bell_pepper"),
  I("garlic cloves, minced",2,"",6,"garlic"),
@@ -1314,8 +1324,8 @@ add("ratatouille-poached-eggs","Ratatouille with Poached Eggs","entrees",6,30,60
  src="The Encyclopedia of Mediterranean",page=98)
 
 add("gnocchi-alla-sorrentina","Gnocchi alla Sorrentina","entrees",4,10,20,"pot",[
- I("gnocchi di patate (p. 243)",2,"lb",907,"gnocchi"),
- I("tomato sauce (p. 504)",3,"cup",735,"tomato_sauce"),
+ I("gnocchi di patate (p. 243)",2,"lb",907,"gnocchi_home"),
+ I("tomato sauce (p. 504)",3,"cup",735,"tomato_sauce_home"),
  I("fresh mozzarella cheese, drained and torn",0.75,"lb",340,"mozzarella"),
  I("grated Parmesan cheese",0.67,"cup",67,"parmesan")],[
  ("Cook the gnocchi","Bring a large saucepan of water to a boil. Add {0} and cook until they float.",0),
@@ -1329,9 +1339,9 @@ add("spaghetti-alla-puttanesca","Spaghetti alla Puttanesca","entrees",4,10,25,"b
  I("tomatoes",1.1,"lb",500,"tomato"),
  I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
  I("garlic clove, chopped",1,"",3,"garlic"),
- I("anchovies packed in kosher salt, rinsed and chopped",8,"",32,"anchovies"),
+ I("anchovies packed in kosher salt, rinsed and chopped",8,"",32,"anchovies_salt"),
  I("red pepper flakes, to taste",None,"",0.3,"cayenne"),
- I("pitted Gaeta olives, chopped (heaping)",1,"cup",150,"olives"),
+ I("pitted Gaeta olives, chopped (heaping)",1,"cup",150,"gaeta_olives"),
  I("capers packed in kosher salt, soaked, drained, squeezed dry and chopped",1,"tbsp",9,"capers"),
  I("finely chopped fresh Italian parsley, divided",2,"tbsp",8,"parsley"),
  I("salt, to taste",None,"",3,"salt"),
@@ -1383,7 +1393,7 @@ add("tomato-sauce","Tomato Sauce","appendix",4,15,45,"jar",[
  I("large garlic clove, chopped",1,"",5,"garlic"),
  I("grated fresh ginger",1,"tsp",2,"ginger_fresh"),
  I("cinnamon stick",1,"",3,"cinnamon_stick"),
- I("chopped San Marzano tomatoes, with their liquid",1,"can (28 oz)",794,"whole_tomatoes"),
+ I("chopped San Marzano tomatoes, with their liquid",1,"can (28 oz)",794,"san_marzano"),
  I("cumin",0.5,"tsp",1,"cumin"),
  I("coriander",0.25,"tsp",0.45,"coriander"),
  I("cayenne pepper",0.125,"tsp",0.25,"cayenne")],[
@@ -1534,7 +1544,7 @@ add("spaghetti-allo-scoglio","Spaghetti allo Scoglio","entrees",4,60,120,"bowl",
 add("pasta-e-patate","Pasta e Patate","entrees",4,15,60,"pot",[
  I("lard, diced",2,"oz",57,"lard"),
  I("extra-virgin olive oil",2,"tbsp",27,"olive_oil"),
- I("medium white onion, finely diced",0.5,"",55,"onion"),
+ I("medium white onion, finely diced",0.5,"",55,"white_onion"),
  I("large carrot, peeled and finely diced",1,"",72,"carrot"),
  I("celery stalk, finely diced",1,"",40,"celery"),
  I("cherry tomatoes, diced",1,"cup",150,"cherry_tomatoes"),
@@ -1544,7 +1554,7 @@ add("pasta-e-patate","Pasta e Patate","entrees",4,15,60,"pot",[
  I("water",1.5,"cup",360,"water"),
  I("short-format pasta",6,"oz",170,"pasta_short"),
  I("kosher salt, to taste",None,"",3,"salt"),
- I("provola cheese, cubed",5,"oz",142,"provolone",opt=True)],[
+ I("provola cheese, cubed",5,"oz",142,"provola",opt=True)],[
  ("Soften the vegetables","Put {0} and {1} in a medium saucepan and warm over low heat. Add {2}, {3}, {4} and {5} and cook, stirring occasionally, until softened, about 6 minutes.",360),
  ("Add the potatoes","Add {6} and cook, stirring occasionally, for 6 minutes.",360),
  ("Simmer","Add {7}, raise the heat to medium and bring to a boil. Lower the heat, cover and cook until the potatoes are tender, about 40 minutes, stirring gently now and then.",2400),
@@ -1560,7 +1570,7 @@ add("cicelievitati","Cicelievitati","entrees",4,60,180,"bowl",[
  I("pinches fine sea salt, plus more to taste",2,"",1,"salt"),
  I("water",1,"cup",240,"water"),
  I("semolina flour, as needed",None,"",20,"semolina"),
- I("tomato sauce (see p. 504) or ragù napoletano (see p. 206)",2,"cup",500,"tomato_sauce"),
+ I("tomato sauce (see p. 504) or ragù napoletano (see p. 206)",2,"cup",500,"tomato_sauce_home"),
  I("pecorino cheese, grated",2,"oz",57,"pecorino")],[
  ("Make the dough","Put {0}, {1} and {2} in the bowl of a stand mixer fitted with the dough hook and mix until combined. Add the salt and mix until it's worked in, then add {4} 1 tablespoon at a time. Keep mixing until it comes together as a dry dough.",0),
  ("Let it rise","Cover the bowl with plastic wrap and let the dough rise until doubled in size, about 1½ hours.",5400),
@@ -1634,8 +1644,8 @@ add("pasta-al-forno-napoletana","Pasta al Forno Napoletana","entrees",6,40,90,"b
  I("salt, to taste (pasta)",None,"",2,"salt"),
  I("ziti or rigatoni",1,"lb",454,"pasta_short"),
  I("ricotta cheese",1,"lb",454,"ricotta"),
- I("Ragù Napoletano (see p. 206)",6,"cup",1500,"tomato_sauce"),
- I("provola cheese, cubed",9,"oz",255,"provolone"),
+ I("Ragù Napoletano (see p. 206)",6,"cup",1500,"ragu_home"),
+ I("provola cheese, cubed",9,"oz",255,"provola"),
  I("hard-boiled eggs, sliced",3,"",150,"egg",opt=True),
  I("Italian salami, chopped",4,"oz",113,"salami",opt=True),
  I("fresh mozzarella cheese, drained and torn",1,"lb",454,"mozzarella"),
@@ -1721,7 +1731,7 @@ add("scialatielli-amalfitana","Scialatielli all'Amalfitana","entrees",4,40,75,"b
  I("shrimp, shells removed, deveined",0.5,"lb",227,"shrimp"),
  I("kosher salt, to taste",None,"",3,"salt"),
  I("vegetable stock",0.5,"cup",120,"veg_broth"),
- I("scialatielli (see p. 229)",1,"lb",454,"spaghetti",ng=350),
+ I("scialatielli (see p. 229)",1,"lb",454,"scialatielli_home",ng=350),
  I("fresh parsley, chopped, for garnish",None,"",4,"parsley")],[
  ("Garlic","Warm {0} in a large skillet over medium-high heat. Add {1} and cook for 1 minute.",60),
  ("Tomatoes","Add {2} and {3} and cook, stirring occasionally, for 10 minutes.",600),
@@ -1738,7 +1748,7 @@ add("scialatielli-amalfitana","Scialatielli all'Amalfitana","entrees",4,40,75,"b
 add("seppie-con-i-piselli","Seppie con i Piselli","entrees",4,30,70,"pot",[
  I("squid",2.2,"lb",1000,"squid",ng=750),
  I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
- I("white onion, finely diced",1,"",110,"onion"),
+ I("white onion, finely diced",1,"",110,"white_onion"),
  I("vegetable stock (see p. 484)",1,"cup",240,"veg_broth"),
  I("salt and pepper, to taste",None,"",3,"salt"),
  I("vegetable stock (in place of wine)",0.25,"cup",60,"veg_broth"),
@@ -1848,13 +1858,13 @@ add("pasta-alla-mugnaia","Pasta alla Mugnaia","entrees",4,40,120,"pot",[
  I("green bell pepper, stem and seeds removed, finely diced",1,"",120,"bell_pepper"),
  I("onion, sliced thin",1,"",110,"onion"),
  I("carrot, peeled and diced",0.5,"",36,"carrot"),
- I("piece of bone-in beef or pork",0.5,"lb",227,"beef_chuck",ng=170),
+ I("piece of bone-in beef or pork",0.5,"lb",227,"bone_in_meat",ng=170),
  I("salt, to taste",None,"",4,"salt"),
  I("red bell pepper, stem and seeds removed, finely diced",1,"",120,"bell_pepper"),
  I("eggplant, cubed",1,"",450,"eggplant"),
  I("whole peeled tomatoes, pureed",1,"lb",454,"whole_tomatoes"),
  I("water",1,"cup",240,"water"),
- I("tagliatelle or fettuccine",1,"lb",454,"spaghetti"),
+ I("tagliatelle or fettuccine",1,"lb",454,"tagliatelle"),
  I("pecorino cheese, grated, for garnish",None,"",20,"pecorino")],[
  ("Soften the vegetables","Warm {0} in a large skillet over medium heat. Add {1}, {2} and {3} and cook, stirring occasionally, until softened, about 5 minutes.",300),
  ("Sear the meat","Season {4} with salt, add it to the pan and sear until browned all over, turning it as needed. Add {6} and {7} and cook until browned.",0),
@@ -1868,7 +1878,7 @@ add("timballo-abruzzese","Timballo Abruzzese","entrees",8,90,210,"bake",[
  I("extra-virgin olive oil (filling)",2,"tbsp",27,"olive_oil"),
  I("celery stalk, finely diced (filling)",0.5,"",20,"celery"),
  I("carrot, peeled and finely diced (filling)",0.5,"",36,"carrot"),
- I("white onion, finely diced (filling)",0.5,"",55,"onion"),
+ I("white onion, finely diced (filling)",0.5,"",55,"white_onion"),
  I("ground beef",1,"lb",454,"ground_beef"),
  I("ground veal",1,"lb",454,"ground_veal"),
  I("ground pork",1,"lb",454,"ground_pork"),
@@ -1877,8 +1887,8 @@ add("timballo-abruzzese","Timballo Abruzzese","entrees",8,90,210,"bake",[
  I("extra-virgin olive oil (sauce)",3,"tbsp",40,"olive_oil"),
  I("celery stalk, finely diced (sauce)",0.5,"",20,"celery"),
  I("carrot, peeled and finely diced (sauce)",0.5,"",36,"carrot"),
- I("white onion, peeled and finely diced (sauce)",0.5,"",55,"onion"),
- I("bone-in pork",0.5,"lb",227,"pork_shoulder",ng=170),
+ I("white onion, peeled and finely diced (sauce)",0.5,"",55,"white_onion"),
+ I("bone-in pork",0.5,"lb",227,"bone_in_pork",ng=170),
  I("crushed tomatoes",4,"cup",960,"crushed_tomatoes"),
  I("salt, to taste",None,"",4,"salt"),
  I("egg",1,"",50,"egg"),
@@ -1900,9 +1910,9 @@ add("timballo-abruzzese","Timballo Abruzzese","entrees",8,90,210,"bake",[
  src="The Encyclopedia of Mediterranean",page=119)
 
 add("pides","Pides","entrees",4,45,90,"bake",[
- I("bread flour, plus more as needed (dough)",2.125,"cup",270,"flour"),
+ I("bread flour, plus more as needed (dough)",2.125,"cup",270,"bread_flour"),
  I("sugar",1,"tsp",4,"sugar"),
- I("instant yeast",0.25,"tsp",1,"yeast"),
+ I("instant yeast",0.25,"tsp",1,"instant_yeast"),
  I("warm water (105°F)",0.875,"cup",207,"water"),
  I("fine sea salt",1,"tsp",6,"salt"),
  I("extra-virgin olive oil, plus more as needed (dough)",2,"tsp",9,"olive_oil"),
@@ -1913,10 +1923,10 @@ add("pides","Pides","entrees",4,45,90,"bake",[
  I("garlic cloves, minced",2,"",6,"garlic"),
  I("red pepper flakes",0.5,"tsp",1,"cayenne"),
  I("paprika",0.5,"tsp",1.2,"paprika"),
- I("can of whole peeled San Marzano tomatoes, drained",1,"(28 oz)",480,"whole_tomatoes"),
+ I("can of whole peeled San Marzano tomatoes, drained",1,"(28 oz)",480,"san_marzano"),
  I("salt and pepper, to taste",None,"",2,"salt"),
  I("crumbled feta cheese",1,"cup",150,"feta"),
- I("Maldon sea salt",1,"tsp",3,"salt"),
+ I("Maldon sea salt",1,"tsp",3,"maldon"),
  I("fresh mint, chopped, for garnish",None,"",5,"mint")],[
  ("Make the dough","Put {0}, {1}, {2}, {3}, {4} and {5} in the bowl of a stand mixer fitted with the dough hook and mix on low until it comes together as a smooth dough. Raise the speed to medium and work the dough until it no longer sticks to the side of the bowl.",0),
  ("Let it rise","Coat a bowl with olive oil. Knead the dough on a flour-dusted surface for 2 minutes, form it into a ball and put it seam side down in the greased bowl. Cover with a linen towel and let it rise in a warm spot until doubled in size, about 1 hour.",3600),
@@ -1968,7 +1978,7 @@ add("bucatini-asparagus-sausage","Bucatini with Asparagus & Sausage","entrees",4
  I("onion, finely diced",1,"",110,"onion"),
  I("Italian sausage, casings removed, crumbled",11,"oz",312,"italian_sausage"),
  I("chicken stock",1,"cup",240,"chicken_broth"),
- I("bucatini",1,"lb",454,"spaghetti"),
+ I("bucatini",1,"lb",454,"bucatini"),
  I("grated pecorino cheese",0.25,"cup",25,"pecorino")],[
  ("Blanch the stems","Bring water to a boil in a medium saucepan. Cut the tips off {0} and keep them separate. Salt the water and add the stems. Cook until tender, about 4 minutes, then drain and set aside.",240),
  ("Onion","Warm half of {2} in a large skillet over medium heat. Add {3} and cook, stirring occasionally, until softened, about 5 minutes.",300),
@@ -1987,8 +1997,8 @@ add("cavatelli-alla-ventricina","Cavatelli alla Ventricina","entrees",4,10,50,"b
  I("garlic cloves, halved",2,"",6,"garlic"),
  I("whole peeled tomatoes, crushed",1,"lb",454,"whole_tomatoes"),
  I("salt, to taste",None,"",4,"salt"),
- I("chopped ventricina",0.25,"cup",35,"salami"),
- I("cavatelli (see p. 203)",1,"lb",454,"pasta_short",ng=340),
+ I("chopped ventricina",0.25,"cup",35,"ventricina"),
+ I("cavatelli (see p. 203)",1,"lb",454,"cavatelli_home",ng=340),
  I("handful of fresh basil, torn",None,"",10,"basil"),
  I("pecorino cheese, grated",2,"oz",57,"pecorino")],[
  ("Soften","Warm {0} in a large skillet over medium heat. Add {1} and {2} and cook, stirring often, until the onion has softened, about 5 minutes.",300),
@@ -2016,7 +2026,7 @@ add("friarielli-e-salsiccia","Friarielli e Salsiccia","entrees",4,30,60,"skillet
 
 add("pasta-al-pesto-calabrese","Pasta al Pesto Calabrese","entrees",4,20,60,"bowl",[
  I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
- I("red onion, finely diced",1,"",110,"onion"),
+ I("red onion, finely diced",1,"",110,"red_onion"),
  I("red bell peppers, stems and seeds removed, sliced thin",2,"",240,"bell_pepper"),
  I("whole peeled tomatoes, crushed",5,"oz",142,"whole_tomatoes"),
  I("red pepper flakes, to taste",None,"",0.5,"cayenne"),
@@ -2034,9 +2044,9 @@ add("pasta-al-pesto-calabrese","Pasta al Pesto Calabrese","entrees",4,20,60,"bow
  src="The Encyclopedia of Mediterranean",page=125)
 
 add("culurgiones-al-pomodoro","Culurgiones al Pomodoro","entrees",4,10,20,"bowl",[
- I("Tomato Sauce (see p. 504)",2,"cup",500,"tomato_sauce"),
+ I("Tomato Sauce (see p. 504)",2,"cup",500,"tomato_sauce_home"),
  I("salt, to taste",None,"",4,"salt"),
- I("culurgiones (see p. 211)",1,"lb",454,"ravioli"),
+ I("culurgiones (see p. 211)",1,"lb",454,"culurgiones_home"),
  I("grated pecorino cheese, for garnish",0.5,"cup",50,"pecorino")],[
  ("Warm the sauce","Warm {0} in a medium saucepan over medium heat.",0),
  ("Cook the pasta","Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {2}. Cook until al dente.",0),
@@ -2086,13 +2096,13 @@ add("fusilli-alla-silana","Fusilli alla Silana","entrees",6,10,50,"bowl",[
  I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
  I("small onion, finely diced",1,"",70,"onion"),
  I("guanciale, hard skin removed, cut into strips",2,"oz",57,"guanciale"),
- I("soppressata, sliced",5,"oz",142,"salami"),
+ I("soppressata, sliced",5,"oz",142,"soppressata"),
  I("chile pepper, stem and seeds removed, chopped",1,"",14,"chile_fresh"),
  I("beef stock (in place of Cognac or whiskey)",2,"tbsp",30,"beef_broth"),
  I("whole peeled tomatoes, crushed",1,"lb",454,"whole_tomatoes"),
  I("salt and pepper, to taste",None,"",4,"salt"),
  I("dried fusilli",1,"lb",454,"pasta_short"),
- I("caciocavallo cheese, cubed",7,"oz",198,"provolone"),
+ I("caciocavallo cheese, cubed",7,"oz",198,"caciocavallo"),
  I("handful of fresh parsley, chopped",None,"",10,"parsley"),
  I("grated pecorino cheese",0.67,"cup",67,"pecorino")],[
  ("Render","Warm {0} in a large, deep skillet over medium heat. Add {1}, {2}, {3} and {4} and cook, stirring occasionally, until the guanciale's fat starts to render and the onion has softened, about 5 minutes.",300),
@@ -2110,12 +2120,12 @@ add("maccheroni-nduja-soppressata","Maccheroni with 'Nduja & Soppressata","entre
  I("sprig of fresh rosemary",1,"",2,"rosemary"),
  I("garlic clove",1,"",3,"garlic"),
  I("extra-virgin olive oil",2,"tbsp",27,"olive_oil"),
- I("red onion, finely diced",1,"",110,"onion"),
- I("soppressata, finely diced",4,"oz",113,"salami"),
+ I("red onion, finely diced",1,"",110,"red_onion"),
+ I("soppressata, finely diced",4,"oz",113,"soppressata"),
  I("whole peeled tomatoes, crushed",1,"lb",454,"whole_tomatoes"),
  I("'nduja",2,"tbsp",30,"nduja"),
  I("kosher salt, to taste",None,"",4,"salt"),
- I("maccheroni al ferretto (see p. 188)",1,"lb",454,"pasta_short"),
+ I("maccheroni al ferretto (see p. 188)",1,"lb",454,"maccheroni_home"),
  I("grated pecorino cheese",0.67,"cup",67,"pecorino")],[
  ("Cook the chickpeas","Drain {0}, put them in a large saucepan and cover with cold water. Add {1} and {2}, bring to a boil and cook until tender, about 45 minutes. Drain, saving the cooking liquid, and set both aside.",2700),
  ("Onion and soppressata","Warm {3} in a large, deep skillet over medium heat. Add {4} and {5} and cook, stirring occasionally, until the onion has softened, about 5 minutes.",300),
