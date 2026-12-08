@@ -44,6 +44,7 @@ PRICES = {
  "ground_veal":   ("ground veal","Meat & seafood","1 lb",454,8.98),
  "crepes":        ("crepes (ready-made)","Bakery","5 oz (10 crepes)",142,4.48),
  "lasagna_noodles":("no-boil lasagna noodles","Grains, beans & pasta","9 oz box",255,2.28),
+ "pizza_dough":   ("pizza dough (refrigerated ball)","Bakery","1 lb",454,2.98),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),

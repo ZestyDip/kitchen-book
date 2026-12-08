@@ -955,6 +955,13 @@
 "g": 340,
 "usd": 2.98
 },
+"pizza_dough": {
+"n": "pizza dough (refrigerated ball)",
+"a": "Bakery",
+"p": "1 lb",
+"g": 454,
+"usd": 2.98
+},
 "pomegranate_juice": {
 "n": "pomegranate juice",
 "a": "Drinks & juice",

@@ -24722,6 +24722,482 @@
 ]
 },
 {
+"id": "pides",
+"title": "Pides",
+"cat": "entrees",
+"serves": 4,
+"yu": "pides",
+"active": 45,
+"total": 90,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 120,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "bread flour, plus more as needed (dough)",
+"q": 2.125,
+"u": "cup",
+"g": 270,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "sugar",
+"q": 1,
+"u": "tsp",
+"g": 4,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "instant yeast",
+"q": 0.25,
+"u": "tsp",
+"g": 1,
+"k": "yeast",
+"f": []
+},
+{
+"n": "warm water (105\u00b0F)",
+"q": 0.875,
+"u": "cup",
+"g": 207,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "fine sea salt",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil, plus more as needed (dough)",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra-virgin olive oil (filling)",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "diced eggplant (\u00bd-inch cubes)",
+"q": 4,
+"u": "cup",
+"g": 330,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red bell pepper, diced",
+"q": 0.5,
+"u": "",
+"g": 60,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red pepper flakes",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "paprika",
+"q": 0.5,
+"u": "tsp",
+"g": 1.2,
+"k": "paprika",
+"f": []
+},
+{
+"n": "can of whole peeled San Marzano tomatoes, drained",
+"q": 1,
+"u": "(28 oz)",
+"g": 480,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "crumbled feta cheese",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "feta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Maldon sea salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "fresh mint, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "mint",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Make the dough",
+"x": "Put {0}, {1}, {2}, {3}, {4} and {5} in the bowl of a stand mixer fitted with the dough hook and mix on low until it comes together as a smooth dough. Raise the speed to medium and work the dough until it no longer sticks to the side of the bowl.",
+"s": 0
+},
+{
+"t": "Let it rise",
+"x": "Coat a bowl with olive oil. Knead the dough on a flour-dusted surface for 2 minutes, form it into a ball and put it seam side down in the greased bowl. Cover with a linen towel and let it rise in a warm spot until doubled in size, about 1 hour.",
+"s": 3600
+},
+{
+"t": "Eggplant",
+"x": "For the filling, warm half of {6} in a large saucepan over medium heat. Add {7} and cook, stirring occasionally, until browned and soft, about 5 minutes. Take it out of the pan and set aside.",
+"s": 300
+},
+{
+"t": "Onion and pepper",
+"x": "Warm half of the remaining filling oil in a clean large saucepan over medium heat. Add {8} and {9} and cook, stirring occasionally, until softened, about 5 minutes. Add {10}, {11} and {12} and cook, stirring constantly, for 1 minute.",
+"s": 360
+},
+{
+"t": "Tomatoes",
+"x": "Add {13} and bring to a boil. Lower the heat and simmer until the tomatoes start to collapse, about 10 minutes, mashing them with a wooden spoon as they cook.",
+"s": 600
+},
+{
+"t": "Finish the filling",
+"x": "Stir in the eggplant and cook until warmed through. Season with salt and pepper, take off the heat and let it cool.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Preheat the oven to 450\u00b0F. Line two baking sheets with parchment paper and cut four 12 x 4\u2013inch strips of parchment. Divide the dough into 4 pieces and put each on a parchment strip. Roll each piece out until it extends \u00bd inch past the strip on all sides.",
+"s": 0
+},
+{
+"t": "Fill",
+"x": "Spread the eggplant mixture over the dough, leaving a 1-inch border on the sides. Sprinkle {15} over the eggplant and brush the dough border with some of the remaining olive oil.",
+"s": 0
+},
+{
+"t": "Fold",
+"x": "Fold each side toward the center, leaving about 1 inch of filling showing. Pinch the tops and bottoms to seal. Brush the dough with the remaining olive oil and sprinkle {16} over the top.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Put the pides on the baking sheets and bake until the edges are crispy and golden brown, about 12 minutes.",
+"s": 720
+},
+{
+"t": "Serve",
+"x": "Let them cool slightly and garnish with {17}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 568.088,
+"prot": 15.769,
+"fat": 25.111,
+"sfa": 7.978,
+"mufa": 13.374,
+"pufa": 2.416,
+"n3": 0.255,
+"n6": 2.158,
+"chol": 33.375,
+"carb": 72.056,
+"fib": 7.716,
+"sug": 12.744,
+"na": 1655.406,
+"k": 734.2,
+"ca": 257.762,
+"fe": 5.578,
+"mg": 64.314,
+"p": 275.662,
+"zn": 2.173,
+"vA": 127.179,
+"vC": 34.916,
+"vD": 0.15,
+"vE": 4.529,
+"vK": 17.885,
+"b1": 0.773,
+"b2": 0.781,
+"b3": 6.692,
+"b6": 0.544,
+"fol": 189.019,
+"b12": 0.634
+},
+"photo": null,
+"cz": [
+"turkish"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "store-bought pizza dough, at room temperature",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pizza_dough",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "extra-virgin olive oil (filling)",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "diced eggplant (\u00bd-inch cubes)",
+"q": 4,
+"u": "cup",
+"g": 330,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red bell pepper, diced",
+"q": 0.5,
+"u": "",
+"g": 60,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red pepper flakes",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "paprika",
+"q": 0.5,
+"u": "tsp",
+"g": 1.2,
+"k": "paprika",
+"f": []
+},
+{
+"n": "can of whole peeled San Marzano tomatoes, drained",
+"q": 1,
+"u": "(28 oz)",
+"g": 480,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "crumbled feta cheese",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "feta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Maldon sea salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "fresh mint, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "mint",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Eggplant",
+"x": "For the filling, warm half of {1} in a large saucepan over medium heat. Add {2} and cook, stirring occasionally, until browned and soft, about 5 minutes. Take it out of the pan and set aside.",
+"s": 300
+},
+{
+"t": "Onion and pepper",
+"x": "Warm half of the remaining filling oil in a clean large saucepan over medium heat. Add {3} and {4} and cook, stirring occasionally, until softened, about 5 minutes. Add {5}, {6} and {7} and cook, stirring constantly, for 1 minute.",
+"s": 360
+},
+{
+"t": "Tomatoes",
+"x": "Add {8} and bring to a boil. Lower the heat and simmer until the tomatoes start to collapse, about 10 minutes, mashing them with a wooden spoon as they cook.",
+"s": 600
+},
+{
+"t": "Finish the filling",
+"x": "Stir in the eggplant and cook until warmed through. Season with salt and pepper, take off the heat and let it cool.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Preheat the oven to 450\u00b0F. Line two baking sheets with parchment paper and cut four 12 x 4\u2013inch strips of parchment. Divide {0} into 4 pieces and put each on a parchment strip. Roll each piece out until it extends \u00bd inch past the strip on all sides.",
+"s": 0
+},
+{
+"t": "Fill",
+"x": "Spread the eggplant mixture over the dough, leaving a 1-inch border on the sides. Sprinkle {10} over the eggplant and brush the dough border with some of the remaining olive oil.",
+"s": 0
+},
+{
+"t": "Fold",
+"x": "Fold each side toward the center, leaving about 1 inch of filling showing. Pinch the tops and bottoms to seal. Brush the dough with the remaining olive oil and sprinkle {11} over the top.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Put the pides on the baking sheets and bake until the edges are crispy and golden brown, about 12 minutes.",
+"s": 720
+},
+{
+"t": "Serve",
+"x": "Let them cool slightly and garnish with {12}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 581.566,
+"prot": 18.363,
+"fat": 26.139,
+"sfa": 8.125,
+"mufa": 14.384,
+"pufa": 2.477,
+"n3": 0.258,
+"n6": 2.178,
+"chol": 33.375,
+"carb": 71.661,
+"fib": 8.097,
+"sug": 13.832,
+"na": 1640.004,
+"k": 784.275,
+"ca": 264.195,
+"fe": 5.628,
+"mg": 72.014,
+"p": 303.32,
+"zn": 2.474,
+"vA": 127.179,
+"vC": 34.915,
+"vD": 0.15,
+"vE": 4.505,
+"vK": 16.9,
+"b1": 0.78,
+"b2": 0.78,
+"b3": 7.716,
+"b6": 0.57,
+"fol": 184.494,
+"b12": 0.634
+},
+"active": 30,
+"total": 50
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
