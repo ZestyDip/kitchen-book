@@ -185,6 +185,11 @@ main{padding-bottom:110px}
 .mmenu{position:fixed;z-index:80;width:200px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:4px}
 .mmenu[hidden]{display:none}.mmenu button{min-height:48px;padding:0 14px;border-radius:10px;text-align:left;font-weight:800}.mmenu button:active,.mmenu button:hover{background:var(--soft)}
 .mseg{display:flex;gap:6px;margin:12px 0 4px}.mseg button{flex:1;min-height:44px;border-radius:999px;background:var(--soft);font-weight:800;color:var(--mut)}.mseg button[aria-pressed=true]{background:var(--acc);color:var(--bg,#fff)}
+#plan .wrap{-webkit-user-select:none;user-select:none}
+.pe{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}.pe.lifted{opacity:.3}
+.ghost{position:fixed;z-index:90;pointer-events:none;margin:0;box-shadow:0 14px 34px rgba(0,0,0,.5);transform:scale(1.03);opacity:.96}
+.meal{border-radius:14px;padding:0 6px;margin-left:-6px;margin-right:-6px;transition:background .12s}.meal.drop{background:var(--soft);outline:2px dashed var(--acc)}
+body.dragging,body.dragging *{-webkit-user-select:none;user-select:none}.dragtip{font-size:13px;margin:-4px 0 6px}
 .addday{min-height:42px;padding:0 14px;border-radius:999px;background:var(--soft);font-weight:800;font-size:14px;color:var(--mut)}
 .days{display:grid;gap:8px;margin:10px 0}
 .dbtn{display:flex;align-items:center;gap:10px;min-height:56px;padding:0 16px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:left;font-weight:800}
@@ -478,10 +483,10 @@ function renderPlan(){if(!planWeek)planWeek=weekStart(new Date());const days=[..
  const cw=ymd(weekStart(new Date()))===ymd(planWeek);
  $('#plan').innerHTML=`<div class="bar"><span class="t" style="padding-left:6px">Meal plan</span>${cw?'':'<button class="pill" data-act="plan-now">This week</button>'}</div>
  <div class="wrap"><div class="wk"><button class="ib" data-act="plan-prev" aria-label="Previous week">‹</button><h2>${esc(weekLabel(planWeek))}</h2><button class="ib" data-act="plan-next" aria-label="Next week">›</button></div>
- <div class="tot">${inWeek.length?`${inWeek.length} meal${inWeek.length===1?'':'s'} · about ${money(tot)}`:'Nothing planned this week'}</div>
+ <div class="tot">${inWeek.length?`${inWeek.length} meal${inWeek.length===1?'':'s'} · about ${money(tot)}`:'Nothing planned this week'}</div>${inWeek.length?'<p class="meta dragtip">Hold a meal and drag it to move it to another day.</p>':''}
  ${days.map(d=>{const es=settings.plan.filter(e=>e.date===d);const dt=pd(d);
   return `<div class="day${d===td?' today':''}"><h3>${DOW[dt.getDay()]} <small>${MON[dt.getMonth()]} ${dt.getDate()}${d===td?' · today':''}</small></h3>
-  ${MEALS.map(([m,mn])=>`<div class="meal"><h4>${mn}</h4>${es.filter(e=>(e.m||'dinner')===m).map(e=>{const v=entryView(e);if(!v)return '';const c=cost(v);return `<div class="pe"><button class="go" data-popen="${esc(e.id)}">${thumb(v,'thumb')}<span><b>${esc(v.title)}</b><span class="meta">${e.s} ${e.s===1?yuS(v):yuP(v)}${c!=null?' · '+money(c*e.s):''}</span></span></button><button class="x" data-prm="${esc(e.id)}" aria-label="Remove ${esc(v.title)}">✕</button></div>`}).join('')}
+  ${MEALS.map(([m,mn])=>`<div class="meal" data-dday="${d}" data-dmeal="${m}"><h4>${mn}</h4>${es.filter(e=>(e.m||'dinner')===m).map(e=>{const v=entryView(e);if(!v)return '';const c=cost(v);return `<div class="pe" data-eid="${esc(e.id)}"><button class="go" data-popen="${esc(e.id)}">${thumb(v,'thumb')}<span><b>${esc(v.title)}</b><span class="meta">${e.s} ${e.s===1?yuS(v):yuP(v)}${c!=null?' · '+money(c*e.s):''}</span></span></button><button class="x" data-prm="${esc(e.id)}" aria-label="Remove ${esc(v.title)}">✕</button></div>`}).join('')}
   <button class="addday" data-addday="${d}" data-meal="${m}">+ Add ${m}</button></div>`).join('')}</div>`}).join('')}</div>`}
 function addGroc(e){const v=entryView(e);if(!v)return;const m=e.s/v.serves;
  for(const i of v.ing){if(i.o||i.k==='water')continue;settings.groc.push({id:uid(),k:i.k||null,n:i.n,q:i.q==null?null:i.q*m,u:i.u||'',g:(i.g||0)*m,f:i.f||[],src:e.id})}}
@@ -657,6 +662,30 @@ renderNav();
  renderList();renderNav();
   const h=location.hash.slice(1);if(h&&recipes.some(r=>r.id===h))openRecipe(h,false)}
  catch(e){$('#hint').textContent='Recipes could not be loaded. Check your connection and reopen the app.'}})();
+
+/* hold and drag to move plan entries */
+let drag=null,swallowClick=false;
+document.addEventListener('click',e=>{if(swallowClick){swallowClick=false;e.stopPropagation();e.preventDefault()}},true);
+(()=>{const pl=$('#plan');
+ pl.addEventListener('contextmenu',e=>{if(e.target.closest('.pe'))e.preventDefault()});
+ pl.addEventListener('pointerdown',ev=>{const pe=ev.target.closest('.pe');if(!pe||ev.target.closest('.x')||(ev.pointerType==='mouse'&&ev.button!==0))return;
+  const st={x:ev.clientX,y:ev.clientY,cx:ev.clientX,cy:ev.clientY,pe,id:pe.dataset.eid,pid:ev.pointerId,on:false};st.timer=setTimeout(()=>start(st),400);drag=st});
+ function start(st){if(drag!==st)return;st.on=true;const r=st.pe.getBoundingClientRect();const g=st.pe.cloneNode(true);g.classList.add('ghost');g.removeAttribute('data-eid');
+  Object.assign(g.style,{width:r.width+'px',left:r.left+'px',top:r.top+'px'});document.body.appendChild(g);st.g=g;st.dx=st.x-r.left;st.dy=st.y-r.top;
+  st.pe.classList.add('lifted');document.body.classList.add('dragging');try{navigator.vibrate&&navigator.vibrate(12)}catch(e){}hi();requestAnimationFrame(tick)}
+ function hi(){const el=document.elementFromPoint(drag.cx,drag.cy);const m=el&&el.closest('#plan .meal');pl.querySelectorAll('.meal.drop').forEach(x=>{if(x!==m)x.classList.remove('drop')});if(m)m.classList.add('drop')}
+ function tick(){if(!drag||!drag.on)return;const top=pl.getBoundingClientRect().top+70,bot=innerHeight-150;let d=0;if(drag.cy<top)d=-Math.min(18,(top-drag.cy)/3+4);else if(drag.cy>bot)d=Math.min(18,(drag.cy-bot)/3+4);
+  if(d){pl.scrollTop+=d;hi()}requestAnimationFrame(tick)}
+ window.addEventListener('pointermove',ev=>{if(!drag||ev.pointerId!==drag.pid)return;drag.cx=ev.clientX;drag.cy=ev.clientY;
+  if(!drag.on){if(Math.hypot(ev.clientX-drag.x,ev.clientY-drag.y)>8){clearTimeout(drag.timer);drag=null}return}
+  ev.preventDefault();drag.g.style.left=(ev.clientX-drag.dx)+'px';drag.g.style.top=(ev.clientY-drag.dy)+'px';hi()},{passive:false});
+ pl.addEventListener('touchmove',ev=>{if(drag&&drag.on)ev.preventDefault()},{passive:false});
+ function end(cancel){if(!drag)return;clearTimeout(drag.timer);const st=drag;drag=null;if(!st.on)return;swallowClick=true;setTimeout(()=>{swallowClick=false},250);
+  st.g.remove();document.body.classList.remove('dragging');st.pe.classList.remove('lifted');const t=pl.querySelector('.meal.drop');pl.querySelectorAll('.meal.drop').forEach(x=>x.classList.remove('drop'));
+  if(cancel||!t)return;const e=settings.plan.find(x=>x.id===st.id);if(!e)return;const nd=t.dataset.dday,nm=t.dataset.dmeal,od=e.date,om=e.m||'dinner';if(od===nd&&om===nm)return;
+  e.date=nd;e.m=nm;saveSettings();renderPlan();toast(`Moved to ${dayLabel(nd)} ${nm}`,()=>{e.date=od;e.m=om;saveSettings();renderPlan()})}
+ window.addEventListener('pointerup',()=>end(false));window.addEventListener('pointercancel',()=>end(true));
+})();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 /* clear (x) buttons on every search box */
 function addClears(){document.querySelectorAll('.search').forEach(w=>{if(!w.querySelector('.clr')){const b=document.createElement('button');b.type='button';b.className='clr';b.setAttribute('aria-label','Clear search');b.textContent='✕';w.appendChild(b)}const i=w.querySelector('input');if(i)w.classList.toggle('has',!!i.value)})}
