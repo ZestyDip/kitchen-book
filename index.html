@@ -503,7 +503,7 @@ function renderPick(){if(!pickWeek)pickWeek=weekStart(new Date());const r=cur();
   return `<button class="dbtn${d<td?' past':''}" data-pday="${d}"><span>${DOW[dt.getDay()]}, ${MON[dt.getMonth()]} ${dt.getDate()}${d===td?' · today':''}</span><small>${n?n+' '+pickMeal+' planned':''}</small></button>`}).join('')}</div></div>`}
 
 /* groceries */
-function gGroups(){const map=new Map();for(const it of settings.groc){const key=it.k&&PR.items[it.k]?'k:'+it.k:'n:'+String(it.n).toLowerCase().trim();if(!map.has(key))map.set(key,[]);map.get(key).push(it)}
+function gGroups(){const map=new Map();for(const it of settings.groc){const key=it.k?'k:'+it.k:'n:'+String(it.n).toLowerCase().trim();if(!map.has(key))map.set(key,[]);map.get(key).push(it)}
  return [...map.entries()].map(([key,items])=>{const k=items[0].k;const pi=k&&PR.items[k];return{key,items,name:pi?pi.n:items[0].n,aisle:pi?pi.a:'Other'}})}
 function gAmount(g){const by={};let grams=0;for(const it of g.items){grams+=it.g||0;if(it.q==null)continue;const u=it.u||'';if(!by[u])by[u]={q:0,g:0,u,f:it.f};by[u].q+=it.q;by[u].g+=it.g||0}
  const parts=Object.values(by).map(x=>amt(x,1)).filter(Boolean);
@@ -635,7 +635,8 @@ document.addEventListener('keydown',e=>{if(!$('#cook').classList.contains('on'))
 $('#mark').innerHTML='<img src="icon-192.png" alt="" style="width:100%;height:100%;border-radius:inherit;display:block">';renderTabs();
 renderNav();
 (async()=>{try{Object.assign(photos,await idbAll())}catch(e){}
- try{const pr=await fetch('prices.json',{cache:'no-cache'});if(pr.ok){const d=await pr.json();if(d&&d.items)PR={items:d.items,aisles:d.aisles||[],updated:d.updated||''}}}catch(e){}
+ try{const pr=await fetch('prices.json',{cache:'no-cache'});if(pr.ok){const d=await pr.json();if(d&&d.items){PR={items:d.items,aisles:d.aisles||[],updated:d.updated||''};try{localStorage.setItem('kb-prices',JSON.stringify(d))}catch(e){}}}}catch(e){}
+ if(!Object.keys(PR.items).length){try{const d=JSON.parse(localStorage.getItem('kb-prices')||'null');if(d&&d.items)PR={items:d.items,aisles:d.aisles||[],updated:d.updated||''}}catch(e){}}
  /* one-time pantry load from Kendra's "Food at house" list, Dec 6 2026 */
  const SEED='2026-12-06';
  if(settings.pantrySeed!==SEED){const add=[['k:carrot','carrots','Produce'],['k:sweet_potato','sweet potatoes','Produce'],['k:salmon','salmon fillets','Meat & seafood'],['k:rice_dry','rice (jasmine, basmati or brown)','Grains, beans & pasta'],['k:rice_cooked','rice (for cooked rice)','Grains, beans & pasta'],['k:red_lentils','red lentils','Grains, beans & pasta'],['k:lentils','green or brown lentils','Grains, beans & pasta'],['k:corn_frozen','frozen corn','Frozen'],['n:frozen brussels sprouts','frozen brussels sprouts','Frozen'],['k:pepper_onion','frozen pepper & onion blend','Frozen'],['n:frozen edamame','frozen edamame','Frozen'],['n:frozen santa fe blend','frozen Santa Fe blend (corn, black beans, peppers)','Frozen'],['k:pumpkin','canned pumpkin','Canned & jarred'],['k:sardines_canned','boneless sardines in olive oil','Canned & jarred'],['k:applesauce','unsweetened applesauce','Canned & jarred'],['k:breadcrumbs','bread crumbs','Baking'],['n:dried cranberries','dried cranberries','Nuts, seeds & dried fruit'],['k:walnuts','walnuts','Nuts, seeds & dried fruit'],['n:mixed nuts','mixed nuts','Nuts, seeds & dried fruit'],['n:pecans','pecans','Nuts, seeds & dried fruit'],['k:pepitas','pepitas','Nuts, seeds & dried fruit'],['n:chia seeds','chia seeds','Nuts, seeds & dried fruit']];
