@@ -51,6 +51,7 @@ PRICES = {
  "sole":          ("sole fillets","Meat & seafood","1 lb",454,11.98),
  "langoustine":   ("langoustines (seafood counter)","Meat & seafood","1 lb",454,24.99),
  "italian_sausage":("Italian sausage","Meat & seafood","1 lb",454,4.48),
+ "ravioli":       ("potato or cheese ravioli (refrigerated)","Dairy & eggs","20 oz",567,5.48),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),

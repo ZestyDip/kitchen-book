@@ -25835,6 +25835,843 @@
 ]
 },
 {
+"id": "cavatelli-alla-ventricina",
+"title": "Cavatelli alla Ventricina",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 50,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 124,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, finely diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, halved",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "chopped ventricina",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "salami",
+"f": [
+"meat"
+]
+},
+{
+"n": "cavatelli (see p. 203)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "handful of fresh basil, torn",
+"q": null,
+"u": "",
+"g": 10,
+"k": "basil",
+"f": []
+},
+{
+"n": "pecorino cheese, grated",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Soften",
+"x": "Warm {0} in a large skillet over medium heat. Add {1} and {2} and cook, stirring often, until the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Tomatoes",
+"x": "Add {3}, lower the heat and cook for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Ventricina",
+"x": "Remove the garlic, season the sauce with salt and stir in {5}. Cook for 20 minutes, stirring occasionally.",
+"s": 1200
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {6}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Drain",
+"x": "Drain the pasta and put it in a serving dish.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Stir {7} into the sauce. Top the pasta with the sauce and {8} and serve.",
+"s": 0
+}
+],
+"notes": "Ventricina is a spicy salami from Abruzzo. Cavatelli: p. 203.",
+"nut": {
+"kcal": 540.715,
+"prot": 19.65,
+"fat": 18.723,
+"sfa": 5.245,
+"mufa": 10.123,
+"pufa": 2.103,
+"n3": 0.162,
+"n6": 1.908,
+"chol": 21.733,
+"carb": 74.495,
+"fib": 5.182,
+"sug": 8.021,
+"na": 877.71,
+"k": 597.755,
+"ca": 219.578,
+"fe": 4.718,
+"mg": 78.877,
+"p": 333.077,
+"zn": 2.232,
+"vA": 62.29,
+"vC": 12.374,
+"vD": 0.15,
+"vE": 3.031,
+"vK": 20.152,
+"b1": 0.916,
+"b2": 0.484,
+"b3": 8.068,
+"b6": 0.385,
+"fol": 221.735,
+"b12": 0.271
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, finely diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, halved",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "chopped spicy salami (soppressata or pepperoni)",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "salami",
+"f": [
+"meat"
+]
+},
+{
+"n": "store-bought cavatelli (dried or frozen) or orecchiette",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "handful of fresh basil, torn",
+"q": null,
+"u": "",
+"g": 10,
+"k": "basil",
+"f": []
+},
+{
+"n": "pecorino cheese, grated",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Soften",
+"x": "Warm {0} in a large skillet over medium heat. Add {1} and {2} and cook, stirring often, until the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Tomatoes",
+"x": "Add {3}, lower the heat and cook for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Salami",
+"x": "Remove the garlic, season the sauce with salt and stir in {5}. Cook for 20 minutes, stirring occasionally.",
+"s": 1200
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {6}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Drain",
+"x": "Drain the pasta and put it in a serving dish.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Stir {7} into the sauce. Top the pasta with the sauce and {8} and serve.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 646.45,
+"prot": 23.355,
+"fat": 19.15,
+"sfa": 5.325,
+"mufa": 10.172,
+"pufa": 2.262,
+"n3": 0.167,
+"n6": 2.062,
+"chol": 21.733,
+"carb": 95.87,
+"fib": 6.094,
+"sug": 8.79,
+"na": 879.42,
+"k": 661.31,
+"ca": 225.562,
+"fe": 5.659,
+"mg": 93.983,
+"p": 386.942,
+"zn": 2.631,
+"vA": 62.29,
+"vC": 12.374,
+"vD": 0.15,
+"vE": 3.062,
+"vK": 20.181,
+"b1": 1.17,
+"b2": 0.598,
+"b3": 10.12,
+"b6": 0.425,
+"fol": 289.28,
+"b12": 0.271
+}
+}
+]
+},
+{
+"id": "friarielli-e-salsiccia",
+"title": "Friarielli e Salsiccia",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 60,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 124,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "turnip greens, rinsed well, woody stems removed",
+"q": 2.2,
+"u": "lb",
+"g": 1000,
+"k": "greens",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 6,
+"u": "tbsp",
+"g": 81,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, halved",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chile pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "Italian sausages",
+"q": 8,
+"u": "",
+"g": 907,
+"k": "italian_sausage",
+"f": [
+"meat"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the greens",
+"x": "Bring salted water to a boil in a large saucepan. Add {1} and cook until just tender, about 5 minutes. Drain and set aside.",
+"s": 300
+},
+{
+"t": "Garlic and chile",
+"x": "Warm 5 tablespoons of {2} in a large skillet over medium-low heat. Add {3} and {4} and cook for 2 minutes. Take off the heat and season with salt.",
+"s": 120
+},
+{
+"t": "Brown the sausages",
+"x": "Warm the remaining olive oil in a large skillet over medium heat. Poke holes in {5}, put them in the pan and cook until browned all over and nearly cooked through, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Finish",
+"x": "Stir in the garlic mixture and the greens and cook until the sausages are cooked through, 3\u20134 minutes. Serve right away.",
+"s": 240
+}
+],
+"notes": "Friarielli are a bitter Neapolitan green; the book uses turnip greens.",
+"nut": {
+"kcal": 1009.05,
+"prot": 34.849,
+"fat": 91.652,
+"sfa": 28.523,
+"mufa": 46.549,
+"pufa": 10.937,
+"n3": 0.749,
+"n6": 9.993,
+"chol": 172.33,
+"carb": 11.378,
+"fib": 7.161,
+"sug": 2.534,
+"na": 2104.142,
+"k": 1116.312,
+"ca": 321.108,
+"fe": 4.497,
+"mg": 86.1,
+"p": 471.65,
+"zn": 4.629,
+"vA": 777.495,
+"vC": 63.403,
+"vD": 1.814,
+"vE": 7.411,
+"vK": 1051.116,
+"b1": 1.468,
+"b2": 0.599,
+"b3": 11.09,
+"b6": 1.092,
+"fol": 246.105,
+"b12": 2.041
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "pasta-al-pesto-calabrese",
+"title": "Pasta al Pesto Calabrese",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 60,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 125,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "red onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red bell peppers, stems and seeds removed, sliced thin",
+"q": 2,
+"u": "",
+"g": 240,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "red pepper flakes, to taste",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "ricotta cheese",
+"q": 0.5,
+"u": "cup",
+"g": 124,
+"k": "ricotta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "grated caciocavallo or pecorino cheese",
+"q": 0.67,
+"u": "cup",
+"g": 67,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "fusilli or penne",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm {0} in a large skillet over medium-low heat. Add {1} and cook, stirring occasionally, until softened, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Peppers",
+"x": "Add {2}, cover and cook, stirring occasionally, until tender, about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Tomatoes",
+"x": "Add {3} and season with {4} and salt. Cover and cook, stirring occasionally, for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Blend",
+"x": "Stir in {6} and {7} and puree the sauce with an immersion blender until smooth.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {8}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Save 1 cup of the pasta water, drain the pasta and stir it into the sauce.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Toss to combine, adding pasta water as needed to loosen the sauce. Serve right away.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 700.545,
+"prot": 25.07,
+"fat": 24.074,
+"sfa": 7.665,
+"mufa": 12.424,
+"pufa": 2.375,
+"n3": 0.225,
+"n6": 2.151,
+"chol": 33.23,
+"carb": 95.478,
+"fib": 6.068,
+"sug": 8.532,
+"na": 671.387,
+"k": 573.557,
+"ca": 289.38,
+"fe": 4.86,
+"mg": 87.683,
+"p": 426.096,
+"zn": 2.698,
+"vA": 166.171,
+"vC": 82.197,
+"vD": 0.146,
+"vE": 3.571,
+"vK": 13.033,
+"b1": 1.093,
+"b2": 0.659,
+"b3": 9.286,
+"b6": 0.45,
+"fol": 311.46,
+"b12": 0.29
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "culurgiones-al-pomodoro",
+"title": "Culurgiones al Pomodoro",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 20,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 125,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "Tomato Sauce (see p. 504)",
+"q": 2,
+"u": "cup",
+"g": 500,
+"k": "tomato_sauce",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "culurgiones (see p. 211)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ravioli",
+"f": [
+"grain",
+"gluten",
+"dairy",
+"egg"
+]
+},
+{
+"n": "grated pecorino cheese, for garnish",
+"q": 0.5,
+"u": "cup",
+"g": 50,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Warm the sauce",
+"x": "Warm {0} in a medium saucepan over medium heat.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {2}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Drain the culurgiones and add them to the sauce. Toss to combine, garnish with {3} and serve.",
+"s": 0
+}
+],
+"notes": "Culurgiones are Sardinian potato-filled pasta: p. 211. Tomato Sauce (p. 504) is in the Appendix.",
+"nut": {
+"kcal": 405.975,
+"prot": 15.94,
+"fat": 14.317,
+"sfa": 7.495,
+"mufa": 3.797,
+"pufa": 1.733,
+"n3": 0.119,
+"n6": 1.582,
+"chol": 58.4,
+"carb": 51.31,
+"fib": 4.645,
+"sug": 8.053,
+"na": 1541.58,
+"k": 574.83,
+"ca": 300.69,
+"fe": 2.919,
+"mg": 50.335,
+"p": 302.75,
+"zn": 1.724,
+"vA": 120.6,
+"vC": 7.5,
+"vD": 0.29,
+"vE": 2.479,
+"vK": 10.135,
+"b1": 0.452,
+"b2": 0.405,
+"b3": 4.915,
+"b6": 0.252,
+"fol": 83.975,
+"b12": 0.478
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "jarred marinara sauce",
+"q": 2,
+"u": "cup",
+"g": 500,
+"k": "tomato_sauce",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "refrigerated potato or cheese ravioli",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ravioli",
+"f": [
+"grain",
+"gluten",
+"dairy",
+"egg"
+]
+},
+{
+"n": "grated pecorino cheese, for garnish",
+"q": 0.5,
+"u": "cup",
+"g": 50,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Warm the sauce",
+"x": "Warm {0} in a medium saucepan over medium heat.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {2}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Drain the ravioli and add them to the sauce. Toss to combine, garnish with {3} and serve.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 405.975,
+"prot": 15.94,
+"fat": 14.317,
+"sfa": 7.495,
+"mufa": 3.797,
+"pufa": 1.733,
+"n3": 0.119,
+"n6": 1.582,
+"chol": 58.4,
+"carb": 51.31,
+"fib": 4.645,
+"sug": 8.053,
+"na": 1541.58,
+"k": 574.83,
+"ca": 300.69,
+"fe": 2.919,
+"mg": 50.335,
+"p": 302.75,
+"zn": 1.724,
+"vA": 120.6,
+"vC": 7.5,
+"vD": 0.29,
+"vE": 2.479,
+"vK": 10.135,
+"b1": 0.452,
+"b2": 0.405,
+"b3": 4.915,
+"b6": 0.252,
+"fol": 83.975,
+"b12": 0.478
+}
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
