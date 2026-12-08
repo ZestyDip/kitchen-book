@@ -181,6 +181,10 @@ main{padding-bottom:110px}
 .pe .thumb{width:52px;height:52px;padding:9px;border-radius:10px}
 .pe b{display:block;font-weight:800;line-height:1.25}
 .pe span.meta{font-size:13px}
+.meal{margin:4px 0 10px}.meal h4{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);font-weight:800;margin:6px 0 6px;font-family:"Nunito Sans",sans-serif}
+.mmenu{position:fixed;z-index:80;width:200px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:4px}
+.mmenu[hidden]{display:none}.mmenu button{min-height:48px;padding:0 14px;border-radius:10px;text-align:left;font-weight:800}.mmenu button:active,.mmenu button:hover{background:var(--soft)}
+.mseg{display:flex;gap:6px;margin:12px 0 4px}.mseg button{flex:1;min-height:44px;border-radius:999px;background:var(--soft);font-weight:800;color:var(--mut)}.mseg button[aria-pressed=true]{background:var(--acc);color:var(--bg,#fff)}
 .addday{min-height:42px;padding:0 14px;border-radius:999px;background:var(--soft);font-weight:800;font-size:14px;color:var(--mut)}
 .days{display:grid;gap:8px;margin:10px 0}
 .dbtn{display:flex;align-items:center;gap:10px;min-height:56px;padding:0 16px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:left;font-weight:800}
@@ -231,6 +235,7 @@ main{padding-bottom:110px}
 <nav class="bnav" id="bnav" aria-label="Main"></nav>
 <input type="file" id="file" accept="image/*" hidden>
 <div class="toast" id="toast" role="status"></div>
+<div class="mmenu" id="mmenu" hidden role="menu"><button data-mpick="lunch" role="menuitem">Add to lunch</button><button data-mpick="dinner" role="menuitem">Add to dinner</button></div>
 
 <script>
 {
@@ -284,7 +289,7 @@ let cat='all',query='',fCz='',fSrc='',fDiets=new Set(),fR={},openId=null,serv=2,
 RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);
 try{const s=JSON.parse(localStorage.getItem('kb-settings')||'null');if(s)settings=Object.assign(settings,s)}catch(e){}
 ['plan','groc','pantry'].forEach(k=>{if(!Array.isArray(settings[k]))settings[k]=[]});if(!settings.prices||typeof settings.prices!=='object')settings.prices={};
-let tabView='recipes',planWeek=null,pickWeek=null,pendingDate=null,pickGroc=true,clearArm=false;
+let tabView='recipes',planWeek=null,pickWeek=null,pendingDate=null,pendingMeal='dinner',pickMeal='dinner',pickGroc=true,clearArm=false;
 
 /* prices */
 const pUsd=k=>{const it=PR.items[k];if(!it)return null;const o=settings.prices[k];return o!=null&&!it.fixed&&isFinite(o)?+o:it.usd};
@@ -396,7 +401,7 @@ function renderRecipe(){const r=cur();const el=$('#rs');if(!r){el.classList.remo
  <h1 class="rt">${esc(r.title)}</h1>
  <div class="meta">${catName(r.cat)}${czLabel(r)?' · '+esc(czLabel(r)):''} · ${esc(mins(r.active||0))} active · ${esc(mins(r.total||0))} total · ${src}</div>
  <button class="lnk" data-srcgo="${esc(r.src||'Claude')}">More from ${esc(srcName(r.src))}</button>
- <div class="row"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate)):'Add to meal plan'}</button></div>
+ <div class="row"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate))+' '+pendingMeal:'Add to meal plan'}</button></div>
  ${vs.length>1?`<div class="row"><span class="seg" role="group" aria-label="Version">${vs.map(v=>`<button data-v="${esc(v.k)}" aria-pressed="${(openVar||'')===v.k}">${esc(v.label)}</button>`).join('')}</span></div>`:''}
  ${h.length?`<div class="row"><span class="b warn">Contains ${esc(h.map(x=>x.a.name).join(', '))}</span></div>`:''}
  <div class="row"><span class="lbl">${cap(yuP(r))}</span><span class="step"><button data-act="minus" aria-label="Fewer">−</button><output>${serv}</output><button data-act="plus" aria-label="More">+</button></span>
@@ -409,7 +414,7 @@ function renderRecipe(){const r=cur();const el=$('#rs');if(!r){el.classList.remo
  <h2 class="sec">Ingredients</h2><ul class="ings">${r.ing.map((i,ix)=>`<li data-ing="${ix}" class="${checked.has(ix)?'done':''}${hitIx.has(ix)?' hit':''}"><span class="q">${esc(amt(i,m))}</span><span class="nm">${esc(i.n)}</span></li>`).join('')}</ul>
  <h2 class="sec">Steps</h2><ol class="steps">${r.steps.map((s,ix)=>`<li><div class="h"><b>${esc(s.t)}</b>${s.s?`<button class="tm" data-tm="${ix}">${tmLabel(ix,s.s)}</button>`:''}</div><div>${stepText(s.x,m,r)}</div></li>`).join('')}</ol>
  ${r.notes?`<div class="notes">${esc(r.notes)}</div>`:''}
- <div class="acts"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate)):'Add to meal plan'}</button><button class="btn alt" data-act="cook">Start cook mode</button><button class="btn alt" data-act="print">Print</button></div></div>`;
+ <div class="acts"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate))+' '+pendingMeal:'Add to meal plan'}</button><button class="btn alt" data-act="cook">Start cook mode</button><button class="btn alt" data-act="print">Print</button></div></div>`;
  el.classList.add('on')}
 function openRecipe(id,push=true,k=''){const r=recipes.find(x=>x.id===id);if(!r)return;openId=id;openVar=versions(r).some(v=>v.k===k)?k:'';serv=defServ(r);checked=new Set();renderRecipe();$('#rs').scrollTop=0;if(push)try{location.hash=id}catch(e){}}
 function closeRecipe(){openId=null;$('#rs').classList.remove('on');closeCook();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}}
@@ -462,7 +467,7 @@ function renderNav(){const g=gGroups().filter(x=>!inPantry(x.key)).length;$('#bn
 function setView(v){tabView=v;$('#plan').classList.toggle('on',v==='plan');$('#groc').classList.toggle('on',v==='groc');$('#pantry').classList.toggle('on',v==='pantry');if(v==='pantry'){renderPantry();$('#pantry').scrollTop=0}
  if(v==='plan'){renderPlan();$('#plan').scrollTop=0}if(v==='groc'){clearArm=false;renderGroc();$('#groc').scrollTop=0}if(v==='recipes')renderPickbar();renderNav()}
 function renderSrcbar(){const b=$('#srcbar');b.hidden=!fSrc;if(fSrc)$('#srct').textContent='From: '+srcName(fSrc)}
-function renderPickbar(){const b=$('#pickbar');b.hidden=!pendingDate;if(pendingDate)$('#pickt').textContent='Choose a recipe for '+dayLabel(pendingDate)}
+function renderPickbar(){const b=$('#pickbar');b.hidden=!pendingDate;if(pendingDate)$('#pickt').textContent='Choose '+pendingMeal+' for '+dayLabel(pendingDate)}
 const OVER=['#rs','#cook','#fsheet','#asheet','#psheet','#pick'];
 new MutationObserver(()=>document.body.classList.toggle('over',OVER.some(s=>$(s).classList.contains('on')))).observe(document.body,{subtree:true,attributes:true,attributeFilter:['class']});
 
@@ -476,19 +481,21 @@ function renderPlan(){if(!planWeek)planWeek=weekStart(new Date());const days=[..
  <div class="tot">${inWeek.length?`${inWeek.length} meal${inWeek.length===1?'':'s'} · about ${money(tot)}`:'Nothing planned this week'}</div>
  ${days.map(d=>{const es=settings.plan.filter(e=>e.date===d);const dt=pd(d);
   return `<div class="day${d===td?' today':''}"><h3>${DOW[dt.getDay()]} <small>${MON[dt.getMonth()]} ${dt.getDate()}${d===td?' · today':''}</small></h3>
-  ${es.map(e=>{const v=entryView(e);if(!v)return '';const c=cost(v);return `<div class="pe"><button class="go" data-popen="${esc(e.id)}">${thumb(v,'thumb')}<span><b>${esc(v.title)}</b><span class="meta">${e.s} ${e.s===1?yuS(v):yuP(v)}${c!=null?' · '+money(c*e.s):''}</span></span></button><button class="x" data-prm="${esc(e.id)}" aria-label="Remove ${esc(v.title)}">✕</button></div>`}).join('')}
-  <button class="addday" data-addday="${d}">+ Add a recipe</button></div>`}).join('')}</div>`}
+  ${MEALS.map(([m,mn])=>`<div class="meal"><h4>${mn}</h4>${es.filter(e=>(e.m||'dinner')===m).map(e=>{const v=entryView(e);if(!v)return '';const c=cost(v);return `<div class="pe"><button class="go" data-popen="${esc(e.id)}">${thumb(v,'thumb')}<span><b>${esc(v.title)}</b><span class="meta">${e.s} ${e.s===1?yuS(v):yuP(v)}${c!=null?' · '+money(c*e.s):''}</span></span></button><button class="x" data-prm="${esc(e.id)}" aria-label="Remove ${esc(v.title)}">✕</button></div>`}).join('')}
+  <button class="addday" data-addday="${d}" data-meal="${m}">+ Add ${m}</button></div>`).join('')}</div>`}).join('')}</div>`}
 function addGroc(e){const v=entryView(e);if(!v)return;const m=e.s/v.serves;
  for(const i of v.ing){if(i.o||i.k==='water')continue;settings.groc.push({id:uid(),k:i.k||null,n:i.n,q:i.q==null?null:i.q*m,u:i.u||'',g:(i.g||0)*m,f:i.f||[],src:e.id})}}
-function addToPlan(date,groc){const r=cur();if(!r)return;const e={id:uid(),date,r:openId,k:openVar||'',s:serv};settings.plan.push(e);if(groc)addGroc(e);saveSettings();renderNav();
- toast(`Added to ${dayLabel(date)}${groc?' · ingredients on your grocery list':''}`)}
+const MEALS=[['lunch','Lunch'],['dinner','Dinner']];
+function addToPlan(date,groc,meal){const r=cur();if(!r)return;const e={id:uid(),date,m:meal||'dinner',r:openId,k:openVar||'',s:serv};settings.plan.push(e);if(groc)addGroc(e);saveSettings();renderNav();
+ toast(`Added to ${dayLabel(date)} ${meal||'dinner'}${groc?' · ingredients on your grocery list':''}`)}
 function renderPick(){if(!pickWeek)pickWeek=weekStart(new Date());const r=cur();if(!r)return;const td=today();
- $('#pick').innerHTML=`<div class="bar"><button class="ib" data-act="pickx" aria-label="Back">←</button><span class="t">Add to meal plan</span></div>
- <div class="wrap"><h2 class="sec" style="margin-top:18px">${esc(r.title)}</h2><div class="meta">${serv} ${serv===1?yuS(r):yuP(r)}${cost(r)!=null?' · about '+money(cost(r)*serv):''}</div>
+ $('#pick').innerHTML=`<div class="bar"><button class="ib" data-act="pickx" aria-label="Back">←</button><span class="t">Add to ${pickMeal}</span></div>
+ <div class="wrap"><h2 class="sec" style="margin-top:18px">${esc(r.title)}</h2>
+ <div class="mseg" role="group" aria-label="Meal">${MEALS.map(([m,mn])=>`<button data-pmeal="${m}" aria-pressed="${pickMeal===m}">${mn}</button>`).join('')}</div><div class="meta">${serv} ${serv===1?yuS(r):yuP(r)}${cost(r)!=null?' · about '+money(cost(r)*serv):''}</div>
  <label class="chk"><input type="checkbox" id="pgroc" ${pickGroc?'checked':''}> Add ingredients to grocery list</label>
  <div class="wk"><button class="ib" data-act="pick-prev" aria-label="Previous week">‹</button><h2>${esc(weekLabel(pickWeek))}</h2><button class="ib" data-act="pick-next" aria-label="Next week">›</button></div>
- <div class="days">${[...Array(7)].map((_,i)=>{const d=ymd(addDays(pickWeek,i));const n=settings.plan.filter(e=>e.date===d).length;const dt=pd(d);
-  return `<button class="dbtn${d<td?' past':''}" data-pday="${d}"><span>${DOW[dt.getDay()]}, ${MON[dt.getMonth()]} ${dt.getDate()}${d===td?' · today':''}</span><small>${n?n+' planned':''}</small></button>`}).join('')}</div></div>`}
+ <div class="days">${[...Array(7)].map((_,i)=>{const d=ymd(addDays(pickWeek,i));const n=settings.plan.filter(e=>e.date===d&&(e.m||'dinner')===pickMeal).length;const dt=pd(d);
+  return `<button class="dbtn${d<td?' past':''}" data-pday="${d}"><span>${DOW[dt.getDay()]}, ${MON[dt.getMonth()]} ${dt.getDate()}${d===td?' · today':''}</span><small>${n?n+' '+pickMeal+' planned':''}</small></button>`}).join('')}</div></div>`}
 
 /* groceries */
 function gGroups(){const map=new Map();for(const it of settings.groc){const key=it.k&&PR.items[it.k]?'k:'+it.k:'n:'+String(it.n).toLowerCase().trim();if(!map.has(key))map.set(key,[]);map.get(key).push(it)}
@@ -542,10 +549,12 @@ function openPrices(){$('#psheet').innerHTML=`<div class="bar"><button class="ib
 function refreshAll(){renderList();if(openId)renderRecipe();if(tabView==='plan')renderPlan();if(tabView==='groc')renderGroc();if(tabView==='pantry')renderPantry()}
 
 /* events */
-document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing]');if(!t)return;
+document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.target.closest('#mmenu'))mm.hidden=true;const t=e.target.closest('button,[data-ing]');if(!t)return;
  if(t.dataset.nav){if(t.dataset.nav!=='recipes')pendingDate=null;setView(t.dataset.nav);renderPickbar();return}
- if(t.dataset.addday){pendingDate=t.dataset.addday;setView('recipes');window.scrollTo(0,0);return}
- if(t.dataset.pday){addToPlan(t.dataset.pday,$('#pgroc').checked);$('#pick').classList.remove('on');return}
+ if(t.dataset.addday){pendingDate=t.dataset.addday;pendingMeal=t.dataset.meal||'dinner';setView('recipes');window.scrollTo(0,0);return}
+ if(t.dataset.pmeal){pickGroc=$('#pgroc').checked;pickMeal=t.dataset.pmeal;renderPick();return}
+ if(t.dataset.mpick){mm.hidden=true;pickMeal=t.dataset.mpick;pickWeek=weekStart(new Date());renderPick();$('#pick').classList.add('on');$('#pick').scrollTop=0;return}
+ if(t.dataset.pday){addToPlan(t.dataset.pday,$('#pgroc').checked,pickMeal);$('#pick').classList.remove('on');return}
  if(t.dataset.popen){const e=settings.plan.find(x=>x.id===t.dataset.popen);if(e){openRecipe(e.r,true,e.k);serv=e.s;renderRecipe()}return}
  if(t.dataset.prm){const before={plan:settings.plan.slice(),groc:settings.groc.slice()};const e=settings.plan.find(x=>x.id===t.dataset.prm);
   settings.plan=settings.plan.filter(x=>x.id!==t.dataset.prm);settings.groc=settings.groc.filter(x=>x.src!==t.dataset.prm);saveSettings();renderPlan();renderNav();
@@ -571,7 +580,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-ing
  if(t.dataset.del){settings.custom=settings.custom.filter(x=>x.id!==t.dataset.del);saveSettings();renderAvoid();renderList();return}
  const a=t.dataset.act;const r=cur();
  if(a==='undo'){const f=undoFn;undoFn=null;$('#toast').style.display='none';if(f)f();return}
- if(a==='plan-add'&&r){if(pendingDate){const d=pendingDate;pendingDate=null;addToPlan(d,true);closeRecipe();renderPickbar();setView('plan')}else{pickWeek=weekStart(new Date());renderPick();$('#pick').classList.add('on');$('#pick').scrollTop=0}return}
+ if(a==='plan-add'&&r){if(pendingDate){const d=pendingDate;pendingDate=null;addToPlan(d,true,pendingMeal);closeRecipe();renderPickbar();setView('plan')}else{const b=t.getBoundingClientRect(),h=118;mm.style.left=Math.max(12,Math.min(b.left,innerWidth-212))+'px';mm.style.top=(b.bottom+h+8>innerHeight?b.top-h-6:b.bottom+6)+'px';mm.hidden=false}return}
  if(a==='pickx'){$('#pick').classList.remove('on');return}
  if(a==='pick-prev'||a==='pick-next'){pickGroc=$('#pgroc').checked;pickWeek=addDays(pickWeek,a==='pick-prev'?-7:7);renderPick();return}
  if(a==='plan-prev'||a==='plan-next'){planWeek=addDays(planWeek,a==='plan-prev'?-7:7);renderPlan();return}
