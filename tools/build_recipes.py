@@ -1788,7 +1788,7 @@ add("cold-sesame-peanut-noodles","Cold Sesame Peanut Noodles with Edamame","lunc
 add("soy-maple-chicken-rice-bowls","Soy-Maple Chicken Rice Bowls","lunches",2,20,30,"bowl",[
  I("jasmine or basmati rice (dry)",0.5,"cup",93,"rice_dry"),
  I("water, for the rice",1,"cup",237,"water"),
- I("boneless, skinless chicken breast, cut into bite-size pieces",0.75,"lb",340,"chicken_breast"),
+ I("boneless, skinless chicken breast (one small pack), cut into bite-size pieces",1,"lb",454,"chicken_breast"),
  I("avocado oil",1,"tsp",4.5,"avocado_oil"),
  I("frozen corn",1,"cup",140,"corn_frozen"),
  I("carrot, shredded",1,"",60,"carrot"),
