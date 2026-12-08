@@ -26672,6 +26672,330 @@
 ]
 },
 {
+"id": "cavatelli",
+"title": "Cavatelli",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 90,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 203,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "finely ground durum wheat flour, plus more as needed",
+"q": 15.8,
+"u": "oz",
+"g": 448,
+"k": "semolina",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "water, at room temperature",
+"q": 7.9,
+"u": "oz",
+"g": 224,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "pinch of fine sea salt, plus more as needed",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Put {0}, {1} and the salt in a large bowl and work the mixture until it starts to come together as a dough.",
+"s": 0
+},
+{
+"t": "Knead",
+"x": "Move the dough to a flour-dusted surface and knead it hard until smooth and even, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Rest",
+"x": "Cover the dough with plastic wrap and let it rest at room temperature for 30 minutes.",
+"s": 1800
+},
+{
+"t": "Roll",
+"x": "Tear the dough into small pieces and roll them into logs about \u00bc inch thick. Cut the logs into 1-inch pieces.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Press down on one side of each piece with the tips of your index and middle fingers, pushing it forward and then pulling it back so it rolls over and forms a hollow in the middle. Move the cavatelli to a flour-dusted baking sheet and let them dry.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a boil and add the cavatelli. Cook until al dente, about 8 minutes.",
+"s": 480
+}
+],
+"notes": "Makes about 1\u2153 lb. Used in Cavatelli alla Ventricina (p. 124).",
+"nut": {
+"kcal": 403.2,
+"prot": 14.224,
+"fat": 1.176,
+"sfa": 0.168,
+"mufa": 0.134,
+"pufa": 0.482,
+"n3": 0.022,
+"n6": 0.459,
+"chol": 0.0,
+"carb": 81.536,
+"fib": 4.368,
+"sug": 0.0,
+"na": 388.7,
+"k": 208.4,
+"ca": 19.28,
+"fe": 4.931,
+"mg": 52.65,
+"p": 152.32,
+"zn": 1.177,
+"vA": 0.0,
+"vC": 0.0,
+"vD": 0.0,
+"vE": 0.291,
+"vK": 0.0,
+"b1": 0.907,
+"b2": 0.638,
+"b3": 6.72,
+"b6": 0.112,
+"fol": 204.96,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "culurgiones",
+"title": "Culurgiones",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 120,
+"total": 1440,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 211,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil (filling)",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, peeled",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kosher salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "potatoes, peeled",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "potato",
+"f": []
+},
+{
+"n": "fresh mint leaves",
+"q": 20,
+"u": "",
+"g": 6,
+"k": "mint",
+"f": []
+},
+{
+"n": "grated pecorino cheese",
+"q": 1.5,
+"u": "cup",
+"g": 150,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "finely ground durum wheat flour, plus more as needed (dough)",
+"q": 8.8,
+"u": "oz",
+"g": 250,
+"k": "semolina",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "all-purpose flour (dough)",
+"q": 4.5,
+"u": "oz",
+"g": 128,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "lukewarm water (90\u00b0F)",
+"q": 5.8,
+"u": "oz",
+"g": 165,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra-virgin olive oil (dough)",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "fine sea salt, plus more as needed",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Steep the oil",
+"x": "The day before, put {0} and {1} in an airtight container and let them steep for 6 hours.",
+"s": 21600
+},
+{
+"t": "Make the filling",
+"x": "Bring water to a boil in a large saucepan. Add salt and {3} and cook until tender. Drain, put them in a bowl and mash until smooth. Stir in {4} and {5}. Strain the garlic oil into the filling and stir it in. Chill the filling in the refrigerator overnight.",
+"s": 0
+},
+{
+"t": "Warm the filling",
+"x": "Take the filling out of the refrigerator and let it come to room temperature.",
+"s": 0
+},
+{
+"t": "Mix the dough",
+"x": "Put {6}, {7}, {8}, {9} and {10} in a large bowl and work the mixture until it starts to come together as a dough.",
+"s": 0
+},
+{
+"t": "Knead",
+"x": "Move the dough to a flour-dusted surface and knead it hard until smooth and even, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Rest",
+"x": "Cover the dough with plastic wrap and let it rest at room temperature for 30 minutes.",
+"s": 1800
+},
+{
+"t": "Roll",
+"x": "Roll the dough on a flour-dusted surface into a sheet about 1/10 inch thick (a pasta maker works too). Cut it into 5-inch rounds.",
+"s": 0
+},
+{
+"t": "Fill",
+"x": "Form tablespoons of the filling into patties and put one in the center of each round. Fold the dough over the filling to make half-moons.",
+"s": 0
+},
+{
+"t": "Seal",
+"x": "Fold in one end of each half-moon, then fold one side over the other, pinching pleats as you go to seal in the filling. A video of the folding helps; there are many online.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a boil and add the culurgiones. Cook for about 6 minutes.",
+"s": 360
+}
+],
+"notes": "Makes about 40 culurgiones. Used in Culurgiones al Pomodoro (p. 125).",
+"nut": {
+"kcal": 709.905,
+"prot": 26.704,
+"fat": 21.377,
+"sfa": 8.01,
+"mufa": 10.271,
+"pufa": 1.763,
+"n3": 0.231,
+"n6": 1.545,
+"chol": 39.0,
+"carb": 101.637,
+"fib": 7.005,
+"sug": 1.761,
+"na": 995.295,
+"k": 918.336,
+"ca": 440.956,
+"fe": 6.147,
+"mg": 92.224,
+"p": 504.655,
+"zn": 2.438,
+"vA": 48.045,
+"vC": 34.155,
+"vD": 0.188,
+"vE": 1.733,
+"vK": 10.347,
+"b1": 0.914,
+"b2": 0.707,
+"b3": 7.478,
+"b6": 0.64,
+"fol": 202.68,
+"b12": 0.412
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

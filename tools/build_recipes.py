@@ -2041,6 +2041,44 @@ add("culurgiones-al-pomodoro","Culurgiones al Pomodoro","entrees",4,10,20,"bowl"
  notes="Culurgiones are Sardinian potato-filled pasta: p. 211. Tomato Sauce (p. 504) is in the Appendix.",
  src="The Encyclopedia of Mediterranean",page=125)
 
+add("cavatelli","Cavatelli","entrees",4,60,90,"bowl",[
+ I("finely ground durum wheat flour, plus more as needed",15.8,"oz",448,"semolina"),
+ I("water, at room temperature",7.9,"oz",224,"water"),
+ I("pinch of fine sea salt, plus more as needed",None,"",4,"salt")],[
+ ("Mix","Put {0}, {1} and the salt in a large bowl and work the mixture until it starts to come together as a dough.",0),
+ ("Knead","Move the dough to a flour-dusted surface and knead it hard until smooth and even, about 10 minutes.",600),
+ ("Rest","Cover the dough with plastic wrap and let it rest at room temperature for 30 minutes.",1800),
+ ("Roll","Tear the dough into small pieces and roll them into logs about ¼ inch thick. Cut the logs into 1-inch pieces.",0),
+ ("Shape","Press down on one side of each piece with the tips of your index and middle fingers, pushing it forward and then pulling it back so it rolls over and forms a hollow in the middle. Move the cavatelli to a flour-dusted baking sheet and let them dry.",0),
+ ("Cook","Bring water to a boil in a large saucepan. Salt it, return to a boil and add the cavatelli. Cook until al dente, about 8 minutes.",480)],
+ notes="Makes about 1⅓ lb. Used in Cavatelli alla Ventricina (p. 124).",
+ src="The Encyclopedia of Mediterranean",page=203)
+
+add("culurgiones","Culurgiones","entrees",4,120,1440,"bowl",[
+ I("extra-virgin olive oil (filling)",2,"tbsp",27,"olive_oil"),
+ I("garlic cloves, peeled",2,"",6,"garlic"),
+ I("kosher salt, to taste",None,"",4,"salt"),
+ I("potatoes, peeled",1.5,"lb",680,"potato"),
+ I("fresh mint leaves",20,"",6,"mint"),
+ I("grated pecorino cheese",1.5,"cup",150,"pecorino"),
+ I("finely ground durum wheat flour, plus more as needed (dough)",8.8,"oz",250,"semolina"),
+ I("all-purpose flour (dough)",4.5,"oz",128,"flour"),
+ I("lukewarm water (90°F)",5.8,"oz",165,"water"),
+ I("extra-virgin olive oil (dough)",1,"tbsp",13.5,"olive_oil"),
+ I("fine sea salt, plus more as needed",0.25,"tsp",1.5,"salt")],[
+ ("Steep the oil","The day before, put {0} and {1} in an airtight container and let them steep for 6 hours.",21600),
+ ("Make the filling","Bring water to a boil in a large saucepan. Add salt and {3} and cook until tender. Drain, put them in a bowl and mash until smooth. Stir in {4} and {5}. Strain the garlic oil into the filling and stir it in. Chill the filling in the refrigerator overnight.",0),
+ ("Warm the filling","Take the filling out of the refrigerator and let it come to room temperature.",0),
+ ("Mix the dough","Put {6}, {7}, {8}, {9} and {10} in a large bowl and work the mixture until it starts to come together as a dough.",0),
+ ("Knead","Move the dough to a flour-dusted surface and knead it hard until smooth and even, about 10 minutes.",600),
+ ("Rest","Cover the dough with plastic wrap and let it rest at room temperature for 30 minutes.",1800),
+ ("Roll","Roll the dough on a flour-dusted surface into a sheet about 1/10 inch thick (a pasta maker works too). Cut it into 5-inch rounds.",0),
+ ("Fill","Form tablespoons of the filling into patties and put one in the center of each round. Fold the dough over the filling to make half-moons.",0),
+ ("Seal","Fold in one end of each half-moon, then fold one side over the other, pinching pleats as you go to seal in the filling. A video of the folding helps; there are many online.",0),
+ ("Cook","Bring water to a boil in a large saucepan. Salt it, return to a boil and add the culurgiones. Cook for about 6 minutes.",360)],
+ notes="Makes about 40 culurgiones. Used in Culurgiones al Pomodoro (p. 125).",
+ src="The Encyclopedia of Mediterranean",page=211)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -2359,7 +2397,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re
