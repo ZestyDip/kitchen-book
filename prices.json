@@ -388,6 +388,13 @@
 "g": 400,
 "usd": 4.48
 },
+"cod": {
+"n": "cod fillets",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 8.98
+},
 "coriander": {
 "n": "ground coriander",
 "a": "Spices",
@@ -654,6 +661,20 @@
 "g": 340,
 "usd": 3.48
 },
+"italian_sausage": {
+"n": "Italian sausage",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 4.48
+},
+"langoustine": {
+"n": "langoustines (seafood counter)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 24.99
+},
 "lard": {
 "n": "lard",
 "a": "Meat & seafood",
@@ -744,6 +765,13 @@
 "p": "16 oz bag",
 "g": 454,
 "usd": 3.48
+},
+"monkfish": {
+"n": "monkfish fillets (seafood counter)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 14.99
 },
 "mozzarella": {
 "n": "fresh mozzarella",
@@ -1200,6 +1228,13 @@
 "g": 227,
 "usd": 8.98
 },
+"sole": {
+"n": "sole fillets",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 11.98
+},
 "soy_sauce": {
 "n": "soy sauce",
 "a": "Oils, vinegar & sauces",
@@ -1347,6 +1382,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 12.98
+},
+"turbot": {
+"n": "turbot fillets (seafood counter)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 16.99
 },
 "turkey": {
 "n": "ground turkey",

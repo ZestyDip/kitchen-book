@@ -25198,6 +25198,643 @@
 ]
 },
 {
+"id": "brodetto-abruzzese",
+"title": "Brodetto all'Abruzzese",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 60,
+"total": 180,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 122,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "clams",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "clams",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "kosher salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "mussels, rinsed well and debearded",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "mussels",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "white wine vinegar",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "white_wine_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "chile pepper, stem and seeds removed, minced",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "squid, cleaned (see p. 199) and sliced into rings",
+"q": 11,
+"u": "oz",
+"g": 312,
+"k": "squid",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "monkfish fillets, cut into 2 to 3 pieces",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "monkfish",
+"f": [
+"fish"
+]
+},
+{
+"n": "turbot fillets, cut into 2 to 3 pieces",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "turbot",
+"f": [
+"fish"
+]
+},
+{
+"n": "cod fillets, cut into 2 to 3 pieces",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "cod",
+"f": [
+"fish"
+]
+},
+{
+"n": "sole fillets, cut into 2 to 3 pieces",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "sole",
+"f": [
+"fish"
+]
+},
+{
+"n": "langoustines",
+"q": 4,
+"u": "",
+"g": 200,
+"k": "langoustine",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "mantis shrimp or other large shrimp, legs and antennae removed, deveined",
+"q": 4,
+"u": "",
+"g": 120,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "bunch of fresh parsley, chopped",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "parsley",
+"f": []
+},
+{
+"n": "bunch of fresh basil, chopped",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "basil",
+"f": []
+},
+{
+"n": "crusty bread, for serving",
+"q": null,
+"u": "",
+"g": 200,
+"k": "bread",
+"f": [
+"grain",
+"gluten"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Soak the clams",
+"x": "Put {0} in a large bowl, cover with cold water and stir in 4 handfuls of salt. Let them soak for 2 hours to get rid of the sand.",
+"s": 7200
+},
+{
+"t": "Steam the shellfish",
+"x": "Drain the clams, put them in a pot and add {2}. Cover and cook over high heat until most have opened, about 5 minutes. Move them to a plate and set aside. Strain the cooking liquid and set it aside. Throw out any that didn't open.",
+"s": 300
+},
+{
+"t": "Garlic and vinegar",
+"x": "Warm {3} in a large saucepan over medium heat. Add {4} and cook, stirring occasionally, for 2 minutes. Add {5} and cook until it has evaporated.",
+"s": 120
+},
+{
+"t": "Tomatoes",
+"x": "Add {6} and {7}, season with salt and cook for about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Squid and monkfish",
+"x": "Add {8} and {9} and cook for 10 minutes.",
+"s": 600
+},
+{
+"t": "Fish",
+"x": "Add {10} and {11}, then top with {12}, {13} and {14}. Cover, lower the heat to medium-low and cook for 10 minutes, gently shaking the pan now and then.",
+"s": 600
+},
+{
+"t": "Season",
+"x": "Turn off the heat, taste the sauce and adjust the seasoning.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with the mussels, clams, their reserved liquid, {15} and {16}. Serve with toasted {17}.",
+"s": 0
+}
+],
+"notes": "Cleaning squid: p. 199.",
+"nut": {
+"kcal": 461.043,
+"prot": 69.632,
+"fat": 12.202,
+"sfa": 2.342,
+"mufa": 4.664,
+"pufa": 3.179,
+"n3": 2.106,
+"n6": 0.834,
+"chol": 298.897,
+"carb": 14.967,
+"fib": 3.536,
+"sug": 7.251,
+"na": 917.828,
+"k": 1869.545,
+"ca": 172.055,
+"fe": 4.911,
+"mg": 181.792,
+"p": 852.055,
+"zn": 3.449,
+"vA": 159.757,
+"vC": 38.934,
+"vD": 2.169,
+"vE": 5.644,
+"vK": 192.718,
+"b1": 0.328,
+"b2": 0.553,
+"b3": 10.215,
+"b6": 1.044,
+"fol": 70.565,
+"b12": 6.64
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "frozen seafood mix (squid, mussels, shrimp, scallops), thawed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "seafood_mix",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "kosher salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "white wine vinegar",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "white_wine_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "chile pepper, stem and seeds removed, minced",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "cod or other firm white fish fillets, cut into 2 to 3 pieces",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "cod",
+"f": [
+"fish"
+]
+},
+{
+"n": "cod fillets, cut into 2 to 3 pieces",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "cod",
+"f": [
+"fish"
+]
+},
+{
+"n": "large shrimp, deveined",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "bunch of fresh parsley, chopped",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "parsley",
+"f": []
+},
+{
+"n": "bunch of fresh basil, chopped",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "basil",
+"f": []
+},
+{
+"n": "crusty bread, for serving",
+"q": null,
+"u": "",
+"g": 200,
+"k": "bread",
+"f": [
+"grain",
+"gluten"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Garlic and vinegar",
+"x": "Warm {2} in a large saucepan over medium heat. Add {3} and cook, stirring occasionally, for 2 minutes. Add {4} and cook until it has evaporated.",
+"s": 120
+},
+{
+"t": "Tomatoes",
+"x": "Add {5} and {6}, season with salt and cook for about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Fish",
+"x": "Add {7} and cook for 5 minutes.",
+"s": 300
+},
+{
+"t": "Seafood",
+"x": "Add {8}, {0} and {9}. Cover, lower the heat to medium-low and cook for 10 minutes, gently shaking the pan now and then.",
+"s": 600
+},
+{
+"t": "Season",
+"x": "Turn off the heat, taste the sauce and adjust the seasoning.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with {10} and {11} and serve with toasted {12}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 356.952,
+"prot": 55.718,
+"fat": 7.468,
+"sfa": 1.214,
+"mufa": 3.731,
+"pufa": 1.481,
+"n3": 0.695,
+"n6": 0.671,
+"chol": 232.982,
+"carb": 14.926,
+"fib": 3.536,
+"sug": 7.251,
+"na": 887.632,
+"k": 1634.062,
+"ca": 166.465,
+"fe": 5.019,
+"mg": 137.693,
+"p": 681.103,
+"zn": 2.857,
+"vA": 148.773,
+"vC": 35.61,
+"vD": 1.701,
+"vE": 5.306,
+"vK": 192.643,
+"b1": 0.323,
+"b2": 0.312,
+"b3": 7.804,
+"b6": 0.865,
+"fol": 65.775,
+"b12": 4.406
+},
+"active": 30,
+"total": 60
+}
+]
+},
+{
+"id": "bucatini-asparagus-sausage",
+"title": "Bucatini with Asparagus & Sausage",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 50,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 123,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "fresh asparagus, trimmed",
+"q": 10,
+"u": "oz",
+"g": 284,
+"k": "asparagus",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Italian sausage, casings removed, crumbled",
+"q": 11,
+"u": "oz",
+"g": 312,
+"k": "italian_sausage",
+"f": [
+"meat"
+]
+},
+{
+"n": "chicken stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "bucatini",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 0.25,
+"u": "cup",
+"g": 25,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Blanch the stems",
+"x": "Bring water to a boil in a medium saucepan. Cut the tips off {0} and keep them separate. Salt the water and add the stems. Cook until tender, about 4 minutes, then drain and set aside.",
+"s": 240
+},
+{
+"t": "Onion",
+"x": "Warm half of {2} in a large skillet over medium heat. Add {3} and cook, stirring occasionally, until softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Sausage",
+"x": "Add {4} and cook, stirring occasionally, until browned, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Simmer",
+"x": "Add {5}, lower the heat and cook for 15 minutes.",
+"s": 900
+},
+{
+"t": "Asparagus tips",
+"x": "Warm the remaining olive oil in another large skillet over medium heat. Add the asparagus tips and cook, stirring often, until tender, 3\u20134 minutes. Season with salt and pepper, take off the heat and set aside.",
+"s": 240
+},
+{
+"t": "Stems into the sauce",
+"x": "Bring water to a boil in a large saucepan. Chop the asparagus stems, add them to the sauce and cook for 10 minutes.",
+"s": 600
+},
+{
+"t": "Cook the pasta",
+"x": "Salt the boiling water, return to a full boil and add {6}. Cook until al dente, drain, add to the sauce and toss to combine.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with the asparagus tips and {7}.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses 1 cup white wine in step 4.",
+"nut": {
+"kcal": 861.192,
+"prot": 30.064,
+"fat": 41.514,
+"sfa": 12.134,
+"mufa": 21.481,
+"pufa": 5.113,
+"n3": 0.306,
+"n6": 4.734,
+"chol": 66.38,
+"carb": 90.918,
+"fib": 5.307,
+"sug": 5.95,
+"na": 1138.09,
+"k": 703.115,
+"ca": 127.275,
+"fe": 6.156,
+"mg": 88.767,
+"p": 458.29,
+"zn": 3.628,
+"vA": 34.03,
+"vC": 6.737,
+"vD": 0.655,
+"vE": 2.932,
+"vK": 33.149,
+"b1": 1.581,
+"b2": 0.74,
+"b3": 12.644,
+"b6": 0.495,
+"fol": 308.877,
+"b12": 0.801
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
