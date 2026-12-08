@@ -23784,6 +23784,212 @@
 ]
 },
 {
+"id": "garlic-oregano-beef-liver",
+"title": "Garlic & Oregano Beef Liver with Spinach Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 35,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "jasmine or basmati rice (dry)",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water, for the rice",
+"q": 1,
+"u": "cup",
+"g": 237,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "beef liver (2 slices from a 1 lb frozen pack), thawed",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "beef_liver",
+"f": [
+"meat"
+]
+},
+{
+"n": "milk, for soaking",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+],
+"o": 1
+},
+{
+"n": "all-purpose flour",
+"q": 2,
+"u": "tbsp",
+"g": 16,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "oregano",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "butter",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "baby spinach",
+"q": 3,
+"u": "cup",
+"g": 90,
+"k": "spinach",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Thaw",
+"x": "Move 2 slices of liver from the freezer to the fridge the night before. Keep the rest of the pack frozen.",
+"s": 0
+},
+{
+"t": "Soak (optional)",
+"x": "Cover {2} with {3} in a bowl and refrigerate for 30\u201360 minutes. This mellows the flavor.",
+"s": 1800
+},
+{
+"t": "Cook the rice",
+"x": "Bring {0} and {1} to a boil with a pinch of salt. Cover, lower the heat and simmer for 15 minutes. Let it sit, covered, for 5 minutes, then fluff.",
+"s": 1200
+},
+{
+"t": "Prep the liver",
+"x": "Drain the liver and pat it dry. Cut away any tough membrane or veins and slice into strips about \u00bd inch wide. Mix {4}, {5}, {6} and {7} on a plate and toss the strips in it.",
+"s": 0
+},
+{
+"t": "Sear",
+"x": "Warm {8} in a large skillet over medium-high heat. Add the liver in a single layer and cook until browned outside and just cooked through, with no red left in the middle, 2\u20133 minutes per side. Move it to a plate. Cooking it longer makes it tough and bitter.",
+"s": 300
+},
+{
+"t": "Spinach",
+"x": "Lower the heat to medium. Add {9} and {10} and cook for 30 seconds. Add {11} and stir until wilted, 1\u20132 minutes. Season with salt.",
+"s": 120
+},
+{
+"t": "Serve",
+"x": "Return the liver to the pan and toss with the spinach. Serve over the rice.",
+"s": 0
+}
+],
+"notes": "Beef liver is very high in vitamin A. Once a week is plenty.",
+"nut": {
+"kcal": 478.828,
+"prot": 28.912,
+"fat": 17.126,
+"sfa": 6.064,
+"mufa": 7.058,
+"pufa": 1.662,
+"n3": 0.178,
+"n6": 1.399,
+"chol": 327.175,
+"carb": 50.882,
+"fib": 2.162,
+"sug": 0.314,
+"na": 699.32,
+"k": 692.575,
+"ca": 81.296,
+"fe": 9.452,
+"mg": 72.133,
+"p": 530.894,
+"zn": 5.392,
+"vA": 5898.116,
+"vC": 15.017,
+"vD": 1.362,
+"vE": 2.617,
+"vK": 229.132,
+"b1": 0.592,
+"b2": 3.289,
+"b3": 17.781,
+"b6": 1.437,
+"fol": 540.041,
+"b12": 67.317
+},
+"photo": null,
+"cz": [
+"greek"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

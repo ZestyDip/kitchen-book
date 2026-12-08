@@ -39,6 +39,7 @@ PRICES = {
  "bomba":         ("bomba rice (paella rice)","Grains, beans & pasta","1 kg bag",1000,9.98),
  "edamame":       ("frozen shelled edamame","Frozen","12 oz bag",340,2.48),
  "cheddar":       ("mild cheddar cheese (block)","Dairy & eggs","8 oz",227,2.48),
+ "beef_liver":    ("beef liver (frozen, sliced)","Meat & seafood","1 lb (4 slices)",454,2.82),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
