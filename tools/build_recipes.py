@@ -1769,7 +1769,7 @@ add("paella-book","Paella","entrees",4,30,90,"pot",[
  src="The Encyclopedia of Mediterranean",page=116)
 
 add("cold-sesame-peanut-noodles","Cold Sesame Peanut Noodles with Edamame","lunches",2,15,20,"bowl",[
- I("spaghetti",5,"oz",142,"spaghetti"),
+ I("spaghetti (regular or whole wheat), soba or lo mein noodles",5,"oz",142,"spaghetti"),
  I("frozen shelled edamame",1,"cup",150,"edamame"),
  I("creamy peanut butter",2,"tbsp",32,"peanut_butter"),
  I("reduced-sodium soy sauce",1.5,"tbsp",24,"soy_sauce"),
