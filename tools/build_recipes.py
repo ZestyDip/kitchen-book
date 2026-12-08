@@ -1785,10 +1785,11 @@ add("cold-sesame-peanut-noodles","Cold Sesame Peanut Noodles with Edamame","lunc
  ("Toss","Add the noodles, edamame, {8} and {9} and toss until coated.",0),
  ("Pack","Divide between 2 containers and refrigerate. Eat cold. Keeps 3 days.",0)])
 
-add("soy-maple-chicken-rice-bowls","Soy-Maple Chicken Rice Bowls","lunches",2,10,25,"bowl",[
+add("soy-maple-chicken-rice-bowls","Soy-Maple Chicken Rice Bowls","lunches",2,20,30,"bowl",[
  I("jasmine or basmati rice (dry)",0.5,"cup",93,"rice_dry"),
  I("water, for the rice",1,"cup",237,"water"),
- I("shredded rotisserie chicken, skin removed",2,"cup",250,"rotisserie"),
+ I("boneless, skinless chicken breast, cut into bite-size pieces",0.75,"lb",340,"chicken_breast"),
+ I("avocado oil",1,"tsp",4.5,"avocado_oil"),
  I("frozen corn",1,"cup",140,"corn_frozen"),
  I("carrot, shredded",1,"",60,"carrot"),
  I("cucumber, diced",0.5,"",150,"cucumber"),
@@ -1797,10 +1798,12 @@ add("soy-maple-chicken-rice-bowls","Soy-Maple Chicken Rice Bowls","lunches",2,10
  I("toasted sesame oil",2,"tsp",9,"sesame_oil"),
  I("garlic powder",0.5,"tsp",1.5,"garlic_powder")],[
  ("Cook the rice","Bring {0} and {1} to a boil with a pinch of salt. Cover, lower the heat and simmer for 15 minutes. Let it sit, covered, for 5 minutes, then fluff.",1200),
- ("Warm the corn","Microwave {3} with a splash of water until hot, about 2 minutes. Drain.",120),
- ("Make the sauce","Stir {6}, {7}, {8} and {9} together in a small bowl.",0),
- ("Pack","Divide the rice between 2 containers. Top with {2}, the corn, {4} and {5}. Drizzle the sauce over the top. Refrigerate; eat cold or warm. Keeps 3 days.",0)],
- notes="One rotisserie chicken gives about 3 cups of meat; the rest works for sandwiches.")
+ ("Make the sauce","Stir {7}, {8}, {9} and {10} together in a small bowl.",0),
+ ("Cook the chicken","While the rice cooks, warm {3} in a skillet over medium-high heat. Add {2} in a single layer and cook, stirring now and then, until browned and no longer pink in the middle, 6–8 minutes.",420),
+ ("Glaze","Pour the sauce over the chicken and stir for 1 minute until it coats the chicken. Take off the heat.",60),
+ ("Warm the corn","Microwave {4} with a splash of water until hot, about 2 minutes. Drain.",120),
+ ("Pack","Divide the rice between 2 containers. Top with the chicken and any sauce from the pan, the corn, {5} and {6}. Refrigerate; eat cold or warm. Keeps 3 days.",0)])
+
 
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):

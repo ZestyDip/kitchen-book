@@ -23597,8 +23597,8 @@
 "cat": "lunches",
 "serves": 2,
 "yu": "servings",
-"active": 10,
-"total": 25,
+"active": 20,
+"total": 30,
 "icon": "bowl",
 "src": "Claude",
 "page": null,
@@ -23626,13 +23626,23 @@
 ]
 },
 {
-"n": "shredded rotisserie chicken, skin removed",
-"q": 2,
-"u": "cup",
-"g": 250,
-"k": "rotisserie",
+"n": "boneless, skinless chicken breast, cut into bite-size pieces",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "chicken_breast",
 "f": [
 "poultry"
+]
+},
+{
+"n": "avocado oil",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "avocado_oil",
+"f": [
+"liq"
 ]
 },
 {
@@ -23710,53 +23720,63 @@
 "s": 1200
 },
 {
+"t": "Make the sauce",
+"x": "Stir {7}, {8}, {9} and {10} together in a small bowl.",
+"s": 0
+},
+{
+"t": "Cook the chicken",
+"x": "While the rice cooks, warm {3} in a skillet over medium-high heat. Add {2} in a single layer and cook, stirring now and then, until browned and no longer pink in the middle, 6\u20138 minutes.",
+"s": 420
+},
+{
+"t": "Glaze",
+"x": "Pour the sauce over the chicken and stir for 1 minute until it coats the chicken. Take off the heat.",
+"s": 60
+},
+{
 "t": "Warm the corn",
-"x": "Microwave {3} with a splash of water until hot, about 2 minutes. Drain.",
+"x": "Microwave {4} with a splash of water until hot, about 2 minutes. Drain.",
 "s": 120
 },
 {
-"t": "Make the sauce",
-"x": "Stir {6}, {7}, {8} and {9} together in a small bowl.",
-"s": 0
-},
-{
 "t": "Pack",
-"x": "Divide the rice between 2 containers. Top with {2}, the corn, {4} and {5}. Drizzle the sauce over the top. Refrigerate; eat cold or warm. Keeps 3 days.",
+"x": "Divide the rice between 2 containers. Top with the chicken and any sauce from the pan, the corn, {5} and {6}. Refrigerate; eat cold or warm. Keeps 3 days.",
 "s": 0
 }
 ],
-"notes": "One rotisserie chicken gives about 3 cups of meat; the rest works for sandwiches.",
+"notes": "",
 "nut": {
-"kcal": 569.117,
-"prot": 41.333,
-"fat": 16.254,
-"sfa": 3.863,
-"mufa": 6.179,
-"pufa": 4.716,
-"n3": 0.172,
-"n6": 4.429,
-"chol": 112.5,
+"kcal": 555.508,
+"prot": 45.833,
+"fat": 12.299,
+"sfa": 2.144,
+"mufa": 4.832,
+"pufa": 3.325,
+"n3": 0.12,
+"n6": 3.18,
+"chol": 124.1,
 "carb": 65.299,
 "fib": 3.415,
 "sug": 11.113,
-"na": 1405.755,
-"k": 797.573,
-"ca": 71.843,
-"fe": 4.435,
-"mg": 84.892,
-"p": 398.78,
-"zn": 3.887,
-"vA": 311.25,
+"na": 982.255,
+"k": 1090.372,
+"ca": 61.593,
+"fe": 3.615,
+"mg": 102.492,
+"p": 523.38,
+"zn": 2.577,
+"vA": 276.55,
 "vC": 6.329,
-"vD": 0.25,
-"vE": 0.757,
-"vK": 19.631,
-"b1": 0.429,
-"b2": 0.508,
-"b3": 14.088,
-"b6": 0.761,
-"fol": 153.597,
-"b12": 0.375
+"vD": 0.17,
+"vE": 1.037,
+"vK": 17.471,
+"b1": 0.507,
+"b2": 0.462,
+"b3": 20.408,
+"b6": 1.621,
+"fol": 152.897,
+"b12": 0.34
 },
 "photo": null,
 "cz": [

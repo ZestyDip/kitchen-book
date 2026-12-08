@@ -647,6 +647,9 @@ renderNav();
   const add=[['k:edamame'],['k:cheddar','mild cheddar cheese'],['k:soy_sauce','reduced-sodium soy sauce'],['k:maple_syrup'],['k:sesame_oil'],['k:coconut_oil'],['k:honey'],['k:avocado_oil'],['k:cornstarch'],['k:baking_powder'],['k:vinegar'],['k:black_pepper'],['k:coriander'],['k:allspice'],['k:peanut_butter'],['n:rice vinegar','rice vinegar','Oils, vinegar & sauces'],['n:balsamic vinegar','balsamic vinegar','Oils, vinegar & sauces'],['n:cajun seasoning','Cajun seasoning','Spices'],['n:garlic pepper seasoning','garlic pepper seasoning','Spices'],['n:olive oil cooking spray','olive oil cooking spray','Oils, vinegar & sauces']];
   for(const [key,name,a] of add){if(settings.pantry.some(p=>p.key===key))continue;const it=key.startsWith('k:')?PR.items[key.slice(2)]:null;if(key.startsWith('k:')&&!it)continue;settings.pantry.push({key,name:name||it.n,a:a||it.a})}
   settings.pantrySeed3='2026-12-07';saveSettings()}
+ if(settings.grocSeed2&&!settings.grocSeed3){const t='Soy-Maple Chicken Rice Bowls';const had=settings.groc.some(x=>x.k==='rotisserie'&&x.r===t);settings.groc=settings.groc.filter(x=>!(x.k==='rotisserie'&&x.r===t));
+  if(had){settings.groc.push({id:uid(),k:'chicken_breast',n:'boneless, skinless chicken breast, cut into bite-size pieces',q:0.75,u:'lb',g:340,f:[],src:null,r:t})}
+  settings.grocSeed3='2026-12-07b';saveSettings()}
  if(!settings.grocSeed2){for(const id of ['cold-sesame-peanut-noodles','soy-maple-chicken-rice-bowls']){const r=recipes.find(x=>x.id===id);if(!r)continue;const m=2/r.serves;
   for(const i of r.ing){if(i.o||i.k==='water')continue;settings.groc.push({id:uid(),k:i.k||null,n:i.n,q:i.q==null?null:i.q*m,u:i.u||'',g:(i.g||0)*m,f:i.f||[],src:null,r:r.title})}}
   settings.grocSeed2='2026-12-07';saveSettings()}
