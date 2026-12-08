@@ -26996,6 +26996,766 @@
 ]
 },
 {
+"id": "fusilli-alla-silana",
+"title": "Fusilli alla Silana",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 10,
+"total": 50,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 128,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "small onion, finely diced",
+"q": 1,
+"u": "",
+"g": 70,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "guanciale, hard skin removed, cut into strips",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "guanciale",
+"f": [
+"meat"
+]
+},
+{
+"n": "soppressata, sliced",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "salami",
+"f": [
+"meat"
+]
+},
+{
+"n": "chile pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "beef stock (in place of Cognac or whiskey)",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "dried fusilli",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "caciocavallo cheese, cubed",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "handful of fresh parsley, chopped",
+"q": null,
+"u": "",
+"g": 10,
+"k": "parsley",
+"f": []
+},
+{
+"n": "grated pecorino cheese",
+"q": 0.67,
+"u": "cup",
+"g": 67,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Render",
+"x": "Warm {0} in a large, deep skillet over medium heat. Add {1}, {2}, {3} and {4} and cook, stirring occasionally, until the guanciale's fat starts to render and the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Deglaze",
+"x": "Add {5}, lower the heat to medium-low and cook until it has evaporated.",
+"s": 0
+},
+{
+"t": "Tomatoes",
+"x": "Add {6} and cook for 30 minutes, stirring occasionally.",
+"s": 1800
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {8}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Drain the pasta and stir it into the sauce.",
+"s": 0
+},
+{
+"t": "Melt the cheese",
+"x": "Add {9} and {10}, cover and cook until the cheese has melted.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with {11}, season with salt and pepper and serve.",
+"s": 0
+}
+],
+"notes": "Made without alcohol: the book uses 1 oz Cognac or whiskey in step 2. Caciocavallo shows on the grocery list as provolone, which is close.",
+"nut": {
+"kcal": 712.643,
+"prot": 29.134,
+"fat": 37.5,
+"sfa": 14.502,
+"mufa": 17.404,
+"pufa": 3.489,
+"n3": 0.273,
+"n6": 3.122,
+"chol": 62.105,
+"carb": 64.999,
+"fib": 4.178,
+"sug": 6.308,
+"na": 1364.823,
+"k": 575.497,
+"ca": 418.515,
+"fe": 4.339,
+"mg": 77.383,
+"p": 484.46,
+"zn": 3.539,
+"vA": 125.613,
+"vC": 12.818,
+"vD": 0.481,
+"vE": 2.622,
+"vK": 36.758,
+"b1": 0.933,
+"b2": 0.576,
+"b3": 8.171,
+"b6": 0.416,
+"fol": 199.297,
+"b12": 0.974
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "small onion, finely diced",
+"q": 1,
+"u": "",
+"g": 70,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "bacon, cut into strips",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "bacon",
+"f": [
+"meat"
+]
+},
+{
+"n": "soppressata, sliced",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "salami",
+"f": [
+"meat"
+]
+},
+{
+"n": "chile pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "beef stock (in place of Cognac or whiskey)",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "dried fusilli",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "provolone cheese, cubed",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "handful of fresh parsley, chopped",
+"q": null,
+"u": "",
+"g": 10,
+"k": "parsley",
+"f": []
+},
+{
+"n": "grated pecorino cheese",
+"q": 0.67,
+"u": "cup",
+"g": 67,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Render",
+"x": "Warm {0} in a large, deep skillet over medium heat. Add {1}, {2}, {3} and {4} and cook, stirring occasionally, until the bacon's fat starts to render and the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Deglaze",
+"x": "Add {5}, lower the heat to medium-low and cook until it has evaporated.",
+"s": 0
+},
+{
+"t": "Tomatoes",
+"x": "Add {6} and cook for 30 minutes, stirring occasionally.",
+"s": 1800
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {8}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Drain the pasta and stir it into the sauce.",
+"s": 0
+},
+{
+"t": "Melt the cheese",
+"x": "Add {9} and {10}, cover and cook until the cheese has melted.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with {11}, season with salt and pepper and serve.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 701.813,
+"prot": 32.022,
+"fat": 34.935,
+"sfa": 13.457,
+"mufa": 16.026,
+"pufa": 3.156,
+"n3": 0.273,
+"n6": 2.809,
+"chol": 63.53,
+"carb": 65.132,
+"fib": 4.178,
+"sug": 6.308,
+"na": 1413.938,
+"k": 614.922,
+"ca": 419.085,
+"fe": 4.425,
+"mg": 79.948,
+"p": 526.545,
+"zn": 3.776,
+"vA": 126.658,
+"vC": 12.818,
+"vD": 0.472,
+"vE": 2.622,
+"vK": 36.758,
+"b1": 0.933,
+"b2": 0.59,
+"b3": 8.941,
+"b6": 0.43,
+"fol": 199.392,
+"b12": 1.031
+}
+}
+]
+},
+{
+"id": "maccheroni-nduja-soppressata",
+"title": "Maccheroni with 'Nduja & Soppressata",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 1440,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 129,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "dried chickpeas, soaked overnight",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "chickpeas_dry",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "sprig of fresh rosemary",
+"q": 1,
+"u": "",
+"g": 2,
+"k": "rosemary",
+"f": []
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "red onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "soppressata, finely diced",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "salami",
+"f": [
+"meat"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "'nduja",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "nduja",
+"f": [
+"meat"
+]
+},
+{
+"n": "kosher salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "maccheroni al ferretto (see p. 188)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 0.67,
+"u": "cup",
+"g": 67,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the chickpeas",
+"x": "Drain {0}, put them in a large saucepan and cover with cold water. Add {1} and {2}, bring to a boil and cook until tender, about 45 minutes. Drain, saving the cooking liquid, and set both aside.",
+"s": 2700
+},
+{
+"t": "Onion and soppressata",
+"x": "Warm {3} in a large, deep skillet over medium heat. Add {4} and {5} and cook, stirring occasionally, until the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Tomatoes",
+"x": "Add {6}, lower the heat to medium-low and cook for 20 minutes, stirring occasionally.",
+"s": 1200
+},
+{
+"t": "'Nduja",
+"x": "Stir in {7} and cook for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Chickpeas",
+"x": "Puree half of the chickpeas in a blender until smooth. Add the puree and the rest of the chickpeas to the sauce, season with salt and stir to combine.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {9}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Drain the pasta and stir it into the sauce with some of the reserved chickpea liquid. Toss to combine and top with {10}.",
+"s": 0
+}
+],
+"notes": "'Nduja is a spicy, spreadable Calabrian salami. Maccheroni al ferretto: p. 188.",
+"nut": {
+"kcal": 968.247,
+"prot": 41.238,
+"fat": 30.967,
+"sfa": 9.548,
+"mufa": 14.019,
+"pufa": 4.694,
+"n3": 0.26,
+"n6": 4.323,
+"chol": 46.112,
+"carb": 133.163,
+"fib": 13.341,
+"sug": 15.559,
+"na": 1404.477,
+"k": 1172.725,
+"ca": 286.893,
+"fe": 8.473,
+"mg": 145.673,
+"p": 609.072,
+"zn": 5.117,
+"vA": 72.377,
+"vC": 15.238,
+"vD": 0.383,
+"vE": 3.206,
+"vK": 13.537,
+"b1": 1.603,
+"b2": 0.801,
+"b3": 12.436,
+"b6": 0.858,
+"fol": 607.753,
+"b12": 0.627
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "canned chickpeas, undrained",
+"q": 2,
+"u": "can (15 oz)",
+"g": 850,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "red onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "soppressata, finely diced",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "salami",
+"f": [
+"meat"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "spicy salami, minced, plus \u00bd tsp red pepper flakes",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "salami",
+"f": [
+"meat"
+]
+},
+{
+"n": "kosher salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "penne or ziti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 0.67,
+"u": "cup",
+"g": 67,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the chickpeas",
+"x": "Drain {0} into a bowl, saving the liquid. Set both aside.",
+"s": 0
+},
+{
+"t": "Onion and soppressata",
+"x": "Warm {1} in a large, deep skillet over medium heat. Add {2} and {3} and cook, stirring occasionally, until the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Tomatoes",
+"x": "Add {4}, lower the heat to medium-low and cook for 20 minutes, stirring occasionally.",
+"s": 1200
+},
+{
+"t": "Spice",
+"x": "Stir in {5} and cook for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Chickpeas",
+"x": "Puree half of the chickpeas in a blender until smooth. Add the puree and the rest of the chickpeas to the sauce, season with salt and stir to combine.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {7}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Drain the pasta and stir it into the sauce with some of the reserved chickpea liquid. Toss to combine and top with {8}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 1040.21,
+"prot": 44.94,
+"fat": 32.504,
+"sfa": 9.455,
+"mufa": 14.118,
+"pufa": 5.555,
+"n3": 0.281,
+"n6": 5.03,
+"chol": 45.663,
+"carb": 144.812,
+"fib": 22.406,
+"sug": 9.419,
+"na": 1929.85,
+"k": 1127.412,
+"ca": 342.228,
+"fe": 8.75,
+"mg": 170.473,
+"p": 702.085,
+"zn": 5.488,
+"vA": 60.815,
+"vC": 12.689,
+"vD": 0.406,
+"vE": 3.299,
+"vK": 15.832,
+"b1": 1.4,
+"b2": 0.731,
+"b3": 12.044,
+"b6": 1.831,
+"fol": 414.113,
+"b12": 0.649
+},
+"active": 20,
+"total": 60
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

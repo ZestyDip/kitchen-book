@@ -311,6 +311,13 @@
 "g": 240,
 "usd": 0.86
 },
+"chickpeas_dry": {
+"n": "dried chickpeas",
+"a": "Grains, beans & pasta",
+"p": "1 lb bag",
+"g": 454,
+"usd": 1.68
+},
 "chile_fresh": {
 "n": "hot chile pepper (jalape\u00f1o or serrano)",
 "a": "Produce",
@@ -633,6 +640,13 @@
 "g": 454,
 "usd": 8.98
 },
+"guanciale": {
+"n": "guanciale (cured pork jowl)",
+"a": "Meat & seafood",
+"p": "4 oz",
+"g": 113,
+"usd": 7.99
+},
 "hemp_seeds": {
 "n": "hemp seeds",
 "a": "Nuts, seeds & dried fruit",
@@ -793,6 +807,13 @@
 "p": "8 oz jar",
 "g": 227,
 "usd": 2.48
+},
+"nduja": {
+"n": "'nduja (spreadable spicy salami)",
+"a": "Meat & seafood",
+"p": "5 oz",
+"g": 142,
+"usd": 7.99
 },
 "nutmeg": {
 "n": "ground nutmeg",

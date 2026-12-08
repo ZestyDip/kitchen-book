@@ -90,6 +90,9 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "guanciale":[655,6.6,69,25,33,8,0.3,7.5,95,0,0,0,1200,150,5,0.5,7,90,1,0,0,0.5,0.3,0,0.4,0.1,2.5,0.2,1,0.6],
+ "nduja":[520,15,50,18,23,6,0.3,5.5,85,2,1,1,1500,300,20,1.5,20,180,2.5,150,2,0.6,1.5,2,0.5,0.2,4,0.3,5,1],
+ "chickpeas_dry":[378,20.5,6,0.6,1.4,2.7,0.1,2.6,0,63,12.2,10.7,24,718,57,4.3,79,252,2.8,3,4,0,0.8,9,0.48,0.21,1.5,0.54,557,0],
  "ravioli":[260,9,8,4.5,2.2,0.8,0.05,0.7,40,36,2,1.5,400,150,120,1.6,20,150,1,60,0,0.2,0.4,1,0.35,0.25,3,0.08,60,0.3],
  "cod":[82,17.8,0.67,0.13,0.09,0.23,0.2,0.01,43,0,0,0,54,413,16,0.38,32,203,0.45,12,1,0.9,0.64,0.1,0.08,0.07,2.1,0.25,7,0.91],
  "monkfish":[76,14.5,1.5,0.3,0.25,0.5,0.4,0.05,25,0,0,0,18,400,8,0.32,21,200,0.41,12,1,0.5,0.5,0.1,0.02,0.06,1.9,0.23,7,0.9],
@@ -220,7 +223,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"clams":["shellfish"],"ravioli":["grain","gluten","dairy","egg"],"cod":["fish"],"monkfish":["fish"],"turbot":["fish"],"sole":["fish"],"langoustine":["shellfish"],"italian_sausage":["meat"],"pizza_dough":["grain","gluten"],"ground_veal":["meat"],"crepes":["dairy","egg","gluten","grain"],"lasagna_noodles":["grain","gluten"],"beef_liver":["meat"],"edamame":["legume"],"cheddar":["dairy"],"chorizo":["meat"],"bomba":["grain"],"white_beans_dry":["legume","fodmap"],"beef_chuck":["meat"],"ground_beef":["meat"],"pork_ribs":["meat"],"ricotta":["dairy"],"salami":["meat"],"beef_broth":["liq"],"meatballs_frozen":["meat","grain","gluten","dairy","egg"],"tuna_steak":["fish"],"lard":["meat"],"semolina":["grain","gluten"],"pasta_short":["grain","gluten","fodmap"],"hemp_seeds":["nut"],"sunflower_seeds":["nut"],"onion_powder":["fodmap"],"gnocchi":["grain","gluten"],"mozzarella":["dairy"],"crab":["shellfish"],"angel_hair":["grain","gluten","fodmap"],"mackerel":["fish"],"prosciutto":["meat"],"peas_frozen":["legume"],"ground_pork":["meat"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"clams":["shellfish"],"guanciale":["meat"],"nduja":["meat"],"chickpeas_dry":["legume","fodmap"],"ravioli":["grain","gluten","dairy","egg"],"cod":["fish"],"monkfish":["fish"],"turbot":["fish"],"sole":["fish"],"langoustine":["shellfish"],"italian_sausage":["meat"],"pizza_dough":["grain","gluten"],"ground_veal":["meat"],"crepes":["dairy","egg","gluten","grain"],"lasagna_noodles":["grain","gluten"],"beef_liver":["meat"],"edamame":["legume"],"cheddar":["dairy"],"chorizo":["meat"],"bomba":["grain"],"white_beans_dry":["legume","fodmap"],"beef_chuck":["meat"],"ground_beef":["meat"],"pork_ribs":["meat"],"ricotta":["dairy"],"salami":["meat"],"beef_broth":["liq"],"meatballs_frozen":["meat","grain","gluten","dairy","egg"],"tuna_steak":["fish"],"lard":["meat"],"semolina":["grain","gluten"],"pasta_short":["grain","gluten","fodmap"],"hemp_seeds":["nut"],"sunflower_seeds":["nut"],"onion_powder":["fodmap"],"gnocchi":["grain","gluten"],"mozzarella":["dairy"],"crab":["shellfish"],"angel_hair":["grain","gluten","fodmap"],"mackerel":["fish"],"prosciutto":["meat"],"peas_frozen":["legume"],"ground_pork":["meat"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 def I(name,q,u,g,key,opt=False,ng=None): return dict(n=name,q=q,u=u,g=g,k=key,opt=opt,ng=ng)  # ng: grams actually eaten (e.g. frying oil absorbed), for nutrition only
@@ -2079,6 +2082,51 @@ add("culurgiones","Culurgiones","entrees",4,120,1440,"bowl",[
  notes="Makes about 40 culurgiones. Used in Culurgiones al Pomodoro (p. 125).",
  src="The Encyclopedia of Mediterranean",page=211)
 
+add("fusilli-alla-silana","Fusilli alla Silana","entrees",6,10,50,"bowl",[
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
+ I("small onion, finely diced",1,"",70,"onion"),
+ I("guanciale, hard skin removed, cut into strips",2,"oz",57,"guanciale"),
+ I("soppressata, sliced",5,"oz",142,"salami"),
+ I("chile pepper, stem and seeds removed, chopped",1,"",14,"chile_fresh"),
+ I("beef stock (in place of Cognac or whiskey)",2,"tbsp",30,"beef_broth"),
+ I("whole peeled tomatoes, crushed",1,"lb",454,"whole_tomatoes"),
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("dried fusilli",1,"lb",454,"pasta_short"),
+ I("caciocavallo cheese, cubed",7,"oz",198,"provolone"),
+ I("handful of fresh parsley, chopped",None,"",10,"parsley"),
+ I("grated pecorino cheese",0.67,"cup",67,"pecorino")],[
+ ("Render","Warm {0} in a large, deep skillet over medium heat. Add {1}, {2}, {3} and {4} and cook, stirring occasionally, until the guanciale's fat starts to render and the onion has softened, about 5 minutes.",300),
+ ("Deglaze","Add {5}, lower the heat to medium-low and cook until it has evaporated.",0),
+ ("Tomatoes","Add {6} and cook for 30 minutes, stirring occasionally.",1800),
+ ("Cook the pasta","Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {8}. Cook until al dente.",0),
+ ("Combine","Drain the pasta and stir it into the sauce.",0),
+ ("Melt the cheese","Add {9} and {10}, cover and cook until the cheese has melted.",0),
+ ("Serve","Top with {11}, season with salt and pepper and serve.",0)],
+ notes="Made without alcohol: the book uses 1 oz Cognac or whiskey in step 2. Caciocavallo shows on the grocery list as provolone, which is close.",
+ src="The Encyclopedia of Mediterranean",page=128)
+
+add("maccheroni-nduja-soppressata","Maccheroni with 'Nduja & Soppressata","entrees",4,20,1440,"bowl",[
+ I("dried chickpeas, soaked overnight",0.5,"lb",227,"chickpeas_dry"),
+ I("sprig of fresh rosemary",1,"",2,"rosemary"),
+ I("garlic clove",1,"",3,"garlic"),
+ I("extra-virgin olive oil",2,"tbsp",27,"olive_oil"),
+ I("red onion, finely diced",1,"",110,"onion"),
+ I("soppressata, finely diced",4,"oz",113,"salami"),
+ I("whole peeled tomatoes, crushed",1,"lb",454,"whole_tomatoes"),
+ I("'nduja",2,"tbsp",30,"nduja"),
+ I("kosher salt, to taste",None,"",4,"salt"),
+ I("maccheroni al ferretto (see p. 188)",1,"lb",454,"pasta_short"),
+ I("grated pecorino cheese",0.67,"cup",67,"pecorino")],[
+ ("Cook the chickpeas","Drain {0}, put them in a large saucepan and cover with cold water. Add {1} and {2}, bring to a boil and cook until tender, about 45 minutes. Drain, saving the cooking liquid, and set both aside.",2700),
+ ("Onion and soppressata","Warm {3} in a large, deep skillet over medium heat. Add {4} and {5} and cook, stirring occasionally, until the onion has softened, about 5 minutes.",300),
+ ("Tomatoes","Add {6}, lower the heat to medium-low and cook for 20 minutes, stirring occasionally.",1200),
+ ("'Nduja","Stir in {7} and cook for 20 minutes.",1200),
+ ("Chickpeas","Puree half of the chickpeas in a blender until smooth. Add the puree and the rest of the chickpeas to the sauce, season with salt and stir to combine.",0),
+ ("Cook the pasta","Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {9}. Cook until al dente.",0),
+ ("Serve","Drain the pasta and stir it into the sauce with some of the reserved chickpea liquid. Toss to combine and top with {10}.",0)],
+ notes="'Nduja is a spicy, spreadable Calabrian salami. Maccheroni al ferretto: p. 188.",
+ src="The Encyclopedia of Mediterranean",page=129)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -2118,6 +2166,13 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"fusilli-alla-silana":[
+ dict(k="easy",label="Easy",repl={2:I("bacon, cut into strips",2,"oz",57,"bacon"),9:I("provolone cheese, cubed",7,"oz",198,"provolone")},steps={
+  0:("Render","Warm {0} in a large, deep skillet over medium heat. Add {1}, {2}, {3} and {4} and cook, stirring occasionally, until the bacon's fat starts to render and the onion has softened, about 5 minutes.",300)})],
+"maccheroni-nduja-soppressata":[
+ dict(k="easy",label="Easy",active=20,total=60,repl={0:I("canned chickpeas, undrained",2,"can (15 oz)",850,"chickpeas"),1:None,2:None,7:I("spicy salami, minced, plus ½ tsp red pepper flakes",2,"tbsp",30,"salami"),9:I("penne or ziti",1,"lb",454,"pasta_short")},steps={
+  0:("Prep the chickpeas","Drain {0} into a bowl, saving the liquid. Set both aside.",0),
+  3:("Spice","Stir in {7} and cook for 20 minutes.",1200)})],
 "cavatelli-alla-ventricina":[
  dict(k="easy",label="Easy",repl={5:I("chopped spicy salami (soppressata or pepperoni)",0.25,"cup",35,"salami"),6:I("store-bought cavatelli (dried or frozen) or orecchiette",1,"lb",454,"pasta_short")},steps={
   2:("Salami","Remove the garlic, season the sauce with salt and stir in {5}. Cook for 20 minutes, stirring occasionally.",1200)})],
@@ -2397,7 +2452,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re
