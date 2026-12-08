@@ -29439,6 +29439,404 @@
 ]
 },
 {
+"id": "agnello-cacio-e-ova",
+"title": "Agnello Cacio e Ova",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 80,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 139,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onion, sliced thin",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "juniper berries",
+"q": 5,
+"u": "",
+"g": 1,
+"k": "juniper",
+"f": []
+},
+{
+"n": "boneless leg of lamb, trimmed and cut into 1-inch cubes",
+"q": 2.2,
+"u": "lb",
+"g": 1000,
+"k": "lamb",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "sprig of fresh rosemary",
+"q": 1,
+"u": "",
+"g": 2,
+"k": "rosemary",
+"f": []
+},
+{
+"n": "sprig of fresh thyme",
+"q": 1,
+"u": "",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "chicken stock",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "eggs",
+"q": 7,
+"u": "",
+"g": 350,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 2,
+"u": "cup",
+"g": 200,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm {0} in a large skillet over medium heat. Add {1} and {2} and cook, stirring occasionally, until the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Sear the lamb",
+"x": "Season {3} with salt and pepper and add it to the pan with {5}, {6} and {7}. Sear until browned, turning it as needed.",
+"s": 0
+},
+{
+"t": "Braise",
+"x": "Add {8} and scrape up any browned bits from the bottom of the pan. Cook until it has nearly evaporated, then add enough water to cover the lamb. Cover and braise until the lamb is tender, about 40 minutes.",
+"s": 2400
+},
+{
+"t": "Reduce",
+"x": "Uncover and let the sauce reduce. Remove and discard the rosemary, thyme and bay leaf. Lower the heat.",
+"s": 0
+},
+{
+"t": "Eggs and cheese",
+"x": "Whisk {9} in a bowl until scrambled, then whisk in {10}. Add the egg mixture to the lamb and cook until set, 3\u20134 minutes. Serve right away.",
+"s": 210
+}
+],
+"notes": "Made without wine: the book uses \u00bd cup white wine in step 3.",
+"nut": {
+"kcal": 897.757,
+"prot": 77.088,
+"fat": 61.396,
+"sfa": 24.174,
+"mufa": 27.578,
+"pufa": 5.407,
+"n3": 0.716,
+"n6": 4.394,
+"chol": 547.8,
+"carb": 5.482,
+"fib": 0.649,
+"sug": 1.967,
+"na": 1316.414,
+"k": 938.065,
+"ca": 615.522,
+"fe": 6.468,
+"mg": 95.703,
+"p": 1046.272,
+"zn": 12.314,
+"vA": 201.552,
+"vC": 2.567,
+"vD": 2.25,
+"vE": 3.471,
+"vK": 18.882,
+"b1": 0.372,
+"b2": 1.207,
+"b3": 15.336,
+"b6": 0.612,
+"fol": 101.24,
+"b12": 7.594
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "octopus-braised-red-wine",
+"title": "Octopus Braised in Red Wine",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 120,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 140,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "octopus (about 4 lb)",
+"q": 1,
+"u": "",
+"g": 1814,
+"k": "octopus",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "clam juice",
+"q": 3,
+"u": "cup",
+"g": 720,
+"k": "clam_juice",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "sprig of fresh rosemary",
+"q": 1,
+"u": "",
+"g": 2,
+"k": "rosemary",
+"f": []
+},
+{
+"n": "sprig of fresh thyme",
+"q": 1,
+"u": "",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "cinnamon sticks",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "cinnamon_stick",
+"f": []
+},
+{
+"n": "vegetable stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "red wine vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+},
+{
+"n": "Bulgur-Stuffed Eggplants (see p. 371), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Simmer the octopus",
+"x": "Put {0} in a medium saucepan and cover it with water by 2 inches. Bring to a boil, then lower the heat, cover and simmer for 1 hour.",
+"s": 3600
+},
+{
+"t": "Cut",
+"x": "Take the octopus out of the pan, cut off the tentacles and set them aside.",
+"s": 0
+},
+{
+"t": "Make the braising liquid",
+"x": "Warm {1} in a medium saucepan over medium heat. Add {2} and cook, stirring occasionally, until softened, about 5 minutes. Add {3} and {4} and cook, stirring constantly, for 1 minute. Add {5}, {6}, {7}, {8}, {9}, {10}, {11} and the salt and pepper. Bring to a boil, then lower the heat and simmer for 20 minutes.",
+"s": 1500
+},
+{
+"t": "Braise",
+"x": "Strain the liquid into a clean saucepan. Add the octopus and simmer until it's tender and the liquid has thickened, about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Serve",
+"x": "Divide the octopus among plates, ladle some of the braising liquid over it and garnish with {13}. Serve with {14}.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses 1 cup dry red wine in step 3. Bulgur-Stuffed Eggplants: p. 371.",
+"nut": {
+"kcal": 462.827,
+"prot": 68.815,
+"fat": 11.455,
+"sfa": 2.029,
+"mufa": 5.688,
+"pufa": 1.792,
+"n3": 0.773,
+"n6": 0.749,
+"chol": 216.0,
+"carb": 16.942,
+"fib": 1.799,
+"sug": 2.438,
+"na": 1991.532,
+"k": 1819.882,
+"ca": 277.704,
+"fe": 24.798,
+"mg": 149.223,
+"p": 877.794,
+"zn": 8.005,
+"vA": 233.552,
+"vC": 29.282,
+"vD": 0.0,
+"vE": 6.767,
+"vK": 26.528,
+"b1": 0.16,
+"b2": 0.231,
+"b3": 10.212,
+"b6": 1.729,
+"fol": 83.39,
+"b12": 91.44
+},
+"photo": null,
+"cz": [
+"greek"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

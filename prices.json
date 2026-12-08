@@ -424,6 +424,13 @@
 "g": 21,
 "usd": 2.98
 },
+"clam_juice": {
+"n": "clam juice (bottled)",
+"a": "Canned & jarred",
+"p": "8 oz bottle",
+"g": 236,
+"usd": 2.48
+},
 "clams": {
 "n": "fresh clams",
 "a": "Meat & seafood",
@@ -768,6 +775,20 @@
 "p": "1 lb",
 "g": 454,
 "usd": 4.48
+},
+"juniper": {
+"n": "juniper berries",
+"a": "Spices",
+"p": "1 oz",
+"g": 28,
+"usd": 6.99
+},
+"lamb": {
+"n": "boneless leg of lamb",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 9.98
 },
 "langoustine": {
 "n": "langoustines (seafood counter)",
