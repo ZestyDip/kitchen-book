@@ -416,6 +416,13 @@
 "g": 454,
 "usd": 24.98
 },
+"crepes": {
+"n": "crepes (ready-made)",
+"a": "Bakery",
+"p": "5 oz (10 crepes)",
+"g": 142,
+"usd": 4.48
+},
 "crushed_tomatoes": {
 "n": "crushed tomatoes",
 "a": "Canned & jarred",
@@ -499,6 +506,13 @@
 "p": "dozen (yolks)",
 "g": 204,
 "usd": 2.6
+},
+"eggplant": {
+"n": "eggplant",
+"a": "Produce",
+"p": "each",
+"g": 450,
+"usd": 1.98
 },
 "fennel": {
 "n": "fennel bulb",
@@ -605,6 +619,13 @@
 "g": 454,
 "usd": 3.47
 },
+"ground_veal": {
+"n": "ground veal",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 8.98
+},
 "hemp_seeds": {
 "n": "hemp seeds",
 "a": "Nuts, seeds & dried fruit",
@@ -639,6 +660,13 @@
 "p": "1 lb tub",
 "g": 454,
 "usd": 3.48
+},
+"lasagna_noodles": {
+"n": "no-boil lasagna noodles",
+"a": "Grains, beans & pasta",
+"p": "9 oz box",
+"g": 255,
+"usd": 2.28
 },
 "lemon_juice": {
 "n": "lemons",

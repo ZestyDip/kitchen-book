@@ -23990,6 +23990,738 @@
 ]
 },
 {
+"id": "pasta-alla-mugnaia",
+"title": "Pasta alla Mugnaia",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 40,
+"total": 120,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 118,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "green bell pepper, stem and seeds removed, finely diced",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "onion, sliced thin",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "carrot, peeled and diced",
+"q": 0.5,
+"u": "",
+"g": 36,
+"k": "carrot",
+"f": []
+},
+{
+"n": "piece of bone-in beef or pork",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "beef_chuck",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "red bell pepper, stem and seeds removed, finely diced",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "eggplant, cubed",
+"q": 1,
+"u": "",
+"g": 450,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "whole peeled tomatoes, pureed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "water",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "tagliatelle or fettuccine",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pecorino cheese, grated, for garnish",
+"q": null,
+"u": "",
+"g": 20,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Soften the vegetables",
+"x": "Warm {0} in a large skillet over medium heat. Add {1}, {2} and {3} and cook, stirring occasionally, until softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Sear the meat",
+"x": "Season {4} with salt, add it to the pan and sear until browned all over, turning it as needed. Add {6} and {7} and cook until browned.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Lower the heat, add {8} and {9} and season with salt. Cover and cook until the meat is tender, about 1 hour. Take the sauce off the heat and set it aside.",
+"s": 3600
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {10}. Cook until al dente, drain and put it in a serving dish.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Add the sauce to the pasta and toss to combine. Garnish with {11}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 748.885,
+"prot": 28.152,
+"fat": 23.78,
+"sfa": 5.74,
+"mufa": 13.295,
+"pufa": 2.611,
+"n3": 0.191,
+"n6": 2.393,
+"chol": 34.95,
+"carb": 107.25,
+"fib": 11.143,
+"sug": 16.134,
+"na": 642.22,
+"k": 1170.85,
+"ca": 143.445,
+"fe": 6.746,
+"mg": 119.345,
+"p": 414.81,
+"zn": 4.47,
+"vA": 215.065,
+"vC": 92.283,
+"vD": 0.068,
+"vE": 4.933,
+"vK": 20.262,
+"b1": 1.228,
+"b2": 0.71,
+"b3": 12.605,
+"b6": 0.771,
+"fol": 346.36,
+"b12": 1.075
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "timballo-abruzzese",
+"title": "Timballo Abruzzese",
+"cat": "entrees",
+"serves": 8,
+"yu": "servings",
+"active": 90,
+"total": 210,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 119,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "unsalted butter (filling)",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "extra-virgin olive oil (filling)",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "celery stalk, finely diced (filling)",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "celery",
+"f": []
+},
+{
+"n": "carrot, peeled and finely diced (filling)",
+"q": 0.5,
+"u": "",
+"g": 36,
+"k": "carrot",
+"f": []
+},
+{
+"n": "white onion, finely diced (filling)",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground beef",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground veal",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ground_veal",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground pork",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "beef stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "Parmesan cheese, grated",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "extra-virgin olive oil (sauce)",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "celery stalk, finely diced (sauce)",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "celery",
+"f": []
+},
+{
+"n": "carrot, peeled and finely diced (sauce)",
+"q": 0.5,
+"u": "",
+"g": 36,
+"k": "carrot",
+"f": []
+},
+{
+"n": "white onion, peeled and finely diced (sauce)",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "bone-in pork",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "pork_shoulder",
+"f": [
+"meat"
+]
+},
+{
+"n": "crushed tomatoes",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "crushed_tomatoes",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "egg",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "milk",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "unsalted butter, as needed",
+"q": null,
+"u": "",
+"g": 30,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "scrippelle (crepes)",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "crepes",
+"f": [
+"dairy",
+"egg",
+"gluten",
+"grain"
+]
+},
+{
+"n": "mozzarella cheese, drained and cubed",
+"q": 1.2,
+"u": "lb",
+"g": 544,
+"k": "mozzarella",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Start the filling",
+"x": "Warm {0} and {1} in a large skillet over medium heat. Add {2}, {3} and {4} and cook, stirring occasionally, until the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Brown the meat",
+"x": "Add {5}, {6} and {7} and cook until browned, breaking the meat up with a wooden spoon.",
+"s": 0
+},
+{
+"t": "Finish the filling",
+"x": "Add {8} and scrape up any browned bits from the bottom of the pan. Cook until it has evaporated, stir in {9} and set the filling aside.",
+"s": 0
+},
+{
+"t": "Start the sauce",
+"x": "Warm {10} in a large skillet over medium heat. Add {11}, {12} and {13} and cook, stirring occasionally, until the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Sear the pork",
+"x": "Add {14} and sear until browned all over, turning it as needed.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {15}, season with salt and cook for about 1\u00bd hours, letting the sauce thicken.",
+"s": 5400
+},
+{
+"t": "Egg mixture",
+"x": "Preheat the oven to 320\u00b0F. Whisk {17} and {18} together in a bowl and set aside.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Coat a 13 x 9\u2013inch baking pan with butter and line it with some of {20}. Cover them with a little sauce, some of the filling and some of {21}, and drizzle 1 tablespoon of the egg mixture over everything. If you like, dot it with a few pieces of butter. Repeat the layers with the rest of the scrippelle, sauce, filling, mozzarella, egg mixture and butter.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Top with 2 or 3 scrippelle and a few pats of butter. Bake for about 2 hours, taking care not to let the top burn. If it browns too quickly, cover with aluminum foil.",
+"s": 7200
+},
+{
+"t": "Serve",
+"x": "Take the timballo out of the oven and let it rest for 10 minutes. Turn it out onto a cutting board, slice and serve.",
+"s": 600
+}
+],
+"notes": "Made without wine: the book uses 1 cup white wine in step 3. Scrippelle are thin Abruzzese crepes.",
+"nut": {
+"kcal": 1098.729,
+"prot": 65.921,
+"fat": 73.17,
+"sfa": 32.089,
+"mufa": 28.77,
+"pufa": 5.065,
+"n3": 0.393,
+"n6": 4.457,
+"chol": 350.594,
+"carb": 45.543,
+"fib": 3.753,
+"sug": 11.326,
+"na": 1386.739,
+"k": 1248.666,
+"ca": 704.174,
+"fe": 6.116,
+"mg": 102.822,
+"p": 893.832,
+"zn": 10.154,
+"vA": 413.139,
+"vC": 13.247,
+"vD": 1.946,
+"vE": 4.026,
+"vK": 16.189,
+"b1": 0.976,
+"b2": 1.075,
+"b3": 12.796,
+"b6": 1.011,
+"fol": 92.879,
+"b12": 4.733
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "unsalted butter (filling)",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "extra-virgin olive oil (filling)",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "celery stalk, finely diced (filling)",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "celery",
+"f": []
+},
+{
+"n": "carrot, peeled and finely diced (filling)",
+"q": 0.5,
+"u": "",
+"g": 36,
+"k": "carrot",
+"f": []
+},
+{
+"n": "white onion, finely diced (filling)",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground beef",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground pork",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "beef stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "Parmesan cheese, grated",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "jarred marinara sauce",
+"q": 4,
+"u": "cup",
+"g": 1000,
+"k": "tomato_sauce",
+"f": []
+},
+{
+"n": "egg",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "milk",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "unsalted butter, as needed",
+"q": null,
+"u": "",
+"g": 30,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "no-boil lasagna noodles",
+"q": 1,
+"u": "box (9 oz)",
+"g": 255,
+"k": "lasagna_noodles",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "mozzarella cheese, drained and cubed",
+"q": 1.2,
+"u": "lb",
+"g": 544,
+"k": "mozzarella",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Start the filling",
+"x": "Warm {0} and {1} in a large skillet over medium heat. Add {2}, {3} and {4} and cook, stirring occasionally, until the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Brown the meat",
+"x": "Add {5} and {6} and cook until browned, breaking the meat up with a wooden spoon.",
+"s": 0
+},
+{
+"t": "Finish the filling",
+"x": "Add {7} and scrape up any browned bits from the bottom of the pan. Cook until it has evaporated, stir in {8} and set the filling aside.",
+"s": 0
+},
+{
+"t": "Egg mixture",
+"x": "Preheat the oven to 375\u00b0F. Whisk {10} and {11} together in a bowl and set aside.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Butter a 13 x 9\u2013inch baking pan and spread a little of {9} over the bottom. Add a layer of {13}, then some sauce, some of the filling and some of {14}, and drizzle 1 tablespoon of the egg mixture over everything. Repeat until everything is used, ending with noodles, sauce and mozzarella.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Cover with aluminum foil and bake for 45 minutes. Uncover and bake until bubbling and browned, about 15 minutes more.",
+"s": 3600
+},
+{
+"t": "Serve",
+"x": "Let it rest for 15 minutes, then slice in the pan and serve.",
+"s": 900
+}
+],
+"nut": {
+"kcal": 960.379,
+"prot": 56.666,
+"fat": 64.976,
+"sfa": 28.473,
+"mufa": 25.127,
+"pufa": 4.345,
+"n3": 0.327,
+"n6": 3.873,
+"chol": 221.45,
+"carb": 37.798,
+"fib": 3.678,
+"sug": 9.222,
+"na": 1269.961,
+"k": 1081.672,
+"ca": 603.154,
+"fe": 5.056,
+"mg": 94.271,
+"p": 754.505,
+"zn": 8.664,
+"vA": 282.804,
+"vC": 8.947,
+"vD": 1.173,
+"vE": 3.245,
+"vK": 15.944,
+"b1": 1.032,
+"b2": 0.839,
+"b3": 11.387,
+"b6": 0.809,
+"fol": 114.006,
+"b12": 4.106
+},
+"active": 30,
+"total": 105
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
