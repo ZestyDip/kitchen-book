@@ -74,6 +74,8 @@ PRICES = {
  "smoked_ricotta":("smoked aged ricotta (ricotta affumicata)","Dairy & eggs","8 oz",227,9.99),
  "lobster":       ("live lobsters (seafood counter)","Meat & seafood","1 lb",454,14.99),
  "lobster_tail":  ("frozen lobster tails","Frozen","4 oz tail",113,8.98),
+ "tomino":        ("tomino cheese","Dairy & eggs","7 oz",198,8.99),
+ "anelletti":     ("anelletti (or other short pasta)","Grains, beans & pasta","1 lb",454,3.49),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),

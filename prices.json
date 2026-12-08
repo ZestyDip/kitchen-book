@@ -52,6 +52,13 @@
 "g": 100,
 "usd": 6.99
 },
+"anelletti": {
+"n": "anelletti (or other short pasta)",
+"a": "Grains, beans & pasta",
+"p": "1 lb",
+"g": 454,
+"usd": 3.49
+},
 "angel_hair": {
 "n": "angel hair pasta",
 "a": "Grains, beans & pasta",
@@ -1571,6 +1578,13 @@
 "g": 835,
 "usd": 5.39,
 "fixed": 1
+},
+"tomino": {
+"n": "tomino cheese",
+"a": "Dairy & eggs",
+"p": "7 oz",
+"g": 198,
+"usd": 8.99
 },
 "tuna_oil": {
 "n": "tuna in olive oil",

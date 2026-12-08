@@ -28527,6 +28527,918 @@
 ]
 },
 {
+"id": "anelletti-al-forno",
+"title": "Anelletti al Forno",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 150,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 134,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 1,
+"u": "cup",
+"g": 216,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "red onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground pork",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground beef",
+"q": 1,
+"u": "oz",
+"g": 28,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "beef stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, lightly crushed",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "peas",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "peas_frozen",
+"f": [
+"legume"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "large eggplant, cubed",
+"q": 1,
+"u": "",
+"g": 550,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "anelletti or other short-format pasta",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "anelletti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "caciocavallo cheese, cubed",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "caciocavallo",
+"f": [
+"dairy"
+]
+},
+{
+"n": "hard-boiled eggs, sliced",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "tomino or pecorino cheese, grated",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "tomino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 2,
+"u": "tbsp",
+"g": 14,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm 2 tablespoons of {0} in a large, deep skillet over medium-low heat. Add {1} and cook, stirring occasionally, until softened, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Brown the meat",
+"x": "Add {2} and {3}, raise the heat to medium-high and cook, breaking the meat up with a wooden spoon, until browned, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Deglaze",
+"x": "Add {4} and cook until it has evaporated.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {5} and {6}, season with salt and pepper and lower the heat to medium-low. Partially cover the pan and cook the sauce for about 40 minutes.",
+"s": 2400
+},
+{
+"t": "Salt the eggplant",
+"x": "Put {8} in a colander and season with salt. Fill a large saucepan with water and set it on top of the eggplant. Let it drain for 30 minutes.",
+"s": 1800
+},
+{
+"t": "Dry",
+"x": "Rinse the eggplant and squeeze out as much water as you can. Spread it on a kitchen towel to dry.",
+"s": 0
+},
+{
+"t": "Fry the eggplant",
+"x": "Warm the remaining olive oil in a large skillet over medium-high heat. Add the eggplant and cook, stirring occasionally, until golden brown, 5\u20137 minutes. Drain on a paper towel\u2013lined plate.",
+"s": 360
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {9}. Cook until very al dente.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Drain the pasta, put it in a bowl, add half of the sauce and toss. Preheat the oven to 360\u00b0F. Oil a 13 x 9\u2013inch baking pan and spread half of the pasta over the bottom. Top with half of the eggplant, a third of {10}, a third of {11}, a few tablespoons of the sauce and a third of {12}. Repeat, then finish with the remaining caciocavallo and tomino.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until the cheese is melted and bubbling, about 35 minutes.",
+"s": 2100
+},
+{
+"t": "Rest",
+"x": "Take it out of the oven and let it rest for 10 minutes before serving.",
+"s": 600
+}
+],
+"notes": "Made without wine: the book uses 1 cup red wine in step 3. The book lists the bread crumbs but never says when to use them.",
+"nut": {
+"kcal": 1358.777,
+"prot": 60.649,
+"fat": 73.606,
+"sfa": 24.455,
+"mufa": 37.592,
+"pufa": 6.875,
+"n3": 0.6,
+"n6": 6.124,
+"chol": 258.928,
+"carb": 114.263,
+"fib": 12.462,
+"sug": 16.064,
+"na": 1690.615,
+"k": 1266.057,
+"ca": 833.18,
+"fe": 8.25,
+"mg": 156.673,
+"p": 1035.585,
+"zn": 6.84,
+"vA": 269.32,
+"vC": 22.846,
+"vD": 1.447,
+"vE": 6.732,
+"vK": 44.114,
+"b1": 1.825,
+"b2": 1.235,
+"b3": 14.938,
+"b6": 0.84,
+"fol": 382.697,
+"b12": 1.765
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 5,
+"u": "tbsp",
+"g": 68,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "red onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground pork",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground beef",
+"q": 1,
+"u": "oz",
+"g": 28,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "beef stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, lightly crushed",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "peas",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "peas_frozen",
+"f": [
+"legume"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "large eggplant, cubed",
+"q": 1,
+"u": "",
+"g": 550,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "anelletti or other short-format pasta",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "anelletti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "provolone cheese, cubed",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "hard-boiled eggs, sliced",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "pecorino cheese, grated",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 2,
+"u": "tbsp",
+"g": 14,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm 2 tablespoons of {0} in a large, deep skillet over medium-low heat. Add {1} and cook, stirring occasionally, until softened, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Brown the meat",
+"x": "Add {2} and {3}, raise the heat to medium-high and cook, breaking the meat up with a wooden spoon, until browned, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Deglaze",
+"x": "Add {4} and cook until it has evaporated.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {5} and {6}, season with salt and pepper and lower the heat to medium-low. Partially cover the pan and cook the sauce for about 40 minutes.",
+"s": 2400
+},
+{
+"t": "Roast the eggplant",
+"x": "Heat the oven to 425\u00b0F. Toss {8} with 3 tablespoons of the olive oil and a pinch of salt on a baking sheet. Roast until golden and soft, about 20 minutes, stirring once.",
+"s": 1200
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {9}. Cook until very al dente.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Drain the pasta, put it in a bowl, add half of the sauce and toss. Lower the oven to 360\u00b0F. Oil a 13 x 9\u2013inch baking pan and spread half of the pasta over the bottom. Top with half of the eggplant, a third of {10}, a third of {11}, a few tablespoons of the sauce and a third of {12}. Repeat, then finish with the remaining provolone and pecorino.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until the cheese is melted and bubbling, about 35 minutes.",
+"s": 2100
+},
+{
+"t": "Rest",
+"x": "Take it out of the oven and let it rest for 10 minutes before serving.",
+"s": 600
+}
+],
+"nut": {
+"kcal": 1221.757,
+"prot": 60.649,
+"fat": 58.106,
+"sfa": 22.316,
+"mufa": 26.277,
+"pufa": 5.247,
+"n3": 0.482,
+"n6": 4.605,
+"chol": 258.928,
+"carb": 114.263,
+"fib": 12.462,
+"sug": 16.064,
+"na": 1690.305,
+"k": 1265.902,
+"ca": 833.025,
+"fe": 8.163,
+"mg": 156.673,
+"p": 1035.585,
+"zn": 6.84,
+"vA": 269.32,
+"vC": 22.846,
+"vD": 1.447,
+"vE": 4.5,
+"vK": 34.814,
+"b1": 1.825,
+"b2": 1.235,
+"b3": 14.938,
+"b6": 0.84,
+"fol": 382.697,
+"b12": 1.765
+},
+"active": 40,
+"total": 105
+}
+]
+},
+{
+"id": "pasta-ncasciata",
+"title": "Pasta 'Ncasciata",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 150,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 136,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 1,
+"u": "cup",
+"g": 216,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "white onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "white_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground beef",
+"q": 6.5,
+"u": "oz",
+"g": 184,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground pork",
+"q": 6.5,
+"u": "oz",
+"g": 184,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "chicken stock",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, lightly crushed",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "handfuls of fresh basil leaves",
+"q": 2,
+"u": "",
+"g": 15,
+"k": "basil",
+"f": []
+},
+{
+"n": "kosher salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "large eggplants, cut into \u00bd-inch-thick slices",
+"q": 2,
+"u": "",
+"g": 1100,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "short-format pasta",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "caciocavallo cheese, cubed",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "caciocavallo",
+"f": [
+"dairy"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 1,
+"u": "cup",
+"g": 100,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm 2 tablespoons of {0} in a large, deep skillet over medium-low heat. Add {1} and cook, stirring occasionally, until softened, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Brown the meat",
+"x": "Add {2} and {3}, raise the heat to medium-high and cook, breaking the meat up with a wooden spoon, until browned, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Deglaze",
+"x": "Add {4} and cook until it has evaporated.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {5} and {6}, season with salt and pepper and lower the heat to medium-low. Partially cover the pan and cook the sauce for about 40 minutes.",
+"s": 2400
+},
+{
+"t": "Salt the eggplant",
+"x": "Put {8} in a colander and season with salt. Fill a large saucepan with water and set it on top of the eggplant. Let it drain for 30 minutes.",
+"s": 1800
+},
+{
+"t": "Dry",
+"x": "Rinse the eggplant and squeeze out as much water as you can. Spread it on kitchen towels to dry.",
+"s": 0
+},
+{
+"t": "Fry the eggplant",
+"x": "Warm the remaining olive oil in a large skillet over medium-high heat. Add the eggplant and cook, stirring occasionally, until golden brown, 5\u20137 minutes. Drain on a paper towel\u2013lined plate.",
+"s": 360
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {9}. Cook until very al dente.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Drain the pasta and put it in a bowl. Add half of the sauce and toss to combine.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Preheat the oven to 360\u00b0F. Oil a 13 x 9\u2013inch baking pan and spread half of the pasta over the bottom. Top with half of the eggplant, a third of {10}, a few tablespoons of the sauce and a third of {11}. Repeat, then finish with the remaining caciocavallo and pecorino.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until the cheese is melted and bubbling, about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Rest",
+"x": "Take it out of the oven and let it rest for 10 minutes before serving.",
+"s": 600
+}
+],
+"notes": "Made without wine: the book uses \u00bd cup dry white wine in step 3.",
+"nut": {
+"kcal": 1403.83,
+"prot": 60.849,
+"fat": 77.952,
+"sfa": 27.29,
+"mufa": 39.057,
+"pufa": 6.232,
+"n3": 0.597,
+"n6": 5.557,
+"chol": 136.067,
+"carb": 118.808,
+"fib": 15.64,
+"sug": 21.978,
+"na": 1585.36,
+"k": 1823.767,
+"ca": 883.783,
+"fe": 8.789,
+"mg": 183.075,
+"p": 1013.37,
+"zn": 8.24,
+"vA": 252.458,
+"vC": 24.722,
+"vD": 0.72,
+"vE": 8.162,
+"vK": 52.402,
+"b1": 1.651,
+"b2": 1.145,
+"b3": 16.278,
+"b6": 1.036,
+"fol": 373.615,
+"b12": 2.417
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 6,
+"u": "tbsp",
+"g": 81,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "white onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "white_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground beef",
+"q": 6.5,
+"u": "oz",
+"g": 184,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground pork",
+"q": 6.5,
+"u": "oz",
+"g": 184,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "chicken stock",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, lightly crushed",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "handfuls of fresh basil leaves",
+"q": 2,
+"u": "",
+"g": 15,
+"k": "basil",
+"f": []
+},
+{
+"n": "kosher salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "large eggplants, cut into \u00bd-inch-thick slices",
+"q": 2,
+"u": "",
+"g": 1100,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "short-format pasta",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "provolone cheese, cubed",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 1,
+"u": "cup",
+"g": 100,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm 2 tablespoons of {0} in a large, deep skillet over medium-low heat. Add {1} and cook, stirring occasionally, until softened, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Brown the meat",
+"x": "Add {2} and {3}, raise the heat to medium-high and cook, breaking the meat up with a wooden spoon, until browned, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Deglaze",
+"x": "Add {4} and cook until it has evaporated.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {5} and {6}, season with salt and pepper and lower the heat to medium-low. Partially cover the pan and cook the sauce for about 40 minutes.",
+"s": 2400
+},
+{
+"t": "Roast the eggplant",
+"x": "Heat the oven to 425\u00b0F. Brush {8} on both sides with 4 tablespoons of the olive oil, season with salt and spread on 2 baking sheets. Roast until golden and soft, about 20 minutes, flipping once.",
+"s": 1200
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {9}. Cook until very al dente.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Drain the pasta and put it in a bowl. Add half of the sauce and toss to combine.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Lower the oven to 360\u00b0F. Oil a 13 x 9\u2013inch baking pan and spread half of the pasta over the bottom. Top with half of the eggplant, a third of {10}, a few tablespoons of the sauce and a third of {11}. Repeat, then finish with the remaining provolone and pecorino.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until the cheese is melted and bubbling, about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Rest",
+"x": "Take it out of the oven and let it rest for 10 minutes before serving.",
+"s": 600
+}
+],
+"nut": {
+"kcal": 1295.54,
+"prot": 60.849,
+"fat": 65.702,
+"sfa": 25.6,
+"mufa": 30.114,
+"pufa": 4.946,
+"n3": 0.504,
+"n6": 4.356,
+"chol": 136.067,
+"carb": 118.808,
+"fib": 15.64,
+"sug": 21.978,
+"na": 1585.115,
+"k": 1823.645,
+"ca": 883.66,
+"fe": 8.72,
+"mg": 183.075,
+"p": 1013.37,
+"zn": 8.24,
+"vA": 252.458,
+"vC": 24.722,
+"vD": 0.72,
+"vE": 6.398,
+"vK": 45.052,
+"b1": 1.651,
+"b2": 1.145,
+"b3": 16.278,
+"b6": 1.036,
+"fol": 373.615,
+"b12": 2.417
+},
+"active": 40,
+"total": 105
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

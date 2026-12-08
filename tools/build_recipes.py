@@ -227,7 +227,7 @@ F = {
 }
 
 # ---------- keys that copy another key's nutrition, and homemade "make ahead" items computed from their parts
-for _k,_src in {"smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
+for _k,_src in {"tomino":"pecorino","anelletti":"pasta_short","smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
     T.setdefault(_k,T[_src]); F.setdefault(_k,F.get(_src,[]))
 from prices import COMPOSITE as _COMP
 for _k,(_n,_a,_parts) in _COMP.items():
@@ -2186,6 +2186,63 @@ add("maccheroni-al-ferretto","Maccheroni al Ferretto","entrees",4,60,90,"bowl",[
  notes="Makes about 1½ lb. Used in Maccheroni with 'Nduja & Soppressata (p. 129) and Maccheroni with Sausage (p. 132).",
  src="The Encyclopedia of Mediterranean",page=188)
 
+add("anelletti-al-forno","Anelletti al Forno","entrees",4,60,150,"bake",[
+ I("extra-virgin olive oil, plus more as needed",1,"cup",216,"olive_oil",ng=130),
+ I("red onion, finely diced",1,"",110,"red_onion"),
+ I("ground pork",9,"oz",255,"ground_pork"),
+ I("ground beef",1,"oz",28,"ground_beef"),
+ I("beef stock",1,"cup",240,"beef_broth"),
+ I("whole peeled tomatoes, lightly crushed",9,"oz",255,"whole_tomatoes"),
+ I("peas",9,"oz",255,"peas_frozen"),
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("large eggplant, cubed",1,"",550,"eggplant"),
+ I("anelletti or other short-format pasta",1,"lb",454,"anelletti"),
+ I("caciocavallo cheese, cubed",3.5,"oz",99,"caciocavallo"),
+ I("hard-boiled eggs, sliced",3,"",150,"egg"),
+ I("tomino or pecorino cheese, grated",7,"oz",198,"tomino"),
+ I("bread crumbs",2,"tbsp",14,"breadcrumbs")],[
+ ("Onion","Warm 2 tablespoons of {0} in a large, deep skillet over medium-low heat. Add {1} and cook, stirring occasionally, until softened, about 6 minutes.",360),
+ ("Brown the meat","Add {2} and {3}, raise the heat to medium-high and cook, breaking the meat up with a wooden spoon, until browned, about 8 minutes.",480),
+ ("Deglaze","Add {4} and cook until it has evaporated.",0),
+ ("Simmer","Add {5} and {6}, season with salt and pepper and lower the heat to medium-low. Partially cover the pan and cook the sauce for about 40 minutes.",2400),
+ ("Salt the eggplant","Put {8} in a colander and season with salt. Fill a large saucepan with water and set it on top of the eggplant. Let it drain for 30 minutes.",1800),
+ ("Dry","Rinse the eggplant and squeeze out as much water as you can. Spread it on a kitchen towel to dry.",0),
+ ("Fry the eggplant","Warm the remaining olive oil in a large skillet over medium-high heat. Add the eggplant and cook, stirring occasionally, until golden brown, 5–7 minutes. Drain on a paper towel–lined plate.",360),
+ ("Cook the pasta","Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {9}. Cook until very al dente.",0),
+ ("Layer","Drain the pasta, put it in a bowl, add half of the sauce and toss. Preheat the oven to 360°F. Oil a 13 x 9–inch baking pan and spread half of the pasta over the bottom. Top with half of the eggplant, a third of {10}, a third of {11}, a few tablespoons of the sauce and a third of {12}. Repeat, then finish with the remaining caciocavallo and tomino.",0),
+ ("Bake","Bake until the cheese is melted and bubbling, about 35 minutes.",2100),
+ ("Rest","Take it out of the oven and let it rest for 10 minutes before serving.",600)],
+ notes="Made without wine: the book uses 1 cup red wine in step 3. The book lists the bread crumbs but never says when to use them.",
+ src="The Encyclopedia of Mediterranean",page=134)
+
+add("pasta-ncasciata","Pasta 'Ncasciata","entrees",4,60,150,"bake",[
+ I("extra-virgin olive oil, plus more as needed",1,"cup",216,"olive_oil",ng=130),
+ I("white onion, finely diced",1,"",110,"white_onion"),
+ I("ground beef",6.5,"oz",184,"ground_beef"),
+ I("ground pork",6.5,"oz",184,"ground_pork"),
+ I("chicken stock",0.5,"cup",120,"chicken_broth"),
+ I("whole peeled tomatoes, lightly crushed",1.5,"lb",680,"whole_tomatoes"),
+ I("handfuls of fresh basil leaves",2,"",15,"basil"),
+ I("kosher salt and pepper, to taste",None,"",4,"salt"),
+ I("large eggplants, cut into ½-inch-thick slices",2,"",1100,"eggplant"),
+ I("short-format pasta",1,"lb",454,"pasta_short"),
+ I("caciocavallo cheese, cubed",9,"oz",255,"caciocavallo"),
+ I("grated pecorino cheese",1,"cup",100,"pecorino")],[
+ ("Onion","Warm 2 tablespoons of {0} in a large, deep skillet over medium-low heat. Add {1} and cook, stirring occasionally, until softened, about 6 minutes.",360),
+ ("Brown the meat","Add {2} and {3}, raise the heat to medium-high and cook, breaking the meat up with a wooden spoon, until browned, about 8 minutes.",480),
+ ("Deglaze","Add {4} and cook until it has evaporated.",0),
+ ("Simmer","Add {5} and {6}, season with salt and pepper and lower the heat to medium-low. Partially cover the pan and cook the sauce for about 40 minutes.",2400),
+ ("Salt the eggplant","Put {8} in a colander and season with salt. Fill a large saucepan with water and set it on top of the eggplant. Let it drain for 30 minutes.",1800),
+ ("Dry","Rinse the eggplant and squeeze out as much water as you can. Spread it on kitchen towels to dry.",0),
+ ("Fry the eggplant","Warm the remaining olive oil in a large skillet over medium-high heat. Add the eggplant and cook, stirring occasionally, until golden brown, 5–7 minutes. Drain on a paper towel–lined plate.",360),
+ ("Cook the pasta","Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {9}. Cook until very al dente.",0),
+ ("Toss","Drain the pasta and put it in a bowl. Add half of the sauce and toss to combine.",0),
+ ("Layer","Preheat the oven to 360°F. Oil a 13 x 9–inch baking pan and spread half of the pasta over the bottom. Top with half of the eggplant, a third of {10}, a few tablespoons of the sauce and a third of {11}. Repeat, then finish with the remaining caciocavallo and pecorino.",0),
+ ("Bake","Bake until the cheese is melted and bubbling, about 20 minutes.",1200),
+ ("Rest","Take it out of the oven and let it rest for 10 minutes before serving.",600)],
+ notes="Made without wine: the book uses ½ cup dry white wine in step 3.",
+ src="The Encyclopedia of Mediterranean",page=136)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -2225,6 +2282,16 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"anelletti-al-forno":[
+ dict(k="easy",label="Easy",active=40,total=105,repl={0:I("extra-virgin olive oil",5,"tbsp",68,"olive_oil"),10:I("provolone cheese, cubed",3.5,"oz",99,"provolone"),12:I("pecorino cheese, grated",7,"oz",198,"pecorino")},steps={
+  4:("Roast the eggplant","Heat the oven to 425°F. Toss {8} with 3 tablespoons of the olive oil and a pinch of salt on a baking sheet. Roast until golden and soft, about 20 minutes, stirring once.",1200),
+  5:None,6:None,
+  8:("Layer","Drain the pasta, put it in a bowl, add half of the sauce and toss. Lower the oven to 360°F. Oil a 13 x 9–inch baking pan and spread half of the pasta over the bottom. Top with half of the eggplant, a third of {10}, a third of {11}, a few tablespoons of the sauce and a third of {12}. Repeat, then finish with the remaining provolone and pecorino.",0)})],
+"pasta-ncasciata":[
+ dict(k="easy",label="Easy",active=40,total=105,repl={0:I("extra-virgin olive oil",6,"tbsp",81,"olive_oil"),10:I("provolone cheese, cubed",9,"oz",255,"provolone")},steps={
+  4:("Roast the eggplant","Heat the oven to 425°F. Brush {8} on both sides with 4 tablespoons of the olive oil, season with salt and spread on 2 baking sheets. Roast until golden and soft, about 20 minutes, flipping once.",1200),
+  5:None,6:None,
+  9:("Layer","Lower the oven to 360°F. Oil a 13 x 9–inch baking pan and spread half of the pasta over the bottom. Top with half of the eggplant, a third of {10}, a few tablespoons of the sauce and a third of {11}. Repeat, then finish with the remaining provolone and pecorino.",0)})],
 "maccheroni-with-sausage":[
  dict(k="easy",label="Easy",repl={6:I("penne or ziti",1,"lb",454,"pasta_short"),8:I("grated pecorino cheese",0.67,"cup",67,"pecorino")},steps={})],
 "spaghetti-allaragosta":[
@@ -2517,7 +2584,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re
