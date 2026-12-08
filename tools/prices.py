@@ -249,7 +249,7 @@ COMPOSITE = {  # homemade Appendix items: priced from their parts
  "cavatelli_home":("Cavatelli (p. 203)","Make ahead",[("semolina",448),("water",224),("salt",2)]),
  "culurgiones_home":("Culurgiones (p. 211)","Make ahead",[("potato",680),("pecorino",150),("semolina",250),("flour",128),("water",165),("olive_oil",40),("mint",6),("garlic",6)]),
  "scialatielli_home":("scialatielli (homemade, p. 229)","Make ahead",[("semolina",300),("egg",50),("milk",120),("pecorino",20),("basil",5),("olive_oil",10)]),
- "maccheroni_home":("maccheroni al ferretto (homemade, p. 188)","Make ahead",[("semolina",400),("water",200)]),
+ "maccheroni_home":("Maccheroni al Ferretto (p. 188)","Make ahead",[("semolina",448),("water",224),("salt",2)]),
 }
 AISLES = ["Produce","Meat & seafood","Dairy & eggs","Bakery","Canned & jarred","Grains, beans & pasta","Frozen","Baking","Oils, vinegar & sauces","Spices","Nuts, seeds & dried fruit","Drinks & juice","Make ahead","Other"]
 
