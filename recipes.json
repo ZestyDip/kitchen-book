@@ -27777,6 +27777,642 @@
 ]
 },
 {
+"id": "maccheroni-with-sausage",
+"title": "Maccheroni with Sausage",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 90,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 132,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "red onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Italian sausages with fennel, casings removed, crumbled",
+"q": 4,
+"u": "",
+"g": 454,
+"k": "italian_sausage",
+"f": [
+"meat"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "mild chile pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "maccheroni al ferretto (see p. 188)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "maccheroni_home",
+"f": [
+"gluten",
+"grain",
+"liq"
+]
+},
+{
+"n": "handful of fresh basil",
+"q": null,
+"u": "",
+"g": 10,
+"k": "basil",
+"f": []
+},
+{
+"n": "smoked aged ricotta cheese, grated",
+"q": 0.67,
+"u": "cup",
+"g": 60,
+"k": "smoked_ricotta",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm {0} in a large skillet over medium-low heat. Add {1} and cook, stirring occasionally, until softened, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Sausage",
+"x": "Add {2} and cook, stirring occasionally, until browned, 8\u201310 minutes.",
+"s": 540
+},
+{
+"t": "Simmer",
+"x": "Add {3} and {4}, season with salt and lower the heat. Cover and cook until the flavor has developed to your liking, about 1 hour.",
+"s": 3600
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {6}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Drain the pasta and stir it into the sauce with {7}. Toss to combine, top with {8} and serve.",
+"s": 0
+}
+],
+"notes": "Maccheroni al ferretto: p. 188.",
+"nut": {
+"kcal": 891.41,
+"prot": 32.84,
+"fat": 54.252,
+"sfa": 17.428,
+"mufa": 26.997,
+"pufa": 6.293,
+"n3": 0.399,
+"n6": 5.774,
+"chol": 101.86,
+"carb": 67.444,
+"fib": 5.713,
+"sug": 7.101,
+"na": 1547.147,
+"k": 887.655,
+"ca": 243.028,
+"fe": 6.509,
+"mg": 89.728,
+"p": 467.812,
+"zn": 3.735,
+"vA": 71.89,
+"vC": 19.248,
+"vD": 0.983,
+"vE": 4.025,
+"vK": 23.845,
+"b1": 1.407,
+"b2": 0.783,
+"b3": 11.123,
+"b6": 0.652,
+"fol": 166.685,
+"b12": 1.187
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "red onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Italian sausages with fennel, casings removed, crumbled",
+"q": 4,
+"u": "",
+"g": 454,
+"k": "italian_sausage",
+"f": [
+"meat"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "mild chile pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "penne or ziti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "handful of fresh basil",
+"q": null,
+"u": "",
+"g": 10,
+"k": "basil",
+"f": []
+},
+{
+"n": "grated pecorino cheese",
+"q": 0.67,
+"u": "cup",
+"g": 67,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm {0} in a large skillet over medium-low heat. Add {1} and cook, stirring occasionally, until softened, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Sausage",
+"x": "Add {2} and cook, stirring occasionally, until browned, 8\u201310 minutes.",
+"s": 540
+},
+{
+"t": "Simmer",
+"x": "Add {3} and {4}, season with salt and lower the heat. Cover and cook until the flavor has developed to your liking, about 1 hour.",
+"s": 3600
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {6}. Cook until al dente.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Drain the pasta and stir it into the sauce with {7}. Toss to combine, top with {8} and serve.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 1046.868,
+"prot": 38.542,
+"fat": 55.631,
+"sfa": 17.931,
+"mufa": 27.229,
+"pufa": 6.614,
+"n3": 0.412,
+"n6": 6.082,
+"chol": 103.68,
+"carb": 97.547,
+"fib": 6.394,
+"sug": 10.18,
+"na": 1574.2,
+"k": 1001.525,
+"ca": 272.62,
+"fe": 6.94,
+"mg": 115.037,
+"p": 592.72,
+"zn": 4.577,
+"vA": 73.99,
+"vC": 19.248,
+"vD": 0.992,
+"vE": 3.956,
+"vK": 23.994,
+"b1": 1.805,
+"b2": 0.812,
+"b3": 14.756,
+"b6": 0.736,
+"fol": 297.333,
+"b12": 1.206
+}
+}
+]
+},
+{
+"id": "spaghetti-allaragosta",
+"title": "Spaghetti all'Aragosta",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 60,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 133,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "kosher salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "medium lobsters",
+"q": 2,
+"u": "",
+"g": 1360,
+"k": "lobster",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "white onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "white_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "whole peeled tomatoes, lightly crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the lobsters",
+"x": "Bring water to a boil in a large pot. Add salt, then {1}, head down, which keeps their suffering to a minimum. Cover, lower the heat and cook for 15 minutes.",
+"s": 900
+},
+{
+"t": "Pick the meat",
+"x": "Drain the lobsters and let them cool. When they're cool enough to handle, take out the meat, chop it and set it aside.",
+"s": 0
+},
+{
+"t": "Onion and garlic",
+"x": "Warm {2} in a large, deep skillet over medium heat. Add {3} and {4} and cook, stirring often, until the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Tomatoes",
+"x": "Remove and discard the garlic. Add {5}, season with salt and cook, stirring occasionally, for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {6}. Cook until very al dente.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Add the lobster to the sauce. Drain the pasta, add it to the sauce and raise the heat to medium-high. Cook for 2\u20133 minutes, tossing to combine.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Garnish with {7}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 654.763,
+"prot": 30.984,
+"fat": 16.264,
+"sfa": 2.367,
+"mufa": 10.27,
+"pufa": 2.442,
+"n3": 0.296,
+"n6": 2.098,
+"chol": 107.95,
+"carb": 96.294,
+"fib": 6.313,
+"sug": 9.232,
+"na": 903.688,
+"k": 831.457,
+"ca": 143.608,
+"fe": 5.7,
+"mg": 122.977,
+"p": 417.933,
+"zn": 5.365,
+"vA": 44.703,
+"vC": 14.372,
+"vD": 0.0,
+"vE": 4.353,
+"vK": 32.014,
+"b1": 1.126,
+"b2": 0.53,
+"b3": 10.778,
+"b6": 0.424,
+"fol": 298.548,
+"b12": 1.19
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "kosher salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "frozen lobster tails (4\u20135 oz each), thawed",
+"q": 4,
+"u": "",
+"g": 510,
+"k": "lobster_tail",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "white onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "white_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "whole peeled tomatoes, lightly crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the lobster",
+"x": "Bring water to a boil in a large pot. Add salt, then {1}. Cook until the shells are bright red and the meat is opaque, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Pick the meat",
+"x": "Drain the tails and let them cool. Cut down the underside of each shell, pull out the meat, chop it and set it aside.",
+"s": 0
+},
+{
+"t": "Onion and garlic",
+"x": "Warm {2} in a large, deep skillet over medium heat. Add {3} and {4} and cook, stirring often, until the onion has softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Tomatoes",
+"x": "Remove and discard the garlic. Add {5}, season with salt and cook, stirring occasionally, for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Cook the pasta",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {6}. Cook until very al dente.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Add the lobster to the sauce. Drain the pasta, add it to the sauce and raise the heat to medium-high. Cook for 2\u20133 minutes, tossing to combine.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Garnish with {7}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 654.763,
+"prot": 30.984,
+"fat": 16.264,
+"sfa": 2.367,
+"mufa": 10.27,
+"pufa": 2.442,
+"n3": 0.296,
+"n6": 2.098,
+"chol": 107.95,
+"carb": 96.294,
+"fib": 6.313,
+"sug": 9.232,
+"na": 903.688,
+"k": 831.457,
+"ca": 143.608,
+"fe": 5.7,
+"mg": 122.977,
+"p": 417.933,
+"zn": 5.365,
+"vA": 44.703,
+"vC": 14.372,
+"vD": 0.0,
+"vE": 4.353,
+"vK": 32.014,
+"b1": 1.126,
+"b2": 0.53,
+"b3": 10.778,
+"b6": 0.424,
+"fol": 298.548,
+"b12": 1.19
+},
+"active": 25,
+"total": 45
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

@@ -227,7 +227,7 @@ F = {
 }
 
 # ---------- keys that copy another key's nutrition, and homemade "make ahead" items computed from their parts
-for _k,_src in {'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
+for _k,_src in {"smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
     T.setdefault(_k,T[_src]); F.setdefault(_k,F.get(_src,[]))
 from prices import COMPOSITE as _COMP
 for _k,(_n,_a,_parts) in _COMP.items():
@@ -2137,6 +2137,42 @@ add("maccheroni-nduja-soppressata","Maccheroni with 'Nduja & Soppressata","entre
  notes="'Nduja is a spicy, spreadable Calabrian salami. Maccheroni al ferretto: p. 188.",
  src="The Encyclopedia of Mediterranean",page=129)
 
+add("maccheroni-with-sausage","Maccheroni with Sausage","entrees",4,15,90,"bowl",[
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
+ I("red onion, finely diced",1,"",110,"red_onion"),
+ I("Italian sausages with fennel, casings removed, crumbled",4,"",454,"italian_sausage"),
+ I("whole peeled tomatoes, crushed",1,"lb",454,"whole_tomatoes"),
+ I("mild chile pepper, stem and seeds removed, chopped",1,"",14,"chile_fresh"),
+ I("salt, to taste",None,"",4,"salt"),
+ I("maccheroni al ferretto (see p. 188)",1,"lb",454,"maccheroni_home"),
+ I("handful of fresh basil",None,"",10,"basil"),
+ I("smoked aged ricotta cheese, grated",0.67,"cup",60,"smoked_ricotta")],[
+ ("Onion","Warm {0} in a large skillet over medium-low heat. Add {1} and cook, stirring occasionally, until softened, about 6 minutes.",360),
+ ("Sausage","Add {2} and cook, stirring occasionally, until browned, 8–10 minutes.",540),
+ ("Simmer","Add {3} and {4}, season with salt and lower the heat. Cover and cook until the flavor has developed to your liking, about 1 hour.",3600),
+ ("Cook the pasta","Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {6}. Cook until al dente.",0),
+ ("Serve","Drain the pasta and stir it into the sauce with {7}. Toss to combine, top with {8} and serve.",0)],
+ notes="Maccheroni al ferretto: p. 188.",
+ src="The Encyclopedia of Mediterranean",page=132)
+
+add("spaghetti-allaragosta","Spaghetti all'Aragosta","entrees",4,30,60,"bowl",[
+ I("kosher salt, to taste",None,"",4,"salt"),
+ I("medium lobsters",2,"",1360,"lobster",ng=340),
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
+ I("white onion, finely diced",1,"",110,"white_onion"),
+ I("garlic clove",1,"",3,"garlic"),
+ I("whole peeled tomatoes, lightly crushed",1,"lb",454,"whole_tomatoes"),
+ I("spaghetti",1,"lb",454,"spaghetti"),
+ I("fresh parsley, chopped, for garnish",None,"",5,"parsley")],[
+ ("Cook the lobsters","Bring water to a boil in a large pot. Add salt, then {1}, head down, which keeps their suffering to a minimum. Cover, lower the heat and cook for 15 minutes.",900),
+ ("Pick the meat","Drain the lobsters and let them cool. When they're cool enough to handle, take out the meat, chop it and set it aside.",0),
+ ("Onion and garlic","Warm {2} in a large, deep skillet over medium heat. Add {3} and {4} and cook, stirring often, until the onion has softened, about 5 minutes.",300),
+ ("Tomatoes","Remove and discard the garlic. Add {5}, season with salt and cook, stirring occasionally, for 20 minutes.",1200),
+ ("Cook the pasta","Bring water to a boil in a large saucepan. Salt it, return to a full boil and add {6}. Cook until very al dente.",0),
+ ("Combine","Add the lobster to the sauce. Drain the pasta, add it to the sauce and raise the heat to medium-high. Cook for 2–3 minutes, tossing to combine.",150),
+ ("Serve","Garnish with {7}.",0)],
+ src="The Encyclopedia of Mediterranean",page=133)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -2176,6 +2212,12 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"maccheroni-with-sausage":[
+ dict(k="easy",label="Easy",repl={6:I("penne or ziti",1,"lb",454,"pasta_short"),8:I("grated pecorino cheese",0.67,"cup",67,"pecorino")},steps={})],
+"spaghetti-allaragosta":[
+ dict(k="easy",label="Easy",active=25,total=45,repl={1:I("frozen lobster tails (4–5 oz each), thawed",4,"",510,"lobster_tail",ng=340)},steps={
+  0:("Cook the lobster","Bring water to a boil in a large pot. Add salt, then {1}. Cook until the shells are bright red and the meat is opaque, about 5 minutes.",300),
+  1:("Pick the meat","Drain the tails and let them cool. Cut down the underside of each shell, pull out the meat, chop it and set it aside.",0)})],
 "fusilli-alla-silana":[
  dict(k="easy",label="Easy",repl={2:I("bacon, cut into strips",2,"oz",57,"bacon"),9:I("provolone cheese, cubed",7,"oz",198,"provolone")},steps={
   0:("Render","Warm {0} in a large, deep skillet over medium heat. Add {1}, {2}, {3} and {4} and cook, stirring occasionally, until the bacon's fat starts to render and the onion has softened, about 5 minutes.",300)})],
@@ -2462,7 +2504,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

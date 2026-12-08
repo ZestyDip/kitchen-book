@@ -811,6 +811,20 @@
 "g": 30,
 "usd": 0.33
 },
+"lobster": {
+"n": "live lobsters (seafood counter)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 14.99
+},
+"lobster_tail": {
+"n": "frozen lobster tails",
+"a": "Frozen",
+"p": "4 oz tail",
+"g": 113,
+"usd": 8.98
+},
 "maccheroni_home": {
 "n": "maccheroni al ferretto (homemade, p. 188)",
 "a": "Make ahead",
@@ -1380,6 +1394,13 @@
 "p": "1.75 oz",
 "g": 50,
 "usd": 2.48
+},
+"smoked_ricotta": {
+"n": "smoked aged ricotta (ricotta affumicata)",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 9.99
 },
 "smoked_trout": {
 "n": "smoked trout",
