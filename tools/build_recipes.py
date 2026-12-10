@@ -2356,7 +2356,7 @@ add("pumpkin-roll","Pumpkin Roll","desserts",8,25,115,"bake",[
  ("Roll and chill","Roll the cake back up without the parchment. Cover with plastic wrap and refrigerate for at least 1 hour.",3600),
  ("Serve","Dust with powdered sugar if you like, slice and serve.",0)],
  notes="Keeps 1–2 days covered in the fridge. To freeze, wrap in plastic wrap and then foil for up to 3 months; thaw overnight in the fridge before slicing.",
- med=False,src="Tastes Better from Scratch",url="https://tastesbetterfromscratch.com/classic-pumpkin-roll/")
+ med=False,default=8,src="Tastes Better from Scratch",url="https://tastesbetterfromscratch.com/classic-pumpkin-roll/")
 
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
