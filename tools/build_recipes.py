@@ -2291,7 +2291,7 @@ add("octopus-braised-red-wine","Octopus Braised in Red Wine","entrees",4,30,120,
  notes="Made without wine: the book uses 1 cup dry red wine in step 3. Bulgur-Stuffed Eggplants: p. 371.",
  src="The Encyclopedia of Mediterranean",page=140)
 
-add("whole-wheat-muffins","Whole Wheat Muffins","entrees",24,15,35,"bake",[
+add("whole-wheat-muffins","Whole Wheat Muffins","desserts",24,15,35,"bake",[
  I("buttermilk",2,"cup",490,"buttermilk"),
  I("applesauce",0.75,"cup",184,"applesauce"),
  I("sugar",0.75,"cup",150,"sugar"),
