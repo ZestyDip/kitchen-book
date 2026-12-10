@@ -90,6 +90,8 @@ T = {
  "tofu":[144,17.3,8.7,1.26,1.9,4.9,0.58,4.3,0,2.8,2.3,0.6,14,237,683,2.7,58,190,1.6,0,0.2,0,0.01,2.4,0.16,0.1,0.38,0.09,29,0],
  "quinoa":[368,14.1,6.1,0.7,1.6,3.3,0.26,2.98,0,64.2,7,0,5,563,47,4.6,197,457,3.1,1,0,0,2.4,0,0.36,0.32,1.5,0.49,184,0],
  "water":[0]*30,
+ "whole_wheat_flour":[340,13.2,2.5,0.43,0.28,0.95,0.07,0.88,0,72,10.7,0.4,2,363,34,3.6,137,357,2.6,0,0,0,0.7,1.9,0.5,0.17,5,0.4,44,0],
+ "buttermilk":[40,3.3,0.9,0.5,0.25,0.03,0.01,0.03,4,4.8,0,4.8,105,151,116,0.05,11,89,0.42,14,1,0,0.05,0.1,0.03,0.17,0.06,0.03,5,0.22],
  "lamb":[178,19.8,10.4,4.4,4.3,0.8,0.15,0.6,68,0,0,0,62,280,9,1.7,24,190,3.9,0,0,0.1,0.2,3.6,0.12,0.24,6,0.15,20,2.5],
  "clam_juice":[2,0.4,0,0,0,0,0,0,0,0.1,0,0,215,45,2,0.1,2,10,0.1,0,0,0,0,0,0,0.01,0.2,0.01,1,0.8],
  "guanciale":[655,6.6,69,25,33,8,0.3,7.5,95,0,0,0,1200,150,5,0.5,7,90,1,0,0,0.5,0.3,0,0.4,0.1,2.5,0.2,1,0.6],
@@ -225,7 +227,7 @@ F = {
  "onion":["fodmap"],"garlic":["fodmap"],"garlic_powder":["fodmap"],"orzo":["grain","gluten","fodmap"],"pita":["grain","gluten","fodmap"],
  "flour":["grain","gluten","fodmap"],"sugar":["sugar"],"honey":["honey","fodmap"],"pear":["fodmap"],"tahini":["sesame"],
  "almonds":["nut"],"apple_cider":["fodmap","liq"],"applesauce":["fodmap"],"apple":["fodmap"],"brown_sugar":["sugar"],"veg_oil":["liq"],"butter":["dairy"],"milk":["dairy","liq"],"vanilla":["liq"],"maple_syrup":["sugar","liq"],"bacon":["meat"],"rice_cooked":["grain"],"soy_sauce":["gluten","legume"],"sesame_oil":["sesame","liq"],"sesame_seeds":["sesame"],"tofu":["legume"],"quinoa":["grain"],"pomegranate_juice":["liq"],"dates":["fodmap"],"dried_figs":["fodmap"],"oats":["grain"],"almond_butter":["nut"],"walnuts":["nut"],"chicken_broth":["poultry","liq"],"veg_broth":["liq"],"olive_oil":["liq"],
- "lemon_juice":["liq"],"clams":["shellfish"],"lamb":["meat"],"clam_juice":["shellfish"],"guanciale":["meat"],"nduja":["meat"],"chickpeas_dry":["legume","fodmap"],"ravioli":["grain","gluten","dairy","egg"],"cod":["fish"],"monkfish":["fish"],"turbot":["fish"],"sole":["fish"],"langoustine":["shellfish"],"italian_sausage":["meat"],"pizza_dough":["grain","gluten"],"ground_veal":["meat"],"crepes":["dairy","egg","gluten","grain"],"lasagna_noodles":["grain","gluten"],"beef_liver":["meat"],"edamame":["legume"],"cheddar":["dairy"],"chorizo":["meat"],"bomba":["grain"],"white_beans_dry":["legume","fodmap"],"beef_chuck":["meat"],"ground_beef":["meat"],"pork_ribs":["meat"],"ricotta":["dairy"],"salami":["meat"],"beef_broth":["liq"],"meatballs_frozen":["meat","grain","gluten","dairy","egg"],"tuna_steak":["fish"],"lard":["meat"],"semolina":["grain","gluten"],"pasta_short":["grain","gluten","fodmap"],"hemp_seeds":["nut"],"sunflower_seeds":["nut"],"onion_powder":["fodmap"],"gnocchi":["grain","gluten"],"mozzarella":["dairy"],"crab":["shellfish"],"angel_hair":["grain","gluten","fodmap"],"mackerel":["fish"],"prosciutto":["meat"],"peas_frozen":["legume"],"ground_pork":["meat"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
+ "lemon_juice":["liq"],"clams":["shellfish"],"whole_wheat_flour":["grain","gluten"],"buttermilk":["dairy"],"lamb":["meat"],"clam_juice":["shellfish"],"guanciale":["meat"],"nduja":["meat"],"chickpeas_dry":["legume","fodmap"],"ravioli":["grain","gluten","dairy","egg"],"cod":["fish"],"monkfish":["fish"],"turbot":["fish"],"sole":["fish"],"langoustine":["shellfish"],"italian_sausage":["meat"],"pizza_dough":["grain","gluten"],"ground_veal":["meat"],"crepes":["dairy","egg","gluten","grain"],"lasagna_noodles":["grain","gluten"],"beef_liver":["meat"],"edamame":["legume"],"cheddar":["dairy"],"chorizo":["meat"],"bomba":["grain"],"white_beans_dry":["legume","fodmap"],"beef_chuck":["meat"],"ground_beef":["meat"],"pork_ribs":["meat"],"ricotta":["dairy"],"salami":["meat"],"beef_broth":["liq"],"meatballs_frozen":["meat","grain","gluten","dairy","egg"],"tuna_steak":["fish"],"lard":["meat"],"semolina":["grain","gluten"],"pasta_short":["grain","gluten","fodmap"],"hemp_seeds":["nut"],"sunflower_seeds":["nut"],"onion_powder":["fodmap"],"gnocchi":["grain","gluten"],"mozzarella":["dairy"],"crab":["shellfish"],"angel_hair":["grain","gluten","fodmap"],"mackerel":["fish"],"prosciutto":["meat"],"peas_frozen":["legume"],"ground_pork":["meat"],"shrimp":["shellfish"],"cauliflower":["fodmap"],"cauliflower_frozen":["fodmap"],"goat_cheese":["dairy"],"scallion":["fodmap"],"egg_yolk":["egg"],"mayo":["egg"],"white_vinegar":["liq"],"octopus":["shellfish"],"orecchiette":["grain","gluten","fodmap"],"pork_shoulder":["meat"],"mussels":["shellfish"],"seafood_mix":["shellfish"],"arborio":["grain"],"pecorino":["dairy"],"powdered_sugar":["sugar"],"phyllo":["grain","gluten"],"pie_crust":["grain","gluten"],"rotisserie":["poultry"],"raisins":["fodmap"],"pine_nuts":["nut"],"anchovies":["fish"],"sardines":["fish"],"sardines_canned":["fish"],"avocado_oil":["liq"],"tuna_oil":["fish"],"pork_tenderloin":["meat"],"bread":["grain","gluten"],"breadcrumbs":["grain","gluten"],"rice_dry":["grain"],"coconut_milk":["liq"],"white_wine_vinegar":["liq"],"shallot":["fodmap"],"fennel":["fodmap"],"smoked_trout":["fish"],"squid":["shellfish"],"lime_juice":["liq"],"chicken_skin_on":["poultry"],"white_wine":["liq"],"dried_apricots":["fodmap"],"spaghetti":["grain","gluten","fodmap"],"provolone":["dairy"],"parmesan":["dairy"],"peanut_butter":["nut","legume"],"lentils":["legume","fodmap"],"soy_yogurt":["legume"],"vinegar":["liq"],"water":["liq"],
 }
 
 # ---------- keys that copy another key's nutrition, and homemade "make ahead" items computed from their parts
@@ -2288,6 +2290,24 @@ add("octopus-braised-red-wine","Octopus Braised in Red Wine","entrees",4,30,120,
  ("Serve","Divide the octopus among plates, ladle some of the braising liquid over it and garnish with {13}. Serve with {14}.",0)],
  notes="Made without wine: the book uses 1 cup dry red wine in step 3. Bulgur-Stuffed Eggplants: p. 371.",
  src="The Encyclopedia of Mediterranean",page=140)
+
+add("whole-wheat-muffins","Whole Wheat Muffins","entrees",24,15,35,"bake",[
+ I("buttermilk",2,"cup",490,"buttermilk"),
+ I("applesauce",0.75,"cup",184,"applesauce"),
+ I("sugar",0.75,"cup",150,"sugar"),
+ I("eggs, beaten",2,"",100,"egg"),
+ I("Bronze Chief whole wheat flour",4.5,"cup",540,"whole_wheat_flour"),
+ I("baking soda",2.5,"tsp",11.5,"baking_soda"),
+ I("salt",1,"tsp",6,"salt"),
+ I("raisins or nuts",None,"",75,"raisins",opt=True)],[
+ ("Preheat","Preheat the oven to 400°F.",0),
+ ("Wet ingredients","Mix {0}, {1}, {2} and {3} together in a large bowl.",0),
+ ("Dry ingredients","Add {4}, {5}, {6} and {7} (if using) and mix lightly, just until combined.",0),
+ ("Prep the tin","Spray paper muffin cups with nonstick cooking spray and use them to line a muffin tin.",0),
+ ("Fill","Spoon the batter into the lined muffin cups.",0),
+ ("Bake","Bake for 20 minutes.",1200)],
+ notes="Makes 2 dozen. Bake in two 12-cup tins, or one tin in two batches.",
+ yu="muffins",src="Wheat Montana",med=False,default=24,url="https://www.wheatmontana.com/news-info/recipes")
 
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):

@@ -79,6 +79,8 @@ PRICES = {
  "lamb":          ("boneless leg of lamb","Meat & seafood","1 lb",454,9.98),
  "juniper":       ("juniper berries","Spices","1 oz",28,6.99),
  "clam_juice":    ("clam juice (bottled)","Canned & jarred","8 oz bottle",236,2.48),
+ "whole_wheat_flour":("whole wheat flour (Wheat Montana Bronze Chief)","Baking","5 lb bag",2268,6.48),
+ "buttermilk":    ("buttermilk","Dairy & eggs","1 pint",473,1.98),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),

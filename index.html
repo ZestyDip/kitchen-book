@@ -656,6 +656,7 @@ renderNav();
  if(settings.grocSeed2&&!settings.grocSeed3){const t='Soy-Maple Chicken Rice Bowls';const had=settings.groc.some(x=>x.k==='rotisserie'&&x.r===t);settings.groc=settings.groc.filter(x=>!(x.k==='rotisserie'&&x.r===t));
   if(had){settings.groc.push({id:uid(),k:'chicken_breast',n:'boneless, skinless chicken breast',q:1,u:'lb',g:454,f:[],src:null,r:t})}
   settings.grocSeed3='2026-12-07b';saveSettings()}
+ if(!settings.pantrySeed4){for(const k of ['whole_wheat_flour','buttermilk','sugar','baking_soda','egg']){const key='k:'+k,it=PR.items[k];if(!it||settings.pantry.some(p=>p.key===key))continue;settings.pantry.push({key,name:it.n,a:it.a})}settings.pantrySeed4='2026-12-09';saveSettings()}
  if(!settings.grocSeed4){for(const x of settings.groc)if(x.k==='chicken_breast'&&x.r==='Soy-Maple Chicken Rice Bowls'){x.q=1;x.g=454}settings.grocSeed4='1';saveSettings()}
  if(!settings.grocSeed2){for(const id of ['cold-sesame-peanut-noodles','soy-maple-chicken-rice-bowls']){const r=recipes.find(x=>x.id===id);if(!r)continue;const m=2/r.serves;
   for(const i of r.ing){if(i.o||i.k==='water')continue;settings.groc.push({id:uid(),k:i.k||null,n:i.n,q:i.q==null?null:i.q*m,u:i.u||'',g:(i.g||0)*m,f:i.f||[],src:null,r:r.title})}}

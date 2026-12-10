@@ -262,6 +262,13 @@
 "g": 454,
 "usd": 3.68
 },
+"buttermilk": {
+"n": "buttermilk",
+"a": "Dairy & eggs",
+"p": "1 pint",
+"g": 473,
+"usd": 1.98
+},
 "caciocavallo": {
 "n": "caciocavallo cheese",
 "a": "Dairy & eggs",
@@ -1740,6 +1747,13 @@
 "p": "28 oz can",
 "g": 794,
 "usd": 1.68
+},
+"whole_wheat_flour": {
+"n": "whole wheat flour (Wheat Montana Bronze Chief)",
+"a": "Baking",
+"p": "5 lb bag",
+"g": 2268,
+"usd": 6.48
 },
 "wood_chips": {
 "n": "wood chips (for smoking)",

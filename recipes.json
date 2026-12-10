@@ -29837,6 +29837,168 @@
 ]
 },
 {
+"id": "whole-wheat-muffins",
+"title": "Whole Wheat Muffins",
+"cat": "entrees",
+"serves": 24,
+"yu": "muffins",
+"active": 15,
+"total": 35,
+"icon": "bake",
+"src": "Wheat Montana",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "buttermilk",
+"q": 2,
+"u": "cup",
+"g": 490,
+"k": "buttermilk",
+"f": [
+"dairy"
+]
+},
+{
+"n": "applesauce",
+"q": 0.75,
+"u": "cup",
+"g": 184,
+"k": "applesauce",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sugar",
+"q": 0.75,
+"u": "cup",
+"g": 150,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "eggs, beaten",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "Bronze Chief whole wheat flour",
+"q": 4.5,
+"u": "cup",
+"g": 540,
+"k": "whole_wheat_flour",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "baking soda",
+"q": 2.5,
+"u": "tsp",
+"g": 11.5,
+"k": "baking_soda",
+"f": []
+},
+{
+"n": "salt",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "salt",
+"f": []
+},
+{
+"n": "raisins or nuts",
+"q": null,
+"u": "",
+"g": 75,
+"k": "raisins",
+"f": [
+"fodmap"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Preheat the oven to 400\u00b0F.",
+"s": 0
+},
+{
+"t": "Wet ingredients",
+"x": "Mix {0}, {1}, {2} and {3} together in a large bowl.",
+"s": 0
+},
+{
+"t": "Dry ingredients",
+"x": "Add {4}, {5}, {6} and {7} (if using) and mix lightly, just until combined.",
+"s": 0
+},
+{
+"t": "Prep the tin",
+"x": "Spray paper muffin cups with nonstick cooking spray and use them to line a muffin tin.",
+"s": 0
+},
+{
+"t": "Fill",
+"x": "Spoon the batter into the lined muffin cups.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake for 20 minutes.",
+"s": 1200
+}
+],
+"notes": "Makes 2 dozen. Bake in two 12-cup tins, or one tin in two batches.",
+"nut": {
+"kcal": 118.032,
+"prot": 4.182,
+"fat": 1.15,
+"sfa": 0.33,
+"mufa": 0.268,
+"pufa": 0.301,
+"n3": 0.023,
+"n6": 0.272,
+"chol": 16.317,
+"carb": 24.326,
+"fib": 2.492,
+"sug": 8.057,
+"na": 256.015,
+"k": 124.073,
+"ca": 34.019,
+"fe": 0.906,
+"mg": 33.803,
+"p": 107.206,
+"zn": 0.727,
+"vA": 9.602,
+"vC": 0.243,
+"vD": 0.083,
+"vE": 0.227,
+"vK": 0.506,
+"b1": 0.123,
+"b2": 0.096,
+"b3": 1.147,
+"b6": 0.106,
+"fol": 12.956,
+"b12": 0.082
+},
+"photo": null,
+"url": "https://www.wheatmontana.com/news-info/recipes",
+"default": 24
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
