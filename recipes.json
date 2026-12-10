@@ -29999,6 +29999,183 @@
 "default": 24
 },
 {
+"id": "protein-pancakes",
+"title": "Protein Pancakes",
+"cat": "breakfast",
+"serves": 8,
+"yu": "pancakes",
+"active": 15,
+"total": 20,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "flour (whole wheat or all-purpose)",
+"q": 1,
+"u": "cup",
+"g": 120,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baking powder",
+"q": 1,
+"u": "tsp",
+"g": 4.6,
+"k": "baking_powder",
+"f": []
+},
+{
+"n": "pinch of salt",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "coconut sugar or brown sugar",
+"q": 1.5,
+"u": "tbsp",
+"g": 18,
+"k": "coconut_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "unsweetened plant milk, plus more as needed",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "plant_milk",
+"f": []
+},
+{
+"n": "vanilla extract (optional)",
+"q": 0.5,
+"u": "tsp",
+"g": 2,
+"k": "vanilla",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "scoop protein powder (optional)",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "protein_powder",
+"f": [],
+"o": 1
+},
+{
+"n": "butter or oil, for the pan",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "butter",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Dry ingredients",
+"x": "Whisk {0}, {1}, the salt and {3} together in a bowl. If you're using protein powder, whisk it in too.",
+"s": 0
+},
+{
+"t": "Wet ingredients",
+"x": "Add {4}, {5}, {6} and the vanilla (if using) and stir until smooth. The batter should be thick but pourable. Add a splash more milk if it's too stiff (and another splash if you used protein powder).",
+"s": 0
+},
+{
+"t": "Heat the pan",
+"x": "Warm a nonstick skillet over medium-low to medium heat and grease it lightly with {9}.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Pour about \u00bc cup of batter per pancake. Cook until bubbles form on top and the edges look set, 2\u20133 minutes.",
+"s": 150
+},
+{
+"t": "Flip",
+"x": "Flip and cook until golden and cooked through, 1\u20132 minutes more.",
+"s": 90
+}
+],
+"notes": "Makes about 8 pancakes.",
+"nut": {
+"kcal": 98.194,
+"prot": 4.235,
+"fat": 2.459,
+"sfa": 0.943,
+"mufa": 0.742,
+"pufa": 0.474,
+"n3": 0.034,
+"n6": 0.419,
+"chol": 48.819,
+"carb": 14.497,
+"fib": 0.451,
+"sug": 2.716,
+"na": 112.69,
+"k": 62.19,
+"ca": 68.725,
+"fe": 1.033,
+"mg": 8.043,
+"p": 102.65,
+"zn": 0.336,
+"vA": 35.225,
+"vC": 0.0,
+"vD": 0.415,
+"vE": 0.23,
+"vK": 0.426,
+"b1": 0.13,
+"b2": 0.183,
+"b3": 0.94,
+"b6": 0.038,
+"fol": 34.469,
+"b12": 0.334
+},
+"photo": null,
+"default": 8,
+"cz": [
+"american"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

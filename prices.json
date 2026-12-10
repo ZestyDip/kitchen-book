@@ -466,6 +466,13 @@
 "g": 400,
 "usd": 4.48
 },
+"coconut_sugar": {
+"n": "coconut sugar",
+"a": "Baking",
+"p": "16 oz",
+"g": 454,
+"usd": 4.98
+},
 "cod": {
 "n": "cod fillets",
 "a": "Meat & seafood",
@@ -1155,6 +1162,13 @@
 "g": 454,
 "usd": 2.98
 },
+"plant_milk": {
+"n": "unsweetened plant milk (any kind)",
+"a": "Dairy & eggs",
+"p": "64 fl oz",
+"g": 1890,
+"usd": 3.48
+},
 "pomegranate_juice": {
 "n": "pomegranate juice",
 "a": "Drinks & juice",
@@ -1203,6 +1217,13 @@
 "p": "3 oz pack",
 "g": 85,
 "usd": 3.98
+},
+"protein_powder": {
+"n": "protein powder",
+"a": "Baking",
+"p": "2 lb tub",
+"g": 907,
+"usd": 24.98
 },
 "provola": {
 "n": "provola cheese",

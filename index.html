@@ -24,7 +24,7 @@
 :root{color-scheme:light dark;
  --bg:light-dark(#f7f5fb,#1b1820);--card:light-dark(#ffffff,#25212c);--ink:light-dark(#2b2633,#f1edf7);--mut:light-dark(#6e6779,#a9a1b6);
  --line:light-dark(#e6e0ee,#38323f);--soft:light-dark(#efebf6,#2e2936);--stroke:#4a4256;--acc:light-dark(#6c4fa3,#c7b3ef);
- --c-entrees:#bfd3ee;--c-lunches:#f7d2b5;--c-soups:#f3e3a1;--c-appetizers:#c7e6cf;--c-sides:#dcd0f2;--c-desserts:#f5c6d0;--c-appendix:#bfe3e3;--c-drinks:#f2d7ee;--c-all:#e4dcf1}
+ --c-breakfast:#f9e4a6;--c-entrees:#bfd3ee;--c-lunches:#f7d2b5;--c-soups:#f3e3a1;--c-appetizers:#c7e6cf;--c-sides:#dcd0f2;--c-desserts:#f5c6d0;--c-appendix:#bfe3e3;--c-drinks:#f2d7ee;--c-all:#e4dcf1}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
@@ -244,7 +244,7 @@ body.dragging,body.dragging *{-webkit-user-select:none;user-select:none}.dragtip
 <nav class="bnav" id="bnav" aria-label="Main"></nav>
 <input type="file" id="file" accept="image/*" hidden>
 <div class="toast" id="toast" role="status"></div>
-<div class="mmenu" id="mmenu" hidden role="menu"><button data-mpick="lunch" role="menuitem">Add to lunch</button><button data-mpick="dinner" role="menuitem">Add to dinner</button></div>
+<div class="mmenu" id="mmenu" hidden role="menu"><button data-mpick="breakfast" role="menuitem">Add to breakfast</button><button data-mpick="lunch" role="menuitem">Add to lunch</button><button data-mpick="dinner" role="menuitem">Add to dinner</button></div>
 
 <script>
 {
@@ -270,7 +270,7 @@ const ICONS={
  book:'<path d="M8 10h14a4 4 0 0 1 4 4v26a3 3 0 0 0-3-3H8zM40 10H28a4 4 0 0 0-4 4v26a3 3 0 0 1 3-3h13z"/>'
 };
 const ico=k=>`<svg viewBox="0 0 48 48" class="ic" aria-hidden="true">${ICONS[k]||ICONS.bowl}</svg>`;
-const CATS=[['all','All','book'],['entrees','Entrees','skillet'],['lunches','Lunches','wrap'],['soups','Soups & Stews','pot'],['appetizers','Appetizers','olive'],['sides','Salads & Sides','leaf'],['desserts','Desserts','pear'],['drinks','Drinks','glass'],['appendix','Appendix','jar']];
+const CATS=[['all','All','book'],['breakfast','Breakfast','muffin'],['entrees','Entrees','skillet'],['lunches','Lunches','wrap'],['soups','Soups & Stews','pot'],['appetizers','Appetizers','olive'],['sides','Salads & Sides','leaf'],['desserts','Desserts','pear'],['drinks','Drinks','glass'],['appendix','Appendix','jar']];
 const catName=id=>(CATS.find(c=>c[0]===id)||[,'Other'])[1];
 const DIETS=[['vegan','Vegan'],['vegetarian','Vegetarian'],['pescatarian','Pescatarian'],['mediterranean','Mediterranean'],['paleo','Paleo'],['whole30','Whole30'],['keto','Keto'],['lowcarb','Low carb'],['highprotein','High protein'],['glutenfree','Gluten-free'],['dairyfree','Dairy-free'],['dash','DASH'],['lowfodmap','Low-FODMAP']];
 const AVOID=[['bacon','Bacon',['bacon','pancetta']],['pork','Pork',['pork','bacon','ham\\b','prosciutto','pancetta','chorizo','sausage']],['beef','Beef',['beef','steak','short rib','veal']],['lamb','Lamb',['lamb']],['chicken','Chicken',['chicken']],['turkey','Turkey',['turkey']],['fish','Fish',['salmon','tuna','cod\\b','trout','halibut','sardine','anchov','fish','mackerel','sea bass','swordfish','whitefish']],['shellfish','Shellfish',['shrimp','prawn','crab','lobster','mussel','clam','scallop','oyster','calamari','squid','octopus']],['eggs','Eggs',['eggs?\\b','yolks?\\b']],['mushrooms','Mushrooms',['mushroom']],['olives','Olives',['olives\\b','kalamata']],['cilantro','Cilantro',['cilantro']],['bluecheese','Blue cheese',['blue cheese','gorgonzola','roquefort','stilton']],['nuts','Tree nuts',['almond','walnut','pecan','cashew','pistachio','hazelnut','pine nut','pignoli','macadamia']],['coconut','Coconut',['coconut']],['eggplant','Eggplant',['eggplant','aubergine']],['anchovies','Anchovies',['anchov']],['meatsub','Meat substitutes',['beyond','impossible','quorn','tofurky','plant-based','meatless','vegan (sausage|chicken|mince|burger)','veggie burger','soy chorizo','textured vegetable protein','tvp\\b'],'meatsub'],['tofu','Tofu',['tofu']],['tempeh','Tempeh',['tempeh']],['seitan','Seitan',['seitan']],['salads','Salads',['salads?\\b'],'salad']];
@@ -494,7 +494,7 @@ function renderPlan(){if(!planWeek)planWeek=weekStart(new Date());const days=[..
   <button class="addday" data-addday="${d}" data-meal="${m}">+ Add ${m}</button></div>`).join('')}</div>`}).join('')}</div>`}
 function addGroc(e){const v=entryView(e);if(!v)return;const m=e.s/v.serves;
  for(const i of v.ing){if(i.o||i.k==='water')continue;settings.groc.push({id:uid(),k:i.k||null,n:i.n,q:i.q==null?null:i.q*m,u:i.u||'',g:(i.g||0)*m,f:i.f||[],src:e.id})}}
-const MEALS=[['lunch','Lunch'],['dinner','Dinner']];
+const MEALS=[['breakfast','Breakfast'],['lunch','Lunch'],['dinner','Dinner']];
 function markCooked(){let e=openEntry&&settings.plan.find(x=>x.id===openEntry);
  if(!e){const td=ymd(new Date());const c=settings.plan.filter(x=>x.r===openId&&!x.done);const past=c.filter(x=>x.date<=td).sort((a,b)=>b.date.localeCompare(a.date));const fut=c.filter(x=>x.date>td).sort((a,b)=>a.date.localeCompare(b.date));e=past[0]||fut[0]}
  if(!e||e.done)return;e.done=true;saveSettings();renderPlan();if(openId)renderRecipe();const v=entryView(e);
@@ -601,7 +601,7 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
  if(t.dataset.del){settings.custom=settings.custom.filter(x=>x.id!==t.dataset.del);saveSettings();renderAvoid();renderList();return}
  const a=t.dataset.act;const r=cur();
  if(a==='undo'){const f=undoFn;undoFn=null;$('#toast').style.display='none';if(f)f();return}
- if(a==='plan-add'&&r){if(pendingDate){const d=pendingDate;pendingDate=null;addToPlan(d,true,pendingMeal);closeRecipe();renderPickbar();setView('plan')}else{const b=t.getBoundingClientRect(),h=118;mm.style.left=Math.max(12,Math.min(b.left,innerWidth-212))+'px';mm.style.top=(b.bottom+h+8>innerHeight?b.top-h-6:b.bottom+6)+'px';mm.hidden=false}return}
+ if(a==='plan-add'&&r){if(pendingDate){const d=pendingDate;pendingDate=null;addToPlan(d,true,pendingMeal);closeRecipe();renderPickbar();setView('plan')}else{const b=t.getBoundingClientRect(),h=172;mm.style.left=Math.max(12,Math.min(b.left,innerWidth-212))+'px';mm.style.top=(b.bottom+h+8>innerHeight?b.top-h-6:b.bottom+6)+'px';mm.hidden=false}return}
  if(a==='pickx'){$('#pick').classList.remove('on');return}
  if(a==='pick-prev'||a==='pick-next'){pickGroc=$('#pgroc').checked;pickWeek=addDays(pickWeek,a==='pick-prev'?-7:7);renderPick();return}
  if(a==='plan-prev'||a==='plan-next'){planWeek=addDays(planWeek,a==='plan-prev'?-7:7);renderPlan();return}
