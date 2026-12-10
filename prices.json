@@ -494,6 +494,13 @@
 "g": 340,
 "usd": 1.08
 },
+"cornmeal": {
+"n": "yellow cornmeal",
+"a": "Baking",
+"p": "24 oz",
+"g": 680,
+"usd": 2.48
+},
 "cornstarch": {
 "n": "cornstarch",
 "a": "Baking",
@@ -803,6 +810,13 @@
 "p": "1 oz",
 "g": 28,
 "usd": 6.99
+},
+"kosher_salt": {
+"n": "kosher salt",
+"a": "Spices",
+"p": "3 lb box",
+"g": 1361,
+"usd": 3.98
 },
 "lamb": {
 "n": "boneless leg of lamb",
@@ -1190,6 +1204,13 @@
 "g": 454,
 "usd": 3.98
 },
+"pork_sausage": {
+"n": "ground pork sausage",
+"a": "Meat & seafood",
+"p": "1 lb roll",
+"g": 454,
+"usd": 3.48
+},
 "pork_shoulder": {
 "n": "boneless pork shoulder",
 "a": "Meat & seafood",
@@ -1492,6 +1513,13 @@
 "p": "4 oz",
 "g": 113,
 "usd": 5.98
+},
+"sour_cream": {
+"n": "sour cream",
+"a": "Dairy & eggs",
+"p": "16 oz",
+"g": 454,
+"usd": 1.98
 },
 "soy_sauce": {
 "n": "soy sauce",

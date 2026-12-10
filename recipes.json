@@ -30756,6 +30756,362 @@
 ]
 },
 {
+"id": "breakfast-casserole",
+"title": "Breakfast Casserole",
+"cat": "breakfast",
+"serves": 12,
+"yu": "servings",
+"active": 10,
+"total": 65,
+"icon": "bake",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "pork sausage",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "pork_sausage",
+"f": [
+"meat"
+]
+},
+{
+"n": "eggs",
+"q": 12,
+"u": "",
+"g": 600,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "sour cream (light or regular)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "sour_cream",
+"f": [
+"dairy"
+]
+},
+{
+"n": "milk",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "ground black pepper",
+"q": 0.5,
+"u": "tsp",
+"g": 1.2,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "green onions",
+"q": 4,
+"u": "",
+"g": 60,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "green bell pepper, diced",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "red bell pepper, diced",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "shredded cheddar cheese",
+"q": 2,
+"u": "cup",
+"g": 200,
+"k": "cheddar",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Heat the oven to 350\u00b0F and coat a 9\u00d713-inch pan with cooking spray.",
+"s": 0
+},
+{
+"t": "Egg mixture",
+"x": "In a large bowl, beat {1}, {2}, {3}, {9}, {4} and {5} with an electric mixer on low just until combined.",
+"s": 0
+},
+{
+"t": "Brown the sausage",
+"x": "Cook {0} in a large skillet over medium heat until browned, breaking it into small pieces with a wooden spoon. Drain off most of the grease and add the sausage to the egg mixture.",
+"s": 0
+},
+{
+"t": "Saut\u00e9 the vegetables",
+"x": "In the same skillet, saut\u00e9 {7}, {8} and {6} for 2\u20133 minutes. Add them to the bowl and stir everything together.",
+"s": 150
+},
+{
+"t": "Bake",
+"x": "Pour into the greased pan and bake 35\u201350 minutes, until the edges are set and the center is just barely jiggly.",
+"s": 2400
+},
+{
+"t": "Leftovers",
+"x": "Leftovers keep 3\u20134 days in the fridge and reheat well in the microwave.",
+"s": 0
+}
+],
+"notes": "Adapted by Tastes Better from Scratch from Pretty Providence.",
+"nut": {
+"kcal": 389.606,
+"prot": 22.015,
+"fat": 31.777,
+"sfa": 12.564,
+"mufa": 11.938,
+"pufa": 3.332,
+"n3": 0.221,
+"n6": 2.899,
+"chol": 267.708,
+"carb": 3.206,
+"fib": 0.418,
+"sug": 1.856,
+"na": 853.273,
+"k": 343.749,
+"ca": 187.743,
+"fe": 1.733,
+"mg": 27.011,
+"p": 320.425,
+"zn": 2.811,
+"vA": 188.787,
+"vC": 17.498,
+"vD": 1.79,
+"vE": 1.142,
+"vK": 11.952,
+"b1": 0.421,
+"b2": 0.49,
+"b3": 3.547,
+"b6": 0.369,
+"fol": 41.64,
+"b12": 1.24
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/breakfast-casserole/",
+"default": 12,
+"cz": [
+"american"
+]
+},
+{
+"id": "english-muffins",
+"title": "English Muffins",
+"cat": "breakfast",
+"serves": 18,
+"yu": "muffins",
+"active": 30,
+"total": 140,
+"icon": "skillet",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "instant yeast (1 packet)",
+"q": 2.25,
+"u": "tsp",
+"g": 7,
+"k": "instant_yeast",
+"f": []
+},
+{
+"n": "buttermilk, warmed (or regular milk)",
+"q": 1.75,
+"u": "cup",
+"g": 420,
+"k": "buttermilk",
+"f": [
+"dairy"
+]
+},
+{
+"n": "honey",
+"q": 2,
+"u": "tbsp",
+"g": 42,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "egg, lightly beaten",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "butter, melted",
+"q": 3,
+"u": "tbsp",
+"g": 42,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "all-purpose flour",
+"q": 3.33,
+"u": "cup",
+"g": 417,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "cornmeal, for coating the outside",
+"q": 0.33,
+"u": "cup",
+"g": 50,
+"k": "cornmeal",
+"f": [
+"grain"
+]
+}
+],
+"steps": [
+{
+"t": "Mix the dough",
+"x": "Stir {0}, {1}, {2}, {3}, {4}, {5} and 1 cup of the {6} together in a mixing bowl. Add the rest of the flour and mix until very well combined into a soft, sticky dough. Cover and rest 20 minutes.",
+"s": 1200
+},
+{
+"t": "Scoop",
+"x": "Line two sheet pans with parchment and sprinkle {7} over both. Spray a \u00bc-cup measure with nonstick spray and scoop equal blobs of dough onto the cornmeal.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Press each blob into a flat round about 3 inches across, then flip so both flat sides are lightly coated in cornmeal. Space them at least an inch apart.",
+"s": 0
+},
+{
+"t": "Rise",
+"x": "Cover the pans with a light kitchen towel or plastic wrap and let rise 1\u00bd hours.",
+"s": 5400
+},
+{
+"t": "Cook the first side",
+"x": "Heat a griddle to about 325\u00b0F, or a cast iron or nonstick skillet over medium to medium-low heat. Lift the muffins onto the pan with a spatula and cook 7\u201310 minutes, until puffed with a golden bottom.",
+"s": 540
+},
+{
+"t": "Cook the second side",
+"x": "Flip (they'll deflate a little) and cook another 7\u201312 minutes, until golden underneath and the sides no longer feel doughy when gently pressed, or about 200\u00b0F inside. Cook longer if still doughy.",
+"s": 600
+},
+{
+"t": "Cool and split",
+"x": "Cool completely on a wire rack. To split, poke a fork all around the middle edge of each muffin and pull apart.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Toast and serve with butter, jam, marmalade or peanut butter, or use for eggs Benedict or a breakfast sandwich.",
+"s": 0
+}
+],
+"notes": "Active dry yeast works too, but proof it first: mix it with \u00bd cup of the warm buttermilk and a little honey, rest 5 minutes until foamy, then continue with the remaining buttermilk and honey. Regular milk can replace the buttermilk; warm it lightly, not hot. Up to half the flour can be whole wheat (all whole wheat makes them denser). Keep 3\u20134 days sealed at room temperature, or freeze up to 3 months; reheat a few seconds in the microwave, then split and toast.",
+"nut": {
+"kcal": 132.997,
+"prot": 3.887,
+"fat": 2.677,
+"sfa": 1.449,
+"mufa": 0.7,
+"pufa": 0.245,
+"n3": 0.018,
+"n6": 0.229,
+"chol": 16.283,
+"carb": 23.108,
+"fib": 0.843,
+"sug": 3.127,
+"na": 94.247,
+"k": 73.3,
+"ca": 33.093,
+"fe": 1.267,
+"mg": 9.191,
+"p": 57.167,
+"zn": 0.351,
+"vA": 23.977,
+"vC": 0.246,
+"vD": 0.056,
+"vE": 0.111,
+"vK": 0.264,
+"b1": 0.249,
+"b2": 0.194,
+"b3": 1.682,
+"b6": 0.032,
+"fol": 60.417,
+"b12": 0.08
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/english-muffins/",
+"default": 18,
+"cz": [
+"british"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
