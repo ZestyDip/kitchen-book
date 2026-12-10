@@ -508,6 +508,13 @@
 "g": 454,
 "usd": 24.98
 },
+"cream_cheese": {
+"n": "cream cheese",
+"a": "Dairy & eggs",
+"p": "8 oz block",
+"g": 227,
+"usd": 1.98
+},
 "crepes": {
 "n": "scrippelle (thin crepes)",
 "a": "Bakery",
@@ -1245,6 +1252,13 @@
 "p": "15 oz can",
 "g": 425,
 "usd": 1.58
+},
+"pumpkin_pie_spice": {
+"n": "pumpkin pie spice",
+"a": "Spices",
+"p": "1.12 oz",
+"g": 32,
+"usd": 2.48
 },
 "quinoa": {
 "n": "quinoa",

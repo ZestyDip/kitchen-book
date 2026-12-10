@@ -84,6 +84,8 @@ PRICES = {
  "plant_milk":    ("unsweetened plant milk (any kind)","Dairy & eggs","64 fl oz",1890,3.48),
  "coconut_sugar": ("coconut sugar","Baking","16 oz",454,4.98),
  "protein_powder":("protein powder","Baking","2 lb tub",907,24.98),
+ "pumpkin_pie_spice":("pumpkin pie spice","Spices","1.12 oz",32,2.48),
+ "cream_cheese":  ("cream cheese","Dairy & eggs","8 oz block",227,1.98),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
