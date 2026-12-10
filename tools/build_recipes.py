@@ -2358,6 +2358,44 @@ add("pumpkin-roll","Pumpkin Roll","desserts",8,25,115,"bake",[
  notes="Keeps 1–2 days covered in the fridge. To freeze, wrap in plastic wrap and then foil for up to 3 months; thaw overnight in the fridge before slicing.",
  med=False,default=8,src="Tastes Better from Scratch",url="https://tastesbetterfromscratch.com/classic-pumpkin-roll/")
 
+add("french-toast","French Toast","breakfast",8,5,15,"skillet",[
+ I("large eggs",4,"",200,"egg"),
+ I("milk",0.67,"cup",160,"milk"),
+ I("all-purpose flour",0.25,"cup",30,"flour"),
+ I("granulated sugar",0.25,"cup",50,"sugar"),
+ I("salt",0.25,"tsp",1.5,"salt"),
+ I("ground cinnamon",1,"tsp",2.6,"cinnamon"),
+ I("vanilla extract",1,"tsp",5,"vanilla"),
+ I("thick slices bread",8,"",320,"bread")],[
+ ("Preheat","Heat a griddle to 350°F, or a skillet over medium heat.",0),
+ ("Make the batter","Blend {0}, {1}, {2}, {3}, {4}, {5} and {6} until smooth. To whisk by hand instead, mix the flour and eggs together in a shallow dish first, then whisk in everything else.",0),
+ ("Dip","Dip each slice of {7} in the batter, coating both sides, and lay it on the hot, greased griddle.",0),
+ ("Cook","Cook a few minutes until the bottom is golden, then flip and cook the other side the same way.",240),
+ ("Serve","Serve warm with syrup and a dusting of powdered sugar.",0)],
+ notes="Thick bread such as Texas toast works best, and slightly stale bread is fine. Any milk works, including dairy-free. The batter keeps 1–2 days in the fridge. Cooked slices freeze up to 3 months; rewarm in a skillet, toaster or microwave.",
+ med=False,default=8,yu="slices",src="Tastes Better from Scratch",url="https://tastesbetterfromscratch.com/classic-french-toast/")
+
+add("healthy-banana-bread","Healthy Banana Bread","desserts",12,10,45,"bake",[
+ I("bananas (about 1⅓ cups mashed)",4,"",320,"banana"),
+ I("large egg",1,"",50,"egg"),
+ I("vanilla extract",1,"tbsp",13,"vanilla"),
+ I("light brown sugar",3,"tbsp",38,"brown_sugar"),
+ I("granulated sugar",2,"tbsp",25,"sugar"),
+ I("ground cinnamon",1,"tsp",2.6,"cinnamon"),
+ I("baking powder",1,"tsp",4.6,"baking_powder"),
+ I("baking soda",1,"tsp",4.6,"baking_soda"),
+ I("salt",0.5,"tsp",3,"salt"),
+ I("all-purpose flour (white or white whole wheat)",1.5,"cup",180,"flour"),
+ I("unsalted butter, melted (or applesauce)",2,"tbsp",28,"butter")],[
+ ("Prep the pan","Heat the oven to 350°F. Grease a 9×5-inch loaf pan; line the bottom with parchment if you like.",0),
+ ("Banana mixture","Mash {0} in a large bowl. Add {1}, {2}, {3}, {4} and {5} and stir together.",0),
+ ("Dry ingredients","In a separate small bowl, mix {9}, {6}, {7} and {8}. Add to the banana mixture and stir.",0),
+ ("Butter","Gently stir in {10} and pour the batter into the pan.",0),
+ ("Bake","Bake 35–45 minutes, until a toothpick in the center comes out clean.",2400),
+ ("Cool","Cool in the pan 5–10 minutes, then turn out onto a wire rack.",420)],
+ notes="Keeps 3–5 days covered at room temperature, or freeze up to 3 months. For muffins, use a 12-cup tin and bake 18–25 minutes. For mix-ins, stir in ¾ cup nuts, chocolate chips or raisins at the end.",
+ med=False,default=12,yu="slices",src="Tastes Better from Scratch",url="https://tastesbetterfromscratch.com/skinny-banana-bread/")
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -2699,7 +2737,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"pumpkin-roll":["american"],"protein-pancakes":["american"],"agnello-cacio-e-ova":["italian"],"octopus-braised-red-wine":["greek"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"french-toast":["american"],"healthy-banana-bread":["american"],"pumpkin-roll":["american"],"protein-pancakes":["american"],"agnello-cacio-e-ova":["italian"],"octopus-braised-red-wine":["greek"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

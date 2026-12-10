@@ -30405,6 +30405,357 @@
 ]
 },
 {
+"id": "french-toast",
+"title": "French Toast",
+"cat": "breakfast",
+"serves": 8,
+"yu": "slices",
+"active": 5,
+"total": 15,
+"icon": "skillet",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "large eggs",
+"q": 4,
+"u": "",
+"g": 200,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "milk",
+"q": 0.67,
+"u": "cup",
+"g": 160,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "all-purpose flour",
+"q": 0.25,
+"u": "cup",
+"g": 30,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "granulated sugar",
+"q": 0.25,
+"u": "cup",
+"g": 50,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "ground cinnamon",
+"q": 1,
+"u": "tsp",
+"g": 2.6,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "vanilla extract",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "vanilla",
+"f": [
+"liq"
+]
+},
+{
+"n": "thick slices bread",
+"q": 8,
+"u": "",
+"g": 320,
+"k": "bread",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Heat a griddle to 350\u00b0F, or a skillet over medium heat.",
+"s": 0
+},
+{
+"t": "Make the batter",
+"x": "Blend {0}, {1}, {2}, {3}, {4}, {5} and {6} until smooth. To whisk by hand instead, mix the flour and eggs together in a shallow dish first, then whisk in everything else.",
+"s": 0
+},
+{
+"t": "Dip",
+"x": "Dip each slice of {7} in the batter, coating both sides, and lay it on the hot, greased griddle.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Cook a few minutes until the bottom is golden, then flip and cook the other side the same way.",
+"s": 240
+},
+{
+"t": "Serve",
+"x": "Serve warm with syrup and a dusting of powdered sugar.",
+"s": 0
+}
+],
+"notes": "Thick bread such as Texas toast works best, and slightly stale bread is fine. Any milk works, including dairy-free. The batter keeps 1\u20132 days in the fridge. Cooked slices freeze up to 3 months; rewarm in a skillet, toaster or microwave.",
+"nut": {
+"kcal": 196.79,
+"prot": 7.7,
+"fat": 4.467,
+"sfa": 1.476,
+"mufa": 1.371,
+"pufa": 1.09,
+"n3": 0.082,
+"n6": 0.959,
+"chol": 95.0,
+"carb": 30.588,
+"fib": 1.354,
+"sug": 9.177,
+"na": 350.597,
+"k": 111.378,
+"ca": 71.795,
+"fe": 1.807,
+"mg": 16.897,
+"p": 111.795,
+"zn": 0.792,
+"vA": 49.249,
+"vC": 0.012,
+"vD": 0.76,
+"vE": 0.406,
+"vK": 0.408,
+"b1": 0.238,
+"b2": 0.285,
+"b3": 2.026,
+"b6": 0.073,
+"fol": 59.632,
+"b12": 0.312
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/classic-french-toast/",
+"default": 8,
+"cz": [
+"american"
+]
+},
+{
+"id": "healthy-banana-bread",
+"title": "Healthy Banana Bread",
+"cat": "desserts",
+"serves": 12,
+"yu": "slices",
+"active": 10,
+"total": 45,
+"icon": "bake",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "bananas (about 1\u2153 cups mashed)",
+"q": 4,
+"u": "",
+"g": 320,
+"k": "banana",
+"f": []
+},
+{
+"n": "large egg",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "vanilla extract",
+"q": 1,
+"u": "tbsp",
+"g": 13,
+"k": "vanilla",
+"f": [
+"liq"
+]
+},
+{
+"n": "light brown sugar",
+"q": 3,
+"u": "tbsp",
+"g": 38,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "granulated sugar",
+"q": 2,
+"u": "tbsp",
+"g": 25,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "ground cinnamon",
+"q": 1,
+"u": "tsp",
+"g": 2.6,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "baking powder",
+"q": 1,
+"u": "tsp",
+"g": 4.6,
+"k": "baking_powder",
+"f": []
+},
+{
+"n": "baking soda",
+"q": 1,
+"u": "tsp",
+"g": 4.6,
+"k": "baking_soda",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "all-purpose flour (white or white whole wheat)",
+"q": 1.5,
+"u": "cup",
+"g": 180,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "unsalted butter, melted (or applesauce)",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "butter",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the pan",
+"x": "Heat the oven to 350\u00b0F. Grease a 9\u00d75-inch loaf pan; line the bottom with parchment if you like.",
+"s": 0
+},
+{
+"t": "Banana mixture",
+"x": "Mash {0} in a large bowl. Add {1}, {2}, {3}, {4} and {5} and stir together.",
+"s": 0
+},
+{
+"t": "Dry ingredients",
+"x": "In a separate small bowl, mix {9}, {6}, {7} and {8}. Add to the banana mixture and stir.",
+"s": 0
+},
+{
+"t": "Butter",
+"x": "Gently stir in {10} and pour the batter into the pan.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake 35\u201345 minutes, until a toothpick in the center comes out clean.",
+"s": 2400
+},
+{
+"t": "Cool",
+"x": "Cool in the pan 5\u201310 minutes, then turn out onto a wire rack.",
+"s": 420
+}
+],
+"notes": "Keeps 3\u20135 days covered at room temperature, or freeze up to 3 months. For muffins, use a 12-cup tin and bake 18\u201325 minutes. For mix-ins, stir in \u00be cup nuts, chocolate chips or raisins at the end.",
+"nut": {
+"kcal": 124.976,
+"prot": 2.394,
+"fat": 2.529,
+"sfa": 1.383,
+"mufa": 0.666,
+"pufa": 0.228,
+"n3": 0.022,
+"n6": 0.203,
+"chol": 20.517,
+"carb": 23.164,
+"fib": 1.214,
+"sug": 8.609,
+"na": 250.175,
+"k": 124.714,
+"ca": 34.001,
+"fe": 0.919,
+"mg": 11.698,
+"p": 61.49,
+"zn": 0.208,
+"vA": 23.459,
+"vC": 2.328,
+"vD": 0.083,
+"vE": 0.138,
+"vK": 0.422,
+"b1": 0.129,
+"b2": 0.114,
+"b3": 1.078,
+"b6": 0.114,
+"fol": 34.856,
+"b12": 0.041
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/skinny-banana-bread/",
+"default": 12,
+"cz": [
+"american"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",
