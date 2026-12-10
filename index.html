@@ -177,6 +177,9 @@ main{padding-bottom:110px}
 .day h3 small{font-family:"Nunito Sans",sans-serif;color:var(--mut);font-size:13px;font-weight:700}
 .day.today h3{color:var(--acc)}
 .pe{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;margin-bottom:8px}
+.pe .ck{flex:none;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);color:var(--mut);font-weight:900;font-size:16px;display:grid;place-items:center}
+.pe .ck[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg,#fff)}
+.pe.done .go{opacity:.45}
 .pe .go{display:flex;align-items:center;gap:10px;flex:1;text-align:left;min-height:52px}
 .pe .thumb{width:52px;height:52px;padding:9px;border-radius:10px}
 .pe b{display:block;font-weight:800;line-height:1.25}
@@ -290,7 +293,7 @@ const czLabel=r=>(r.cz||[]).map(c=>CZ_NAME[c]).filter(Boolean).join(', ');
 const RANGES=[['cal','Calories','max',100,1200,50,' cal','kcal'],['pro','Protein','min',0,60,5,'g','prot'],['carb','Carbs','max',0,120,5,'g','carb'],['fat','Fat','max',0,60,5,'g','fat'],['fib','Fiber','min',0,20,1,'g','fib'],['cost','Price','max',1,10,0.25,'','cost']];
 
 let recipes=[],settings={avoid:{},custom:[],units:'us',plan:[],groc:[],prices:{}},PR={items:{},aisles:[]};
-let cat='all',query='',fCz='',fSrc='',fDiets=new Set(),fR={},openId=null,serv=2,checked=new Set(),cookI=0,timers={},wake=null,actx=null;
+let openEntry=null,cat='all',query='',fCz='',fSrc='',fDiets=new Set(),fR={},openId=null,serv=2,checked=new Set(),cookI=0,timers={},wake=null,actx=null;
 RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);
 try{const s=JSON.parse(localStorage.getItem('kb-settings')||'null');if(s)settings=Object.assign(settings,s)}catch(e){}
 ['plan','groc','pantry'].forEach(k=>{if(!Array.isArray(settings[k]))settings[k]=[]});if(!settings.prices||typeof settings.prices!=='object')settings.prices={};
@@ -419,9 +422,9 @@ function renderRecipe(){const r=cur();const el=$('#rs');if(!r){el.classList.remo
  <h2 class="sec">Ingredients</h2><ul class="ings">${r.ing.map((i,ix)=>`<li data-ing="${ix}" class="${checked.has(ix)?'done':''}${hitIx.has(ix)?' hit':''}"><span class="q">${esc(amt(i,m))}</span><span class="nm">${esc(i.n)}</span></li>`).join('')}</ul>
  <h2 class="sec">Steps</h2><ol class="steps">${r.steps.map((s,ix)=>`<li><div class="h"><b>${esc(s.t)}</b>${s.s?`<button class="tm" data-tm="${ix}">${tmLabel(ix,s.s)}</button>`:''}</div><div>${stepText(s.x,m,r)}</div></li>`).join('')}</ol>
  ${r.notes?`<div class="notes">${esc(r.notes)}</div>`:''}
- <div class="acts"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate))+' '+pendingMeal:'Add to meal plan'}</button><button class="btn alt" data-act="cook">Start cook mode</button><button class="btn alt" data-act="print">Print</button></div></div>`;
+ <div class="acts"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate))+' '+pendingMeal:'Add to meal plan'}</button><button class="btn alt" data-act="cook">Start cook mode</button>${(()=>{const e=openEntry&&settings.plan.find(x=>x.id===openEntry);return e?`<button class="btn alt" data-act="cooked-toggle">${e.done?'✓ Cooked':'Mark as cooked'}</button>`:''})()}<button class="btn alt" data-act="print">Print</button></div></div>`;
  el.classList.add('on')}
-function openRecipe(id,push=true,k=''){const r=recipes.find(x=>x.id===id);if(!r)return;openId=id;openVar=versions(r).some(v=>v.k===k)?k:'';serv=defServ(r);checked=new Set();renderRecipe();$('#rs').scrollTop=0;if(push)try{location.hash=id}catch(e){}}
+function openRecipe(id,push=true,k=''){const r=recipes.find(x=>x.id===id);if(!r)return;openId=id;openEntry=null;openVar=versions(r).some(v=>v.k===k)?k:'';serv=defServ(r);checked=new Set();renderRecipe();$('#rs').scrollTop=0;if(push)try{location.hash=id}catch(e){}}
 function closeRecipe(){openId=null;$('#rs').classList.remove('on');closeCook();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}}
 
 /* timers */
@@ -441,7 +444,7 @@ function renderCook(){const r=cur();if(!r)return;const s=r.steps[cookI],m=serv/r
  $('#cook').innerHTML=`<div class="bar"><button class="ib" data-act="cookx" aria-label="Close cook mode">✕</button><span class="t">${esc(r.title)}</span><span class="cn">${serv} ${serv===1?yuS(r):yuP(r)}</span></div>
  <div class="wrap"><div class="cn">Step ${cookI+1} of ${r.steps.length}</div><h2 class="ct">${esc(s.t)}</h2><div class="cx">${stepText(s.x,m,r)}</div>
  ${s.s?`<button class="tm" data-tm="${cookI}">${tmLabel(cookI,s.s)}</button>`:''}
- <div class="cnav"><button class="btn alt" data-act="prev" ${cookI?'':'disabled style="opacity:.4"'}>Back</button><button class="btn" data-act="${cookI<r.steps.length-1?'next':'cookx'}">${cookI<r.steps.length-1?'Next':'Finish'}</button></div></div>`;tmClass()}
+ <div class="cnav"><button class="btn alt" data-act="prev" ${cookI?'':'disabled style="opacity:.4"'}>Back</button><button class="btn" data-act="${cookI<r.steps.length-1?'next':'cookdone'}">${cookI<r.steps.length-1?'Next':'Finish'}</button></div></div>`;tmClass()}
 
 /* filters + avoid */
 function renderFilters(){$('#fsheet').innerHTML=`<div class="bar"><button class="ib" data-act="sx" aria-label="Close">←</button><span class="t">Filters</span><button class="pill" data-act="freset">Reset</button></div>
@@ -486,11 +489,15 @@ function renderPlan(){if(!planWeek)planWeek=weekStart(new Date());const days=[..
  <div class="tot">${inWeek.length?`${inWeek.length} meal${inWeek.length===1?'':'s'} · about ${money(tot)}`:'Nothing planned this week'}</div>${inWeek.length?'<p class="meta dragtip">Hold a meal and drag it to move it to another day.</p>':''}
  ${days.map(d=>{const es=settings.plan.filter(e=>e.date===d);const dt=pd(d);
   return `<div class="day${d===td?' today':''}"><h3>${DOW[dt.getDay()]} <small>${MON[dt.getMonth()]} ${dt.getDate()}${d===td?' · today':''}</small></h3>
-  ${MEALS.map(([m,mn])=>`<div class="meal" data-dday="${d}" data-dmeal="${m}"><h4>${mn}</h4>${es.filter(e=>(e.m||'dinner')===m).map(e=>{const v=entryView(e);if(!v)return '';const c=cost(v);return `<div class="pe" data-eid="${esc(e.id)}"><button class="go" data-popen="${esc(e.id)}">${thumb(v,'thumb')}<span><b>${esc(v.title)}</b><span class="meta">${e.s} ${e.s===1?yuS(v):yuP(v)}${c!=null?' · '+money(c*e.s):''}</span></span></button><button class="x" data-prm="${esc(e.id)}" aria-label="Remove ${esc(v.title)}">✕</button></div>`}).join('')}
+  ${MEALS.map(([m,mn])=>`<div class="meal" data-dday="${d}" data-dmeal="${m}"><h4>${mn}</h4>${es.filter(e=>(e.m||'dinner')===m).map(e=>{const v=entryView(e);if(!v)return '';const c=cost(v);return `<div class="pe${e.done?' done':''}" data-eid="${esc(e.id)}"><button class="go" data-popen="${esc(e.id)}">${thumb(v,'thumb')}<span><b>${esc(v.title)}</b><span class="meta">${e.done?'Cooked · ':''}${e.s} ${e.s===1?yuS(v):yuP(v)}${c!=null?' · '+money(c*e.s):''}</span></span></button><button class="ck" data-pck="${esc(e.id)}" aria-pressed="${!!e.done}" aria-label="${e.done?'Mark not cooked':'Mark cooked'}: ${esc(v.title)}">✓</button><button class="x" data-prm="${esc(e.id)}" aria-label="Remove ${esc(v.title)}">✕</button></div>`}).join('')}
   <button class="addday" data-addday="${d}" data-meal="${m}">+ Add ${m}</button></div>`).join('')}</div>`}).join('')}</div>`}
 function addGroc(e){const v=entryView(e);if(!v)return;const m=e.s/v.serves;
  for(const i of v.ing){if(i.o||i.k==='water')continue;settings.groc.push({id:uid(),k:i.k||null,n:i.n,q:i.q==null?null:i.q*m,u:i.u||'',g:(i.g||0)*m,f:i.f||[],src:e.id})}}
 const MEALS=[['lunch','Lunch'],['dinner','Dinner']];
+function markCooked(){let e=openEntry&&settings.plan.find(x=>x.id===openEntry);
+ if(!e){const td=ymd(new Date());const c=settings.plan.filter(x=>x.r===openId&&!x.done);const past=c.filter(x=>x.date<=td).sort((a,b)=>b.date.localeCompare(a.date));const fut=c.filter(x=>x.date>td).sort((a,b)=>a.date.localeCompare(b.date));e=past[0]||fut[0]}
+ if(!e||e.done)return;e.done=true;saveSettings();renderPlan();if(openId)renderRecipe();const v=entryView(e);
+ toast(`Marked ${v?v.title:'meal'} as cooked`,()=>{e.done=false;saveSettings();renderPlan();if(openId)renderRecipe()})}
 function addToPlan(date,groc,meal){const r=cur();if(!r)return;const e={id:uid(),date,m:meal||'dinner',r:openId,k:openVar||'',s:serv};settings.plan.push(e);if(groc)addGroc(e);saveSettings();renderNav();
  toast(`Added to ${dayLabel(date)} ${meal||'dinner'}${groc?' · ingredients on your grocery list':''}`)}
 function renderPick(){if(!pickWeek)pickWeek=weekStart(new Date());const r=cur();if(!r)return;const td=today();
@@ -560,7 +567,8 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
  if(t.dataset.pmeal){pickGroc=$('#pgroc').checked;pickMeal=t.dataset.pmeal;renderPick();return}
  if(t.dataset.mpick){mm.hidden=true;pickMeal=t.dataset.mpick;pickWeek=weekStart(new Date());renderPick();$('#pick').classList.add('on');$('#pick').scrollTop=0;return}
  if(t.dataset.pday){addToPlan(t.dataset.pday,$('#pgroc').checked,pickMeal);$('#pick').classList.remove('on');return}
- if(t.dataset.popen){const e=settings.plan.find(x=>x.id===t.dataset.popen);if(e){openRecipe(e.r,true,e.k);serv=e.s;renderRecipe()}return}
+ if(t.dataset.popen){const e=settings.plan.find(x=>x.id===t.dataset.popen);if(e){openRecipe(e.r,true,e.k);openEntry=e.id;serv=e.s;renderRecipe()}return}
+ if(t.dataset.pck){const e=settings.plan.find(x=>x.id===t.dataset.pck);if(e){e.done=!e.done;saveSettings();renderPlan()}return}
  if(t.dataset.prm){const before={plan:settings.plan.slice(),groc:settings.groc.slice()};const e=settings.plan.find(x=>x.id===t.dataset.prm);
   settings.plan=settings.plan.filter(x=>x.id!==t.dataset.prm);settings.groc=settings.groc.filter(x=>x.src!==t.dataset.prm);saveSettings();renderPlan();renderNav();
   toast('Removed from '+(e?dayLabel(e.date):'plan'),()=>{settings.plan=before.plan;settings.groc=before.groc;saveSettings();refreshAll();renderNav()});return}
@@ -601,6 +609,8 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
  else if(a==='minus'&&r){serv=Math.max(1,serv-1);renderRecipe()}
  else if(a==='cook')openCook();
  else if(a==='cookx')closeCook();
+ else if(a==='cookdone'){closeCook();markCooked()}
+ else if(a==='cooked-toggle'){const e=settings.plan.find(x=>x.id===openEntry);if(e){e.done=!e.done;saveSettings();renderRecipe();renderPlan()}}
  else if(a==='next'&&r){cookI=Math.min(r.steps.length-1,cookI+1);renderCook()}
  else if(a==='prev'){cookI=Math.max(0,cookI-1);renderCook()}
  else if(a==='photo')$('#file').click();
@@ -670,7 +680,7 @@ let drag=null,swallowClick=false;
 document.addEventListener('click',e=>{if(swallowClick){swallowClick=false;e.stopPropagation();e.preventDefault()}},true);
 (()=>{const pl=$('#plan');
  pl.addEventListener('contextmenu',e=>{if(e.target.closest('.pe'))e.preventDefault()});
- pl.addEventListener('pointerdown',ev=>{const pe=ev.target.closest('.pe');if(!pe||ev.target.closest('.x')||(ev.pointerType==='mouse'&&ev.button!==0))return;
+ pl.addEventListener('pointerdown',ev=>{const pe=ev.target.closest('.pe');if(!pe||ev.target.closest('.x,.ck')||(ev.pointerType==='mouse'&&ev.button!==0))return;
   const st={x:ev.clientX,y:ev.clientY,cx:ev.clientX,cy:ev.clientY,pe,id:pe.dataset.eid,pid:ev.pointerId,on:false};st.timer=setTimeout(()=>start(st),400);drag=st});
  function start(st){if(drag!==st)return;st.on=true;const r=st.pe.getBoundingClientRect();const g=st.pe.cloneNode(true);g.classList.add('ghost');g.removeAttribute('data-eid');
   Object.assign(g.style,{width:r.width+'px',left:r.left+'px',top:r.top+'px'});document.body.appendChild(g);st.g=g;st.dx=st.x-r.left;st.dy=st.y-r.top;
