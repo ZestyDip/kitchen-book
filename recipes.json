@@ -31112,6 +31112,177 @@
 ]
 },
 {
+"id": "easy-homemade-bread",
+"title": "Easy Homemade Bread",
+"cat": "baking",
+"serves": 24,
+"yu": "slices",
+"active": 15,
+"total": 225,
+"icon": "loaf",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "warm water (105\u2013115\u00b0F)",
+"q": 2,
+"u": "cup",
+"g": 474,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "active dry yeast",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "yeast",
+"f": []
+},
+{
+"n": "honey or sugar (85 g honey or 50 g sugar)",
+"q": 0.25,
+"u": "cup",
+"g": 85,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 2,
+"u": "tsp",
+"g": 12,
+"k": "salt",
+"f": []
+},
+{
+"n": "oil (canola or vegetable)",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "canola_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "all-purpose or bread flour, plus up to 1\u00bd cups more as needed (500\u2013688 g total)",
+"q": 4,
+"u": "cup",
+"g": 594,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Proof the yeast",
+"x": "In a large bowl or stand mixer, combine {0}, {1} and a pinch of the honey or sugar. Rest 5\u201310 minutes until foamy and bubbly. If it doesn't foam, the yeast is dead; start over with fresh yeast.",
+"s": 450
+},
+{
+"t": "Start the dough",
+"x": "Add the rest of {2}, {3}, {4} and 3 cups of the {5}. Mix to combine.",
+"s": 0
+},
+{
+"t": "Add more flour",
+"x": "Mix in another cup of flour. With the mixer running, add more flour \u00bd cup at a time until the dough pulls away from the sides of the bowl. It should be smooth and elastic and slightly tacky to a clean finger, but not overly sticky. Add a little more flour if needed.",
+"s": 0
+},
+{
+"t": "Knead",
+"x": "Mix 4\u20135 minutes on medium speed, or knead by hand on a lightly floured surface for 5\u20138 minutes.",
+"s": 270
+},
+{
+"t": "First rise",
+"x": "Grease a large bowl with oil or cooking spray, add the dough and turn to coat. Cover with a dish towel or plastic wrap and let rise in a warm place until doubled, about 1\u00bd hours.",
+"s": 5400
+},
+{
+"t": "Prep the pans",
+"x": "Spray two 9\u00d75-inch loaf pans generously on all sides with cooking spray. Lining the bottoms with a small piece of parchment is optional.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Punch the dough down well to remove air bubbles and divide in half. Shape each half into a long log and place in the pans.",
+"s": 0
+},
+{
+"t": "Second rise",
+"x": "Cover with a light, dry dish towel (or two sheets of plastic wrap sprayed with cooking spray, laid gently on top). Let rise 45 minutes to 1 hour, until about 1 inch above the pans. Gently remove the covering.",
+"s": 3000
+},
+{
+"t": "Bake",
+"x": "Heat the oven to 350\u00b0F. Bake 30\u201333 minutes, until golden brown on top and a loaf sounds hollow when tapped.",
+"s": 1860
+},
+{
+"t": "Cool",
+"x": "Turn the loaves out onto a wire rack, brush the tops with butter and cool at least 10 minutes before slicing.",
+"s": 600
+},
+{
+"t": "Store",
+"x": "Once cool, keep in an airtight container or bag 2\u20133 days at room temperature, or up to 5 days in the fridge.",
+"s": 0
+}
+],
+"notes": "Flour: bread flour or all-purpose both work with no changes; bread flour gives a slightly chewier loaf. Whole wheat flour can't be swapped cup for cup. Yeast: for instant or rapid-rise yeast, skip the proofing and add the yeast with the flour in step 2; rises will be much faster. Quick rise: heat the oven to 180\u00b0F, turn it off, and let the covered bowl rise inside with the door slightly open until doubled. Make ahead: make the dough through kneading, refrigerate in an airtight container up to 1 day, bring to room temperature, then punch down and shape. Freeze dough: shape into freezer-safe or disposable loaf pans before the second rise, wrap tightly in a double layer of foil and freeze up to 3 months; thaw and finish the second rise at room temperature (about 5 hours), then bake. Freeze baked bread: cool completely, bag each loaf and freeze up to 3 months; thaw on the counter or overnight in the fridge. Bread machine: you may want to halve the recipe for 1 loaf, depending on your machine.",
+"nut": {
+"kcal": 112.389,
+"prot": 2.711,
+"fat": 1.443,
+"sfa": 0.179,
+"mufa": 0.862,
+"pufa": 0.257,
+"n3": 0.017,
+"n6": 0.245,
+"chol": 0.0,
+"carb": 21.957,
+"fib": 0.776,
+"sug": 2.975,
+"na": 194.618,
+"k": 31.945,
+"ca": 4.157,
+"fe": 1.163,
+"mg": 5.723,
+"p": 29.26,
+"zn": 0.211,
+"vA": 0.0,
+"vC": 0.019,
+"vD": 0.0,
+"vE": 0.178,
+"vK": 0.074,
+"b1": 0.237,
+"b2": 0.138,
+"b3": 1.615,
+"b6": 0.016,
+"fol": 54.138,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/bread-recipe/",
+"default": 24,
+"cz": [
+"american"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

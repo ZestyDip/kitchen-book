@@ -90,6 +90,7 @@ PRICES = {
  "sour_cream":    ("sour cream","Dairy & eggs","16 oz",454,1.98),
  "cornmeal":      ("yellow cornmeal","Baking","24 oz",680,2.48),
  "kosher_salt":   ("kosher salt","Spices","3 lb box",1361,3.98),
+ "canola_oil":    ("canola oil","Oils, vinegar & sauces","48 fl oz",1300,4.48),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
