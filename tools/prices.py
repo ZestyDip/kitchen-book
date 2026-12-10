@@ -229,7 +229,7 @@ PRICES = {
  "herbs_mixed":   ("fresh herbs (tarragon, parsley, chives, cilantro)","Produce","bunch",60,0.98),
  "rosemary":      ("fresh rosemary","Produce","0.75 oz",21,1.98),
  "oregano_fresh": ("fresh oregano","Produce","0.75 oz",21,1.98),
- "spinach":       ("baby spinach","Produce","10 oz",284,2.98),
+ "spinach":       ("baby spinach","Produce","5 oz bag",142,2.48),
  "cherry_tomatoes":("cherry tomatoes","Produce","10 oz",284,2.97),
  "zucchini":      ("zucchini","Produce","1 lb",454,1.48),
  "bell_pepper":   ("bell peppers","Produce","1 pepper",150,1.18),

@@ -177,6 +177,7 @@ main{padding-bottom:110px}
 .day h3 small{font-family:"Nunito Sans",sans-serif;color:var(--mut);font-size:13px;font-weight:700}
 .day.today h3{color:var(--acc)}
 .pe{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;margin-bottom:8px}
+.gi .buy{display:block;font-style:normal;font-weight:800;font-size:14px;color:var(--acc);margin-top:2px}
 .pe .ck{flex:none;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);color:var(--mut);font-weight:900;font-size:16px;display:grid;place-items:center}
 .pe .ck[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg,#fff)}
 .pe.done .go{opacity:.45}
@@ -517,13 +518,20 @@ function gAmount(g){const by={};let grams=0;for(const it of g.items){grams+=it.g
  if((g.items[0].k==='lemon_juice'||g.items[0].k==='lime_juice')&&grams){const lm=g.items[0].k==='lime_juice';const n=Math.max(1,Math.ceil(grams/(lm?30:45)));return n+(lm?' lime':' lemon')+(n>1?'s':'')}
  const k0=g.items[0].k;if(k0==='garlic')return parts.map(x=>/^[\d⅛¼⅓⅜½⅝⅔¾⅞]+$/.test(x)?x+(x==='1'?' clove':' cloves'):x).join(' + ');if(k0==='rice_cooked'&&parts.length)return parts.join(' + ')+' cooked';
  return parts.join(' + ')}
+function gBuy(g){if(!g.key.startsWith('k:'))return '';const it=PR.items[g.key.slice(2)];if(!it||!it.g||!it.p||it.a==='Make ahead')return '';
+ const tot=g.items.reduce((s,x)=>s+(+x.g||0),0);if(!tot)return '';const n=Math.max(1,Math.ceil(tot/it.g-0.05));
+ const p=it.p.replace(/\s*\(.*\)$/,'');let m;
+ if(/^each$/i.test(p))return `Buy ${n}`;if(/^dozen/i.test(p))return `Buy ${n} dozen`;
+ if(/^bunch$/i.test(p))return `Buy ${n} ${n>1?'bunches':'bunch'}`;
+ if((m=p.match(/^1 ([a-z]+)$/i))&&!/^(lb|oz|kg|pint|gallon)$/i.test(m[1])){const w=m[1];return `Buy ${n} ${n>1?w.replace(/(ch|sh|s)$/,'$1e')+'s':w}`}
+ return `Buy ${n} × ${p}`}
 function renderGroc(){const all=gGroups();const gs=all.filter(g=>!inPantry(g.key));const have=all.filter(g=>inPantry(g.key));const order=PR.aisles&&PR.aisles.length?PR.aisles:['Other'];
  const aisles=[...new Set([...order,...gs.map(g=>g.aisle)])].filter(a=>gs.some(g=>g.aisle===a));
  $('#groc').innerHTML=`<div class="bar"><span class="t" style="padding-left:6px">Groceries</span>${gs.length?`<button class="pill" data-act="gclear">${clearArm?'Tap again to clear':'Clear all'}</button>`:''}</div>
  <div class="wrap"><form class="add" id="gaddf" style="margin-top:14px"><input id="gaddi" placeholder="Add an item, e.g. paper towels" maxlength="60" aria-label="Grocery item"><button class="btn">Add</button></form>
  ${gs.length?aisles.map(a=>`<div class="aisle"><h3>${esc(a)}</h3>${gs.filter(g=>g.aisle===a).sort((x,y)=>x.name.localeCompare(y.name)).map(g=>{const am=gAmount(g);
   const from=[...new Set(g.items.map(it=>{if(it.r)return it.r;const e=settings.plan.find(p=>p.id===it.src);const v=e&&entryView(e);return v?v.title:''}).filter(Boolean))];
-  return `<button class="gi" data-gk="${esc(g.key)}"><span class="bx" aria-hidden="true"></span><span class="tx"><b>${esc(g.name)}</b>${am?` · <span class="q">${esc(am)}</span>`:''}${from.length?`<small>${esc(from.join(', '))}</small>`:''}</span></button>`}).join('')}</div>`).join('')
+  return `<button class="gi" data-gk="${esc(g.key)}"><span class="bx" aria-hidden="true"></span><span class="tx"><b>${esc(g.name)}</b>${am?` · <span class="q">${esc(am)}</span>`:''}${gBuy(g)?`<em class="buy">${esc(gBuy(g))}</em>`:''}${from.length?`<small>${esc(from.join(', '))}</small>`:''}</span></button>`}).join('')}</div>`).join('')
  :`<div class="empty"><div class="ill">${ico('list')}</div>${have.length?'Nothing to buy. Everything is already in your pantry.':'Your list is empty.'} Add a recipe to your meal plan and its ingredients land here.</div>`}
  ${have.length?`<details class="full" style="margin-top:18px"><summary>Already in your pantry (${have.length})</summary>${have.sort((x,y)=>x.name.localeCompare(y.name)).map(g=>{const am=gAmount(g);return `<button class="gi" data-gk="${esc(g.key)}"><span class="bx" aria-hidden="true"></span><span class="tx"><b>${esc(g.name)}</b>${am?` · <span class="q">${esc(am)}</span>`:''}<small>In your pantry, so it's not on your list</small></span></button>`}).join('')}</details>`:''}
  <p class="meta" style="margin-top:22px">Tap an item to check it off. It disappears from the list.</p>
