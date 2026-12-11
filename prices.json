@@ -213,6 +213,13 @@
 "g": 454,
 "usd": 3.98
 },
+"bottarga": {
+"n": "mullet bottarga",
+"a": "Meat & seafood",
+"p": "2.8 oz",
+"g": 80,
+"usd": 24.0
+},
 "bread": {
 "n": "Italian or French bread",
 "a": "Bakery",
@@ -656,6 +663,13 @@
 "g": 2268,
 "usd": 2.74
 },
+"fregola": {
+"n": "fregola (Sardinian toasted pasta)",
+"a": "Grains, beans & pasta",
+"p": "17.6 oz",
+"g": 500,
+"usd": 5.98
+},
 "gaeta_olives": {
 "n": "Gaeta olives",
 "a": "Canned & jarred",
@@ -831,6 +845,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 9.98
+},
+"lamb_shank": {
+"n": "lamb shanks",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 8.98
 },
 "langoustine": {
 "n": "langoustines (seafood counter)",
@@ -1127,6 +1148,13 @@
 "g": 454,
 "usd": 1.48
 },
+"pearl_couscous": {
+"n": "pearl (Israeli) couscous",
+"a": "Grains, beans & pasta",
+"p": "8.8 oz",
+"g": 250,
+"usd": 2.98
+},
 "peas_frozen": {
 "n": "frozen peas",
 "a": "Frozen",
@@ -1358,6 +1386,20 @@
 "p": "15 oz tub",
 "g": 425,
 "usd": 3.48
+},
+"ricotta_salata": {
+"n": "ricotta salata",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 6.98
+},
+"rigatoni": {
+"n": "rigatoni",
+"a": "Grains, beans & pasta",
+"p": "16 oz box",
+"g": 454,
+"usd": 1.18
 },
 "roasted_red_peppers": {
 "n": "roasted red peppers (jar)",

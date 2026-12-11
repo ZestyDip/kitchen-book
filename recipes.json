@@ -31551,6 +31551,1012 @@
 ]
 },
 {
+"id": "spaghetti-alla-bottarga",
+"title": "Spaghetti alla Bottarga",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 30,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 152,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "mullet bottarga, grated",
+"q": 1.5,
+"u": "oz",
+"g": 43,
+"k": "bottarga",
+"f": [
+"fish"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, add salt and let it come back to a full boil. Add {1} and cook until very al dente.",
+"s": 0
+},
+{
+"t": "Garlic",
+"x": "Warm {2} in a large skillet over medium heat. Add {3} and cook, stirring often, for 2 minutes.",
+"s": 120
+},
+{
+"t": "Bottarga",
+"x": "Add two-thirds of {4} and {5} and a few tablespoons of the pasta water. Cook, stirring gently, for 2 minutes.",
+"s": 120
+},
+{
+"t": "Toss",
+"x": "Reserve 1 cup of pasta water, then drain the pasta and add it to the skillet. Raise the heat to medium-high and cook 2\u20133 minutes, tossing and adding pasta water as needed for the texture you want.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Top with the rest of the bottarga and parsley, season with salt and pepper and serve.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 685.925,
+"prot": 18.07,
+"fat": 29.783,
+"sfa": 4.287,
+"mufa": 20.322,
+"pufa": 3.758,
+"n3": 0.454,
+"n6": 3.309,
+"chol": 9.137,
+"carb": 85.856,
+"fib": 3.787,
+"sug": 3.113,
+"na": 791.595,
+"k": 338.725,
+"ca": 57.175,
+"fe": 4.652,
+"mg": 69.832,
+"p": 246.075,
+"zn": 1.906,
+"vA": 17.078,
+"vC": 5.452,
+"vD": 0.183,
+"vE": 4.397,
+"vK": 79.14,
+"b1": 1.025,
+"b2": 0.498,
+"b3": 10.371,
+"b6": 0.202,
+"fol": 276.137,
+"b12": 0.097
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "fregola-con-le-vongole",
+"title": "Fregola con le Vongole",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 50,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 153,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "clams",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "clams",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fregola (see page 201)",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "fregola",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "whole canned peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "fresh parsley, finely chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Purge the clams",
+"x": "Put {0} in a large bowl, cover with cold water and stir in 4 handfuls of salt. Soak 2 hours to get rid of the sand.",
+"s": 7200
+},
+{
+"t": "Rinse",
+"x": "Drain the clams, rinse them and set aside.",
+"s": 0
+},
+{
+"t": "Garlic",
+"x": "Warm 2 tablespoons of {2} in a large, deep skillet over medium-low heat. Add {3} and cook 2 minutes.",
+"s": 120
+},
+{
+"t": "Steam the clams",
+"x": "Add the clams, cover and cook until most have opened, about 5 minutes. Throw out any that stay closed. Drain the clams, keeping the liquid they release. Strain the liquid and set it and the clams aside.",
+"s": 300
+},
+{
+"t": "Toast the fregola",
+"x": "Warm the rest of the olive oil in the pan over medium heat. Add {4} and cook, stirring constantly, for 2 minutes.",
+"s": 120
+},
+{
+"t": "Simmer",
+"x": "Add {5} and the reserved clam liquid and cook for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Finish",
+"x": "Take half of the clams out of their shells. Add them and the clams still in their shells to the pan, season with salt and pepper and stir. Garnish with {6} and serve.",
+"s": 0
+}
+],
+"notes": "Homemade fregola: p. 201.",
+"nut": {
+"kcal": 630.618,
+"prot": 19.567,
+"fat": 29.079,
+"sfa": 4.057,
+"mufa": 19.949,
+"pufa": 3.574,
+"n3": 0.312,
+"n6": 3.222,
+"chol": 13.5,
+"carb": 73.712,
+"fib": 4.934,
+"sug": 7.308,
+"na": 812.048,
+"k": 553.087,
+"ca": 80.732,
+"fe": 5.245,
+"mg": 69.022,
+"p": 287.942,
+"zn": 2.105,
+"vA": 84.353,
+"vC": 12.337,
+"vD": 0.0,
+"vE": 5.545,
+"vK": 40.066,
+"b1": 0.917,
+"b2": 0.489,
+"b3": 8.313,
+"b6": 0.327,
+"fol": 220.377,
+"b12": 5.085
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "clams",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "clams",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "pearl (Israeli) couscous",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "pearl_couscous",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "whole canned peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "fresh parsley, finely chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Purge the clams",
+"x": "Put {0} in a large bowl, cover with cold water and stir in 4 handfuls of salt. Soak 2 hours to get rid of the sand.",
+"s": 7200
+},
+{
+"t": "Rinse",
+"x": "Drain the clams, rinse them and set aside.",
+"s": 0
+},
+{
+"t": "Garlic",
+"x": "Warm 2 tablespoons of {2} in a large, deep skillet over medium-low heat. Add {3} and cook 2 minutes.",
+"s": 120
+},
+{
+"t": "Steam the clams",
+"x": "Add the clams, cover and cook until most have opened, about 5 minutes. Throw out any that stay closed. Drain the clams, keeping the liquid they release. Strain the liquid and set it and the clams aside.",
+"s": 300
+},
+{
+"t": "Toast the fregola",
+"x": "Warm the rest of the olive oil in the pan over medium heat. Add {4} and cook, stirring constantly, for 2 minutes.",
+"s": 120
+},
+{
+"t": "Simmer",
+"x": "Add {5} and the reserved clam liquid and cook for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Finish",
+"x": "Take half of the clams out of their shells. Add them and the clams still in their shells to the pan, season with salt and pepper and stir. Garnish with {6} and serve.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 630.618,
+"prot": 19.567,
+"fat": 29.079,
+"sfa": 4.057,
+"mufa": 19.949,
+"pufa": 3.574,
+"n3": 0.312,
+"n6": 3.222,
+"chol": 13.5,
+"carb": 73.712,
+"fib": 4.934,
+"sug": 7.308,
+"na": 812.048,
+"k": 553.087,
+"ca": 80.732,
+"fe": 5.245,
+"mg": 69.022,
+"p": 287.942,
+"zn": 2.105,
+"vA": 84.353,
+"vC": 12.337,
+"vD": 0.0,
+"vE": 5.545,
+"vK": 40.066,
+"b1": 0.917,
+"b2": 0.489,
+"b3": 8.313,
+"b6": 0.327,
+"fol": 220.377,
+"b12": 5.085
+},
+"notes": "Pearl couscous in place of fregola. Homemade fregola: p. 201."
+}
+]
+},
+{
+"id": "pasta-alla-norma",
+"title": "Pasta alla Norma",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 120,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 156,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "large eggplants, cut into chunks",
+"q": 2,
+"u": "",
+"g": 900,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "coarse kosher salt",
+"q": 0.5,
+"u": "cup",
+"g": 4,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "tomatoes",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "tomato",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 4,
+"u": "tbsp",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, halved",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "rigatoni",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "rigatoni",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "coarsely grated ricotta salata cheese, for garnish",
+"q": 0.5,
+"u": "cup",
+"g": 50,
+"k": "ricotta_salata",
+"f": [
+"dairy"
+]
+},
+{
+"n": "handful of fresh basil, torn, for garnish",
+"q": 1,
+"u": "",
+"g": 8,
+"k": "basil",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Salt the eggplant",
+"x": "Put {0} in a colander and toss with {1}. Fill a large saucepan with water and set it on top of the eggplant to weigh it down. Let drain for 1 hour.",
+"s": 3600
+},
+{
+"t": "Dry",
+"x": "Rinse the eggplant and squeeze out as much water as you can. Spread it on kitchen towels to dry.",
+"s": 0
+},
+{
+"t": "Peel the tomatoes",
+"x": "Bring a large saucepan of water to a boil. Add {2} and cook 1 minute. Take them out, peel them and remove the seeds. Chop the flesh and set aside.",
+"s": 60
+},
+{
+"t": "Garlic",
+"x": "Warm 2 tablespoons of {3} in a medium saucepan over medium heat. Add {4} and cook, stirring often, for 2 minutes.",
+"s": 120
+},
+{
+"t": "Sauce",
+"x": "Take out the garlic and throw it away. Add the tomatoes, season with salt and pepper and cook until the sauce starts to thicken, 20\u201330 minutes.",
+"s": 1500
+},
+{
+"t": "Fry the eggplant",
+"x": "Warm the rest of the olive oil in a large skillet over medium-high heat. Add the eggplant and cook, stirring now and then, until golden brown, 5\u20137 minutes. Drain on a paper towel\u2013lined plate.",
+"s": 360
+},
+{
+"t": "Combine",
+"x": "Add the eggplant to the sauce and cook a few minutes, stirring occasionally.",
+"s": 180
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, add salt and let it come back to a full boil. Add {6} and cook until very al dente. Drain, add to the sauce and cook 2\u20133 minutes, tossing to combine.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Garnish with {7} and {8} and serve.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 672.192,
+"prot": 20.888,
+"fat": 18.739,
+"sfa": 4.18,
+"mufa": 10.738,
+"pufa": 2.499,
+"n3": 0.188,
+"n6": 2.315,
+"chol": 11.125,
+"carb": 108.032,
+"fib": 13.151,
+"sug": 17.361,
+"na": 940.785,
+"k": 1322.705,
+"ca": 133.898,
+"fe": 5.115,
+"mg": 120.46,
+"p": 367.327,
+"zn": 2.724,
+"vA": 118.39,
+"vC": 36.607,
+"vD": 0.05,
+"vE": 4.007,
+"vK": 42.54,
+"b1": 1.212,
+"b2": 0.697,
+"b3": 11.121,
+"b6": 0.585,
+"fol": 357.89,
+"b12": 0.211
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "large eggplants, cut into chunks",
+"q": 2,
+"u": "",
+"g": 900,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "coarse kosher salt",
+"q": 0.5,
+"u": "cup",
+"g": 4,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "tomatoes",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "tomato",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 4,
+"u": "tbsp",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, halved",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "rigatoni",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "rigatoni",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "crumbled feta cheese, for garnish",
+"q": 0.5,
+"u": "cup",
+"g": 75,
+"k": "feta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "handful of fresh basil, torn, for garnish",
+"q": 1,
+"u": "",
+"g": 8,
+"k": "basil",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Salt the eggplant",
+"x": "Put {0} in a colander and toss with {1}. Fill a large saucepan with water and set it on top of the eggplant to weigh it down. Let drain for 1 hour.",
+"s": 3600
+},
+{
+"t": "Dry",
+"x": "Rinse the eggplant and squeeze out as much water as you can. Spread it on kitchen towels to dry.",
+"s": 0
+},
+{
+"t": "Peel the tomatoes",
+"x": "Bring a large saucepan of water to a boil. Add {2} and cook 1 minute. Take them out, peel them and remove the seeds. Chop the flesh and set aside.",
+"s": 60
+},
+{
+"t": "Garlic",
+"x": "Warm 2 tablespoons of {3} in a medium saucepan over medium heat. Add {4} and cook, stirring often, for 2 minutes.",
+"s": 120
+},
+{
+"t": "Sauce",
+"x": "Take out the garlic and throw it away. Add the tomatoes, season with salt and pepper and cook until the sauce starts to thicken, 20\u201330 minutes.",
+"s": 1500
+},
+{
+"t": "Fry the eggplant",
+"x": "Warm the rest of the olive oil in a large skillet over medium-high heat. Add the eggplant and cook, stirring now and then, until golden brown, 5\u20137 minutes. Drain on a paper towel\u2013lined plate.",
+"s": 360
+},
+{
+"t": "Combine",
+"x": "Add the eggplant to the sauce and cook a few minutes, stirring occasionally.",
+"s": 180
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, add salt and let it come back to a full boil. Add {6} and cook until very al dente. Drain, add to the sauce and cook 2\u20133 minutes, tossing to combine.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Garnish with {7} and {8} and serve.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 688.755,
+"prot": 21.775,
+"fat": 20.07,
+"sfa": 5.112,
+"mufa": 11.025,
+"pufa": 2.537,
+"n3": 0.205,
+"n6": 2.334,
+"chol": 16.688,
+"carb": 108.276,
+"fib": 13.151,
+"sug": 17.617,
+"na": 1012.035,
+"k": 1326.58,
+"ca": 164.71,
+"fe": 5.156,
+"mg": 121.648,
+"p": 388.39,
+"zn": 2.905,
+"vA": 126.203,
+"vC": 36.607,
+"vD": 0.075,
+"vE": 4.019,
+"vK": 42.652,
+"b1": 1.221,
+"b2": 0.749,
+"b3": 11.183,
+"b6": 0.612,
+"fol": 359.89,
+"b12": 0.317
+},
+"notes": "Feta in place of ricotta salata."
+}
+]
+},
+{
+"id": "lamb-shanks-pomegranate",
+"title": "Lamb Shanks with Pomegranate Sauce",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 150,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 157,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lamb shanks (about 1 lb each)",
+"q": 4,
+"u": "",
+"g": 1814,
+"k": "lamb_shank",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "avocado oil",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large onion, sliced",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, smashed",
+"q": 6,
+"u": "",
+"g": 18,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cinnamon",
+"q": 1,
+"u": "tsp",
+"g": 2.6,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "coriander",
+"q": 1,
+"u": "tsp",
+"g": 1.8,
+"k": "coriander",
+"f": []
+},
+{
+"n": "ground ginger",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "ginger_ground",
+"f": []
+},
+{
+"n": "cumin",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "cumin",
+"f": []
+},
+{
+"n": "juniper berries",
+"q": 24,
+"u": "",
+"g": 3,
+"k": "juniper",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "beef stock (in place of the wine)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "beef stock (see page 484)",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "pomegranate juice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "pomegranate_juice",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Season",
+"x": "Heat the oven to 350\u00b0F. Season {0} with salt and pepper.",
+"s": 0
+},
+{
+"t": "Brown",
+"x": "Warm {2} in a Dutch oven over medium-high heat. Brown the shanks on all sides, standing them on their edges to brown those too.",
+"s": 0
+},
+{
+"t": "Aromatics",
+"x": "Take the shanks out and set aside. Add {3} and {4}, lower the heat to medium and cook, stirring often, until the onion softens slightly, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Build the sauce",
+"x": "Add {5}, {6}, {7}, {8}, {9}, {10}, {11} and {12}. Cook, stirring constantly, for 5 minutes.",
+"s": 300
+},
+{
+"t": "Braise",
+"x": "Put the shanks back in the pot, cover and move to the oven. Roast for 2 hours, checking every 30 minutes and turning the shanks over in the sauce each time.",
+"s": 5400
+},
+{
+"t": "Pomegranate",
+"x": "After about 1\u00bd hours, stir in {13}. Cook 30 minutes more, until the meat is very tender and nearly falling off the bone.",
+"s": 1800
+},
+{
+"t": "Serve",
+"x": "The sauce will be thick and concentrated; thin it with a little water if you like. Spoon it over the shanks and serve with rice or couscous.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses 1 cup sweet red wine in step 3. Homemade beef stock: p. 484.",
+"nut": {
+"kcal": 543.103,
+"prot": 47.934,
+"fat": 31.268,
+"sfa": 10.998,
+"mufa": 14.976,
+"pufa": 2.85,
+"n3": 0.411,
+"n6": 2.323,
+"chol": 153.0,
+"carb": 16.158,
+"fib": 1.928,
+"sug": 10.254,
+"na": 1170.738,
+"k": 1050.776,
+"ca": 73.677,
+"fe": 5.216,
+"mg": 75.514,
+"p": 491.815,
+"zn": 9.068,
+"vA": 6.705,
+"vC": 6.149,
+"vD": 0.225,
+"vE": 2.052,
+"vK": 16.94,
+"b1": 0.32,
+"b2": 0.627,
+"b3": 15.113,
+"b6": 0.523,
+"fol": 71.466,
+"b12": 5.805
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

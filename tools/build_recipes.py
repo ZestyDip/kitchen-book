@@ -237,7 +237,7 @@ F = {
 }
 
 # ---------- keys that copy another key's nutrition, and homemade "make ahead" items computed from their parts
-for _k,_src in {"canola_oil":"avocado_oil","kosher_salt":"salt","pumpkin_pie_spice":"cinnamon","coconut_sugar":"sugar","juniper":"black_pepper","tomino":"pecorino","anelletti":"pasta_short","smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
+for _k,_src in {"bottarga":"anchovies","fregola":"spaghetti","pearl_couscous":"spaghetti","rigatoni":"spaghetti","ricotta_salata":"feta","lamb_shank":"lamb","canola_oil":"avocado_oil","kosher_salt":"salt","pumpkin_pie_spice":"cinnamon","coconut_sugar":"sugar","juniper":"black_pepper","tomino":"pecorino","anelletti":"pasta_short","smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
     T.setdefault(_k,T[_src]); F.setdefault(_k,F.get(_src,[]))
 F.update({"sour_cream":["dairy"],"cornmeal":["grain"],"pork_sausage":["meat"]})
 from prices import COMPOSITE as _COMP
@@ -2491,6 +2491,84 @@ add("pumpkin-cream-cheese-muffins","Pumpkin Cream Cheese Muffins","desserts",18,
  notes="Store in an airtight container in the fridge for 3–5 days. Freeze in a freezer-safe bag or container for up to 3 months.",
  med=False,default=18,yu="muffins",src="Tastes Better from Scratch",url="https://tastesbetterfromscratch.com/pumpkin-cream-cheese-muffins/")
 
+add("spaghetti-alla-bottarga","Spaghetti alla Bottarga","entrees",4,10,30,"pot",[
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("spaghetti",1,"lb",454,"spaghetti"),
+ I("extra-virgin olive oil",0.5,"cup",108,"olive_oil"),
+ I("garlic cloves",2,"",6,"garlic"),
+ I("mullet bottarga, grated",1.5,"oz",43,"bottarga"),
+ I("chopped fresh parsley",0.25,"cup",15,"parsley")],[
+ ("Cook the pasta","Bring a large saucepan of water to a boil, add salt and let it come back to a full boil. Add {1} and cook until very al dente.",0),
+ ("Garlic","Warm {2} in a large skillet over medium heat. Add {3} and cook, stirring often, for 2 minutes.",120),
+ ("Bottarga","Add two-thirds of {4} and {5} and a few tablespoons of the pasta water. Cook, stirring gently, for 2 minutes.",120),
+ ("Toss","Reserve 1 cup of pasta water, then drain the pasta and add it to the skillet. Raise the heat to medium-high and cook 2–3 minutes, tossing and adding pasta water as needed for the texture you want.",150),
+ ("Serve","Top with the rest of the bottarga and parsley, season with salt and pepper and serve.",0)],
+ src="The Encyclopedia of Mediterranean",page=152)
+
+add("fregola-con-le-vongole","Fregola con le Vongole","entrees",4,30,50,"pot",[
+ I("clams",2,"lb",907,"clams",ng=180),
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("extra-virgin olive oil",0.5,"cup",108,"olive_oil"),
+ I("garlic clove",1,"",3,"garlic"),
+ I("fregola (see page 201)",0.75,"lb",340,"fregola"),
+ I("whole canned peeled tomatoes, crushed",1,"lb",454,"whole_tomatoes"),
+ I("fresh parsley, finely chopped, for garnish",None,"",5,"parsley")],[
+ ("Purge the clams","Put {0} in a large bowl, cover with cold water and stir in 4 handfuls of salt. Soak 2 hours to get rid of the sand.",7200),
+ ("Rinse","Drain the clams, rinse them and set aside.",0),
+ ("Garlic","Warm 2 tablespoons of {2} in a large, deep skillet over medium-low heat. Add {3} and cook 2 minutes.",120),
+ ("Steam the clams","Add the clams, cover and cook until most have opened, about 5 minutes. Throw out any that stay closed. Drain the clams, keeping the liquid they release. Strain the liquid and set it and the clams aside.",300),
+ ("Toast the fregola","Warm the rest of the olive oil in the pan over medium heat. Add {4} and cook, stirring constantly, for 2 minutes.",120),
+ ("Simmer","Add {5} and the reserved clam liquid and cook for 20 minutes.",1200),
+ ("Finish","Take half of the clams out of their shells. Add them and the clams still in their shells to the pan, season with salt and pepper and stir. Garnish with {6} and serve.",0)],
+ notes="Homemade fregola: p. 201.",
+ src="The Encyclopedia of Mediterranean",page=153)
+
+add("pasta-alla-norma","Pasta alla Norma","entrees",4,30,120,"pot",[
+ I("large eggplants, cut into chunks",2,"",900,"eggplant"),
+ I("coarse kosher salt",0.5,"cup",4,"kosher_salt"),
+ I("tomatoes",2,"lb",907,"tomato"),
+ I("extra-virgin olive oil",4,"tbsp",54,"olive_oil"),
+ I("garlic clove, halved",1,"",3,"garlic"),
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("rigatoni",1,"lb",454,"rigatoni"),
+ I("coarsely grated ricotta salata cheese, for garnish",0.5,"cup",50,"ricotta_salata"),
+ I("handful of fresh basil, torn, for garnish",1,"",8,"basil")],[
+ ("Salt the eggplant","Put {0} in a colander and toss with {1}. Fill a large saucepan with water and set it on top of the eggplant to weigh it down. Let drain for 1 hour.",3600),
+ ("Dry","Rinse the eggplant and squeeze out as much water as you can. Spread it on kitchen towels to dry.",0),
+ ("Peel the tomatoes","Bring a large saucepan of water to a boil. Add {2} and cook 1 minute. Take them out, peel them and remove the seeds. Chop the flesh and set aside.",60),
+ ("Garlic","Warm 2 tablespoons of {3} in a medium saucepan over medium heat. Add {4} and cook, stirring often, for 2 minutes.",120),
+ ("Sauce","Take out the garlic and throw it away. Add the tomatoes, season with salt and pepper and cook until the sauce starts to thicken, 20–30 minutes.",1500),
+ ("Fry the eggplant","Warm the rest of the olive oil in a large skillet over medium-high heat. Add the eggplant and cook, stirring now and then, until golden brown, 5–7 minutes. Drain on a paper towel–lined plate.",360),
+ ("Combine","Add the eggplant to the sauce and cook a few minutes, stirring occasionally.",180),
+ ("Cook the pasta","Bring a large saucepan of water to a boil, add salt and let it come back to a full boil. Add {6} and cook until very al dente. Drain, add to the sauce and cook 2–3 minutes, tossing to combine.",150),
+ ("Serve","Garnish with {7} and {8} and serve.",0)],
+ src="The Encyclopedia of Mediterranean",page=156)
+
+add("lamb-shanks-pomegranate","Lamb Shanks with Pomegranate Sauce","entrees",4,30,150,"pot",[
+ I("lamb shanks (about 1 lb each)",4,"",1814,"lamb_shank",ng=900),
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("avocado oil",2,"tbsp",28,"avocado_oil"),
+ I("large onion, sliced",1,"",150,"onion"),
+ I("garlic cloves, smashed",6,"",18,"garlic"),
+ I("cinnamon",1,"tsp",2.6,"cinnamon"),
+ I("coriander",1,"tsp",1.8,"coriander"),
+ I("ground ginger",0.5,"tsp",0.9,"ginger_ground"),
+ I("cumin",1,"tsp",2,"cumin"),
+ I("juniper berries",24,"",3,"juniper"),
+ I("tomato paste",2,"tbsp",32,"tomato_paste"),
+ I("beef stock (in place of the wine)",1,"cup",240,"beef_broth"),
+ I("beef stock (see page 484)",2,"cup",480,"beef_broth"),
+ I("pomegranate juice",1,"cup",240,"pomegranate_juice")],[
+ ("Season","Heat the oven to 350°F. Season {0} with salt and pepper.",0),
+ ("Brown","Warm {2} in a Dutch oven over medium-high heat. Brown the shanks on all sides, standing them on their edges to brown those too.",0),
+ ("Aromatics","Take the shanks out and set aside. Add {3} and {4}, lower the heat to medium and cook, stirring often, until the onion softens slightly, about 5 minutes.",300),
+ ("Build the sauce","Add {5}, {6}, {7}, {8}, {9}, {10}, {11} and {12}. Cook, stirring constantly, for 5 minutes.",300),
+ ("Braise","Put the shanks back in the pot, cover and move to the oven. Roast for 2 hours, checking every 30 minutes and turning the shanks over in the sauce each time.",5400),
+ ("Pomegranate","After about 1½ hours, stir in {13}. Cook 30 minutes more, until the meat is very tender and nearly falling off the bone.",1800),
+ ("Serve","The sauce will be thick and concentrated; thin it with a little water if you like. Spoon it over the shanks and serve with rice or couscous.",0)],
+ notes="Made without wine: the book uses 1 cup sweet red wine in step 3. Homemade beef stock: p. 484.",
+ src="The Encyclopedia of Mediterranean",page=157)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -2530,6 +2608,10 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"fregola-con-le-vongole":[
+ dict(k="easy",label="Easy",repl={4:I("pearl (Israeli) couscous",0.75,"lb",340,"pearl_couscous")},steps={},notes="Pearl couscous in place of fregola. Homemade fregola: p. 201.")],
+"pasta-alla-norma":[
+ dict(k="easy",label="Easy",repl={7:I("crumbled feta cheese, for garnish",0.5,"cup",75,"feta")},steps={},notes="Feta in place of ricotta salata.")],
 "anelletti-al-forno":[
  dict(k="easy",label="Easy",active=40,total=105,repl={0:I("extra-virgin olive oil",5,"tbsp",68,"olive_oil"),10:I("provolone cheese, cubed",3.5,"oz",99,"provolone"),12:I("pecorino cheese, grated",7,"oz",198,"pecorino")},steps={
   4:("Roast the eggplant","Heat the oven to 425°F. Toss {8} with 3 tablespoons of the olive oil and a pinch of salt on a baking sheet. Roast until golden and soft, about 20 minutes, stirring once.",1200),
@@ -2832,7 +2914,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"pumpkin-cream-cheese-muffins":["american"],"easy-homemade-bread":["american"],"breakfast-casserole":["american"],"english-muffins":["british"],"french-toast":["american"],"healthy-banana-bread":["american"],"pumpkin-roll":["american"],"protein-pancakes":["american"],"agnello-cacio-e-ova":["italian"],"octopus-braised-red-wine":["greek"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"spaghetti-alla-bottarga":["italian"],"fregola-con-le-vongole":["italian"],"pasta-alla-norma":["italian"],"lamb-shanks-pomegranate":["middle-eastern"],"pumpkin-cream-cheese-muffins":["american"],"easy-homemade-bread":["american"],"breakfast-casserole":["american"],"english-muffins":["british"],"french-toast":["american"],"healthy-banana-bread":["american"],"pumpkin-roll":["american"],"protein-pancakes":["american"],"agnello-cacio-e-ova":["italian"],"octopus-braised-red-wine":["greek"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re
