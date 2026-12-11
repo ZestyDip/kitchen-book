@@ -148,6 +148,11 @@ PRICES = {
  "pomegranate_molasses":("pomegranate molasses","Oils, vinegar & sauces","10 oz",283,6.98),
  "leg_of_lamb":   ("semi-boneless leg of lamb (about 7 lb)","Meat & seafood","each",3175,62.00),
  "trout_whole":   ("whole rainbow trout","Meat & seafood","each",454,7.98),
+ "birds_eye_chile":("bird's eye chiles","Produce","small pack",20,1.98),
+ "sambal_oelek":  ("sambal oelek","Oils, vinegar & sauces","8 oz jar",227,3.48),
+ "sage":          ("fresh sage","Produce","0.75 oz",21,1.98),
+ "grapes":        ("grapes","Produce","2 lb bag",907,4.48),
+ "star_anise":    ("star anise","Spices","0.5 oz",14,3.98),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
@@ -330,6 +335,7 @@ COMPOSITE = {  # homemade Appendix items: priced from their parts
  "fregola_home":  ("Fregola (p. 201)","Make ahead",[("semolina",448),("water",270),("saffron",0.5)]),
  "fish_stock_home":("Fish Stock (p. 482)","Make ahead",[("whitefish_bodies",340),("onion",150),("carrot",140),("leek",90),("celery",40),("olive_oil",54),("water",1920)]),
  "chermoula_home":("Chermoula Sauce (p. 504)","Make ahead",[("mayo",880),("herbs_mixed",60),("saffron",2),("ras_el_hanout",6),("berbere",6),("zaatar",12),("sumac",7),("oregano",3),("salt",9),("black_pepper",7)]),
+ "cornbread_stuffing_home":("Cornbread Stuffing (p. 357)","Make ahead",[("flour",31),("baking_powder",6),("baking_soda",1.2),("salt",3),("cornmeal",70),("egg",50),("yogurt",120),("honey",10),("milk",120),("butter",21),("red_onion",40),("celery",40),("garlic",3),("thyme",2)]),
  "maccheroni_home":("Maccheroni al Ferretto (p. 188)","Make ahead",[("semolina",448),("water",224),("salt",2)]),
 }
 AISLES = ["Produce","Meat & seafood","Dairy & eggs","Bakery","Canned & jarred","Grains, beans & pasta","Frozen","Baking","Oils, vinegar & sauces","Spices","Nuts, seeds & dried fruit","Drinks & juice","Make ahead","Other"]

@@ -40189,14 +40189,19 @@
 "tags": [],
 "ing": [
 {
-"n": "cornbread stuffing (see page 357)",
-"q": null,
-"u": "",
-"g": 300,
-"k": "cornbread_stuffing",
+"n": "Cornbread Stuffing (see page 357)",
+"q": 1,
+"u": "batch",
+"g": 560,
+"k": "cornbread_stuffing_home",
 "f": [
+"dairy",
+"egg",
+"fodmap",
+"gluten",
 "grain",
-"gluten"
+"honey",
+"liq"
 ]
 },
 {
@@ -40310,36 +40315,36 @@
 ],
 "notes": "Cornbread Stuffing: p. 357. Charred Scallion Sauce: p. 517.",
 "nut": {
-"kcal": 283.216,
-"prot": 31.349,
-"fat": 5.154,
-"sfa": 0.979,
-"mufa": 2.2,
-"pufa": 1.35,
-"n3": 0.445,
-"n6": 0.89,
-"chol": 89.757,
-"carb": 25.831,
-"fib": 1.438,
-"sug": 2.4,
-"na": 841.536,
-"k": 572.824,
-"ca": 122.427,
-"fe": 2.45,
-"mg": 63.503,
-"p": 360.751,
-"zn": 3.449,
-"vA": 11.422,
-"vC": 7.143,
-"vD": 0.675,
-"vE": 2.419,
-"vK": 1.826,
-"b1": 0.358,
-"b2": 0.239,
-"b3": 4.849,
-"b6": 0.334,
-"fol": 90.858,
-"b12": 6.206
+"kcal": 292.44,
+"prot": 31.221,
+"fat": 9.064,
+"sfa": 3.708,
+"mufa": 3.409,
+"pufa": 1.134,
+"n3": 0.444,
+"n6": 0.659,
+"chol": 136.45,
+"carb": 20.206,
+"fib": 1.038,
+"sug": 4.375,
+"na": 973.141,
+"k": 652.132,
+"ca": 212.383,
+"fe": 2.219,
+"mg": 63.762,
+"p": 475.982,
+"zn": 3.484,
+"vA": 71.425,
+"vC": 8.764,
+"vD": 1.159,
+"vE": 2.516,
+"vK": 4.197,
+"b1": 0.264,
+"b2": 0.288,
+"b3": 3.7,
+"b6": 0.386,
+"fol": 91.035,
+"b12": 6.47
 },
 "photo": null,
 "cz": [
@@ -40351,14 +40356,19 @@
 "label": "Easy",
 "ing": [
 {
-"n": "cornbread stuffing (see page 357)",
-"q": null,
-"u": "",
-"g": 300,
-"k": "cornbread_stuffing",
+"n": "Cornbread Stuffing (see page 357)",
+"q": 1,
+"u": "batch",
+"g": 560,
+"k": "cornbread_stuffing_home",
 "f": [
+"dairy",
+"egg",
+"fodmap",
+"gluten",
 "grain",
-"gluten"
+"honey",
+"liq"
 ]
 },
 {
@@ -40471,36 +40481,36 @@
 }
 ],
 "nut": {
-"kcal": 283.216,
-"prot": 31.349,
-"fat": 5.154,
-"sfa": 0.979,
-"mufa": 2.2,
-"pufa": 1.35,
-"n3": 0.445,
-"n6": 0.89,
-"chol": 89.757,
-"carb": 25.831,
-"fib": 1.438,
-"sug": 2.4,
-"na": 841.536,
-"k": 572.824,
-"ca": 122.427,
-"fe": 2.45,
-"mg": 63.503,
-"p": 360.751,
-"zn": 3.449,
-"vA": 11.422,
-"vC": 7.143,
-"vD": 0.675,
-"vE": 2.419,
-"vK": 1.826,
-"b1": 0.358,
-"b2": 0.239,
-"b3": 4.849,
-"b6": 0.334,
-"fol": 90.858,
-"b12": 6.206
+"kcal": 292.44,
+"prot": 31.221,
+"fat": 9.064,
+"sfa": 3.708,
+"mufa": 3.409,
+"pufa": 1.134,
+"n3": 0.444,
+"n6": 0.659,
+"chol": 136.45,
+"carb": 20.206,
+"fib": 1.038,
+"sug": 4.375,
+"na": 973.141,
+"k": 652.132,
+"ca": 212.383,
+"fe": 2.219,
+"mg": 63.762,
+"p": 475.982,
+"zn": 3.484,
+"vA": 71.425,
+"vC": 8.764,
+"vD": 1.159,
+"vE": 2.516,
+"vK": 4.197,
+"b1": 0.264,
+"b2": 0.288,
+"b3": 3.7,
+"b6": 0.386,
+"fol": 91.035,
+"b12": 6.47
 },
 "notes": "Whole rainbow trout in place of branzino. Cornbread Stuffing: p. 357. Charred Scallion Sauce: p. 517."
 }
@@ -41458,6 +41468,1003 @@
 },
 "notes": "Cod in place of dogfish."
 }
+]
+},
+{
+"id": "pizza-sauce",
+"title": "Pizza Sauce",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (\u00bc cup)",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 517,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "peeled whole San Marzano tomatoes, with their liquid, crushed by hand",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "san_marzano",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "dried oregano, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "oregano",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Put {0} and their juices in a bowl, add {1} and stir until fully mixed in.",
+"s": 0
+},
+{
+"t": "Season",
+"x": "Season with salt and {3} and stir. If using within 2 hours, leave it at room temperature. It keeps up to 3 days in the fridge; bring it back to room temperature before using.",
+"s": 0
+}
+],
+"notes": "Makes about 2 cups.",
+"nut": {
+"kcal": 40.591,
+"prot": 0.919,
+"fat": 2.676,
+"sfa": 0.37,
+"mufa": 1.849,
+"pufa": 0.327,
+"n3": 0.02,
+"n6": 0.303,
+"chol": 0.0,
+"carb": 4.229,
+"fib": 1.131,
+"sug": 2.502,
+"na": 219.199,
+"k": 167.907,
+"ca": 21.406,
+"fe": 0.799,
+"mg": 11.691,
+"p": 18.345,
+"zn": 0.157,
+"vA": 19.401,
+"vC": 5.224,
+"vD": 0.0,
+"vE": 1.092,
+"vK": 3.866,
+"b1": 0.046,
+"b2": 0.029,
+"b3": 0.687,
+"b6": 0.086,
+"fol": 7.674,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "charred-scallion-sauce",
+"title": "Charred Scallion Sauce",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (2 tbsp)",
+"active": 10,
+"total": 10,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 517,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "scallions, trimmed",
+"q": 3,
+"u": "",
+"g": 45,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "bird's eye chile peppers, stems and seeds removed, minced",
+"q": 2,
+"u": "",
+"g": 4,
+"k": "birds_eye_chile",
+"f": []
+},
+{
+"n": "chopped fresh cilantro",
+"q": 0.25,
+"u": "cup",
+"g": 4,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "grated fresh ginger",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "sesame oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "soy sauce",
+"q": 0.5,
+"u": "cup",
+"g": 128,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "sambal oelek",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "sambal_oelek",
+"f": []
+},
+{
+"n": "fresh lime juice",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "sugar",
+"q": 1,
+"u": "tsp",
+"g": 4,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Char",
+"x": "Char {0} all over on a grill or over an open flame on a gas stove. Let cool.",
+"s": 0
+},
+{
+"t": "Mix",
+"x": "Slice the charred scallions into a mixing bowl and add {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10} and salt and pepper. Stir, taste and adjust. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about 1 cup.",
+"nut": {
+"kcal": 37.59,
+"prot": 1.705,
+"fat": 2.44,
+"sfa": 0.345,
+"mufa": 0.928,
+"pufa": 1.028,
+"n3": 0.017,
+"n6": 1.009,
+"chol": 0.0,
+"carb": 2.827,
+"fib": 0.533,
+"sug": 0.883,
+"na": 928.957,
+"k": 109.413,
+"ca": 22.956,
+"fe": 0.517,
+"mg": 18.211,
+"p": 31.942,
+"zn": 0.194,
+"vA": 5.855,
+"vC": 5.414,
+"vD": 0.0,
+"vE": 0.167,
+"vK": 13.907,
+"b1": 0.026,
+"b2": 0.036,
+"b3": 0.765,
+"b6": 0.067,
+"fol": 9.002,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"asian"
+]
+},
+{
+"id": "agristada-sauce",
+"title": "Agristada Sauce",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (\u00bc cup)",
+"active": 10,
+"total": 20,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 518,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "eggs",
+"q": 4,
+"u": "",
+"g": 200,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "warm water",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "all-purpose flour",
+"q": 2,
+"u": "tbsp",
+"g": 16,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "avocado oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh lemon juice",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "kosher salt",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "kosher_salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Eggs",
+"x": "Whisk {0} in a medium saucepan until scrambled. Set aside.",
+"s": 0
+},
+{
+"t": "Flour water",
+"x": "Whisk {1} and {2} hard in a mixing bowl until there are no lumps. Strain into the saucepan.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Add {3}, {4} and {5} and warm over medium-low heat, stirring constantly with a wooden spoon, until thickened, 10\u201312 minutes.",
+"s": 660
+},
+{
+"t": "Strain",
+"x": "When it's just about to boil, take the pan off the heat, stir 1 more minute and strain into a bowl.",
+"s": 60
+},
+{
+"t": "Cool",
+"x": "Taste and adjust the seasoning. Press plastic wrap onto the surface so no skin forms and let cool to room temperature before serving or refrigerating.",
+"s": 0
+}
+],
+"notes": "Makes about 2 cups.",
+"nut": {
+"kcal": 104.35,
+"prot": 3.382,
+"fat": 9.163,
+"sfa": 1.564,
+"mufa": 5.693,
+"pufa": 1.396,
+"n3": 0.093,
+"n6": 1.253,
+"chol": 93.0,
+"carb": 2.219,
+"fib": 0.077,
+"sug": 0.293,
+"na": 108.286,
+"k": 44.38,
+"ca": 14.795,
+"fe": 0.536,
+"mg": 3.892,
+"p": 52.26,
+"zn": 0.343,
+"vA": 40.075,
+"vC": 2.902,
+"vD": 0.5,
+"vE": 1.22,
+"vK": 0.081,
+"b1": 0.027,
+"b2": 0.126,
+"b3": 0.145,
+"b6": 0.047,
+"fol": 16.91,
+"b12": 0.223
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "gremolata",
+"title": "Gremolata",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (1 tbsp)",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 518,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "garlic cloves, minced",
+"q": 8,
+"u": "",
+"g": 24,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "zest of 8 lemons",
+"q": 8,
+"u": "",
+"g": 16,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Stir {0}, {1} and {2} together in a bowl. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about \u00bd cup.",
+"nut": {
+"kcal": 5.585,
+"prot": 0.255,
+"fat": 0.035,
+"sfa": 0.006,
+"mufa": 0.006,
+"pufa": 0.01,
+"n3": 0.001,
+"n6": 0.009,
+"chol": 0.0,
+"carb": 1.246,
+"fib": 0.131,
+"sug": 0.097,
+"na": 1.58,
+"k": 24.477,
+"ca": 8.137,
+"fe": 0.169,
+"mg": 1.808,
+"p": 5.838,
+"zn": 0.056,
+"vA": 7.914,
+"vC": 4.198,
+"vD": 0.0,
+"vE": 0.019,
+"vK": 30.801,
+"b1": 0.008,
+"b2": 0.006,
+"b3": 0.047,
+"b6": 0.04,
+"fol": 3.34,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "cornbread-stuffing",
+"title": "Cornbread Stuffing",
+"cat": "sides",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 60,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 357,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "all-purpose flour",
+"q": 0.25,
+"u": "cup",
+"g": 31,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baking powder",
+"q": 1.5,
+"u": "tsp",
+"g": 6,
+"k": "baking_powder",
+"f": []
+},
+{
+"n": "baking soda",
+"q": 0.25,
+"u": "tsp",
+"g": 1.2,
+"k": "baking_soda",
+"f": []
+},
+{
+"n": "fine sea salt, plus more to taste",
+"q": 0.33,
+"u": "tsp",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "yellow cornmeal",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "cornmeal",
+"f": [
+"grain"
+]
+},
+{
+"n": "egg",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "plain yogurt",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "honey",
+"q": 1.5,
+"u": "tsp",
+"g": 10,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "milk",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "unsalted butter, melted, plus more as needed",
+"q": 1.5,
+"u": "tbsp",
+"g": 21,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "red onion, diced",
+"q": 0.25,
+"u": "",
+"g": 40,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "celery stalk, diced",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "celery",
+"f": []
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+},
+{
+"n": "chopped fresh sage",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "sage",
+"f": []
+},
+{
+"n": "chopped fresh thyme",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "thyme",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Dry ingredients",
+"x": "Heat the oven to 350\u00b0F and line 6 wells of a muffin pan with paper liners. Sift {0}, {1}, {2}, {3} and {4} into a mixing bowl and set aside.",
+"s": 0
+},
+{
+"t": "Batter",
+"x": "Whisk {5}, {6}, {7}, \u00bc cup of {8} and {9} in another bowl. Add to the dry mixture and whisk into a smooth batter.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Pour the batter into the liners and bake until a tester in the center comes out clean, 10\u201315 minutes. Let cool completely, then chop into bite-size pieces.",
+"s": 750
+},
+{
+"t": "Vegetables",
+"x": "Coat a small skillet with butter and warm over medium heat. Add {10}, {11} and {12} and cook, stirring often, until the onion is soft, about 5 minutes. Season with salt, stir in {14} and {15} and move to a bowl.",
+"s": 300
+},
+{
+"t": "Combine",
+"x": "Add the cornbread and toss. Stir in the rest of the milk and use right away.",
+"s": 0
+}
+],
+"notes": "Makes about 2\u00bd cups. Used in Cornbread & Crab\u2013Stuffed Branzino (p. 176).",
+"nut": {
+"kcal": 200.495,
+"prot": 5.919,
+"fat": 7.842,
+"sfa": 4.335,
+"mufa": 2.159,
+"pufa": 0.671,
+"n3": 0.068,
+"n6": 0.58,
+"chol": 64.688,
+"carb": 26.842,
+"fib": 1.315,
+"sug": 5.714,
+"na": 586.845,
+"k": 186.065,
+"ca": 178.65,
+"fe": 1.689,
+"mg": 19.06,
+"p": 230.982,
+"zn": 0.671,
+"vA": 83.125,
+"vC": 2.245,
+"vD": 0.67,
+"vE": 0.343,
+"vK": 3.561,
+"b1": 0.196,
+"b2": 0.27,
+"b3": 1.457,
+"b6": 0.107,
+"fol": 69.512,
+"b12": 0.366
+},
+"photo": null,
+"cz": [
+"american"
+]
+},
+{
+"id": "concia",
+"title": "Concia",
+"cat": "sides",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 360,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 356,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "zucchini, sliced lengthwise into \u00bc-inch-thick pieces",
+"q": 3,
+"u": "",
+"g": 600,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "avocado oil, as needed",
+"q": null,
+"u": "",
+"g": 40,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 6,
+"u": "",
+"g": 18,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "bunch of fresh basil, chopped",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "basil",
+"f": []
+},
+{
+"n": "white wine vinegar",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "vinegar",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Salt",
+"x": "Season {0} with salt and pepper on both sides, lay on a paper towel\u2013lined baking sheet and rest 10 minutes.",
+"s": 600
+},
+{
+"t": "Fry",
+"x": "Pat dry and put fresh paper towels on the sheet. Add {2} to a large saucepan until \u00bd inch deep and warm over medium heat. In batches of 6 slices, lay the zucchini flat in the oil without overlapping and fry until golden brown all over, about 5 minutes, turning as needed. Drain on the paper towels.",
+"s": 300
+},
+{
+"t": "Dress",
+"x": "Put all of the zucchini in a mixing bowl, season with salt and pepper, add {3}, {4} and {5}, and stir gently to coat.",
+"s": 0
+},
+{
+"t": "Chill",
+"x": "Cover and refrigerate 5 hours. Let come to room temperature before serving.",
+"s": 18000
+}
+],
+"notes": "",
+"nut": {
+"kcal": 124.605,
+"prot": 2.254,
+"fat": 10.502,
+"sfa": 1.286,
+"mufa": 7.08,
+"pufa": 1.576,
+"n3": 0.192,
+"n6": 1.384,
+"chol": 0.0,
+"carb": 6.311,
+"fib": 1.675,
+"sug": 3.81,
+"na": 401.745,
+"k": 430.225,
+"ca": 42.135,
+"fe": 0.862,
+"mg": 31.935,
+"p": 67.885,
+"zn": 0.578,
+"vA": 28.2,
+"vC": 29.22,
+"vD": 0.0,
+"vE": 1.624,
+"vK": 27.276,
+"b1": 0.085,
+"b2": 0.144,
+"b3": 0.752,
+"b6": 0.304,
+"fol": 39.535,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "braised-grapes",
+"title": "Braised Grapes",
+"cat": "sides",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 20,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 356,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "grapes, stems removed",
+"q": 2,
+"u": "cup",
+"g": 300,
+"k": "grapes",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "vegetable stock (in place of the vermouth)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "star anise pods",
+"q": 2,
+"u": "",
+"g": 1,
+"k": "star_anise",
+"f": []
+},
+{
+"n": "cinnamon sticks",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "cinnamon_stick",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+},
+{
+"n": "slivered blanched almonds, toasted",
+"q": 0.25,
+"u": "cup",
+"g": 27,
+"k": "almonds",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Brown",
+"x": "Warm {0} in a medium skillet over medium heat. Add {1} and cook, stirring often, until browned, 5\u201310 minutes.",
+"s": 450
+},
+{
+"t": "Braise",
+"x": "Add {2}, {3} and {4} and cook until the liquid has evaporated, 2\u20134 minutes.",
+"s": 180
+},
+{
+"t": "Finish",
+"x": "Season with salt and pepper, sprinkle with {6} and let cool completely before serving.",
+"s": 0
+}
+],
+"notes": "Made without alcohol: the book uses \u00bd cup dry vermouth in step 2.",
+"nut": {
+"kcal": 118.595,
+"prot": 1.831,
+"fat": 7.024,
+"sfa": 0.77,
+"mufa": 4.761,
+"pufa": 1.272,
+"n3": 0.027,
+"n6": 1.202,
+"chol": 0.0,
+"carb": 14.538,
+"fib": 4.098,
+"sug": 7.805,
+"na": 184.957,
+"k": 150.075,
+"ca": 43.438,
+"fe": 0.58,
+"mg": 25.128,
+"p": 43.487,
+"zn": 0.316,
+"vA": 10.012,
+"vC": 3.292,
+"vD": 0.0,
+"vE": 2.362,
+"vK": 5.946,
+"b1": 0.022,
+"b2": 0.103,
+"b3": 0.416,
+"b6": 0.038,
+"fol": 8.625,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
 ]
 },
 {

@@ -234,6 +234,13 @@
 "g": 48,
 "usd": 5.98
 },
+"birds_eye_chile": {
+"n": "bird's eye chiles",
+"a": "Produce",
+"p": "small pack",
+"g": 20,
+"usd": 1.98
+},
 "black_olives": {
 "n": "pitted black olives",
 "a": "Canned & jarred",
@@ -635,6 +642,14 @@
 "g": 170,
 "usd": 1.98
 },
+"cornbread_stuffing_home": {
+"n": "Cornbread Stuffing (p. 357)",
+"a": "Make ahead",
+"p": "517 g batch",
+"g": 517.2,
+"usd": 1.9,
+"fixed": 1
+},
 "cornish_hen": {
 "n": "Cornish game hens",
 "a": "Meat & seafood",
@@ -897,6 +912,13 @@
 "p": "4 oz log",
 "g": 113,
 "usd": 2.98
+},
+"grapes": {
+"n": "grapes",
+"a": "Produce",
+"p": "2 lb bag",
+"g": 907,
+"usd": 4.48
 },
 "greek_yogurt": {
 "n": "plain Greek yogurt",
@@ -1771,6 +1793,13 @@
 "g": 1.7,
 "usd": 8.98
 },
+"sage": {
+"n": "fresh sage",
+"a": "Produce",
+"p": "0.75 oz",
+"g": 21,
+"usd": 1.98
+},
 "salami": {
 "n": "Italian salami",
 "a": "Meat & seafood",
@@ -1798,6 +1827,13 @@
 "p": "26.5 oz",
 "g": 750,
 "usd": 1.98
+},
+"sambal_oelek": {
+"n": "sambal oelek",
+"a": "Oils, vinegar & sauces",
+"p": "8 oz jar",
+"g": 227,
+"usd": 3.48
 },
 "san_marzano": {
 "n": "San Marzano tomatoes (whole peeled)",
@@ -1982,6 +2018,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 6.98
+},
+"star_anise": {
+"n": "star anise",
+"a": "Spices",
+"p": "0.5 oz",
+"g": 14,
+"usd": 3.98
 },
 "stirfry_veg": {
 "n": "frozen stir-fry vegetables",
