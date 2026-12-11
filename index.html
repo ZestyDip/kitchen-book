@@ -156,6 +156,7 @@ h2.sec{font-size:22px;margin:26px 0 10px}
 /* price, plan, groceries */
 .price{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 2px;font-size:15px}
 .price b{font-weight:800}
+.xref{display:inline;color:var(--acc);font:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px;padding:0;min-height:0;background:none;border:0;cursor:pointer}
 .lnk{color:var(--acc);font-weight:800;min-height:36px;padding:0 4px;text-decoration:underline;text-underline-offset:3px}
 .bnav{position:fixed;left:0;right:0;bottom:0;z-index:25;display:flex;background:var(--card);border-top:1px solid var(--line);padding:4px max(2vw,8px) calc(4px + env(safe-area-inset-bottom))}
 .bnav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:54px;font-size:12.5px;font-weight:800;color:var(--mut);border-radius:14px;position:relative}
@@ -351,6 +352,16 @@ function amt(i,m){if(i.q==null)return '';const q=i.q*m,g=(i.g||0)*m,u=i.u||'';
  let q2=q,u2=u;if(u2==='cup'&&q2<0.24){q2*=16;u2='tbsp'}if(u2==='tbsp'&&q2<0.95){q2*=3;u2='tsp'}if(u2==='tsp'&&q2<0.1)return 'pinch';if(!u2&&q2>=1)q2=Math.round(q2*2)/2;
  const n=frac(q2);if(!u2)return n;const pl=q2>1&&(u2==='cup'||u2==='lb')?u2+'s':u2;return n+' '+pl}
 const stepText=(x,m,r)=>esc(x).replace(/\{(\d+)\}/g,(_,k)=>{const i=r.ing[+k];return i?`<span class="amt">${esc(amt(i,m))}</span> ${esc(i.n)}`:''});
+const BOOK='The Encyclopedia of Mediterranean';
+function xref(h,r){if(!h||!recipes.length)return h;const plain=h.replace(/<[^>]*>/g,'').toLowerCase();
+ const pick=(c,near)=>{if(!c.length)return null;if(c.length===1)return c[0];const n=near.toLowerCase();return c.find(x=>n.includes(x.title.toLowerCase()))||c.find(x=>plain.includes(x.title.toLowerCase()))||c[0]};
+ const link=(t,x)=>x?`<button class="xref" data-goto="${esc(x.id)}">${t}</button>`:t;
+ h=h.replace(/\b(?:see\s+)?(?:page|p\.)\s*(\d{1,3})\b/gi,(mt,pg,off,all)=>{const c=recipes.filter(x=>x.src===BOOK&&String(x.page)===pg&&x.id!==r.id);
+  return link(mt,pick(c,all.slice(Math.max(0,off-80),off).replace(/<[^>]*>/g,'')))});
+ h=h.replace(/\b(?:see\s+)?(?:the\s+)?Appendix\b/g,(mt,off,all)=>{if(all.slice(Math.max(0,off-30),off).includes('data-goto'))return mt;const near=all.slice(Math.max(0,off-80),off).replace(/<[^>]*>/g,'').toLowerCase();
+  const c=recipes.filter(x=>x.cat==='appendix'&&x.id!==r.id&&near.includes(x.title.toLowerCase()));return link(mt,c.sort((a,b)=>b.title.length-a.title.length)[0]||null)});
+ return h}
+let backStack=[];
 const defServ=r=>r.default||(r.cat==='appendix'?r.serves:2);
 const yuP=r=>r.yu==='tsp'?'teaspoons':(r.yu||'servings');
 const yuS=r=>yuP(r)==='teaspoons'?'teaspoon':yuP(r).replace(/s$/,'');
@@ -421,13 +432,13 @@ function renderRecipe(){const r=cur();const el=$('#rs');if(!r){el.classList.remo
  ${cost(r)!=null?`<div class="price"><span>About <b>${money(cost(r))}</b> per ${yuS(r)} · ${money(cost(r)*serv)} for ${serv}</span><button class="lnk" data-act="prices">Edit prices</button></div>`:''}
  <details class="full"><summary>Full nutrition</summary>${nutRows(n)}<div class="src">Estimated from ingredient weights using USDA reference values. % is of daily value.</div></details>
  <div class="badges" style="margin-top:10px">${ds.map(d=>`<span class="b">${dName(d)}</span>`).join('')}</div>
- <h2 class="sec">Ingredients</h2><ul class="ings">${r.ing.map((i,ix)=>`<li data-ing="${ix}" class="${checked.has(ix)?'done':''}${hitIx.has(ix)?' hit':''}"><span class="q">${esc(amt(i,m))}</span><span class="nm">${esc(i.n)}</span></li>`).join('')}</ul>
- <h2 class="sec">Steps</h2><ol class="steps">${r.steps.map((s,ix)=>`<li><div class="h"><b>${esc(s.t)}</b>${s.s?`<button class="tm" data-tm="${ix}">${tmLabel(ix,s.s)}</button>`:''}</div><div>${stepText(s.x,m,r)}</div></li>`).join('')}</ol>
- ${r.notes?`<div class="notes">${esc(r.notes)}</div>`:''}
+ <h2 class="sec">Ingredients</h2><ul class="ings">${r.ing.map((i,ix)=>`<li data-ing="${ix}" class="${checked.has(ix)?'done':''}${hitIx.has(ix)?' hit':''}"><span class="q">${esc(amt(i,m))}</span><span class="nm">${xref(esc(i.n),r)}</span></li>`).join('')}</ul>
+ <h2 class="sec">Steps</h2><ol class="steps">${r.steps.map((s,ix)=>`<li><div class="h"><b>${esc(s.t)}</b>${s.s?`<button class="tm" data-tm="${ix}">${tmLabel(ix,s.s)}</button>`:''}</div><div>${xref(stepText(s.x,m,r),r)}</div></li>`).join('')}</ol>
+ ${r.notes?`<div class="notes">${xref(esc(r.notes),r)}</div>`:''}
  <div class="acts"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate))+' '+pendingMeal:'Add to meal plan'}</button><button class="btn alt" data-act="cook">Start cook mode</button>${(()=>{const e=openEntry&&settings.plan.find(x=>x.id===openEntry);return e?`<button class="btn alt" data-act="cooked-toggle">${e.done?'✓ Cooked':'Mark as cooked'}</button>`:''})()}<button class="btn alt" data-act="print">Print</button></div></div>`;
  el.classList.add('on')}
 function openRecipe(id,push=true,k=''){const r=recipes.find(x=>x.id===id);if(!r)return;openId=id;openEntry=null;openVar=versions(r).some(v=>v.k===k)?k:'';serv=defServ(r);checked=new Set();renderRecipe();$('#rs').scrollTop=0;if(push)try{location.hash=id}catch(e){}}
-function closeRecipe(){openId=null;$('#rs').classList.remove('on');closeCook();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}}
+function closeRecipe(){backStack=[];openId=null;$('#rs').classList.remove('on');closeCook();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}}
 
 /* timers */
 const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
@@ -591,6 +602,7 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
  if(t.dataset.cat){cat=t.dataset.cat;renderTabs();renderList();return}
  if(t.classList.contains('card')){openRecipe(t.dataset.id,true,t.dataset.k||'');return}
  if(t.dataset.v!==undefined){openVar=t.dataset.v;checked=new Set();renderRecipe();return}
+ if(t.dataset.goto){e.preventDefault();if(openId)backStack.push({id:openId,k:openVar,e:openEntry,s:serv});openRecipe(t.dataset.goto,true);return}
  if(t.dataset.ing!==undefined){const i=+t.dataset.ing;checked.has(i)?checked.delete(i):checked.add(i);t.classList.toggle('done');return}
  if(t.dataset.tm!==undefined){toggleTimer(+t.dataset.tm);return}
  if(t.dataset.u){settings.units=t.dataset.u;saveSettings();renderRecipe();return}
@@ -613,7 +625,7 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
   clearArm=false;const before=settings.groc.slice();settings.groc=[];saveSettings();renderGroc();toast('Grocery list cleared',()=>{settings.groc=before;saveSettings();renderGroc()});return}
  if(a==='prices'){openPrices();return}
  if(a==='px'){$('#psheet').classList.remove('on');refreshAll();return}
- if(a==='close')closeRecipe();
+ if(a==='close'){const b=backStack.pop();if(b){openRecipe(b.id,true,b.k);openEntry=b.e;serv=b.s;renderRecipe()}else closeRecipe()}
  else if(a==='plus'&&r){serv=Math.min(Math.max(12,r.serves*3),serv+1);renderRecipe()}
  else if(a==='minus'&&r){serv=Math.max(1,serv-1);renderRecipe()}
  else if(a==='cook')openCook();
