@@ -3243,6 +3243,7 @@ add("roasted-vanilla-cherries","Roasted Vanilla Cherries","appendix",4,25,1440,"
  ("Finish","Pour the reserved liquid over the cherries and roast 5 minutes more. Let cool, then pit them once they're cool enough to handle. Refrigerate until ready to use.",300)],
  notes="Made without alcohol: the book uses ¼ cup brandy in step 1.",
  src="The Encyclopedia of Mediterranean",page=490)
+R[-1]["alts"]=[dict(f="vegetable stock (in place of the brandy)",o=["cherry juice (closest match, more cherry flavor)","apple juice or white grape juice (milder and sweet)","water plus an extra ½ teaspoon vanilla (plainest)"],n="Use the same ¼ cup.")]
 
 add("blueberry-compote","Blueberry Compote","appendix",4,10,30,"jar",[
  I("frozen blueberries, thawed",1.5,"cup",230,"blueberries_frozen"),
@@ -3866,7 +3867,7 @@ for r in R:
     nut,ings=build(r["ing"],r["steps"],r["serves"])
     steps = [dict(t=t,x=x,s=s) for t,x,s in r["steps"]]
     doc=dict(id=r["id"],title=r["title"],cat=r["cat"],serves=r["serves"],yu=r["yu"],active=r["active"],total=r["total"],
-        icon=r["icon"],src=r["src"],page=r.get("page"),med=r["med"],tags=[],ing=ings,steps=steps,notes=r["notes"],nut=nut,photo=None,**({"url":r["url"]} if r["url"] else {}),**({"default":r["default"]} if r["default"] else {}))
+        icon=r["icon"],src=r["src"],page=r.get("page"),med=r["med"],tags=[],ing=ings,steps=steps,notes=r["notes"],nut=nut,photo=None,**({"alts":r["alts"]} if r.get("alts") else {}),**({"url":r["url"]} if r["url"] else {}),**({"default":r["default"]} if r["default"] else {}))
     if CZ.get(r["id"]): doc["cz"]=CZ[r["id"]]
     vs=[]
     for v in VARS.get(r["id"],[]):

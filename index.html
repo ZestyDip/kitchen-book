@@ -156,6 +156,7 @@ h2.sec{font-size:22px;margin:26px 0 10px}
 /* price, plan, groceries */
 .price{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 2px;font-size:15px}
 .price b{font-weight:800}
+.alts ul{margin:6px 0 6px 18px;padding:0}.alts p{margin:4px 0}
 .xref{display:inline;color:var(--acc);font:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px;padding:0;min-height:0;background:none;border:0;cursor:pointer}
 .lnk{color:var(--acc);font-weight:800;min-height:36px;padding:0 4px;text-decoration:underline;text-underline-offset:3px}
 .bnav{position:fixed;left:0;right:0;bottom:0;z-index:25;display:flex;background:var(--card);border-top:1px solid var(--line);padding:4px max(2vw,8px) calc(4px + env(safe-area-inset-bottom))}
@@ -434,6 +435,7 @@ function renderRecipe(){const r=cur();const el=$('#rs');if(!r){el.classList.remo
  <div class="badges" style="margin-top:10px">${ds.map(d=>`<span class="b">${dName(d)}</span>`).join('')}</div>
  <h2 class="sec">Ingredients</h2><ul class="ings">${r.ing.map((i,ix)=>`<li data-ing="${ix}" class="${checked.has(ix)?'done':''}${hitIx.has(ix)?' hit':''}"><span class="q">${esc(amt(i,m))}</span><span class="nm">${xref(esc(i.n),r)}</span></li>`).join('')}</ul>
  <h2 class="sec">Steps</h2><ol class="steps">${r.steps.map((s,ix)=>`<li><div class="h"><b>${esc(s.t)}</b>${s.s?`<button class="tm" data-tm="${ix}">${tmLabel(ix,s.s)}</button>`:''}</div><div>${xref(stepText(s.x,m,r),r)}</div></li>`).join('')}</ol>
+ ${(r.alts||[]).length?`<h2 class="sec">Alternatives</h2><div class="notes alts">${r.alts.map(a=>`<p><b>Instead of ${esc(a.f)}:</b></p><ul>${a.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ul>${a.n?`<p>${esc(a.n)}</p>`:''}`).join('')}</div>`:''}
  ${r.notes?`<div class="notes">${xref(esc(r.notes),r)}</div>`:''}
  <div class="acts"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate))+' '+pendingMeal:'Add to meal plan'}</button><button class="btn alt" data-act="cook">Start cook mode</button>${(()=>{const e=openEntry&&settings.plan.find(x=>x.id===openEntry);return e?`<button class="btn alt" data-act="cooked-toggle">${e.done?'✓ Cooked':'Mark as cooked'}</button>`:''})()}<button class="btn alt" data-act="print">Print</button></div></div>`;
  el.classList.add('on')}
