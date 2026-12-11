@@ -352,7 +352,17 @@ function amt(i,m){if(i.q==null)return '';const q=i.q*m,g=(i.g||0)*m,u=i.u||'';
   if(u==='lb'||u==='oz')return Math.round(g)+' g'}
  let q2=q,u2=u;if(u2==='cup'&&q2<0.24){q2*=16;u2='tbsp'}if(u2==='tbsp'&&q2<0.95){q2*=3;u2='tsp'}if(u2==='tsp'&&q2<0.1)return 'pinch';if(!u2&&q2>=1)q2=Math.round(q2*2)/2;
  const n=frac(q2);if(!u2)return n;const pl=q2>1&&(u2==='cup'||u2==='lb')?u2+'s':u2;return n+' '+pl}
-const stepText=(x,m,r)=>esc(x).replace(/\{(\d+)\}/g,(_,k)=>{const i=r.ing[+k];return i?`<span class="amt">${esc(amt(i,m))}</span> ${esc(i.n)}`:''});
+const UFR={'¼':.25,'½':.5,'¾':.75,'⅓':1/3,'⅔':2/3,'⅛':.125,'⅖':.4,'⅙':1/6};
+const numv=t=>{t=t.trim();let v=0;const m=t.match(/^(\d+(?:\.\d+)?)?\s*([¼½¾⅓⅔⅛⅖⅙])?$/);if(!m)return NaN;if(m[1])v+=parseFloat(m[1]);if(m[2])v+=UFR[m[2]];return v};
+const cmS=v=>{const c=v*2.54;return c<1?Math.round(c*10)+' mm':(Math.round(c*2)/2)+' cm'};
+const fC=f=>{const c=(f-32)*5/9;return f>=200?Math.round(c/10)*10:Math.round(c)};
+function metricize(h){if(settings.units!=='metric')return h;
+ h=h.replace(/(\d+)\s*[x×]\s*(\d+)(?:\s*[x×]\s*(\d+))?\s*[-–]?\s*inch(es)?/g,(_,a,b,c)=>[a,b,c].filter(Boolean).map(n=>Math.round(n*2.54)).join(' × ')+' cm');
+ h=h.replace(/(\d+)(\s*(?:to|–|-)\s*)(\d+)\s*°F/g,(_,a,sep,b)=>fC(+a)+sep+fC(+b)+'°C');
+ h=h.replace(/(\d+)\s*°F/g,(_,f)=>fC(+f)+'°C');
+ h=h.replace(/((?:\d+(?:\.\d+)?\s*)?[¼½¾⅓⅔⅛⅖⅙]|\d+(?:\.\d+)?)(\s*[-–]\s*|\s+)inch(es)?\b/g,(mt,n,sep)=>{const v=numv(n);if(isNaN(v))return mt;return cmS(v)+(sep.includes('-')||sep.includes('–')?'':'')});
+ return h}
+const stepText=(x,m,r)=>metricize(esc(x).replace(/\{(\d+)\}/g,(_,k)=>{const i=r.ing[+k];return i?`<span class="amt">${esc(amt(i,m))}</span> ${esc(i.n)}`:''}));
 const BOOK='The Encyclopedia of Mediterranean';
 function xref(h,r){if(!h||!recipes.length)return h;const plain=h.replace(/<[^>]*>/g,'').toLowerCase();
  const pick=(c,near)=>{if(!c.length)return null;if(c.length===1)return c[0];const n=near.toLowerCase();return c.find(x=>n.includes(x.title.toLowerCase()))||c.find(x=>plain.includes(x.title.toLowerCase()))||c[0]};
@@ -433,7 +443,7 @@ function renderRecipe(){const r=cur();const el=$('#rs');if(!r){el.classList.remo
  ${cost(r)!=null?`<div class="price"><span>About <b>${money(cost(r))}</b> per ${yuS(r)} · ${money(cost(r)*serv)} for ${serv}</span><button class="lnk" data-act="prices">Edit prices</button></div>`:''}
  <details class="full"><summary>Full nutrition</summary>${nutRows(n)}<div class="src">Estimated from ingredient weights using USDA reference values. % is of daily value.</div></details>
  <div class="badges" style="margin-top:10px">${ds.map(d=>`<span class="b">${dName(d)}</span>`).join('')}</div>
- <h2 class="sec">Ingredients</h2><ul class="ings">${r.ing.map((i,ix)=>`<li data-ing="${ix}" class="${checked.has(ix)?'done':''}${hitIx.has(ix)?' hit':''}"><span class="q">${esc(amt(i,m))}</span><span class="nm">${xref(esc(i.n),r)}</span></li>`).join('')}</ul>
+ <h2 class="sec">Ingredients</h2><ul class="ings">${r.ing.map((i,ix)=>`<li data-ing="${ix}" class="${checked.has(ix)?'done':''}${hitIx.has(ix)?' hit':''}"><span class="q">${esc(amt(i,m))}</span><span class="nm">${xref(metricize(esc(i.n)),r)}</span></li>`).join('')}</ul>
  <h2 class="sec">Steps</h2><ol class="steps">${r.steps.map((s,ix)=>`<li><div class="h"><b>${esc(s.t)}</b>${s.s?`<button class="tm" data-tm="${ix}">${tmLabel(ix,s.s)}</button>`:''}</div><div>${xref(stepText(s.x,m,r),r)}</div></li>`).join('')}</ol>
  ${(r.alts||[]).length?`<h2 class="sec">Alternatives</h2><div class="notes alts">${r.alts.map(a=>`<p><b>Instead of ${esc(a.f)}:</b></p><ul>${a.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ul>${a.n?`<p>${esc(a.n)}</p>`:''}`).join('')}</div>`:''}
  ${r.notes?`<div class="notes">${xref(esc(r.notes),r)}</div>`:''}
