@@ -364,8 +364,8 @@ function metricize(h){if(settings.units!=='metric')return h;
  return h}
 const stepText=(x,m,r)=>metricize(esc(x).replace(/\{(\d+)\}/g,(_,k)=>{const i=r.ing[+k];return i?`<span class="amt">${esc(amt(i,m))}</span> ${esc(i.n)}`:''}));
 const BOOK='The Encyclopedia of Mediterranean';
-function xref(h,r){if(!h||!recipes.length)return h;const plain=h.replace(/<[^>]*>/g,'').toLowerCase();
- const pick=(c,near)=>{if(!c.length)return null;if(c.length===1)return c[0];const n=near.toLowerCase();return c.find(x=>n.includes(x.title.toLowerCase()))||c.find(x=>plain.includes(x.title.toLowerCase()))||c[0]};
+function xref(h,r){if(!h||!recipes.length)return h;const plain=h.replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').toLowerCase();
+ const pick=(c,near)=>{if(!c.length)return null;if(c.length===1)return c[0];const n=near.replace(/&amp;/g,'&').toLowerCase();return c.find(x=>n.includes(x.title.toLowerCase()))||c.find(x=>plain.includes(x.title.toLowerCase()))||c[0]};
  const link=(t,x)=>x?`<button class="xref" data-goto="${esc(x.id)}">${t}</button>`:t;
  h=h.replace(/\b(?:see\s+)?(?:page|p\.)\s*(\d{1,3})\b/gi,(mt,pg,off,all)=>{const c=recipes.filter(x=>x.src===BOOK&&String(x.page)===pg&&x.id!==r.id);
   return link(mt,pick(c,all.slice(Math.max(0,off-80),off).replace(/<[^>]*>/g,'')))});
