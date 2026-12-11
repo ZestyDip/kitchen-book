@@ -199,6 +199,13 @@
 "g": 21,
 "usd": 1.98
 },
+"basmati": {
+"n": "basmati rice",
+"a": "Grains, beans & pasta",
+"p": "2 lb bag",
+"g": 907,
+"usd": 3.98
+},
 "bay_leaf": {
 "n": "bay leaves",
 "a": "Spices",
@@ -373,6 +380,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 3.68
+},
+"butter_salted": {
+"n": "salted butter",
+"a": "Dairy & eggs",
+"p": "1 lb",
+"g": 454,
+"usd": 4.48
 },
 "buttermilk": {
 "n": "buttermilk",
@@ -1200,6 +1214,13 @@
 "p": "3 lb box",
 "g": 1361,
 "usd": 3.98
+},
+"labneh": {
+"n": "labneh",
+"a": "Dairy & eggs",
+"p": "16 oz",
+"g": 454,
+"usd": 5.98
 },
 "lamb": {
 "n": "boneless leg of lamb",
