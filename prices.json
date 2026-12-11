@@ -918,6 +918,13 @@
 "g": 450,
 "usd": 1.98
 },
+"escarole": {
+"n": "escarole",
+"a": "Produce",
+"p": "1 head",
+"g": 300,
+"usd": 2.48
+},
 "fennel": {
 "n": "fennel bulb",
 "a": "Produce",
@@ -2345,6 +2352,13 @@
 "p": "1.7 oz",
 "g": 48,
 "usd": 4.98
+},
+"summer_squash": {
+"n": "yellow summer squash",
+"a": "Produce",
+"p": "each",
+"g": 200,
+"usd": 0.98
 },
 "sunflower_seeds": {
 "n": "sunflower seeds (shelled)",

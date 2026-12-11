@@ -191,6 +191,8 @@ PRICES = {
  "pickles":       ("dill pickle spears","Canned & jarred","24 oz jar",680,2.98),
  "hummus":        ("hummus","Deli","10 oz",283,3.48),
  "shawarma_spice":("shawarma seasoning","Spices","2 oz",57,3.98),
+ "escarole":      ("escarole","Produce","1 head",300,2.48),
+ "summer_squash": ("yellow summer squash","Produce","each",200,0.98),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),

@@ -49240,6 +49240,863 @@
 ]
 },
 {
+"id": "agnello-alla-gallurese",
+"title": "Agnello alla Gallurese",
+"cat": "entrees",
+"serves": 5,
+"yu": "servings",
+"active": 20,
+"total": 80,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 200,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "unsalted butter",
+"q": 7,
+"u": "tbsp",
+"g": 99,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "boneless leg of lamb, trimmed and cut into 2-inch cubes",
+"q": 3,
+"u": "lb",
+"g": 1361,
+"k": "lamb",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 5,
+"k": "salt",
+"f": []
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "juniper berries",
+"q": 2,
+"u": "",
+"g": 0.3,
+"k": "juniper",
+"f": []
+},
+{
+"n": "sprigs of fresh rosemary",
+"q": 2,
+"u": "",
+"g": 2,
+"k": "rosemary",
+"f": []
+},
+{
+"n": "sprigs of fresh thyme",
+"q": 2,
+"u": "",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "bay leaves",
+"q": 4,
+"u": "",
+"g": 0.8,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "potatoes, peeled and cubed",
+"q": 6,
+"u": "",
+"g": 1200,
+"k": "potato",
+"f": []
+},
+{
+"n": "pitted green olives",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "green_olives",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Sear",
+"x": "Melt {0} in a large skillet over medium heat. Season {1} with salt and pepper and add it with {3} and {4}. Sear until browned all over, turning as needed.",
+"s": 0
+},
+{
+"t": "Potatoes",
+"x": "Add {5}, {6}, {7} and {8}, season with salt and pepper and cook, stirring occasionally, 5 minutes.",
+"s": 300
+},
+{
+"t": "Simmer",
+"x": "Add water until the lamb is covered and bring to a simmer. Lower to medium-low, cover and cook 30 minutes.",
+"s": 1800
+},
+{
+"t": "Finish",
+"x": "Take out the rosemary, thyme and bay leaves. Add {9} and cook, stirring occasionally, until the lamb and potatoes are tender, about 20 minutes. Serve right away.",
+"s": 1200
+}
+],
+"notes": "",
+"nut": {
+"kcal": 834.747,
+"prot": 59.123,
+"fat": 46.797,
+"sfa": 22.524,
+"mufa": 17.453,
+"pufa": 3.062,
+"n3": 0.506,
+"n6": 2.416,
+"chol": 227.666,
+"carb": 43.23,
+"fib": 5.668,
+"sug": 2.014,
+"na": 791.137,
+"k": 1803.218,
+"ca": 71.42,
+"fe": 6.781,
+"mg": 123.753,
+"p": 661.88,
+"zn": 11.388,
+"vA": 139.807,
+"vC": 48.134,
+"vD": 0.272,
+"vE": 1.557,
+"vK": 16.3,
+"b1": 0.526,
+"b2": 0.736,
+"b3": 18.913,
+"b6": 1.152,
+"fol": 92.314,
+"b12": 6.839
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "mussels-zafferano",
+"title": "Mussels Zafferano",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 40,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 200,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 7,
+"u": "tbsp",
+"g": 95,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, chopped",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "mussels, rinsed well and debearded",
+"q": 4.5,
+"u": "lb",
+"g": 2041,
+"k": "mussels",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "saffron threads",
+"q": 1,
+"u": "tbsp",
+"g": 2,
+"k": "saffron",
+"f": []
+},
+{
+"n": "cornstarch (optional)",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "cornstarch",
+"f": [],
+"o": 1
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "fresh parsley, finely chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm 2 tablespoons of {0} in a Dutch oven over medium heat. Add {1} and {2} and cook, stirring occasionally, until the onion is soft, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Steam",
+"x": "Add {3}, cover and cook until most have opened, 5\u20137 minutes. Throw out any that stay closed. Strain through a fine-mesh sieve, keeping the liquid.",
+"s": 360
+},
+{
+"t": "Emulsion",
+"x": "Bring the reserved liquid to a boil in a large saucepan. Add {4} and the rest of the olive oil and whisk until emulsified. Whisk in {5} to thicken, if you like.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Season with salt, drizzle over the mussels and garnish with {7}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 335.806,
+"prot": 16.615,
+"fat": 26.853,
+"sfa": 3.882,
+"mufa": 18.06,
+"pufa": 3.339,
+"n3": 0.801,
+"n6": 2.385,
+"chol": 38.5,
+"carb": 6.758,
+"fib": 0.438,
+"sug": 0.604,
+"na": 685.922,
+"k": 475.062,
+"ca": 43.472,
+"fe": 5.793,
+"mg": 49.568,
+"p": 276.644,
+"zn": 2.254,
+"vA": 72.417,
+"vC": 13.753,
+"vD": 0.0,
+"vE": 4.213,
+"vK": 35.192,
+"b1": 0.23,
+"b2": 0.296,
+"b3": 2.254,
+"b6": 0.09,
+"fol": 62.553,
+"b12": 16.5
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "lamb-kebabs",
+"title": "Lamb Kebabs",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 120,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 202,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.75,
+"u": "cup",
+"g": 162,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh mint leaves",
+"q": 0.25,
+"u": "cup",
+"g": 6,
+"k": "mint",
+"f": []
+},
+{
+"n": "chopped fresh rosemary",
+"q": 2,
+"u": "tsp",
+"g": 2,
+"k": "rosemary",
+"f": []
+},
+{
+"n": "garlic cloves, smashed",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kosher salt, plus more to taste",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "zest and juice of 1 lemon",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "black pepper, plus more to taste",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "boneless leg of lamb, trimmed and cut into 1-inch cubes",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "lamb",
+"f": [
+"meat"
+]
+},
+{
+"n": "zucchini, cut into 1-inch cubes",
+"q": 1,
+"u": "",
+"g": 200,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "summer squash, cut into 1-inch cubes",
+"q": 1,
+"u": "",
+"g": 200,
+"k": "summer_squash",
+"f": []
+},
+{
+"n": "red bell pepper, stem and seeds removed, cut into 1-inch squares",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "green bell pepper, stem and seeds removed, cut into 1-inch squares",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "red onions, cut into 1-inch cubes",
+"q": 2,
+"u": "",
+"g": 300,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Marinade",
+"x": "Blitz \u00bd cup of {0}, {1}, {2}, {3}, {4}, {5} and {6} in a blender until smooth.",
+"s": 0
+},
+{
+"t": "Marinate the lamb",
+"x": "Toss {7} with half of the marinade in a bowl. Cover and refrigerate 1 hour, stirring every 15 minutes.",
+"s": 3600
+},
+{
+"t": "Marinate the vegetables",
+"x": "Toss {8}, {9}, {10}, {11} and {12} with the rest of the marinade in another bowl. Cover and leave at room temperature 1 hour.",
+"s": 0
+},
+{
+"t": "Skewer",
+"x": "Heat the oven to 350\u00b0F. Thread the lamb onto skewers with a little space between pieces. Thread the vegetables onto skewers, alternating them.",
+"s": 0
+},
+{
+"t": "Rest in marinade",
+"x": "Lay the skewers in a 13 x 9\u2013inch baking dish, pour the marinade over, cover and leave at room temperature 30 minutes.",
+"s": 1800
+},
+{
+"t": "Brown the vegetables",
+"x": "Take the skewers out of the marinade and pat dry. Warm 2 tablespoons of the oil in a large skillet over medium-high heat and cook the vegetable skewers until golden brown all over, about 5 minutes, turning as needed.",
+"s": 300
+},
+{
+"t": "Roast the vegetables",
+"x": "Move the vegetable skewers to a baking sheet and roast until tender, 8\u201310 minutes. Set aside.",
+"s": 540
+},
+{
+"t": "Cook the lamb",
+"x": "Warm the rest of the oil in a clean large skillet over medium-high heat. Cook the lamb skewers until browned all over and medium-rare (120\u00b0F inside), about 8 minutes, turning as needed.",
+"s": 480
+},
+{
+"t": "Rest",
+"x": "Let the lamb rest 5 minutes before serving.",
+"s": 300
+}
+],
+"notes": "The book gives 2 to 4 servings.",
+"nut": {
+"kcal": 657.341,
+"prot": 47.893,
+"fat": 44.264,
+"sfa": 12.895,
+"mufa": 24.377,
+"pufa": 4.13,
+"n3": 0.57,
+"n6": 3.45,
+"chol": 154.19,
+"carb": 16.258,
+"fib": 4.129,
+"sug": 9.128,
+"na": 446.66,
+"k": 1195.004,
+"ca": 67.987,
+"fe": 5.073,
+"mg": 91.709,
+"p": 514.837,
+"zn": 9.525,
+"vA": 131.695,
+"vC": 125.061,
+"vD": 0.227,
+"vE": 4.675,
+"vK": 28.709,
+"b1": 0.404,
+"b2": 0.732,
+"b3": 14.937,
+"b6": 0.837,
+"fol": 122.791,
+"b12": 5.669
+},
+"photo": null,
+"cz": [
+"greek"
+]
+},
+{
+"id": "scarola-mbuttunat",
+"title": "Scarola Mbuttunat",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 60,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 207,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "small heads of escarole",
+"q": 4,
+"u": "",
+"g": 1200,
+"k": "escarole",
+"f": []
+},
+{
+"n": "extra-virgin olive oil, plus more for topping",
+"q": 5,
+"u": "tbsp",
+"g": 68,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red pepper flakes, to taste",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "anchovies in olive oil, drained and chopped",
+"q": 5,
+"u": "",
+"g": 20,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "pitted black olives, chopped",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "black_olives",
+"f": []
+},
+{
+"n": "pitted green olives, chopped",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "green_olives",
+"f": []
+},
+{
+"n": "capers, rinsed if packed in salt or drained if packed in brine",
+"q": 2,
+"u": "tbsp",
+"g": 18,
+"k": "capers",
+"f": []
+},
+{
+"n": "raisins, soaked in warm water 10 minutes, drained and squeezed",
+"q": 0.5,
+"u": "cup",
+"g": 75,
+"k": "raisins",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "pine nuts",
+"q": 3,
+"u": "tbsp",
+"g": 25,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "chopped walnuts",
+"q": 2,
+"u": "tbsp",
+"g": 15,
+"k": "walnuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "pecorino cheese, shaved",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs, plus more for topping",
+"q": 0.5,
+"u": "cup",
+"g": 54,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Blanch",
+"x": "Heat the oven to 480\u00b0F. Bring salted water to a boil in a large saucepan. Remove the core and outer leaves of {1} and rinse under cold water. Tie each head tightly with kitchen twine, boil 2 minutes, drain and let cool.",
+"s": 120
+},
+{
+"t": "Filling",
+"x": "Warm {2} in a large skillet over medium heat. Add {3} and {4} and cook 1 minute. Add {5}, {6}, {7}, {8}, {9}, {10}, {11} and {12}, season with salt and cook 5 minutes.",
+"s": 360
+},
+{
+"t": "Cheese",
+"x": "Add {13} and {14} and cook 2 minutes.",
+"s": 120
+},
+{
+"t": "Stuff",
+"x": "Gently open the escarole heads and fill them with the olive mixture. Tie closed with kitchen twine and set in a baking dish.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Drizzle with olive oil, sprinkle with bread crumbs and roast until golden brown, about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Serve",
+"x": "Let cool slightly before serving.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 514.923,
+"prot": 19.074,
+"fat": 35.484,
+"sfa": 6.499,
+"mufa": 19.305,
+"pufa": 7.186,
+"n3": 1.099,
+"n6": 6.043,
+"chol": 19.07,
+"carb": 39.167,
+"fib": 9.798,
+"sug": 13.767,
+"na": 1731.947,
+"k": 1967.557,
+"ca": 523.688,
+"fe": 10.397,
+"mg": 286.433,
+"p": 362.549,
+"zn": 2.833,
+"vA": 1443.136,
+"vC": 87.712,
+"vD": 0.156,
+"vE": 10.708,
+"vK": 1499.536,
+"b1": 0.423,
+"b2": 0.742,
+"b3": 4.673,
+"b6": 0.72,
+"fol": 610.65,
+"b12": 0.202
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "busiate",
+"title": "Busiate",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 90,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 208,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "finely ground durum wheat flour, plus more as needed",
+"q": 15.8,
+"u": "oz",
+"g": 448,
+"k": "semolina",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "water, at room temperature",
+"q": 7.9,
+"u": "oz",
+"g": 224,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "pinch of fine sea salt, plus more as needed",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Put {0}, {1} and the salt in a large bowl and work it until it starts to come together as a dough.",
+"s": 0
+},
+{
+"t": "Knead",
+"x": "Knead hard on a flour-dusted surface until smooth and even, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Rest",
+"x": "Cover with plastic wrap and rest at room temperature 30 minutes.",
+"s": 1800
+},
+{
+"t": "Cut",
+"x": "On a flour-dusted surface, tear off small pieces, roll into \u00bc-inch-thick logs and cut into 6-inch strands.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Flour a long, thin metal rod or wooden skewer. Wrap each strand around it in a long spiral, slide it off without undoing the spiral and lay on a flour-dusted baking sheet to dry.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Boil a large saucepan of water, salt it, return to a boil and add the busiate. Cook until al dente, 7\u20138 minutes.",
+"s": 450
+}
+],
+"notes": "Makes about 1\u00bd lb.",
+"nut": {
+"kcal": 403.2,
+"prot": 14.224,
+"fat": 1.176,
+"sfa": 0.168,
+"mufa": 0.134,
+"pufa": 0.482,
+"n3": 0.022,
+"n6": 0.459,
+"chol": 0.0,
+"carb": 81.536,
+"fib": 4.368,
+"sug": 0.0,
+"na": 388.7,
+"k": 208.4,
+"ca": 19.28,
+"fe": 4.931,
+"mg": 52.65,
+"p": 152.32,
+"zn": 1.177,
+"vA": 0.0,
+"vC": 0.0,
+"vD": 0.0,
+"vE": 0.291,
+"vK": 0.0,
+"b1": 0.907,
+"b2": 0.638,
+"b3": 6.72,
+"b6": 0.112,
+"fol": 204.96,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
 "id": "octopus-salad",
 "title": "Octopus Salad",
 "cat": "sides",
