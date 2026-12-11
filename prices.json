@@ -509,6 +509,13 @@
 "g": 946,
 "usd": 1.48
 },
+"chicken_fat": {
+"n": "rendered chicken fat (schmaltz)",
+"a": "Meat & seafood",
+"p": "7 oz",
+"g": 200,
+"usd": 6.98
+},
 "chicken_skin_on": {
 "n": "bone-in chicken thighs or drumsticks",
 "a": "Meat & seafood",
@@ -564,6 +571,13 @@
 "p": "2.5 oz",
 "g": 71,
 "usd": 1.48
+},
+"chipotle_dried": {
+"n": "dried chipotle chiles",
+"a": "Spices",
+"p": "1 oz bag",
+"g": 28,
+"usd": 2.98
 },
 "chives": {
 "n": "fresh chives",
@@ -1025,6 +1039,14 @@
 "g": 160,
 "usd": 2.48
 },
+"green_zhug_home": {
+"n": "Green Zhug (p. 500)",
+"a": "Make ahead",
+"p": "468 g batch",
+"g": 468,
+"usd": 4.96,
+"fixed": 1
+},
 "greens": {
 "n": "turnip or collard greens",
 "a": "Frozen",
@@ -1060,6 +1082,13 @@
 "g": 454,
 "usd": 8.98
 },
+"guajillo": {
+"n": "dried guajillo chiles",
+"a": "Spices",
+"p": "3 oz bag",
+"g": 85,
+"usd": 3.48
+},
 "guanciale": {
 "n": "guanciale (cured pork jowl)",
 "a": "Meat & seafood",
@@ -1079,6 +1108,13 @@
 "a": "Deli",
 "p": "8 oz",
 "g": 227,
+"usd": 3.98
+},
+"heavy_cream": {
+"n": "heavy cream",
+"a": "Dairy & eggs",
+"p": "1 pint",
+"g": 473,
 "usd": 3.98
 },
 "hemp_seeds": {
@@ -1378,6 +1414,13 @@
 "g": 227,
 "usd": 3.97
 },
+"mushrooms": {
+"n": "sliced mushrooms",
+"a": "Produce",
+"p": "8 oz",
+"g": 227,
+"usd": 2.28
+},
 "mussels": {
 "n": "fresh mussels",
 "a": "Meat & seafood",
@@ -1398,6 +1441,13 @@
 "p": "5 oz",
 "g": 142,
 "usd": 7.99
+},
+"nigella": {
+"n": "nigella seeds",
+"a": "Spices",
+"p": "2 oz",
+"g": 57,
+"usd": 4.98
 },
 "nutmeg": {
 "n": "ground nutmeg",

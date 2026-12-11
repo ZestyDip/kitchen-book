@@ -171,6 +171,12 @@ PRICES = {
  "balsamic":      ("balsamic vinegar","Oils, vinegar & sauces","16.9 fl oz",500,3.48),
  "fig_jam":       ("fig jam","Canned & jarred","8.5 oz jar",240,4.98),
  "figs":          ("figs (fresh or dried)","Produce","8 oz",227,4.48),
+ "guajillo":      ("dried guajillo chiles","Spices","3 oz bag",85,3.48),
+ "chipotle_dried":("dried chipotle chiles","Spices","1 oz bag",28,2.98),
+ "nigella":       ("nigella seeds","Spices","2 oz",57,4.98),
+ "chicken_fat":   ("rendered chicken fat (schmaltz)","Meat & seafood","7 oz",200,6.98),
+ "mushrooms":     ("sliced mushrooms","Produce","8 oz",227,2.28),
+ "heavy_cream":   ("heavy cream","Dairy & eggs","1 pint",473,3.98),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
@@ -354,6 +360,7 @@ COMPOSITE = {  # homemade Appendix items: priced from their parts
  "fish_stock_home":("Fish Stock (p. 482)","Make ahead",[("whitefish_bodies",340),("onion",150),("carrot",140),("leek",90),("celery",40),("olive_oil",54),("water",1920)]),
  "chermoula_home":("Chermoula Sauce (p. 504)","Make ahead",[("mayo",880),("herbs_mixed",60),("saffron",2),("ras_el_hanout",6),("berbere",6),("zaatar",12),("sumac",7),("oregano",3),("salt",9),("black_pepper",7)]),
  "cornbread_stuffing_home":("Cornbread Stuffing (p. 357)","Make ahead",[("flour",31),("baking_powder",6),("baking_soda",1.2),("salt",3),("cornmeal",70),("egg",50),("yogurt",120),("honey",10),("milk",120),("butter",21),("red_onion",40),("celery",40),("garlic",3),("thyme",2)]),
+ "green_zhug_home":("Green Zhug (p. 500)","Make ahead",[("jalapeno",56),("parsley",120),("cilantro",4),("mint",1),("onion",110),("garlic",15),("lemon_juice",45),("kosher_salt",9),("olive_oil",108)]),
  "maccheroni_home":("Maccheroni al Ferretto (p. 188)","Make ahead",[("semolina",448),("water",224),("salt",2)]),
 }
 AISLES = ["Produce","Meat & seafood","Dairy & eggs","Bakery","Canned & jarred","Grains, beans & pasta","Frozen","Baking","Oils, vinegar & sauces","Spices","Nuts, seeds & dried fruit","Drinks & juice","Make ahead","Other"]

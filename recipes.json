@@ -43049,6 +43049,1543 @@
 ]
 },
 {
+"id": "three-pepper-harissa",
+"title": "Three-Pepper Harissa Sauce",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (2 tbsp)",
+"active": 10,
+"total": 60,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 510,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "guajillo chile peppers, stems and seeds removed, torn",
+"q": 3,
+"u": "oz",
+"g": 85,
+"k": "guajillo",
+"f": []
+},
+{
+"n": "dried chipotle chile peppers, stems and seeds removed, torn",
+"q": 1,
+"u": "oz",
+"g": 28,
+"k": "chipotle_dried",
+"f": []
+},
+{
+"n": "nigella seeds",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "nigella",
+"f": [
+"sesame"
+]
+},
+{
+"n": "coriander seeds",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "coriander_seeds",
+"f": []
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cumin",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "cumin",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "Aleppo pepper",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "aleppo",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "white wine vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "white_wine_vinegar",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Soak the chiles",
+"x": "Put {0} and {1} in a large heatproof bowl and cover with boiling water. Soak until softened, 40\u201345 minutes.",
+"s": 2550
+},
+{
+"t": "Drain",
+"x": "Drain the chiles and set aside.",
+"s": 0
+},
+{
+"t": "Spices",
+"x": "Grind {2} and {3} into a powder with a spice mill or mortar and pestle. Put the powder in a food processor with {4}, {5}, {6} and {7} and pulse until the garlic is very finely chopped.",
+"s": 0
+},
+{
+"t": "Chiles",
+"x": "Add the chiles and pulse until chopped.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Add {8} and {9} and pulse into a chunky paste.",
+"s": 0
+}
+],
+"notes": "Makes about 1 cup.",
+"nut": {
+"kcal": 171.359,
+"prot": 2.422,
+"fat": 16.113,
+"sfa": 2.255,
+"mufa": 10.448,
+"pufa": 2.805,
+"n3": 0.174,
+"n6": 2.633,
+"chol": 0.0,
+"carb": 8.685,
+"fib": 5.305,
+"sug": 1.496,
+"na": 157.201,
+"k": 351.377,
+"ca": 54.164,
+"fe": 3.816,
+"mg": 33.225,
+"p": 58.034,
+"zn": 0.758,
+"vA": 351.458,
+"vC": 0.49,
+"vD": 0.0,
+"vE": 6.119,
+"vK": 19.553,
+"b1": 0.063,
+"b2": 0.182,
+"b3": 1.535,
+"b6": 0.321,
+"fol": 8.171,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"north-african"
+]
+},
+{
+"id": "pesto-book",
+"title": "Pesto",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (\u00bc cup)",
+"active": 10,
+"total": 10,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 512,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "packed fresh basil leaves",
+"q": 2,
+"u": "cup",
+"g": 48,
+"k": "basil",
+"f": []
+},
+{
+"n": "packed baby spinach",
+"q": 1,
+"u": "cup",
+"g": 30,
+"k": "spinach",
+"f": []
+},
+{
+"n": "grated Parmesan cheese",
+"q": 2,
+"u": "cup",
+"g": 200,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "pine nuts",
+"q": 0.25,
+"u": "cup",
+"g": 34,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh lemon juice",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Puree",
+"x": "Pulse {0}, {1}, {2}, {3}, {4}, {5} and salt and pepper in a food processor until pureed.",
+"s": 0
+},
+{
+"t": "Emulsify",
+"x": "Move to a mixing bowl and, whisking, add {7} in a slow stream until emulsified. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about 2 cups.",
+"nut": {
+"kcal": 249.019,
+"prot": 9.861,
+"fat": 22.913,
+"sfa": 6.177,
+"mufa": 12.535,
+"pufa": 3.173,
+"n3": 0.231,
+"n6": 2.89,
+"chol": 17.0,
+"carb": 1.859,
+"fib": 0.347,
+"sug": 0.421,
+"na": 434.331,
+"k": 89.934,
+"ca": 311.931,
+"fe": 0.815,
+"mg": 28.64,
+"p": 203.809,
+"zn": 1.036,
+"vA": 85.233,
+"vC": 2.764,
+"vD": 0.125,
+"vE": 2.519,
+"vK": 53.835,
+"b1": 0.031,
+"b2": 0.105,
+"b3": 0.339,
+"b6": 0.049,
+"fol": 14.811,
+"b12": 0.3
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "pistachio-raisin-sauce",
+"title": "Pistachio & Raisin Sauce",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (2 tbsp)",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 512,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "shallots, chopped",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 0.33,
+"u": "cup",
+"g": 20,
+"k": "parsley",
+"f": []
+},
+{
+"n": "orange juice",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "orange",
+"f": []
+},
+{
+"n": "raisins",
+"q": 0.33,
+"u": "cup",
+"g": 50,
+"k": "raisins",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "shelled pistachios, toasted",
+"q": 0.25,
+"u": "cup",
+"g": 31,
+"k": "pistachios",
+"f": [
+"nut"
+]
+},
+{
+"n": "cinnamon",
+"q": 0.5,
+"u": "tsp",
+"g": 1.3,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "white wine vinegar",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "white_wine_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Blend",
+"x": "Blitz {0}, {1}, {2}, {3}, {4}, {5} and {6} in a food processor into a thick paste.",
+"s": 0
+},
+{
+"t": "Emulsify",
+"x": "With it running, add {7} in a slow stream until emulsified. Season with salt and pepper. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about 1 cup.",
+"nut": {
+"kcal": 86.866,
+"prot": 1.488,
+"fat": 5.39,
+"sfa": 0.626,
+"mufa": 3.703,
+"pufa": 0.845,
+"n3": 0.028,
+"n6": 0.82,
+"chol": 0.0,
+"carb": 9.518,
+"fib": 1.564,
+"sug": 6.084,
+"na": 52.008,
+"k": 151.092,
+"ca": 28.503,
+"fe": 0.593,
+"mg": 17.486,
+"p": 34.755,
+"zn": 0.215,
+"vA": 18.199,
+"vC": 12.264,
+"vD": 0.0,
+"vE": 1.539,
+"vK": 43.374,
+"b1": 0.036,
+"b2": 0.062,
+"b3": 0.284,
+"b6": 0.063,
+"fol": 13.727,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "eggplant-pine-nut-ragout",
+"title": "Eggplant & Pine Nut Ragout",
+"cat": "appendix",
+"serves": 4,
+"yu": "servings (\u00bd cup)",
+"active": 20,
+"total": 40,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 513,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "eggplant, trimmed and chopped (\u00be-inch cubes)",
+"q": 1,
+"u": "",
+"g": 450,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "Ras el Hanout (see page 505)",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "ras_el_hanout",
+"f": []
+},
+{
+"n": "raisins",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "raisins",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "pine nuts, toasted",
+"q": 2,
+"u": "tbsp",
+"g": 17,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "lemon zest",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the eggplant",
+"x": "Warm {0} in a large saucepan over medium heat. Add {1}, cover and cook 5 minutes, stirring occasionally. Uncover and cook, stirring occasionally, until browned, about 10 minutes.",
+"s": 900
+},
+{
+"t": "Finish",
+"x": "Stir in {2}, {3}, {4}, {5} and salt and pepper and cook, stirring occasionally, until the eggplant collapses and tastes the way you like, 10\u201315 minutes. Use right away or refrigerate.",
+"s": 750
+}
+],
+"notes": "Makes about 2 cups. Ras el Hanout: p. 505.",
+"nut": {
+"kcal": 95.255,
+"prot": 1.786,
+"fat": 6.647,
+"sfa": 0.729,
+"mufa": 3.385,
+"pufa": 1.915,
+"n3": 0.043,
+"n6": 1.84,
+"chol": 0.0,
+"carb": 9.139,
+"fib": 3.692,
+"sug": 5.438,
+"na": 99.677,
+"k": 304.17,
+"ca": 13.055,
+"fe": 0.606,
+"mg": 27.545,
+"p": 54.25,
+"zn": 0.469,
+"vA": 1.672,
+"vC": 2.779,
+"vD": 0.0,
+"vE": 1.253,
+"vK": 8.532,
+"b1": 0.063,
+"b2": 0.059,
+"b3": 0.946,
+"b6": 0.099,
+"fol": 26.508,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "hot-sauce-yemeni",
+"title": "Hot Sauce, Yemeni Style",
+"cat": "appendix",
+"serves": 32,
+"yu": "servings (\u00bc cup)",
+"active": 45,
+"total": 120,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 513,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "white vinegar",
+"q": 8,
+"u": "cup",
+"g": 1920,
+"k": "white_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "Fresno chile peppers, stems removed",
+"q": 4,
+"u": "",
+"g": 60,
+"k": "fresno_chile",
+"f": []
+},
+{
+"n": "bunch of fresh cilantro, chopped",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "white onion, chopped",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "white_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cumin",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "cumin",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 2,
+"u": "tsp",
+"g": 6,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "rendered chicken fat",
+"q": 2,
+"u": "tbsp",
+"g": 26,
+"k": "chicken_fat",
+"f": [
+"meat"
+]
+}
+],
+"steps": [
+{
+"t": "Simmer",
+"x": "Bring {0}, {1}, {2}, {3}, {4}, {5} and {6} to a boil in a saucepan over high heat. Lower to medium and simmer, stirring occasionally, 45 minutes to 1 hour.",
+"s": 3000
+},
+{
+"t": "Cool",
+"x": "Take off the heat and let cool.",
+"s": 0
+},
+{
+"t": "Blend",
+"x": "Pulse in a food processor or blender until the solids are finely chopped and it's well mixed.",
+"s": 0
+},
+{
+"t": "Strain",
+"x": "Strain the liquid into a bowl or mason jar and throw out the solids.",
+"s": 0
+},
+{
+"t": "Warm the fat",
+"x": "Warm {7} in a small saucepan over low heat.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Stir the chicken fat into the sauce until velvety. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about 8 cups.",
+"nut": {
+"kcal": 20.834,
+"prot": 0.117,
+"fat": 0.848,
+"sfa": 0.323,
+"mufa": 0.381,
+"pufa": 0.099,
+"n3": 0.009,
+"n6": 0.09,
+"chol": 0.772,
+"carb": 0.585,
+"fib": 0.159,
+"sug": 0.221,
+"na": 75.052,
+"k": 21.677,
+"ca": 6.926,
+"fe": 0.11,
+"mg": 1.927,
+"p": 5.353,
+"zn": 0.03,
+"vA": 7.371,
+"vC": 3.032,
+"vD": 0.02,
+"vE": 0.122,
+"vK": 6.179,
+"b1": 0.004,
+"b2": 0.006,
+"b3": 0.053,
+"b6": 0.018,
+"fol": 2.132,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "spiced-yogurt",
+"title": "Spiced Yogurt",
+"cat": "appendix",
+"serves": 5,
+"yu": "servings (\u00bc cup)",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 514,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "full-fat Greek yogurt",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Green Zhug (see page 500)",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "green_zhug_home",
+"f": [
+"fodmap",
+"liq"
+]
+},
+{
+"n": "fresh lemon juice",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Whisk",
+"x": "Whisk {0}, {1}, {2}, {3} and salt and pepper in a mixing bowl until combined. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about 1\u00bc cups. Green Zhug: p. 500.",
+"nut": {
+"kcal": 76.562,
+"prot": 4.568,
+"fat": 5.216,
+"sfa": 1.543,
+"mufa": 2.512,
+"pufa": 0.35,
+"n3": 0.032,
+"n6": 0.329,
+"chol": 6.24,
+"carb": 3.147,
+"fib": 0.234,
+"sug": 2.196,
+"na": 186.038,
+"k": 101.692,
+"ca": 56.315,
+"fe": 0.25,
+"mg": 7.888,
+"p": 70.437,
+"zn": 0.3,
+"vA": 26.628,
+"vC": 7.366,
+"vD": 0.0,
+"vE": 0.481,
+"vK": 52.745,
+"b1": 0.018,
+"b2": 0.142,
+"b3": 0.172,
+"b6": 0.062,
+"fol": 8.569,
+"b12": 0.36
+},
+"photo": null,
+"cz": [
+"israeli"
+]
+},
+{
+"id": "dijon-dressing",
+"title": "Dijon Dressing",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (2 tbsp)",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 519,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "juice of 2 lemons",
+"q": 2,
+"u": "",
+"g": 90,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "minced shallot",
+"q": 1,
+"u": "tbsp",
+"g": 10,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chopped fresh basil",
+"q": 1,
+"u": "tbsp",
+"g": 3,
+"k": "basil",
+"f": []
+},
+{
+"n": "fresh thyme",
+"q": 2,
+"u": "tsp",
+"g": 2,
+"k": "thyme",
+"f": []
+},
+{
+"n": "chopped fresh oregano",
+"q": 2,
+"u": "tsp",
+"g": 2,
+"k": "oregano",
+"f": []
+},
+{
+"n": "Dijon mustard",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "dijon",
+"f": []
+},
+{
+"n": "anchovies in olive oil, drained and finely chopped",
+"q": 2,
+"u": "",
+"g": 8,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "capers, drained and chopped",
+"q": 2,
+"u": "tsp",
+"g": 6,
+"k": "capers",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.75,
+"u": "cup",
+"g": 162,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Blend",
+"x": "Blitz everything except {9} in a food processor to combine.",
+"s": 0
+},
+{
+"t": "Emulsify",
+"x": "With it running, add {9} in a slow stream until emulsified. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about 1 cup.",
+"nut": {
+"kcal": 187.371,
+"prot": 0.501,
+"fat": 20.512,
+"sfa": 2.835,
+"mufa": 14.899,
+"pufa": 2.189,
+"n3": 0.188,
+"n6": 2.01,
+"chol": 0.85,
+"carb": 1.367,
+"fib": 0.295,
+"sug": 0.419,
+"na": 117.255,
+"k": 29.244,
+"ca": 10.784,
+"fe": 0.363,
+"mg": 3.816,
+"p": 6.59,
+"zn": 0.059,
+"vA": 2.87,
+"vC": 4.959,
+"vD": 0.017,
+"vE": 3.028,
+"vK": 15.594,
+"b1": 0.006,
+"b2": 0.011,
+"b3": 0.242,
+"b6": 0.017,
+"fol": 4.025,
+"b12": 0.009
+},
+"photo": null,
+"cz": [
+"french"
+]
+},
+{
+"id": "pickled-applesauce",
+"title": "Pickled Applesauce",
+"cat": "appendix",
+"serves": 12,
+"yu": "servings (\u00bd cup)",
+"active": 20,
+"total": 60,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 519,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "Granny Smith apples, peeled and sliced",
+"q": 3,
+"u": "lb",
+"g": 1360,
+"k": "apple",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cinnamon",
+"q": 1,
+"u": "tsp",
+"g": 2.6,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "pinch of ground cloves",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "cloves",
+"f": []
+},
+{
+"n": "sugar",
+"q": 0.5,
+"u": "cup",
+"g": 100,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "white vinegar",
+"q": 1.5,
+"u": "cup",
+"g": 360,
+"k": "white_vinegar",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Boil",
+"x": "Bring {0}, {1}, {2}, {3} and {4} to a boil in a large saucepan over high heat.",
+"s": 0
+},
+{
+"t": "Reduce",
+"x": "Lower to medium-high and simmer until the liquid has reduced by a third. Take off the heat and let cool to room temperature.",
+"s": 0
+},
+{
+"t": "Blend",
+"x": "Blitz in a food processor on high until smooth, about 2 minutes. Serve right away or refrigerate.",
+"s": 120
+}
+],
+"notes": "Makes about 6 cups.",
+"nut": {
+"kcal": 92.631,
+"prot": 0.316,
+"fat": 0.152,
+"sfa": 0.024,
+"mufa": 0.012,
+"pufa": 0.046,
+"n3": 0.011,
+"n6": 0.035,
+"chol": 0.0,
+"carb": 23.038,
+"fib": 1.594,
+"sug": 19.797,
+"na": 0.751,
+"k": 103.87,
+"ca": 9.826,
+"fe": 0.112,
+"mg": 5.006,
+"p": 13.823,
+"zn": 0.064,
+"vA": 2.3,
+"vC": 4.542,
+"vD": 0.0,
+"vE": 0.063,
+"vK": 0.771,
+"b1": 0.023,
+"b2": 0.036,
+"b3": 0.105,
+"b6": 0.046,
+"fol": 0.017,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"american"
+]
+},
+{
+"id": "creamy-balsamic-mushroom-sauce",
+"title": "Creamy Balsamic & Mushroom Sauce",
+"cat": "appendix",
+"serves": 4,
+"yu": "servings (\u00bd cup)",
+"active": 30,
+"total": 30,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 520,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "unsalted butter",
+"q": 4,
+"u": "tbsp",
+"g": 57,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "sliced mushrooms",
+"q": 2,
+"u": "cup",
+"g": 140,
+"k": "mushrooms",
+"f": []
+},
+{
+"n": "onions, diced",
+"q": 2,
+"u": "",
+"g": 220,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tsp",
+"g": 11,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "vegetable stock (see page 484)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "heavy cream",
+"q": 1,
+"u": "cup",
+"g": 238,
+"k": "heavy_cream",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+},
+{
+"n": "balsamic vinegar",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "balsamic",
+"f": [
+"liq"
+]
+},
+{
+"n": "dried thyme",
+"q": 2,
+"u": "tsp",
+"g": 2,
+"k": "thyme_dried",
+"f": []
+},
+{
+"n": "chopped fresh parsley",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "parsley",
+"f": []
+},
+{
+"n": "cornstarch",
+"q": 2,
+"u": "tbsp",
+"g": 16,
+"k": "cornstarch",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mushrooms",
+"x": "Melt 2 tablespoons of {0} in a large skillet over medium heat. Add {1} and cook, stirring once or twice, until browned all over, about 10 minutes. Set aside.",
+"s": 600
+},
+{
+"t": "Onions",
+"x": "Add the rest of the butter and {2} and cook, stirring occasionally, until soft, about 5 minutes. Add {3} and cook, stirring constantly, 2 minutes.",
+"s": 420
+},
+{
+"t": "Deglaze",
+"x": "Add {4} and {5}, scraping up the browned bits, and cook until reduced by half.",
+"s": 0
+},
+{
+"t": "Season",
+"x": "Return the mushrooms and season with salt and pepper. Stir in {7}, {8} and {9} and simmer.",
+"s": 0
+},
+{
+"t": "Thicken",
+"x": "Whisk {10} with a splash of water, whisk it into the sauce and keep whisking until thickened, about 2 minutes.",
+"s": 120
+}
+],
+"notes": "Makes about 2 cups. Homemade vegetable stock: p. 484.",
+"nut": {
+"kcal": 271.632,
+"prot": 2.982,
+"fat": 23.402,
+"sfa": 13.424,
+"mufa": 5.773,
+"pufa": 0.989,
+"n3": 0.121,
+"n6": 0.8,
+"chol": 65.742,
+"carb": 14.22,
+"fib": 1.743,
+"sug": 5.834,
+"na": 300.465,
+"k": 315.29,
+"ca": 99.47,
+"fe": 1.31,
+"mg": 23.588,
+"p": 85.872,
+"zn": 0.47,
+"vA": 211.577,
+"vC": 16.726,
+"vD": 0.06,
+"vE": 0.922,
+"vK": 73.885,
+"b1": 0.072,
+"b2": 0.151,
+"b3": 0.489,
+"b6": 0.152,
+"fol": 31.442,
+"b12": 0.203
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "paprika-oil",
+"title": "Paprika Oil",
+"cat": "appendix",
+"serves": 32,
+"yu": "servings (1 tbsp)",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 520,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "sweet paprika",
+"q": 0.5,
+"u": "cup",
+"g": 55,
+"k": "paprika",
+"f": []
+},
+{
+"n": "avocado oil",
+"q": 2,
+"u": "cup",
+"g": 436,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Shake",
+"x": "Put {0} and {1} in a mason jar and shake until fully combined.",
+"s": 0
+},
+{
+"t": "Store",
+"x": "Keep in a dark, dry place and shake before each use.",
+"s": 0
+}
+],
+"notes": "Makes about 2 cups.",
+"nut": {
+"kcal": 125.292,
+"prot": 0.242,
+"fat": 13.847,
+"sfa": 1.617,
+"mufa": 9.648,
+"pufa": 1.973,
+"n3": 0.144,
+"n6": 1.829,
+"chol": 0.0,
+"carb": 0.928,
+"fib": 0.6,
+"sug": 0.177,
+"na": 1.169,
+"k": 39.188,
+"ca": 3.936,
+"fe": 0.363,
+"mg": 3.059,
+"p": 5.397,
+"zn": 0.074,
+"vA": 42.333,
+"vC": 0.015,
+"vD": 0.0,
+"vE": 2.408,
+"vK": 1.375,
+"b1": 0.006,
+"b2": 0.021,
+"b3": 0.174,
+"b6": 0.036,
+"fol": 0.842,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"spanish"
+]
+},
+{
+"id": "saffron-tomato-coulis",
+"title": "Saffron & Tomato Coulis",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (\u00bd cup)",
+"active": 5,
+"total": 25,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 521,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "saffron",
+"q": 1,
+"u": "tbsp",
+"g": 2,
+"k": "saffron",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "minced onion",
+"q": 0.25,
+"u": "cup",
+"g": 40,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sliced garlic",
+"q": 0.25,
+"u": "cup",
+"g": 34,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "bay leaves",
+"q": 3,
+"u": "",
+"g": 0.6,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 3,
+"u": "tbsp",
+"g": 27,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 2,
+"u": "tbsp",
+"g": 14,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "vegetable stock (in place of the wine)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "can of diced San Marzano tomatoes (14 oz), drained",
+"q": 1,
+"u": "",
+"g": 400,
+"k": "san_marzano",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Steep",
+"x": "Put {0} in a bowl with 1 cup of water and steep 10 minutes.",
+"s": 600
+},
+{
+"t": "Aromatics",
+"x": "Warm {1} in a saucepan over medium heat. Add {2}, {3}, {4}, {5} and {6} and cook, stirring often, until the onion is translucent, 3\u20134 minutes.",
+"s": 210
+},
+{
+"t": "Deglaze",
+"x": "Add {7} and bring to a simmer.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add the saffron with its soaking liquid and {8} and cook 5 minutes.",
+"s": 300
+},
+{
+"t": "Finish",
+"x": "Taste, adjust the seasoning and use as you like.",
+"s": 0
+}
+],
+"notes": "Makes about 4 cups. Made without wine: the book uses \u00bd cup white wine in step 3.",
+"nut": {
+"kcal": 60.295,
+"prot": 1.375,
+"fat": 3.655,
+"sfa": 0.525,
+"mufa": 2.511,
+"pufa": 0.451,
+"n3": 0.03,
+"n6": 0.416,
+"chol": 0.0,
+"carb": 6.966,
+"fib": 1.661,
+"sug": 2.531,
+"na": 1418.065,
+"k": 201.55,
+"ca": 36.514,
+"fe": 1.029,
+"mg": 15.354,
+"p": 27.752,
+"zn": 0.227,
+"vA": 22.704,
+"vC": 6.347,
+"vD": 0.0,
+"vE": 1.145,
+"vK": 6.512,
+"b1": 0.054,
+"b2": 0.037,
+"b3": 0.681,
+"b6": 0.143,
+"fol": 8.26,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"french"
+]
+},
+{
 "id": "chermoula-sea-bass",
 "title": "Chermoula Sea Bass",
 "cat": "entrees",
