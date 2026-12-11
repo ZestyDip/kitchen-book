@@ -237,7 +237,7 @@ F = {
 }
 
 # ---------- keys that copy another key's nutrition, and homemade "make ahead" items computed from their parts
-for _k,_src in {"radicchio":"spinach","malloreddus":"spaghetti","scallops":"shrimp","panko":"breadcrumbs","ground_lamb":"lamb","kefalotyri":"pecorino","dijon":"mustard","portobello":"zucchini","couscous":"spaghetti","cornish_hen":"chicken_thigh","chives":"parsley","wild_fennel":"fennel","red_pepper_flakes":"cayenne","bottarga":"anchovies","fregola":"spaghetti","pearl_couscous":"spaghetti","rigatoni":"spaghetti","ricotta_salata":"feta","lamb_shank":"lamb","canola_oil":"avocado_oil","kosher_salt":"salt","pumpkin_pie_spice":"cinnamon","coconut_sugar":"sugar","juniper":"black_pepper","tomino":"pecorino","anelletti":"pasta_short","smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
+for _k,_src in {"artichoke_frozen":"fennel","pecorino_sardo":"pecorino","black_olives":"olives","sweet_peppers":"bell_pepper","halibut":"cod","ham":"turkey","jalapeno":"chile_fresh","cardamom":"cumin","chickpea_flour":"flour","bulgur":"spaghetti","artichoke":"fennel","avocado":"olives","jarred_artichokes":"fennel","radicchio":"spinach","malloreddus":"spaghetti","scallops":"shrimp","panko":"breadcrumbs","ground_lamb":"lamb","kefalotyri":"pecorino","dijon":"mustard","portobello":"zucchini","couscous":"spaghetti","cornish_hen":"chicken_thigh","chives":"parsley","wild_fennel":"fennel","red_pepper_flakes":"cayenne","bottarga":"anchovies","fregola":"spaghetti","pearl_couscous":"spaghetti","rigatoni":"spaghetti","ricotta_salata":"feta","lamb_shank":"lamb","canola_oil":"avocado_oil","kosher_salt":"salt","pumpkin_pie_spice":"cinnamon","coconut_sugar":"sugar","juniper":"black_pepper","tomino":"pecorino","anelletti":"pasta_short","smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
     T.setdefault(_k,T[_src]); F.setdefault(_k,F.get(_src,[]))
 F.update({"sour_cream":["dairy"],"cornmeal":["grain"],"pork_sausage":["meat"]})
 from prices import COMPOSITE as _COMP
@@ -2818,6 +2818,190 @@ add("slow-cooked-cherry-tomatoes","Slow-Cooked Cherry Tomatoes","sides",6,10,60,
  ("Finish","Stir in {7} and serve.",0)],
  src="The Encyclopedia of Mediterranean",page=345)
 
+add("fregola-con-salsiccia","Fregola con Salsiccia","entrees",4,30,50,"skillet",[
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
+ I("onion, finely diced",1,"",110,"onion"),
+ I("Italian sausage, casing removed, crumbled",5,"oz",142,"italian_sausage"),
+ I("fregola (see page 201)",0.75,"lb",340,"fregola"),
+ I("vegetable stock (see page 484), warmed",3,"cup",720,"veg_broth"),
+ I("pinch of saffron threads",1,"",0.1,"saffron"),
+ I("salt, to taste",None,"",4,"salt"),
+ I("grated Sardinian cheese",0.5,"cup",50,"pecorino_sardo"),
+ I("fresh parsley, chopped, for garnish",None,"",5,"parsley")],[
+ ("Onion","Warm {0} in a large skillet over medium-low heat. Add {1} and cook until soft, about 5 minutes.",300),
+ ("Sausage","Add {2} and cook, stirring often, until browned, about 8 minutes.",480),
+ ("Fregola","Add {3} and toast it lightly. Add {4} and cook, stirring often, until the broth has evaporated and the dish is moist but not soupy, about 20 minutes.",1200),
+ ("Finish","Stir in {5}, season with salt and cook 1 minute. Fold in {7}, garnish with {8} and serve.",60)],
+ notes="Homemade fregola: p. 201. Homemade vegetable stock: p. 484.",
+ src="The Encyclopedia of Mediterranean",page=168)
+
+add("pitta-di-patate","Pitta di Patate","entrees",6,40,90,"bake",[
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
+ I("large yellow or red onions, sliced thin",3,"",450,"onion"),
+ I("whole peeled tomatoes, crushed",1,"lb",454,"whole_tomatoes"),
+ I("pitted black olives, chopped",0.5,"cup",70,"black_olives"),
+ I("capers in brine, rinsed and drained",1,"tbsp",9,"capers"),
+ I("fresh mint leaves, finely chopped",4,"",1,"mint"),
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("dried oregano, to taste",None,"",0.5,"oregano"),
+ I("potatoes",2.5,"lb",1134,"potato"),
+ I("eggs",2,"",100,"egg"),
+ I("grated pecorino cheese",1,"cup",100,"pecorino"),
+ I("whole milk",3.5,"tbsp",52,"milk"),
+ I("butter, as needed",None,"",10,"butter"),
+ I("bread crumbs",0.25,"cup",27,"breadcrumbs")],[
+ ("Onions","Warm half of {0} in a large skillet over medium-low heat. Add {1} and cook, stirring occasionally, until soft, about 6 minutes.",360),
+ ("Tomatoes","Add {2} and cook, stirring occasionally, until thickened.",0),
+ ("Filling","Stir in {3}, {4} and {5}, season with salt and {7}, and cook about 2 minutes. Take off the heat and let cool.",120),
+ ("Boil the potatoes","Bring a large pot of salted water to a boil. Add {8} and boil until tender, about 40 minutes.",2400),
+ ("Mash","Heat the oven to 390°F. Drain the potatoes and run them under cold water. Peel, mash and season with salt and pepper.",0),
+ ("Potato mixture","Stir in the rest of the olive oil, {9}, {10} and {11}.",0),
+ ("Layer","Butter a deep baking dish with {12}. Sprinkle in half of {13}, spread half of the potato mixture on top, then the tomato mixture. Spread the rest of the potatoes over that and sprinkle with the remaining bread crumbs.",0),
+ ("Bake","Bake for 35 minutes.",2100),
+ ("Broil","Set the broiler to high and put the dish directly under it. Broil until the top is golden brown.",0),
+ ("Cool","Turn off the broiler and let the dish cool in the oven so it firms up before serving.",0)],
+ src="The Encyclopedia of Mediterranean",page=169)
+
+add("affunniatella-molisana","Affunniatella Molisana","entrees",4,10,30,"skillet",[
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
+ I("onion, finely diced",1,"",110,"onion"),
+ I("sweet Italian peppers, stems and seeds removed, cut into strips",13,"oz",369,"sweet_peppers"),
+ I("chile pepper, stem and seeds removed, minced",0.5,"",7,"chile_fresh"),
+ I("chopped fresh parsley",1,"tbsp",4,"parsley"),
+ I("tomatoes, chopped",3,"",369,"tomato"),
+ I("salt, to taste",None,"",3,"salt"),
+ I("eggs, lightly beaten",4,"",200,"egg"),
+ I("grated pecorino cheese",0.67,"cup",67,"pecorino")],[
+ ("Onion","Warm {0} in a large skillet over medium heat. Add {1} and cook, stirring occasionally, until soft, about 5 minutes.",300),
+ ("Peppers","Add {2} and cook, stirring occasionally, until soft, about 5 minutes.",300),
+ ("Sauce","Add {3}, {4} and {5}, season with salt and lower the heat. Cook until the sauce has thickened, 15–20 minutes.",1050),
+ ("Eggs","Add {7} and scramble until almost set.",0),
+ ("Cheese","Sprinkle {8} over the eggs and cook until melted. Serve right away.",0)],
+ src="The Encyclopedia of Mediterranean",page=172)
+
+add("pasta-halibut-artichokes","Pasta with Halibut & Artichokes","entrees",4,40,60,"pot",[
+ I("avocado oil",2,"tbsp",28,"avocado_oil"),
+ I("halibut fillets, chopped",0.5,"lb",227,"halibut"),
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("garlic cloves, minced",3,"",9,"garlic"),
+ I("small yellow onion, minced",1,"",70,"onion"),
+ I("red pepper flakes",0.125,"tsp",0.25,"red_pepper_flakes"),
+ I("panko",0.25,"cup",15,"panko"),
+ I("spaghetti",1,"lb",454,"spaghetti"),
+ I("juice of 2 lemons",2,"",90,"lemon_juice"),
+ I("Marinated Artichokes (see page 61)",1,"batch",480,"marinated_artichokes_home"),
+ I("fresh basil, chopped, for garnish",None,"",5,"basil")],[
+ ("Halibut","Warm {0} in a large skillet over medium-high heat. Season {1} with salt, add it and cook, stirring occasionally, until browned on both sides and just cooked through, about 4 minutes. Take it out and set aside.",240),
+ ("Aromatics","Add {3} and {4}, lower the heat to medium-low and cook, stirring often, until the onion just starts to soften, about 5 minutes.",300),
+ ("Crumbs","Add {5} and {6}, season with salt and pepper and stir well. Take off the heat and set aside.",0),
+ ("Cook the pasta","Bring a large pot of water to a boil, salt it, add {7} and cook until al dente, 6–8 minutes. Drain and set aside.",420),
+ ("Finish","Set the skillet over medium heat. Add the halibut, {8}, {9} and the pasta and toss until everything is warmed through. Garnish with {10}.",0)],
+ notes="Serves 4 to 6. Marinated Artichokes: p. 61.",
+ src="The Encyclopedia of Mediterranean",page=172)
+
+add("monkfish-tagine","Monkfish Tagine","entrees",4,15,45,"pot",[
+ I("extra-virgin olive oil",2,"tbsp",27,"olive_oil"),
+ I("onion, chopped",1,"",110,"onion"),
+ I("carrots, peeled and chopped",2,"",120,"carrot"),
+ I("tomato paste",1,"tbsp",16,"tomato_paste"),
+ I("paprika",1,"tsp",2.3,"paprika"),
+ I("cumin",1,"tsp",2,"cumin"),
+ I("saffron",0.25,"tsp",0.2,"saffron"),
+ I("garlic cloves, minced",4,"",12,"garlic"),
+ I("zest and juice of 1 orange",1,"",130,"orange"),
+ I("clam juice",1,"cup",240,"clam_juice"),
+ I("can of chickpeas (14 oz), drained and rinsed",1,"",240,"chickpeas"),
+ I("monkfish fillets",2,"lb",907,"monkfish"),
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("sliced kalamata olives",0.25,"cup",34,"olives"),
+ I("torn fresh mint",2,"tbsp",3,"mint"),
+ I("white wine vinegar",1,"tsp",5,"vinegar")],[
+ ("Brown the vegetables","Warm {0} in a Dutch oven over medium-high heat. Add {1} and {2} and cook, stirring occasionally, until lightly browned, 8–10 minutes.",540),
+ ("Spices","Add {3}, {4}, {5}, {6}, {7} and the orange zest from {8} and cook, stirring constantly, for 1 minute. Stir in the orange juice, {9} and {10} and bring to a simmer.",60),
+ ("Monkfish","Pat {11} dry and season with salt and pepper. Nestle it into the pot and spoon some liquid over it. Cover and simmer until cooked through (160°F inside), about 10 minutes.",600),
+ ("Finish","Gently stir in {13}, {14} and {15}. Taste, adjust the seasoning and serve.",0)],
+ src="The Encyclopedia of Mediterranean",page=173)
+
+add("gatto-di-patate","Gattò di Patate","entrees",6,40,90,"bake",[
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("potatoes",2.5,"lb",1134,"potato"),
+ I("extra-virgin olive oil",2,"tbsp",27,"olive_oil"),
+ I("eggs",2,"",100,"egg"),
+ I("grated Parmesan cheese",0.33,"cup",33,"parmesan"),
+ I("whole milk",3.5,"tbsp",52,"milk"),
+ I("butter, as needed",None,"",10,"butter"),
+ I("bread crumbs",0.25,"cup",27,"breadcrumbs"),
+ I("smoked provola or smoked scamorza cheese, diced",7,"oz",198,"provola"),
+ I("salami, chopped",3.5,"oz",99,"salami"),
+ I("ham, diced",3.5,"oz",99,"ham")],[
+ ("Boil the potatoes","Heat the oven to 390°F. Bring a large pot of salted water to a boil, add {1} and boil until tender, about 40 minutes.",2400),
+ ("Mash","Drain the potatoes and run them under cold water. Peel, mash and season with salt and pepper.",0),
+ ("Potato mixture","Stir in {2}, {3}, {4} and {5}.",0),
+ ("Layer","Butter a deep baking dish with {6}. Sprinkle in half of {7} and spread half of the potato mixture on top.",0),
+ ("Fill","Top with {8}, {9} and {10}, spread the rest of the potatoes over that and sprinkle with the remaining bread crumbs.",0),
+ ("Bake","Bake for 35 minutes.",2100),
+ ("Broil","Set the broiler to high and put the dish directly under it. Broil until the top is golden brown.",0),
+ ("Cool","Turn off the broiler and let the gattò cool in the oven so it firms up before serving.",0)],
+ src="The Encyclopedia of Mediterranean",page=174)
+
+add("falafel-book","Falafel","appetizers",4,30,120,"bowl",[
+ I("can of chickpeas (14 oz), drained and rinsed",1,"",240,"chickpeas"),
+ I("red onion, chopped",0.5,"",75,"red_onion"),
+ I("fresh parsley, chopped",1,"cup",60,"parsley"),
+ I("fresh cilantro, chopped",1,"cup",16,"cilantro"),
+ I("bunches of scallions, trimmed and chopped",3,"",300,"scallion"),
+ I("jalapeño chile pepper, stem and seeds removed, chopped",1,"",14,"jalapeno"),
+ I("garlic cloves",3,"",9,"garlic"),
+ I("cumin",1,"tsp",2,"cumin"),
+ I("kosher salt, plus more to taste",1,"tsp",3,"kosher_salt"),
+ I("cardamom",0.5,"tsp",1,"cardamom"),
+ I("black pepper",0.25,"tsp",0.6,"black_pepper"),
+ I("chickpea flour",2,"tbsp",15,"chickpea_flour"),
+ I("baking soda",0.5,"tsp",2.3,"baking_soda"),
+ I("canola oil, as needed",None,"",30,"canola_oil")],[
+ ("Blend","Line a baking sheet with parchment. Blend everything except {13} in a food processor until pureed.",0),
+ ("Chill","Scoop ¼-cup portions onto the baking sheet and refrigerate for 1 hour.",3600),
+ ("Heat the oil","Add canola oil to a Dutch oven until it's 2 inches deep and heat to 320°F over medium heat.",0),
+ ("Fry","Working in batches, fry the falafel, turning occasionally, until golden brown, about 6 minutes. Drain on a paper towel–lined plate.",360),
+ ("Serve","Serve with your favorite dipping sauces.",0)],
+ src="The Encyclopedia of Mediterranean",page=60)
+
+add("tuna-kibbeh-nayeh","Tuna Kibbeh Nayeh","appetizers",2,30,45,"fish",[
+ I("bulgur",1,"cup",140,"bulgur"),
+ I("sushi-grade tuna",0.5,"lb",227,"tuna_steak"),
+ I("fresh basil leaves, chiffonade",2,"",1,"basil"),
+ I("fresh mint leaves, chiffonade",2,"",0.5,"mint"),
+ I("juice of 1 lime",1,"",30,"lime_juice"),
+ I("juice of 1 lemon",1,"",45,"lemon_juice"),
+ I("kosher salt",1,"tsp",3,"kosher_salt"),
+ I("pinch of black pepper",1,"",0.3,"black_pepper"),
+ I("finely diced red onion",0.25,"cup",40,"red_onion"),
+ I("Smoked Egg Aioli (see page 516)",2,"tbsp",28,"smoked_aioli_home"),
+ I("flesh from 1 avocado",1,"",136,"avocado"),
+ I("Pita Bread (see page 338), toasted, for serving",None,"",120,"pita_home",opt=True)],[
+ ("Bulgur","Put {0} in a small saucepan, cover with water and cook over medium heat until tender, 15–20 minutes. Drain and run under cold water until cool.",1050),
+ ("Dice the tuna","With a sharp knife, slice {1} and then dice it into ¼-inch cubes.",0),
+ ("Marinate","Stir {2}, {3}, {4}, {5}, {6} and {7} together in a mixing bowl. Stir in the tuna, coating it with the liquid as much as you can. Let sit 5 minutes.",300),
+ ("Combine","Stir in the bulgur, {8} and {9}.",0),
+ ("Avocado","Cut {10} into ¼-inch cubes and gently fold them in, mashing them as little as possible. Serve with {11}.",0)],
+ notes="Smoked Egg Aioli: p. 516. Pita Bread: p. 338.",
+ src="The Encyclopedia of Mediterranean",page=61)
+
+add("marinated-artichokes","Marinated Artichokes","appetizers",4,30,60,"olive",[
+ I("extra-virgin olive oil, plus more as needed",2,"cup",432,"olive_oil",ng=40),
+ I("globe artichokes, peeled and quartered (4 to 8)",6,"",720,"artichoke",ng=360),
+ I("juice of 1 lemon",1,"",45,"lemon_juice"),
+ I("garlic cloves",6,"",18,"garlic"),
+ I("red pepper flakes",0.25,"tsp",0.5,"red_pepper_flakes"),
+ I("sprigs of fresh thyme",2,"",1,"thyme"),
+ I("shallot, sliced thin",1,"",40,"shallot"),
+ I("fresh basil, chopped, for garnish",None,"",4,"basil")],[
+ ("Cover with oil","Put {0} and {1} in a medium saucepan. The artichokes must be completely covered by the oil or they'll turn brown; add more oil if needed.",0),
+ ("Simmer","Add everything else except {7} and bring to a simmer over medium heat. Turn the heat to the lowest setting and cook until the artichokes are tender, about 30 minutes.",1800),
+ ("Serve","Take the pan off the heat and let the artichokes cool. Lift them out of the oil, garnish with {7} and serve.",0)],
+ notes="Used in Pasta with Halibut & Artichokes (p. 172).",
+ src="The Encyclopedia of Mediterranean",page=61)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -2857,6 +3041,16 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"fregola-con-salsiccia":[
+ dict(k="easy",label="Easy",repl={3:I("pearl (Israeli) couscous",0.75,"lb",340,"pearl_couscous"),7:I("grated pecorino romano cheese",0.5,"cup",50,"pecorino")},steps={},notes="Pearl couscous in place of fregola and pecorino romano in place of Sardinian cheese. Homemade fregola: p. 201. Homemade vegetable stock: p. 484.")],
+"pasta-halibut-artichokes":[
+ dict(k="easy",label="Easy",repl={9:I("jarred marinated artichoke hearts, drained",12,"oz",340,"jarred_artichokes")},steps={},notes="Jarred marinated artichoke hearts in place of homemade. Serves 4 to 6.")],
+"monkfish-tagine":[
+ dict(k="easy",label="Easy",repl={11:I("cod fillets",2,"lb",907,"cod")},steps={2:("Cod","Pat {11} dry and season with salt and pepper. Nestle it into the pot and spoon some liquid over it. Cover and simmer until it flakes easily, about 8 minutes.",480)},notes="Cod in place of monkfish.")],
+"gatto-di-patate":[
+ dict(k="easy",label="Easy",repl={8:I("smoked provolone or smoked mozzarella, diced",7,"oz",198,"provolone")},steps={},notes="Smoked provolone or smoked mozzarella in place of smoked provola or scamorza.")],
+"marinated-artichokes":[
+ dict(k="easy",label="Easy",active=10,total=30,repl={1:I("frozen artichoke hearts, thawed and patted dry",12,"oz",340,"artichoke_frozen")},steps={1:("Simmer","Add everything else except {7} and bring to a simmer over medium heat. Turn the heat to the lowest setting and cook until the artichokes are tender, about 15 minutes.",900)},notes="Frozen artichoke hearts in place of fresh globe artichokes, so there's no peeling.")],
 "pasta-con-noci-e-pangrattato":[
  dict(k="easy",label="Easy",repl={6:I("dried cavatelli or small shells",1,"lb",454,"pasta_short")},steps={},notes="Dried cavatelli or small shells in place of malloreddus. Homemade malloreddus: p. 212.")],
 "frutti-di-mare-penne":[
@@ -3178,7 +3372,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"malloreddus":["italian"],"braised-fennel":["italian"],"slow-cooked-cherry-tomatoes":["italian"],"pasta-con-noci-e-pangrattato":["italian"],"frutti-di-mare-penne":["italian"],"moussaka-book":["greek"],"pan-roasted-monkfish-fennel":["italian"],"pita-bread-book":["middle-eastern"],"vegetable-kebabs":["greek"],"pasta-con-le-sarde":["italian"],"moroccan-cornish-hens":["north-african"],"chicken-walnut-sauce":["middle-eastern"],"spaghetti-alla-bottarga":["italian"],"fregola-con-le-vongole":["italian"],"pasta-alla-norma":["italian"],"lamb-shanks-pomegranate":["middle-eastern"],"pumpkin-cream-cheese-muffins":["american"],"easy-homemade-bread":["american"],"breakfast-casserole":["american"],"english-muffins":["british"],"french-toast":["american"],"healthy-banana-bread":["american"],"pumpkin-roll":["american"],"protein-pancakes":["american"],"agnello-cacio-e-ova":["italian"],"octopus-braised-red-wine":["greek"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"fregola-con-salsiccia":["italian"],"pitta-di-patate":["italian"],"affunniatella-molisana":["italian"],"pasta-halibut-artichokes":["italian"],"monkfish-tagine":["north-african"],"gatto-di-patate":["italian"],"falafel-book":["middle-eastern"],"tuna-kibbeh-nayeh":["middle-eastern"],"marinated-artichokes":["italian"],"malloreddus":["italian"],"braised-fennel":["italian"],"slow-cooked-cherry-tomatoes":["italian"],"pasta-con-noci-e-pangrattato":["italian"],"frutti-di-mare-penne":["italian"],"moussaka-book":["greek"],"pan-roasted-monkfish-fennel":["italian"],"pita-bread-book":["middle-eastern"],"vegetable-kebabs":["greek"],"pasta-con-le-sarde":["italian"],"moroccan-cornish-hens":["north-african"],"chicken-walnut-sauce":["middle-eastern"],"spaghetti-alla-bottarga":["italian"],"fregola-con-le-vongole":["italian"],"pasta-alla-norma":["italian"],"lamb-shanks-pomegranate":["middle-eastern"],"pumpkin-cream-cheese-muffins":["american"],"easy-homemade-bread":["american"],"breakfast-casserole":["american"],"english-muffins":["british"],"french-toast":["american"],"healthy-banana-bread":["american"],"pumpkin-roll":["american"],"protein-pancakes":["american"],"agnello-cacio-e-ova":["italian"],"octopus-braised-red-wine":["greek"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

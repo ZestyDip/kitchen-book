@@ -35878,6 +35878,2573 @@
 ]
 },
 {
+"id": "fregola-con-salsiccia",
+"title": "Fregola con Salsiccia",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 50,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 168,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Italian sausage, casing removed, crumbled",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "italian_sausage",
+"f": [
+"meat"
+]
+},
+{
+"n": "fregola (see page 201)",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "fregola",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "vegetable stock (see page 484), warmed",
+"q": 3,
+"u": "cup",
+"g": 720,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "pinch of saffron threads",
+"q": 1,
+"u": "",
+"g": 0.1,
+"k": "saffron",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "grated Sardinian cheese",
+"q": 0.5,
+"u": "cup",
+"g": 50,
+"k": "pecorino_sardo",
+"f": [
+"dairy"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm {0} in a large skillet over medium-low heat. Add {1} and cook until soft, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Sausage",
+"x": "Add {2} and cook, stirring often, until browned, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Fregola",
+"x": "Add {3} and toast it lightly. Add {4} and cook, stirring often, until the broth has evaporated and the dish is moist but not soupy, about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Finish",
+"x": "Stir in {5}, season with salt and cook 1 minute. Fold in {7}, garnish with {8} and serve.",
+"s": 60
+}
+],
+"notes": "Homemade fregola: p. 201. Homemade vegetable stock: p. 484.",
+"nut": {
+"kcal": 626.42,
+"prot": 20.805,
+"fat": 29.469,
+"sfa": 8.317,
+"mufa": 15.956,
+"pufa": 3.361,
+"n3": 0.228,
+"n6": 3.103,
+"chol": 39.98,
+"carb": 68.683,
+"fib": 3.236,
+"sug": 4.495,
+"na": 1326.268,
+"k": 391.885,
+"ca": 171.165,
+"fe": 3.727,
+"mg": 63.587,
+"p": 333.7,
+"zn": 2.264,
+"vA": 76.443,
+"vC": 4.375,
+"vD": 0.347,
+"vE": 2.167,
+"vK": 29.413,
+"b1": 0.989,
+"b2": 0.485,
+"b3": 7.958,
+"b6": 0.289,
+"fol": 212.68,
+"b12": 0.457
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Italian sausage, casing removed, crumbled",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "italian_sausage",
+"f": [
+"meat"
+]
+},
+{
+"n": "pearl (Israeli) couscous",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "pearl_couscous",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "vegetable stock (see page 484), warmed",
+"q": 3,
+"u": "cup",
+"g": 720,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "pinch of saffron threads",
+"q": 1,
+"u": "",
+"g": 0.1,
+"k": "saffron",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "grated pecorino romano cheese",
+"q": 0.5,
+"u": "cup",
+"g": 50,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm {0} in a large skillet over medium-low heat. Add {1} and cook until soft, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Sausage",
+"x": "Add {2} and cook, stirring often, until browned, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Fregola",
+"x": "Add {3} and toast it lightly. Add {4} and cook, stirring often, until the broth has evaporated and the dish is moist but not soupy, about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Finish",
+"x": "Stir in {5}, season with salt and cook 1 minute. Fold in {7}, garnish with {8} and serve.",
+"s": 60
+}
+],
+"nut": {
+"kcal": 626.42,
+"prot": 20.805,
+"fat": 29.469,
+"sfa": 8.317,
+"mufa": 15.956,
+"pufa": 3.361,
+"n3": 0.228,
+"n6": 3.103,
+"chol": 39.98,
+"carb": 68.683,
+"fib": 3.236,
+"sug": 4.495,
+"na": 1326.268,
+"k": 391.885,
+"ca": 171.165,
+"fe": 3.727,
+"mg": 63.587,
+"p": 333.7,
+"zn": 2.264,
+"vA": 76.443,
+"vC": 4.375,
+"vD": 0.347,
+"vE": 2.167,
+"vK": 29.413,
+"b1": 0.989,
+"b2": 0.485,
+"b3": 7.958,
+"b6": 0.289,
+"fol": 212.68,
+"b12": 0.457
+},
+"notes": "Pearl couscous in place of fregola and pecorino romano in place of Sardinian cheese. Homemade fregola: p. 201. Homemade vegetable stock: p. 484."
+}
+]
+},
+{
+"id": "pitta-di-patate",
+"title": "Pitta di Patate",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 40,
+"total": 90,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 169,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large yellow or red onions, sliced thin",
+"q": 3,
+"u": "",
+"g": 450,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "pitted black olives, chopped",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "black_olives",
+"f": []
+},
+{
+"n": "capers in brine, rinsed and drained",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "capers",
+"f": []
+},
+{
+"n": "fresh mint leaves, finely chopped",
+"q": 4,
+"u": "",
+"g": 1,
+"k": "mint",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "dried oregano, to taste",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "oregano",
+"f": []
+},
+{
+"n": "potatoes",
+"q": 2.5,
+"u": "lb",
+"g": 1134,
+"k": "potato",
+"f": []
+},
+{
+"n": "eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 1,
+"u": "cup",
+"g": 100,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "whole milk",
+"q": 3.5,
+"u": "tbsp",
+"g": 52,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "butter, as needed",
+"q": null,
+"u": "",
+"g": 10,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 0.25,
+"u": "cup",
+"g": 27,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Onions",
+"x": "Warm half of {0} in a large skillet over medium-low heat. Add {1} and cook, stirring occasionally, until soft, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Tomatoes",
+"x": "Add {2} and cook, stirring occasionally, until thickened.",
+"s": 0
+},
+{
+"t": "Filling",
+"x": "Stir in {3}, {4} and {5}, season with salt and {7}, and cook about 2 minutes. Take off the heat and let cool.",
+"s": 120
+},
+{
+"t": "Boil the potatoes",
+"x": "Bring a large pot of salted water to a boil. Add {8} and boil until tender, about 40 minutes.",
+"s": 2400
+},
+{
+"t": "Mash",
+"x": "Heat the oven to 390\u00b0F. Drain the potatoes and run them under cold water. Peel, mash and season with salt and pepper.",
+"s": 0
+},
+{
+"t": "Potato mixture",
+"x": "Stir in the rest of the olive oil, {9}, {10} and {11}.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Butter a deep baking dish with {12}. Sprinkle in half of {13}, spread half of the potato mixture on top, then the tomato mixture. Spread the rest of the potatoes over that and sprinkle with the remaining bread crumbs.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake for 35 minutes.",
+"s": 2100
+},
+{
+"t": "Broil",
+"x": "Set the broiler to high and put the dish directly under it. Broil until the top is golden brown.",
+"s": 0
+},
+{
+"t": "Cool",
+"x": "Turn off the broiler and let the dish cool in the oven so it firms up before serving.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 420.204,
+"prot": 14.271,
+"fat": 19.233,
+"sfa": 6.037,
+"mufa": 10.243,
+"pufa": 1.855,
+"n3": 0.183,
+"n6": 1.628,
+"chol": 83.783,
+"carb": 50.536,
+"fib": 7.364,
+"sug": 8.977,
+"na": 848.614,
+"k": 1199.903,
+"ca": 279.331,
+"fe": 3.477,
+"mg": 79.887,
+"p": 329.305,
+"zn": 1.68,
+"vA": 90.628,
+"vC": 49.833,
+"vD": 0.529,
+"vE": 3.005,
+"vK": 13.445,
+"b1": 0.306,
+"b2": 0.289,
+"b3": 3.358,
+"b6": 0.827,
+"fol": 67.983,
+"b12": 0.373
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "affunniatella-molisana",
+"title": "Affunniatella Molisana",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 30,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 172,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sweet Italian peppers, stems and seeds removed, cut into strips",
+"q": 13,
+"u": "oz",
+"g": 369,
+"k": "sweet_peppers",
+"f": []
+},
+{
+"n": "chile pepper, stem and seeds removed, minced",
+"q": 0.5,
+"u": "",
+"g": 7,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "chopped fresh parsley",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"k": "parsley",
+"f": []
+},
+{
+"n": "tomatoes, chopped",
+"q": 3,
+"u": "",
+"g": 369,
+"k": "tomato",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "eggs, lightly beaten",
+"q": 4,
+"u": "",
+"g": 200,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 0.67,
+"u": "cup",
+"g": 67,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm {0} in a large skillet over medium heat. Add {1} and cook, stirring occasionally, until soft, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Peppers",
+"x": "Add {2} and cook, stirring occasionally, until soft, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Sauce",
+"x": "Add {3}, {4} and {5}, season with salt and lower the heat. Cook until the sauce has thickened, 15\u201320 minutes.",
+"s": 1050
+},
+{
+"t": "Eggs",
+"x": "Add {7} and scramble until almost set.",
+"s": 0
+},
+{
+"t": "Cheese",
+"x": "Sprinkle {8} over the eggs and cook until melted. Serve right away.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 312.733,
+"prot": 13.727,
+"fat": 23.259,
+"sfa": 6.346,
+"mufa": 12.978,
+"pufa": 2.617,
+"n3": 0.231,
+"n6": 2.291,
+"chol": 203.42,
+"carb": 12.82,
+"fib": 3.594,
+"sug": 7.843,
+"na": 572.97,
+"k": 546.91,
+"ca": 230.132,
+"fe": 1.854,
+"mg": 37.605,
+"p": 281.435,
+"zn": 1.55,
+"vA": 288.833,
+"vC": 136.166,
+"vD": 1.084,
+"vE": 4.534,
+"vK": 37.227,
+"b1": 0.125,
+"b2": 0.404,
+"b3": 1.589,
+"b6": 0.483,
+"fol": 88.163,
+"b12": 0.629
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "pasta-halibut-artichokes",
+"title": "Pasta with Halibut & Artichokes",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 40,
+"total": 60,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 172,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "avocado oil",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "halibut fillets, chopped",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "halibut",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "small yellow onion, minced",
+"q": 1,
+"u": "",
+"g": 70,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red pepper flakes",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "panko",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "panko",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "spaghetti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "juice of 2 lemons",
+"q": 2,
+"u": "",
+"g": 90,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "Marinated Artichokes (see page 61)",
+"q": 1,
+"u": "batch",
+"g": 480,
+"k": "marinated_artichokes_home",
+"f": [
+"fodmap",
+"liq"
+]
+},
+{
+"n": "fresh basil, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "basil",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Halibut",
+"x": "Warm {0} in a large skillet over medium-high heat. Season {1} with salt, add it and cook, stirring occasionally, until browned on both sides and just cooked through, about 4 minutes. Take it out and set aside.",
+"s": 240
+},
+{
+"t": "Aromatics",
+"x": "Add {3} and {4}, lower the heat to medium-low and cook, stirring often, until the onion just starts to soften, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Crumbs",
+"x": "Add {5} and {6}, season with salt and pepper and stir well. Take off the heat and set aside.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large pot of water to a boil, salt it, add {7} and cook until al dente, 6\u20138 minutes. Drain and set aside.",
+"s": 420
+},
+{
+"t": "Finish",
+"x": "Set the skillet over medium heat. Add the halibut, {8}, {9} and the pasta and toss until everything is warmed through. Garnish with {10}.",
+"s": 0
+}
+],
+"notes": "Serves 4 to 6. Marinated Artichokes: p. 61.",
+"nut": {
+"kcal": 722.569,
+"prot": 27.365,
+"fat": 23.353,
+"sfa": 3.252,
+"mufa": 15.315,
+"pufa": 3.422,
+"n3": 0.329,
+"n6": 3.087,
+"chol": 24.402,
+"carb": 101.557,
+"fib": 7.277,
+"sug": 8.873,
+"na": 498.921,
+"k": 960.113,
+"ca": 104.819,
+"fe": 5.196,
+"mg": 102.606,
+"p": 401.481,
+"zn": 2.242,
+"vA": 59.689,
+"vC": 27.871,
+"vD": 0.511,
+"vE": 4.05,
+"vK": 65.937,
+"b1": 1.128,
+"b2": 0.555,
+"b3": 10.283,
+"b6": 0.501,
+"fol": 313.695,
+"b12": 0.516
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "avocado oil",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "halibut fillets, chopped",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "halibut",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "small yellow onion, minced",
+"q": 1,
+"u": "",
+"g": 70,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red pepper flakes",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "panko",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "panko",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "spaghetti",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "juice of 2 lemons",
+"q": 2,
+"u": "",
+"g": 90,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "jarred marinated artichoke hearts, drained",
+"q": 12,
+"u": "oz",
+"g": 340,
+"k": "jarred_artichokes",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh basil, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "basil",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Halibut",
+"x": "Warm {0} in a large skillet over medium-high heat. Season {1} with salt, add it and cook, stirring occasionally, until browned on both sides and just cooked through, about 4 minutes. Take it out and set aside.",
+"s": 240
+},
+{
+"t": "Aromatics",
+"x": "Add {3} and {4}, lower the heat to medium-low and cook, stirring often, until the onion just starts to soften, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Crumbs",
+"x": "Add {5} and {6}, season with salt and pepper and stir well. Take off the heat and set aside.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large pot of water to a boil, salt it, add {7} and cook until al dente, 6\u20138 minutes. Drain and set aside.",
+"s": 420
+},
+{
+"t": "Finish",
+"x": "Set the skillet over medium heat. Add the halibut, {8}, {9} and the pasta and toss until everything is warmed through. Garnish with {10}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 586.451,
+"prot": 26.842,
+"fat": 9.553,
+"sfa": 1.346,
+"mufa": 5.29,
+"pufa": 1.958,
+"n3": 0.223,
+"n6": 1.722,
+"chol": 24.402,
+"carb": 98.022,
+"fib": 6.885,
+"sug": 7.942,
+"na": 498.061,
+"k": 909.506,
+"ca": 93.42,
+"fe": 4.901,
+"mg": 98.945,
+"p": 389.606,
+"zn": 2.15,
+"vA": 52.436,
+"vC": 21.74,
+"vD": 0.511,
+"vE": 2.032,
+"vK": 59.121,
+"b1": 1.112,
+"b2": 0.545,
+"b3": 10.229,
+"b6": 0.411,
+"fol": 308.889,
+"b12": 0.516
+},
+"notes": "Jarred marinated artichoke hearts in place of homemade. Serves 4 to 6."
+}
+]
+},
+{
+"id": "monkfish-tagine",
+"title": "Monkfish Tagine",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 45,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 173,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "carrots, peeled and chopped",
+"q": 2,
+"u": "",
+"g": 120,
+"k": "carrot",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "cumin",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "cumin",
+"f": []
+},
+{
+"n": "saffron",
+"q": 0.25,
+"u": "tsp",
+"g": 0.2,
+"k": "saffron",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "zest and juice of 1 orange",
+"q": 1,
+"u": "",
+"g": 130,
+"k": "orange",
+"f": []
+},
+{
+"n": "clam juice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "clam_juice",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "can of chickpeas (14 oz), drained and rinsed",
+"q": 1,
+"u": "",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "monkfish fillets",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "monkfish",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "sliced kalamata olives",
+"q": 0.25,
+"u": "cup",
+"g": 34,
+"k": "olives",
+"f": []
+},
+{
+"n": "torn fresh mint",
+"q": 2,
+"u": "tbsp",
+"g": 3,
+"k": "mint",
+"f": []
+},
+{
+"n": "white wine vinegar",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "vinegar",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Brown the vegetables",
+"x": "Warm {0} in a Dutch oven over medium-high heat. Add {1} and {2} and cook, stirring occasionally, until lightly browned, 8\u201310 minutes.",
+"s": 540
+},
+{
+"t": "Spices",
+"x": "Add {3}, {4}, {5}, {6}, {7} and the orange zest from {8} and cook, stirring constantly, for 1 minute. Stir in the orange juice, {9} and {10} and bring to a simmer.",
+"s": 60
+},
+{
+"t": "Monkfish",
+"x": "Pat {11} dry and season with salt and pepper. Nestle it into the pot and spoon some liquid over it. Cover and simmer until cooked through (160\u00b0F inside), about 10 minutes.",
+"s": 600
+},
+{
+"t": "Finish",
+"x": "Gently stir in {13}, {14} and {15}. Taste, adjust the seasoning and serve.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 379.464,
+"prot": 38.847,
+"fat": 13.501,
+"sfa": 2.019,
+"mufa": 6.912,
+"pufa": 2.806,
+"n3": 1.0,
+"n6": 1.656,
+"chol": 56.688,
+"carb": 25.527,
+"fib": 7.474,
+"sug": 6.252,
+"na": 860.041,
+"k": 1315.205,
+"ca": 93.702,
+"fe": 2.556,
+"mg": 85.043,
+"p": 561.726,
+"zn": 1.793,
+"vA": 302.73,
+"vC": 25.387,
+"vD": 1.134,
+"vE": 3.231,
+"vK": 11.585,
+"b1": 0.143,
+"b2": 0.214,
+"b3": 5.192,
+"b6": 1.046,
+"fol": 73.912,
+"b12": 2.521
+},
+"photo": null,
+"cz": [
+"north-african"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "carrots, peeled and chopped",
+"q": 2,
+"u": "",
+"g": 120,
+"k": "carrot",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "cumin",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "cumin",
+"f": []
+},
+{
+"n": "saffron",
+"q": 0.25,
+"u": "tsp",
+"g": 0.2,
+"k": "saffron",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "zest and juice of 1 orange",
+"q": 1,
+"u": "",
+"g": 130,
+"k": "orange",
+"f": []
+},
+{
+"n": "clam juice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "clam_juice",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "can of chickpeas (14 oz), drained and rinsed",
+"q": 1,
+"u": "",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "cod fillets",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "cod",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "sliced kalamata olives",
+"q": 0.25,
+"u": "cup",
+"g": 34,
+"k": "olives",
+"f": []
+},
+{
+"n": "torn fresh mint",
+"q": 2,
+"u": "tbsp",
+"g": 3,
+"k": "mint",
+"f": []
+},
+{
+"n": "white wine vinegar",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "vinegar",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Brown the vegetables",
+"x": "Warm {0} in a Dutch oven over medium-high heat. Add {1} and {2} and cook, stirring occasionally, until lightly browned, 8\u201310 minutes.",
+"s": 540
+},
+{
+"t": "Spices",
+"x": "Add {3}, {4}, {5}, {6}, {7} and the orange zest from {8} and cook, stirring constantly, for 1 minute. Stir in the orange juice, {9} and {10} and bring to a simmer.",
+"s": 60
+},
+{
+"t": "Cod",
+"x": "Pat {11} dry and season with salt and pepper. Nestle it into the pot and spoon some liquid over it. Cover and simmer until it flakes easily, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Finish",
+"x": "Gently stir in {13}, {14} and {15}. Taste, adjust the seasoning and serve.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 393.069,
+"prot": 46.33,
+"fat": 11.619,
+"sfa": 1.634,
+"mufa": 6.549,
+"pufa": 2.193,
+"n3": 0.547,
+"n6": 1.566,
+"chol": 97.502,
+"carb": 25.527,
+"fib": 7.474,
+"sug": 6.252,
+"na": 941.671,
+"k": 1344.682,
+"ca": 111.842,
+"fe": 2.692,
+"mg": 109.986,
+"p": 568.528,
+"zn": 1.884,
+"vA": 302.73,
+"vC": 25.387,
+"vD": 2.041,
+"vE": 3.549,
+"vK": 11.585,
+"b1": 0.279,
+"b2": 0.236,
+"b3": 5.645,
+"b6": 1.092,
+"fol": 73.912,
+"b12": 2.543
+},
+"notes": "Cod in place of monkfish."
+}
+]
+},
+{
+"id": "gatto-di-patate",
+"title": "Gatt\u00f2 di Patate",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 40,
+"total": 90,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 174,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "potatoes",
+"q": 2.5,
+"u": "lb",
+"g": 1134,
+"k": "potato",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "grated Parmesan cheese",
+"q": 0.33,
+"u": "cup",
+"g": 33,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "whole milk",
+"q": 3.5,
+"u": "tbsp",
+"g": 52,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "butter, as needed",
+"q": null,
+"u": "",
+"g": 10,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 0.25,
+"u": "cup",
+"g": 27,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "smoked provola or smoked scamorza cheese, diced",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "provola",
+"f": [
+"dairy"
+]
+},
+{
+"n": "salami, chopped",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "salami",
+"f": [
+"meat"
+]
+},
+{
+"n": "ham, diced",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "ham",
+"f": [
+"poultry"
+]
+}
+],
+"steps": [
+{
+"t": "Boil the potatoes",
+"x": "Heat the oven to 390\u00b0F. Bring a large pot of salted water to a boil, add {1} and boil until tender, about 40 minutes.",
+"s": 2400
+},
+{
+"t": "Mash",
+"x": "Drain the potatoes and run them under cold water. Peel, mash and season with salt and pepper.",
+"s": 0
+},
+{
+"t": "Potato mixture",
+"x": "Stir in {2}, {3}, {4} and {5}.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Butter a deep baking dish with {6}. Sprinkle in half of {7} and spread half of the potato mixture on top.",
+"s": 0
+},
+{
+"t": "Fill",
+"x": "Top with {8}, {9} and {10}, spread the rest of the potatoes over that and sprinkle with the remaining bread crumbs.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake for 35 minutes.",
+"s": 2100
+},
+{
+"t": "Broil",
+"x": "Set the broiler to high and put the dish directly under it. Broil until the top is golden brown.",
+"s": 0
+},
+{
+"t": "Cool",
+"x": "Turn off the broiler and let the gatt\u00f2 cool in the oven so it firms up before serving.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 476.42,
+"prot": 23.903,
+"fat": 25.816,
+"sfa": 11.32,
+"mufa": 10.686,
+"pufa": 2.348,
+"n3": 0.237,
+"n6": 1.992,
+"chol": 118.205,
+"carb": 37.916,
+"fib": 4.171,
+"sug": 2.571,
+"na": 1026.743,
+"k": 990.668,
+"ca": 370.032,
+"fe": 2.679,
+"mg": 67.067,
+"p": 427.48,
+"zn": 3.05,
+"vA": 133.628,
+"vC": 37.233,
+"vD": 0.837,
+"vE": 1.045,
+"vK": 8.043,
+"b1": 0.316,
+"b2": 0.365,
+"b3": 4.252,
+"b6": 0.78,
+"fol": 46.832,
+"b12": 1.15
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "potatoes",
+"q": 2.5,
+"u": "lb",
+"g": 1134,
+"k": "potato",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "grated Parmesan cheese",
+"q": 0.33,
+"u": "cup",
+"g": 33,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "whole milk",
+"q": 3.5,
+"u": "tbsp",
+"g": 52,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "butter, as needed",
+"q": null,
+"u": "",
+"g": 10,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 0.25,
+"u": "cup",
+"g": 27,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "smoked provolone or smoked mozzarella, diced",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "salami, chopped",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "salami",
+"f": [
+"meat"
+]
+},
+{
+"n": "ham, diced",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "ham",
+"f": [
+"poultry"
+]
+}
+],
+"steps": [
+{
+"t": "Boil the potatoes",
+"x": "Heat the oven to 390\u00b0F. Bring a large pot of salted water to a boil, add {1} and boil until tender, about 40 minutes.",
+"s": 2400
+},
+{
+"t": "Mash",
+"x": "Drain the potatoes and run them under cold water. Peel, mash and season with salt and pepper.",
+"s": 0
+},
+{
+"t": "Potato mixture",
+"x": "Stir in {2}, {3}, {4} and {5}.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Butter a deep baking dish with {6}. Sprinkle in half of {7} and spread half of the potato mixture on top.",
+"s": 0
+},
+{
+"t": "Fill",
+"x": "Top with {8}, {9} and {10}, spread the rest of the potatoes over that and sprinkle with the remaining bread crumbs.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake for 35 minutes.",
+"s": 2100
+},
+{
+"t": "Broil",
+"x": "Set the broiler to high and put the dish directly under it. Broil until the top is golden brown.",
+"s": 0
+},
+{
+"t": "Cool",
+"x": "Turn off the broiler and let the gatt\u00f2 cool in the oven so it firms up before serving.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 476.42,
+"prot": 23.903,
+"fat": 25.816,
+"sfa": 11.32,
+"mufa": 10.686,
+"pufa": 2.348,
+"n3": 0.237,
+"n6": 1.992,
+"chol": 118.205,
+"carb": 37.916,
+"fib": 4.171,
+"sug": 2.571,
+"na": 1026.743,
+"k": 990.668,
+"ca": 370.032,
+"fe": 2.679,
+"mg": 67.067,
+"p": 427.48,
+"zn": 3.05,
+"vA": 133.628,
+"vC": 37.233,
+"vD": 0.837,
+"vE": 1.045,
+"vK": 8.043,
+"b1": 0.316,
+"b2": 0.365,
+"b3": 4.252,
+"b6": 0.78,
+"fol": 46.832,
+"b12": 1.15
+},
+"notes": "Smoked provolone or smoked mozzarella in place of smoked provola or scamorza."
+}
+]
+},
+{
+"id": "falafel-book",
+"title": "Falafel",
+"cat": "appetizers",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 120,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 60,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "can of chickpeas (14 oz), drained and rinsed",
+"q": 1,
+"u": "",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "red onion, chopped",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh parsley, chopped",
+"q": 1,
+"u": "cup",
+"g": 60,
+"k": "parsley",
+"f": []
+},
+{
+"n": "fresh cilantro, chopped",
+"q": 1,
+"u": "cup",
+"g": 16,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "bunches of scallions, trimmed and chopped",
+"q": 3,
+"u": "",
+"g": 300,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "jalape\u00f1o chile pepper, stem and seeds removed, chopped",
+"q": 1,
+"u": "",
+"g": 14,
+"k": "jalapeno",
+"f": []
+},
+{
+"n": "garlic cloves",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cumin",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "cumin",
+"f": []
+},
+{
+"n": "kosher salt, plus more to taste",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "cardamom",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cardamom",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "chickpea flour",
+"q": 2,
+"u": "tbsp",
+"g": 15,
+"k": "chickpea_flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baking soda",
+"q": 0.5,
+"u": "tsp",
+"g": 2.3,
+"k": "baking_soda",
+"f": []
+},
+{
+"n": "canola oil, as needed",
+"q": null,
+"u": "",
+"g": 30,
+"k": "canola_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Blend",
+"x": "Line a baking sheet with parchment. Blend everything except {13} in a food processor until pureed.",
+"s": 0
+},
+{
+"t": "Chill",
+"x": "Scoop \u00bc-cup portions onto the baking sheet and refrigerate for 1 hour.",
+"s": 3600
+},
+{
+"t": "Heat the oil",
+"x": "Add canola oil to a Dutch oven until it's 2 inches deep and heat to 320\u00b0F over medium heat.",
+"s": 0
+},
+{
+"t": "Fry",
+"x": "Working in batches, fry the falafel, turning occasionally, until golden brown, about 6 minutes. Drain on a paper towel\u2013lined plate.",
+"s": 360
+},
+{
+"t": "Serve",
+"x": "Serve with your favorite dipping sauces.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 208.727,
+"prot": 7.001,
+"fat": 9.724,
+"sfa": 1.124,
+"mufa": 5.845,
+"pufa": 1.862,
+"n3": 0.112,
+"n6": 1.713,
+"chol": 0.0,
+"carb": 26.07,
+"fib": 7.799,
+"sug": 2.877,
+"na": 616.847,
+"k": 478.693,
+"ca": 120.375,
+"fe": 3.679,
+"mg": 50.137,
+"p": 122.189,
+"zn": 1.141,
+"vA": 117.14,
+"vC": 41.498,
+"vD": 0.0,
+"vE": 2.015,
+"vK": 416.808,
+"b1": 0.129,
+"b2": 0.125,
+"b3": 1.068,
+"b6": 0.495,
+"fol": 119.618,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "tuna-kibbeh-nayeh",
+"title": "Tuna Kibbeh Nayeh",
+"cat": "appetizers",
+"serves": 2,
+"yu": "servings",
+"active": 30,
+"total": 45,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 61,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "bulgur",
+"q": 1,
+"u": "cup",
+"g": 140,
+"k": "bulgur",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "sushi-grade tuna",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "tuna_steak",
+"f": [
+"fish"
+]
+},
+{
+"n": "fresh basil leaves, chiffonade",
+"q": 2,
+"u": "",
+"g": 1,
+"k": "basil",
+"f": []
+},
+{
+"n": "fresh mint leaves, chiffonade",
+"q": 2,
+"u": "",
+"g": 0.5,
+"k": "mint",
+"f": []
+},
+{
+"n": "juice of 1 lime",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "juice of 1 lemon",
+"q": 1,
+"u": "",
+"g": 45,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "pinch of black pepper",
+"q": 1,
+"u": "",
+"g": 0.3,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "finely diced red onion",
+"q": 0.25,
+"u": "cup",
+"g": 40,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Smoked Egg Aioli (see page 516)",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "smoked_aioli_home",
+"f": [
+"egg",
+"liq"
+]
+},
+{
+"n": "flesh from 1 avocado",
+"q": 1,
+"u": "",
+"g": 136,
+"k": "avocado",
+"f": []
+},
+{
+"n": "Pita Bread (see page 338), toasted, for serving",
+"q": null,
+"u": "",
+"g": 120,
+"k": "pita_home",
+"f": [
+"fodmap",
+"gluten",
+"grain",
+"liq",
+"sugar"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Bulgur",
+"x": "Put {0} in a small saucepan, cover with water and cook over medium heat until tender, 15\u201320 minutes. Drain and run under cold water until cool.",
+"s": 1050
+},
+{
+"t": "Dice the tuna",
+"x": "With a sharp knife, slice {1} and then dice it into \u00bc-inch cubes.",
+"s": 0
+},
+{
+"t": "Marinate",
+"x": "Stir {2}, {3}, {4}, {5}, {6} and {7} together in a mixing bowl. Stir in the tuna, coating it with the liquid as much as you can. Let sit 5 minutes.",
+"s": 300
+},
+{
+"t": "Combine",
+"x": "Stir in the bulgur, {8} and {9}.",
+"s": 0
+},
+{
+"t": "Avocado",
+"x": "Cut {10} into \u00bc-inch cubes and gently fold them in, mashing them as little as possible. Serve with {11}.",
+"s": 0
+}
+],
+"notes": "Smoked Egg Aioli: p. 516. Pita Bread: p. 338.",
+"nut": {
+"kcal": 605.058,
+"prot": 38.153,
+"fat": 23.887,
+"sfa": 3.251,
+"mufa": 16.099,
+"pufa": 3.062,
+"n3": 0.313,
+"n6": 2.69,
+"chol": 63.393,
+"carb": 59.951,
+"fib": 5.014,
+"sug": 3.901,
+"na": 1757.327,
+"k": 761.803,
+"ca": 67.415,
+"fe": 3.709,
+"mg": 89.701,
+"p": 467.824,
+"zn": 1.535,
+"vA": 43.14,
+"vC": 14.811,
+"vD": 2.025,
+"vE": 4.638,
+"vK": 3.639,
+"b1": 1.146,
+"b2": 0.447,
+"b3": 26.161,
+"b6": 1.223,
+"fol": 183.212,
+"b12": 2.418
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "marinated-artichokes",
+"title": "Marinated Artichokes",
+"cat": "appetizers",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 60,
+"icon": "olive",
+"src": "The Encyclopedia of Mediterranean",
+"page": 61,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 2,
+"u": "cup",
+"g": 432,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "globe artichokes, peeled and quartered (4 to 8)",
+"q": 6,
+"u": "",
+"g": 720,
+"k": "artichoke",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "juice of 1 lemon",
+"q": 1,
+"u": "",
+"g": 45,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves",
+"q": 6,
+"u": "",
+"g": 18,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red pepper flakes",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "sprigs of fresh thyme",
+"q": 2,
+"u": "",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "shallot, sliced thin",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh basil, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "basil",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cover with oil",
+"x": "Put {0} and {1} in a medium saucepan. The artichokes must be completely covered by the oil or they'll turn brown; add more oil if needed.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add everything else except {7} and bring to a simmer over medium heat. Turn the heat to the lowest setting and cook until the artichokes are tender, about 30 minutes.",
+"s": 1800
+},
+{
+"t": "Serve",
+"x": "Take the pan off the heat and let the artichokes cool. Lift them out of the oil, garnish with {7} and serve.",
+"s": 0
+}
+],
+"notes": "Used in Pasta with Halibut & Artichokes (p. 172).",
+"nut": {
+"kcal": 133.56,
+"prot": 1.718,
+"fat": 10.271,
+"sfa": 1.477,
+"mufa": 7.37,
+"pufa": 1.236,
+"n3": 0.09,
+"n6": 1.151,
+"chol": 0.0,
+"carb": 10.67,
+"fib": 3.323,
+"sug": 4.642,
+"na": 49.178,
+"k": 442.722,
+"ca": 59.688,
+"fe": 1.004,
+"mg": 20.43,
+"p": 59.976,
+"zn": 0.294,
+"vA": 55.149,
+"vC": 18.024,
+"vD": 0.0,
+"vE": 2.032,
+"vK": 66.927,
+"b1": 0.027,
+"b2": 0.039,
+"b3": 0.662,
+"b6": 0.147,
+"fol": 31.01,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 2,
+"u": "cup",
+"g": 432,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "frozen artichoke hearts, thawed and patted dry",
+"q": 12,
+"u": "oz",
+"g": 340,
+"k": "artichoke_frozen",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "juice of 1 lemon",
+"q": 1,
+"u": "",
+"g": 45,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves",
+"q": 6,
+"u": "",
+"g": 18,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red pepper flakes",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "sprigs of fresh thyme",
+"q": 2,
+"u": "",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "shallot, sliced thin",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh basil, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "basil",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cover with oil",
+"x": "Put {0} and {1} in a medium saucepan. The artichokes must be completely covered by the oil or they'll turn brown; add more oil if needed.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add everything else except {7} and bring to a simmer over medium heat. Turn the heat to the lowest setting and cook until the artichokes are tender, about 15 minutes.",
+"s": 900
+},
+{
+"t": "Serve",
+"x": "Take the pan off the heat and let the artichokes cool. Lift them out of the oil, garnish with {7} and serve.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 132.01,
+"prot": 1.658,
+"fat": 10.261,
+"sfa": 1.473,
+"mufa": 7.367,
+"pufa": 1.228,
+"n3": 0.089,
+"n6": 1.143,
+"chol": 0.0,
+"carb": 10.305,
+"fib": 3.168,
+"sug": 4.447,
+"na": 46.578,
+"k": 422.022,
+"ca": 57.238,
+"fe": 0.968,
+"mg": 19.58,
+"p": 57.476,
+"zn": 0.284,
+"vA": 52.749,
+"vC": 17.424,
+"vD": 0.0,
+"vE": 2.003,
+"vK": 63.787,
+"b1": 0.027,
+"b2": 0.038,
+"b3": 0.63,
+"b6": 0.144,
+"fol": 29.66,
+"b12": 0.0
+},
+"notes": "Frozen artichoke hearts in place of fresh globe artichokes, so there's no peeling.",
+"active": 10,
+"total": 30
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

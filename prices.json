@@ -94,12 +94,33 @@
 "g": 454,
 "usd": 2.98
 },
+"artichoke": {
+"n": "globe artichokes",
+"a": "Produce",
+"p": "each",
+"g": 120,
+"usd": 2.48
+},
+"artichoke_frozen": {
+"n": "frozen artichoke hearts",
+"a": "Frozen",
+"p": "12 oz bag",
+"g": 340,
+"usd": 3.98
+},
 "asparagus": {
 "n": "asparagus",
 "a": "Produce",
 "p": "1 lb bunch",
 "g": 454,
 "usd": 3.48
+},
+"avocado": {
+"n": "avocado",
+"a": "Produce",
+"p": "each",
+"g": 170,
+"usd": 0.88
 },
 "avocado_oil": {
 "n": "avocado oil",
@@ -185,6 +206,13 @@
 "g": 48,
 "usd": 5.98
 },
+"black_olives": {
+"n": "pitted black olives",
+"a": "Canned & jarred",
+"p": "6 oz can",
+"g": 170,
+"usd": 1.58
+},
 "black_pepper": {
 "n": "black pepper",
 "a": "Spices",
@@ -262,6 +290,13 @@
 "g": 454,
 "usd": 2.48
 },
+"bulgur": {
+"n": "bulgur",
+"a": "Grains, beans & pasta",
+"p": "16 oz",
+"g": 454,
+"usd": 2.98
+},
 "butter": {
 "n": "butter",
 "a": "Dairy & eggs",
@@ -296,6 +331,13 @@
 "p": "3.5 oz jar",
 "g": 57,
 "usd": 2.48
+},
+"cardamom": {
+"n": "ground cardamom",
+"a": "Spices",
+"p": "1.7 oz",
+"g": 48,
+"usd": 6.98
 },
 "carrot": {
 "n": "carrots",
@@ -381,6 +423,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 3.4
+},
+"chickpea_flour": {
+"n": "chickpea flour",
+"a": "Baking",
+"p": "16 oz",
+"g": 454,
+"usd": 4.98
 },
 "chickpeas": {
 "n": "chickpeas",
@@ -818,6 +867,20 @@
 "g": 113,
 "usd": 7.99
 },
+"halibut": {
+"n": "halibut fillets",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 19.98
+},
+"ham": {
+"n": "deli ham",
+"a": "Deli",
+"p": "8 oz",
+"g": 227,
+"usd": 3.98
+},
 "hemp_seeds": {
 "n": "hemp seeds",
 "a": "Nuts, seeds & dried fruit",
@@ -859,6 +922,20 @@
 "p": "1 lb",
 "g": 454,
 "usd": 4.48
+},
+"jalapeno": {
+"n": "jalape\u00f1o",
+"a": "Produce",
+"p": "1 pepper",
+"g": 14,
+"usd": 0.1
+},
+"jarred_artichokes": {
+"n": "marinated artichoke hearts",
+"a": "Canned & jarred",
+"p": "12 oz jar",
+"g": 340,
+"usd": 3.98
 },
 "juniper": {
 "n": "juniper berries",
@@ -1001,6 +1078,14 @@
 "p": "12.5 fl oz",
 "g": 490,
 "usd": 7.48
+},
+"marinated_artichokes_home": {
+"n": "Marinated Artichokes (p. 61)",
+"a": "Make ahead",
+"p": "524 g batch",
+"g": 524.5,
+"usd": 9.77,
+"fixed": 1
 },
 "mayo": {
 "n": "mayonnaise",
@@ -1232,6 +1317,13 @@
 "p": "8 oz",
 "g": 227,
 "usd": 5.98
+},
+"pecorino_sardo": {
+"n": "pecorino sardo (Sardinian cheese)",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 8.98
 },
 "pepitas": {
 "n": "pepitas",
@@ -1628,6 +1720,14 @@
 "g": 907,
 "usd": 13.97
 },
+"smoked_aioli_home": {
+"n": "Smoked Egg Aioli (p. 516)",
+"a": "Make ahead",
+"p": "270 g batch",
+"g": 270,
+"usd": 3.54,
+"fixed": 1
+},
 "smoked_paprika": {
 "n": "smoked paprika",
 "a": "Spices",
@@ -1732,6 +1832,13 @@
 "p": "8 oz",
 "g": 227,
 "usd": 2.48
+},
+"sweet_peppers": {
+"n": "sweet Italian peppers (Cubanelle)",
+"a": "Produce",
+"p": "1 pepper",
+"g": 120,
+"usd": 0.98
 },
 "sweet_potato": {
 "n": "sweet potatoes",
