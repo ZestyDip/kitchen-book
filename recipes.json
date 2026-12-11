@@ -39975,6 +39975,1035 @@
 ]
 },
 {
+"id": "lemon-creme",
+"title": "Lemon Cr\u00e8me",
+"cat": "appendix",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 20,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 488,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "zest and juice of 2 lemons",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "sugar",
+"q": 0.5,
+"u": "cup",
+"g": 100,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "eggs",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "unsalted butter",
+"q": 6,
+"u": "tbsp",
+"g": 85,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "pinch of fine sea salt",
+"q": 1,
+"u": "",
+"g": 0.4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Syrup",
+"x": "Put the zest and juice from {0} and half of {1} in a small saucepan and bring to a boil, stirring to dissolve the sugar. Take off the heat.",
+"s": 0
+},
+{
+"t": "Temper",
+"x": "Whisk the rest of the sugar with {2} in a small bowl. Whisking hard, slowly pour in the hot syrup. Pour it all back into the saucepan and stir over low heat until it starts to thicken, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Butter",
+"x": "Take the pan off the heat and stir in {3} 1 tablespoon at a time. Stir in {4}, pour into a bowl, press plastic wrap onto the surface so no skin forms and chill until ready to use.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 308.238,
+"prot": 4.993,
+"fat": 20.856,
+"sfa": 12.095,
+"mufa": 5.853,
+"pufa": 1.355,
+"n3": 0.101,
+"n6": 1.179,
+"chol": 185.188,
+"carb": 27.0,
+"fib": 0.075,
+"sug": 25.788,
+"na": 94.846,
+"k": 83.108,
+"ca": 27.874,
+"fe": 0.693,
+"mg": 6.426,
+"p": 81.35,
+"zn": 0.519,
+"vA": 205.6,
+"vC": 9.675,
+"vD": 0.75,
+"vE": 0.92,
+"vK": 1.6,
+"b1": 0.022,
+"b2": 0.189,
+"b3": 0.061,
+"b6": 0.076,
+"fol": 23.262,
+"b12": 0.37
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "lemon-glaze",
+"title": "Lemon Glaze",
+"cat": "appendix",
+"serves": 4,
+"yu": "servings",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 488,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "fresh lemon juice",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "full-fat Greek yogurt",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "confectioners' sugar",
+"q": 2,
+"u": "cup",
+"g": 240,
+"k": "powdered_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "seeds of \u00bd vanilla bean",
+"q": 1,
+"u": "",
+"g": 1,
+"k": "vanilla_bean",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Whisk",
+"x": "Whisk {0}, {1}, {2} and {3} together in a mixing bowl.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 243.87,
+"prot": 0.715,
+"fat": 0.402,
+"sfa": 0.185,
+"mufa": 0.076,
+"pufa": 0.01,
+"n3": 0.002,
+"n6": 0.01,
+"chol": 0.975,
+"carb": 60.988,
+"fib": 0.034,
+"sug": 59.293,
+"na": 3.96,
+"k": 23.733,
+"ca": 8.803,
+"fe": 0.045,
+"mg": 1.53,
+"p": 11.04,
+"zn": 0.043,
+"vA": 2.062,
+"vC": 4.354,
+"vD": 0.0,
+"vE": 0.017,
+"vK": 0.0,
+"b1": 0.004,
+"b2": 0.024,
+"b3": 0.026,
+"b6": 0.01,
+"fol": 2.625,
+"b12": 0.056
+},
+"photo": null,
+"cz": [
+"greek"
+]
+},
+{
+"id": "pasta-frolla",
+"title": "Pasta Frolla",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings",
+"active": 15,
+"total": 75,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 489,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "sugar",
+"q": 4.2,
+"u": "oz",
+"g": 119,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "unsalted butter, softened",
+"q": 5.4,
+"u": "oz",
+"g": 153,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "egg",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "egg yolks",
+"q": 2,
+"u": "",
+"g": 34,
+"k": "egg_yolk",
+"f": [
+"egg"
+]
+},
+{
+"n": "zest of 1 lemon",
+"q": 1,
+"u": "",
+"g": 2,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "all-purpose flour",
+"q": 10.6,
+"u": "oz",
+"g": 300,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pinch of baking powder",
+"q": 1,
+"u": "",
+"g": 0.5,
+"k": "baking_powder",
+"f": []
+},
+{
+"n": "pinch of fine sea salt",
+"q": 1,
+"u": "",
+"g": 0.4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cream",
+"x": "Cream {0} and {1} in a stand mixer with the paddle until light and fluffy.",
+"s": 0
+},
+{
+"t": "Eggs",
+"x": "Beat in {2}, {3} and {4}.",
+"s": 0
+},
+{
+"t": "Flour",
+"x": "Sift in {5}, {6} and {7} and beat just until the dough comes together.",
+"s": 0
+},
+{
+"t": "Chill",
+"x": "Shape into a ball, wrap in plastic and refrigerate 1 hour before using.",
+"s": 3600
+}
+],
+"notes": "Makes 1 short-crust pastry.",
+"nut": {
+"kcal": 353.903,
+"prot": 5.489,
+"fat": 17.606,
+"sfa": 10.492,
+"mufa": 4.779,
+"pufa": 1.021,
+"n3": 0.088,
+"n6": 0.915,
+"chol": 110.481,
+"carb": 43.73,
+"fib": 1.013,
+"sug": 15.044,
+"na": 39.924,
+"k": 58.544,
+"ca": 23.046,
+"fe": 1.968,
+"mg": 9.627,
+"p": 78.998,
+"zn": 0.459,
+"vA": 157.01,
+"vC": 0.097,
+"vD": 0.355,
+"vE": 0.639,
+"vK": 1.5,
+"b1": 0.308,
+"b2": 0.244,
+"b3": 2.226,
+"b6": 0.041,
+"fol": 78.391,
+"b12": 0.171
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "pasta-frolla-napoletana",
+"title": "Pasta Frolla Napoletana",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings",
+"active": 15,
+"total": 75,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 489,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "sugar",
+"q": 3.5,
+"u": "oz",
+"g": 99,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "lard",
+"q": 1.75,
+"u": "oz",
+"g": 50,
+"k": "lard",
+"f": [
+"meat"
+]
+},
+{
+"n": "unsalted butter",
+"q": 1.75,
+"u": "oz",
+"g": 50,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "water",
+"q": 1.75,
+"u": "oz",
+"g": 50,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "pure vanilla extract",
+"q": 1,
+"u": "tsp",
+"g": 4,
+"k": "vanilla",
+"f": [
+"liq"
+]
+},
+{
+"n": "zest of \u00bd lemon",
+"q": 0.5,
+"u": "",
+"g": 1,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "all-purpose flour",
+"q": 8.8,
+"u": "oz",
+"g": 250,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pinch of baker's ammonia",
+"q": 1,
+"u": "",
+"g": 0.3,
+"k": "bakers_ammonia",
+"f": []
+},
+{
+"n": "pinch of fine sea salt",
+"q": 1,
+"u": "",
+"g": 0.4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cream",
+"x": "Cream {0}, {1} and {2} in a stand mixer with the paddle until light and fluffy.",
+"s": 0
+},
+{
+"t": "Wet",
+"x": "Beat in {3}, {4} and {5}.",
+"s": 0
+},
+{
+"t": "Flour",
+"x": "Sift in {6}, {7} and {8} and beat just until the dough comes together.",
+"s": 0
+},
+{
+"t": "Chill",
+"x": "Shape into a ball, wrap in plastic and refrigerate 1 hour before using.",
+"s": 3600
+}
+],
+"notes": "Makes 1 short-crust pastry.",
+"nut": {
+"kcal": 264.296,
+"prot": 3.273,
+"fat": 11.632,
+"sfa": 5.713,
+"mufa": 4.159,
+"pufa": 1.013,
+"n3": 0.088,
+"n6": 0.931,
+"chol": 19.375,
+"carb": 36.295,
+"fib": 0.844,
+"sug": 12.53,
+"na": 31.122,
+"k": 36.058,
+"ca": 6.386,
+"fe": 1.446,
+"mg": 7.068,
+"p": 35.29,
+"zn": 0.232,
+"vA": 42.751,
+"vC": 0.048,
+"vD": 0.156,
+"vE": 0.2,
+"vK": 0.531,
+"b1": 0.248,
+"b2": 0.158,
+"b3": 1.849,
+"b6": 0.013,
+"fol": 57.4,
+"b12": 0.011
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "pasta-frolla-al-lardo",
+"title": "Pasta Frolla al Lardo",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings",
+"active": 15,
+"total": 75,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 490,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "sugar",
+"q": 8.8,
+"u": "oz",
+"g": 250,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "lard",
+"q": 8.8,
+"u": "oz",
+"g": 250,
+"k": "lard",
+"f": [
+"meat"
+]
+},
+{
+"n": "small eggs",
+"q": 3,
+"u": "",
+"g": 130,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "zest of 1 lemon",
+"q": 1,
+"u": "",
+"g": 2,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "all-purpose flour",
+"q": 17.6,
+"u": "oz",
+"g": 500,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baking powder",
+"q": 0.5,
+"u": "tsp",
+"g": 2,
+"k": "baking_powder",
+"f": []
+},
+{
+"n": "pinch of fine sea salt",
+"q": 1,
+"u": "",
+"g": 0.4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cream",
+"x": "Cream {0} and {1} in a stand mixer with the paddle until light and fluffy.",
+"s": 0
+},
+{
+"t": "Eggs",
+"x": "Beat in {2} and {3}.",
+"s": 0
+},
+{
+"t": "Flour",
+"x": "Sift in {4}, {5} and {6} and beat just until the dough comes together.",
+"s": 0
+},
+{
+"t": "Chill",
+"x": "Shape into a ball, wrap in plastic and refrigerate 1 hour before using.",
+"s": 3600
+}
+],
+"notes": "Makes 1 short-crust pastry.",
+"nut": {
+"kcal": 653.738,
+"prot": 8.486,
+"fat": 33.419,
+"sfa": 12.854,
+"mufa": 14.751,
+"pufa": 4.059,
+"n3": 0.341,
+"n6": 3.698,
+"chol": 90.138,
+"carb": 79.138,
+"fib": 1.689,
+"sug": 31.49,
+"na": 70.519,
+"k": 90.237,
+"ca": 33.505,
+"fe": 3.203,
+"mg": 15.783,
+"p": 119.445,
+"zn": 0.683,
+"vA": 26.003,
+"vC": 0.097,
+"vD": 1.106,
+"vE": 0.396,
+"vK": 0.236,
+"b1": 0.5,
+"b2": 0.387,
+"b3": 3.701,
+"b6": 0.053,
+"fol": 122.062,
+"b12": 0.145
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "roasted-vanilla-cherries",
+"title": "Roasted Vanilla Cherries",
+"cat": "appendix",
+"serves": 4,
+"yu": "servings",
+"active": 25,
+"total": 1440,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 490,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "cherries",
+"q": 24,
+"u": "",
+"g": 165,
+"k": "cherries",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "pinch of fine sea salt",
+"q": 1,
+"u": "",
+"g": 0.4,
+"k": "salt",
+"f": []
+},
+{
+"n": "vegetable stock (in place of the brandy)",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "seeds of \u00bd vanilla bean or 1 teaspoon pure vanilla extract",
+"q": 1,
+"u": "",
+"g": 4,
+"k": "vanilla",
+"f": [
+"liq"
+]
+},
+{
+"n": "demerara sugar",
+"q": 2,
+"u": "tbsp",
+"g": 25,
+"k": "demerara",
+"f": [
+"sugar"
+]
+}
+],
+"steps": [
+{
+"t": "Marinate",
+"x": "Put {0}, {1}, {2} and {3} in a bowl and let sit at room temperature overnight.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Heat the oven to 400\u00b0F. Strain the cherries, keeping the liquid, and spread them on a baking sheet. Sprinkle with {4} and roast until the sugar starts to caramelize, 8\u201310 minutes, without letting it burn.",
+"s": 540
+},
+{
+"t": "Finish",
+"x": "Pour the reserved liquid over the cherries and roast 5 minutes more. Let cool, then pit them once they're cool enough to handle. Refrigerate until ready to use.",
+"s": 300
+}
+],
+"notes": "Made without alcohol: the book uses \u00bc cup brandy in step 1.",
+"nut": {
+"kcal": 50.892,
+"prot": 0.187,
+"fat": 0.073,
+"sfa": 0.013,
+"mufa": 0.038,
+"pufa": 0.04,
+"n3": 0.0,
+"n6": 0.015,
+"chol": 0.0,
+"carb": 12.663,
+"fib": 1.279,
+"sug": 10.292,
+"na": 84.511,
+"k": 60.651,
+"ca": 9.484,
+"fe": 0.135,
+"mg": 3.871,
+"p": 5.71,
+"zn": 0.044,
+"vA": 4.912,
+"vC": 1.774,
+"vD": 0.0,
+"vE": 0.05,
+"vK": 1.815,
+"b1": 0.005,
+"b2": 0.015,
+"b3": 0.09,
+"b6": 0.017,
+"fol": 3.1,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"french"
+]
+},
+{
+"id": "blueberry-compote",
+"title": "Blueberry Compote",
+"cat": "appendix",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 30,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 491,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "frozen blueberries, thawed",
+"q": 1.5,
+"u": "cup",
+"g": 230,
+"k": "blueberries_frozen",
+"f": []
+},
+{
+"n": "sugar",
+"q": 2,
+"u": "tbsp",
+"g": 25,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "juice of 1 orange",
+"q": 1,
+"u": "",
+"g": 85,
+"k": "orange",
+"f": []
+},
+{
+"n": "cinnamon sticks",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "cinnamon_stick",
+"f": []
+},
+{
+"n": "star anise pod",
+"q": 1,
+"u": "",
+"g": 0.5,
+"k": "star_anise",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook",
+"x": "Put {0}, {1}, the juice from {2}, {3} and {4} in a small saucepan and cook over low heat, stirring occasionally, until thickened and most of the liquid has evaporated, 5\u20137 minutes.",
+"s": 360
+},
+{
+"t": "Cool",
+"x": "Take out the cinnamon sticks and star anise and let the compote cool.",
+"s": 0
+},
+{
+"t": "Store",
+"x": "Use once cooled or refrigerate until needed.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 64.064,
+"prot": 0.725,
+"fat": 0.275,
+"sfa": 0.021,
+"mufa": 0.037,
+"pufa": 0.123,
+"n3": 0.037,
+"n6": 0.074,
+"chol": 0.0,
+"carb": 16.105,
+"fib": 3.213,
+"sug": 12.021,
+"na": 0.8,
+"k": 114.591,
+"ca": 33.47,
+"fe": 0.389,
+"mg": 10.575,
+"p": 13.79,
+"zn": 0.159,
+"vA": 4.306,
+"vC": 28.617,
+"vD": 0.0,
+"vE": 0.421,
+"vK": 6.257,
+"b1": 0.037,
+"b2": 0.028,
+"b3": 0.368,
+"b6": 0.044,
+"fol": 17.973,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"french"
+]
+},
+{
+"id": "granola-book",
+"title": "Granola",
+"cat": "appendix",
+"serves": 6,
+"yu": "servings (\u00bd cup)",
+"active": 10,
+"total": 45,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 491,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "rolled oats",
+"q": 2,
+"u": "cup",
+"g": 180,
+"k": "oats",
+"f": [
+"grain"
+]
+},
+{
+"n": "pure maple syrup",
+"q": 0.25,
+"u": "cup",
+"g": 80,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "pecan halves",
+"q": 1,
+"u": "cup",
+"g": 100,
+"k": "pecans",
+"f": [
+"nut"
+]
+},
+{
+"n": "kosher salt",
+"q": 2,
+"u": "tsp",
+"g": 6,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "cinnamon",
+"q": 1,
+"u": "tsp",
+"g": 2.6,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "dried cranberries",
+"q": 0.67,
+"u": "cup",
+"g": 80,
+"k": "dried_cranberries",
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Heat the oven to 350\u00b0F and line a baking sheet with a Silpat mat. Toss {0}, {1}, {2}, {3}, {4} and {5} together in a mixing bowl.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Spread the mixture evenly on the baking sheet and bake until browned and fragrant, about 20 minutes. Let cool completely before serving.",
+"s": 1200
+}
+],
+"notes": "Makes about 3 cups.",
+"nut": {
+"kcal": 298.304,
+"prot": 6.929,
+"fat": 12.897,
+"sfa": 1.358,
+"mufa": 2.088,
+"pufa": 8.564,
+"n3": 1.548,
+"n6": 7.017,
+"chol": 0.0,
+"carb": 42.409,
+"fib": 4.87,
+"sug": 16.676,
+"na": 392.823,
+"k": 312.181,
+"ca": 56.782,
+"fe": 2.081,
+"mg": 75.07,
+"p": 194.677,
+"zn": 1.831,
+"vA": 0.232,
+"vC": 0.54,
+"vD": 0.0,
+"vE": 0.269,
+"vK": 1.652,
+"b1": 0.217,
+"b2": 0.259,
+"b3": 0.632,
+"b6": 0.143,
+"fol": 26.626,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"american"
+]
+},
+{
 "id": "chermoula-sea-bass",
 "title": "Chermoula Sea Bass",
 "cat": "entrees",

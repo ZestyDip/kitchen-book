@@ -157,6 +157,13 @@
 "g": 280,
 "usd": 1.98
 },
+"bakers_ammonia": {
+"n": "baker's ammonia (ammonium carbonate)",
+"a": "Baking",
+"p": "2.5 oz",
+"g": 70,
+"usd": 5.98
+},
 "baking_powder": {
 "n": "baking powder",
 "a": "Baking",
@@ -261,6 +268,13 @@
 "p": "2 oz",
 "g": 57,
 "usd": 3.98
+},
+"blueberries_frozen": {
+"n": "frozen blueberries",
+"a": "Frozen",
+"p": "16 oz bag",
+"g": 454,
+"usd": 3.48
 },
 "bomba": {
 "n": "bomba rice (paella rice)",
@@ -445,6 +459,13 @@
 "g": 992,
 "usd": 19.69,
 "fixed": 1
+},
+"cherries": {
+"n": "fresh cherries",
+"a": "Produce",
+"p": "1 lb",
+"g": 454,
+"usd": 4.98
 },
 "cherry_tomatoes": {
 "n": "cherry tomatoes",
@@ -742,6 +763,13 @@
 "g": 227,
 "usd": 3.48
 },
+"demerara": {
+"n": "demerara sugar",
+"a": "Baking",
+"p": "2 lb",
+"g": 907,
+"usd": 4.48
+},
 "diced_tomatoes": {
 "n": "diced tomatoes",
 "a": "Canned & jarred",
@@ -776,6 +804,13 @@
 "p": "6 oz",
 "g": 170,
 "usd": 3.48
+},
+"dried_cranberries": {
+"n": "dried cranberries",
+"a": "Nuts, seeds & dried fruit",
+"p": "6 oz",
+"g": 170,
+"usd": 2.48
 },
 "dried_figs": {
 "n": "dried figs",
@@ -1461,6 +1496,13 @@
 "p": "12 oz bag",
 "g": 340,
 "usd": 1.18
+},
+"pecans": {
+"n": "pecan halves",
+"a": "Nuts, seeds & dried fruit",
+"p": "8 oz",
+"g": 227,
+"usd": 5.48
 },
 "pecorino": {
 "n": "pecorino romano (wedge)",
@@ -2217,6 +2259,13 @@
 "p": "2 fl oz",
 "g": 59,
 "usd": 6.97
+},
+"vanilla_bean": {
+"n": "vanilla bean",
+"a": "Baking",
+"p": "1 bean",
+"g": 3,
+"usd": 4.98
 },
 "veg_broth": {
 "n": "vegetable broth",
