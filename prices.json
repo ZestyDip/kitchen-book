@@ -17,6 +17,20 @@
 "Other"
 ],
 "items": {
+"acorn_squash": {
+"n": "acorn squash",
+"a": "Produce",
+"p": "each",
+"g": 600,
+"usd": 1.48
+},
+"aleppo": {
+"n": "Aleppo pepper",
+"a": "Spices",
+"p": "1.5 oz",
+"g": 42,
+"usd": 6.98
+},
 "allspice": {
 "n": "ground allspice",
 "a": "Spices",
@@ -136,6 +150,13 @@
 "g": 454,
 "usd": 5.48
 },
+"baguette": {
+"n": "baguette",
+"a": "Bakery",
+"p": "1 loaf",
+"g": 280,
+"usd": 1.98
+},
 "baking_powder": {
 "n": "baking powder",
 "a": "Baking",
@@ -170,6 +191,13 @@
 "p": "0.12 oz",
 "g": 3.4,
 "usd": 1.98
+},
+"beef_bones": {
+"n": "beef soup bones",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 3.48
 },
 "beef_broth": {
 "n": "beef broth",
@@ -219,6 +247,13 @@
 "p": "3 oz",
 "g": 85,
 "usd": 2.48
+},
+"black_sesame": {
+"n": "black sesame seeds",
+"a": "Spices",
+"p": "2 oz",
+"g": 57,
+"usd": 3.98
 },
 "bomba": {
 "n": "bomba rice (paella rice)",
@@ -396,6 +431,13 @@
 "g": 284,
 "usd": 2.97
 },
+"chicken_bones": {
+"n": "chicken backs/bones",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 1.48
+},
 "chicken_breast": {
 "n": "boneless skinless chicken breasts",
 "a": "Meat & seafood",
@@ -556,6 +598,13 @@
 "p": "1.5 oz",
 "g": 42,
 "usd": 2.24
+},
+"coriander_seeds": {
+"n": "coriander seeds",
+"a": "Spices",
+"p": "1.25 oz",
+"g": 35,
+"usd": 2.98
 },
 "corn_frozen": {
 "n": "frozen corn",
@@ -733,6 +782,14 @@
 "g": 170,
 "usd": 3.24
 },
+"fish_stock_home": {
+"n": "Fish Stock (p. 482)",
+"a": "Make ahead",
+"p": "2734 g batch",
+"g": 2734,
+"usd": 4.28,
+"fixed": 1
+},
 "flour": {
 "n": "all-purpose flour",
 "a": "Baking",
@@ -746,6 +803,14 @@
 "p": "17.6 oz",
 "g": 500,
 "usd": 5.98
+},
+"fregola_home": {
+"n": "Fregola (p. 201)",
+"a": "Make ahead",
+"p": "718 g batch",
+"g": 718.5,
+"usd": 5.92,
+"fixed": 1
 },
 "gaeta_olives": {
 "n": "Gaeta olives",
@@ -993,6 +1058,13 @@
 "g": 255,
 "usd": 2.28
 },
+"leek": {
+"n": "leeks",
+"a": "Produce",
+"p": "each",
+"g": 180,
+"usd": 1.28
+},
 "lemon_juice": {
 "n": "lemons",
 "a": "Produce",
@@ -1027,6 +1099,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 14.99
+},
+"lobster_shells": {
+"n": "lobster shells and bodies (save from cooked lobster)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 4.98
 },
 "lobster_tail": {
 "n": "frozen lobster tails",
@@ -1115,12 +1194,26 @@
 "g": 21,
 "usd": 1.98
 },
+"mint_dried": {
+"n": "dried mint",
+"a": "Spices",
+"p": "0.5 oz",
+"g": 14,
+"usd": 3.48
+},
 "mixed_berries": {
 "n": "frozen mixed berries",
 "a": "Frozen",
 "p": "16 oz bag",
 "g": 454,
 "usd": 3.48
+},
+"molasses": {
+"n": "molasses",
+"a": "Baking",
+"p": "12 oz",
+"g": 340,
+"usd": 4.48
 },
 "monkfish": {
 "n": "monkfish fillets (seafood counter)",
@@ -1339,6 +1432,13 @@
 "g": 340,
 "usd": 1.48
 },
+"peppercorns": {
+"n": "whole black peppercorns",
+"a": "Spices",
+"p": "2 oz",
+"g": 57,
+"usd": 3.48
+},
 "phyllo": {
 "n": "frozen phyllo dough",
 "a": "Frozen",
@@ -1359,6 +1459,20 @@
 "p": "2 oz",
 "g": 57,
 "usd": 5.48
+},
+"pink_peppercorns": {
+"n": "pink peppercorns",
+"a": "Spices",
+"p": "1 oz",
+"g": 28,
+"usd": 5.98
+},
+"pistachios": {
+"n": "shelled raw pistachios",
+"a": "Nuts, seeds & dried fruit",
+"p": "8 oz",
+"g": 227,
+"usd": 6.98
 },
 "pita": {
 "n": "pita bread",
@@ -1798,6 +1912,13 @@
 "g": 142,
 "usd": 2.48
 },
+"split_peas": {
+"n": "dried split peas",
+"a": "Grains, beans & pasta",
+"p": "1 lb bag",
+"g": 454,
+"usd": 1.28
+},
 "squid": {
 "n": "squid / calamari, cleaned",
 "a": "Meat & seafood",
@@ -1976,6 +2097,13 @@
 "usd": 2.16,
 "fixed": 1
 },
+"v8": {
+"n": "V8 vegetable juice",
+"a": "Drinks & juice",
+"p": "46 fl oz",
+"g": 1360,
+"usd": 3.48
+},
 "vanilla": {
 "n": "pure vanilla extract",
 "a": "Baking",
@@ -2059,6 +2187,13 @@
 "p": "12 fl oz",
 "g": 355,
 "usd": 2.48
+},
+"whitefish_bodies": {
+"n": "whitefish bodies/frames (ask at the seafood counter)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 2.98
 },
 "whole_tomatoes": {
 "n": "whole peeled tomatoes",

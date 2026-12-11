@@ -237,7 +237,7 @@ F = {
 }
 
 # ---------- keys that copy another key's nutrition, and homemade "make ahead" items computed from their parts
-for _k,_src in {"artichoke_frozen":"fennel","pecorino_sardo":"pecorino","black_olives":"olives","sweet_peppers":"bell_pepper","halibut":"cod","ham":"turkey","jalapeno":"chile_fresh","cardamom":"cumin","chickpea_flour":"flour","bulgur":"spaghetti","artichoke":"fennel","avocado":"olives","jarred_artichokes":"fennel","radicchio":"spinach","malloreddus":"spaghetti","scallops":"shrimp","panko":"breadcrumbs","ground_lamb":"lamb","kefalotyri":"pecorino","dijon":"mustard","portobello":"zucchini","couscous":"spaghetti","cornish_hen":"chicken_thigh","chives":"parsley","wild_fennel":"fennel","red_pepper_flakes":"cayenne","bottarga":"anchovies","fregola":"spaghetti","pearl_couscous":"spaghetti","rigatoni":"spaghetti","ricotta_salata":"feta","lamb_shank":"lamb","canola_oil":"avocado_oil","kosher_salt":"salt","pumpkin_pie_spice":"cinnamon","coconut_sugar":"sugar","juniper":"black_pepper","tomino":"pecorino","anelletti":"pasta_short","smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
+for _k,_src in {"acorn_squash":"carrot","molasses":"honey","split_peas":"chickpeas_dry","leek":"onion","whitefish_bodies":"cod","chicken_bones":"chicken_thigh","beef_bones":"beef_chuck","lobster_shells":"shrimp","v8":"tomato","pistachios":"almonds","black_sesame":"sesame_seeds","pink_peppercorns":"black_pepper","aleppo":"paprika","mint_dried":"oregano","coriander_seeds":"coriander","peppercorns":"black_pepper","baguette":"bread","artichoke_frozen":"fennel","pecorino_sardo":"pecorino","black_olives":"olives","sweet_peppers":"bell_pepper","halibut":"cod","ham":"turkey","jalapeno":"chile_fresh","cardamom":"cumin","chickpea_flour":"flour","bulgur":"spaghetti","artichoke":"fennel","avocado":"olives","jarred_artichokes":"fennel","radicchio":"spinach","malloreddus":"spaghetti","scallops":"shrimp","panko":"breadcrumbs","ground_lamb":"lamb","kefalotyri":"pecorino","dijon":"mustard","portobello":"zucchini","couscous":"spaghetti","cornish_hen":"chicken_thigh","chives":"parsley","wild_fennel":"fennel","red_pepper_flakes":"cayenne","bottarga":"anchovies","fregola":"spaghetti","pearl_couscous":"spaghetti","rigatoni":"spaghetti","ricotta_salata":"feta","lamb_shank":"lamb","canola_oil":"avocado_oil","kosher_salt":"salt","pumpkin_pie_spice":"cinnamon","coconut_sugar":"sugar","juniper":"black_pepper","tomino":"pecorino","anelletti":"pasta_short","smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
     T.setdefault(_k,T[_src]); F.setdefault(_k,F.get(_src,[]))
 F.update({"sour_cream":["dairy"],"cornmeal":["grain"],"pork_sausage":["meat"]})
 from prices import COMPOSITE as _COMP
@@ -2510,7 +2510,7 @@ add("fregola-con-le-vongole","Fregola con le Vongole","entrees",4,30,50,"pot",[
  I("salt and pepper, to taste",None,"",4,"salt"),
  I("extra-virgin olive oil",0.5,"cup",108,"olive_oil"),
  I("garlic clove",1,"",3,"garlic"),
- I("fregola (see page 201)",0.75,"lb",340,"fregola"),
+ I("fregola (see page 201)",0.75,"lb",340,"fregola_home"),
  I("whole canned peeled tomatoes, crushed",1,"lb",454,"whole_tomatoes"),
  I("fresh parsley, finely chopped, for garnish",None,"",5,"parsley")],[
  ("Purge the clams","Put {0} in a large bowl, cover with cold water and stir in 4 handfuls of salt. Soak 2 hours to get rid of the sand.",7200),
@@ -2822,7 +2822,7 @@ add("fregola-con-salsiccia","Fregola con Salsiccia","entrees",4,30,50,"skillet",
  I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
  I("onion, finely diced",1,"",110,"onion"),
  I("Italian sausage, casing removed, crumbled",5,"oz",142,"italian_sausage"),
- I("fregola (see page 201)",0.75,"lb",340,"fregola"),
+ I("fregola (see page 201)",0.75,"lb",340,"fregola_home"),
  I("vegetable stock (see page 484), warmed",3,"cup",720,"veg_broth"),
  I("pinch of saffron threads",1,"",0.1,"saffron"),
  I("salt, to taste",None,"",4,"salt"),
@@ -3001,6 +3001,169 @@ add("marinated-artichokes","Marinated Artichokes","appetizers",4,30,60,"olive",[
  ("Serve","Take the pan off the heat and let the artichokes cool. Lift them out of the oil, garnish with {7} and serve.",0)],
  notes="Used in Pasta with Halibut & Artichokes (p. 172).",
  src="The Encyclopedia of Mediterranean",page=61)
+
+add("stuffed-acorn-squash","Stuffed Acorn Squash","entrees",2,40,150,"bake",[
+ I("acorn squash",1,"",600,"acorn_squash",ng=430),
+ I("molasses",2,"tbsp",40,"molasses"),
+ I("kosher salt",1,"tbsp",9,"kosher_salt"),
+ I("extra-virgin olive oil",2,"tbsp",27,"olive_oil"),
+ I("split peas",0.25,"cup",50,"split_peas"),
+ I("cooked basmati rice",0.5,"cup",80,"rice_cooked"),
+ I("cinnamon",1,"tsp",2.6,"cinnamon"),
+ I("ground cloves",0.5,"tsp",1.1,"cloves"),
+ I("freshly grated nutmeg",0.5,"tsp",1.1,"nutmeg"),
+ I("pinch of cayenne pepper",1,"",0.2,"cayenne"),
+ I("unsalted butter",1,"tbsp",14,"butter")],[
+ ("Prep the squash","Heat the oven to 425°F. Halve {0} and remove the top and seeds. Throw out the top and set the seeds aside.",0),
+ ("Roast the squash","Rub the cut sides with {1} and sprinkle with half of {2}. Rub the outside with some of {3}, set the squash cut side up on a baking sheet and roast until tender, about 40 minutes.",2400),
+ ("Roast the seeds","Meanwhile, clean, rinse and pat the seeds dry. Spread on a baking sheet, drizzle with the rest of the olive oil and season with the rest of the salt. Roast until golden brown, about 20 minutes, stirring halfway.",1200),
+ ("Split peas","Bring about 2 cups of water to a boil in a small saucepan. Add {4} and boil until tender, about 30 minutes. Drain and stir into {5}. Add {6}, {7}, {8}, {9} and {10} and stir.",1800),
+ ("Fill","Take the squash and seeds out of the oven. Fill the squash with the rice mixture, garnish with the roasted seeds and serve.",0)],
+ src="The Encyclopedia of Mediterranean",page=201)
+
+add("fregola","Fregola","entrees",5,60,90,"bowl",[
+ I("saffron",0.75,"tsp",0.5,"saffron"),
+ I("lukewarm water (90°F)",9.5,"oz",270,"water"),
+ I("coarse durum wheat flour",15.8,"oz",448,"semolina")],[
+ ("Saffron water","Line a baking sheet with parchment. Steep {0} in {1} for 30 minutes.",1800),
+ ("Roll","Put 2 tablespoons of {2} and a tablespoon of the saffron water in a terracotta dish or shallow ceramic bowl. Rub the moistened flour against the bottom of the dish until it comes together in ⅙-inch balls. Move them to the baking sheet.",0),
+ ("Repeat","Keep going until all of the flour is used.",0),
+ ("Bake","Heat the oven to 390°F and bake the fregola until lightly browned, about 20 minutes.",1200)],
+ notes="Used in Fregola con le Vongole (p. 153) and Fregola con Salsiccia (p. 168).",
+ src="The Encyclopedia of Mediterranean",page=201)
+
+add("fish-stock","Fish Stock","appendix",6,20,240,"pot",[
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil",ng=10),
+ I("leek, trimmed, rinsed well and chopped",1,"",90,"leek",ng=10),
+ I("large yellow onion, unpeeled, root cleaned, chopped",1,"",150,"onion",ng=15),
+ I("large carrots, peeled and chopped",2,"",140,"carrot",ng=15),
+ I("celery stalk, chopped",1,"",40,"celery",ng=4),
+ I("whitefish bodies",0.75,"lb",340,"whitefish_bodies",ng=60),
+ I("sprigs of fresh parsley",4,"",4,"parsley"),
+ I("sprigs of fresh thyme",3,"",1,"thyme"),
+ I("bay leaves",2,"",0.4,"bay_leaf"),
+ I("black peppercorns",1,"tsp",2,"peppercorns"),
+ I("kosher salt",1,"tsp",3,"kosher_salt"),
+ I("water",8,"cup",1920,"water")],[
+ ("Sweat the vegetables","Warm {0} in a stockpot over low heat. Add {1}, {2}, {3} and {4} and cook until the liquid they release has evaporated.",0),
+ ("Simmer","Add {5}, {6}, {7}, {8}, {9}, {10} and {11}. Raise the heat to high and bring to a boil, then lower to a simmer and cook 3 hours, skimming off anything that floats to the top.",10800),
+ ("Strain and chill","Strain through a fine sieve, let cool slightly and refrigerate uncovered. When completely cool, lift off the fat layer and cover.",0)],
+ notes="Keeps 3–5 days in the fridge or up to 3 months in the freezer.",
+ yu="cups",src="The Encyclopedia of Mediterranean",page=482)
+
+add("chicken-stock","Chicken Stock","appendix",8,20,360,"pot",[
+ I("chicken bones, rinsed",7,"lb",3175,"chicken_bones",ng=200),
+ I("chopped yellow onions",4,"cup",640,"onion",ng=40),
+ I("chopped carrots",2,"cup",256,"carrot",ng=25),
+ I("chopped celery",2,"cup",200,"celery",ng=20),
+ I("garlic cloves, crushed",3,"",9,"garlic"),
+ I("sprigs of fresh thyme",3,"",1,"thyme"),
+ I("black peppercorns",1,"tsp",2,"peppercorns"),
+ I("bay leaf",1,"",0.2,"bay_leaf")],[
+ ("Skim","Put {0} in a stockpot and cover with cold water. Bring to a simmer over medium-high heat and ladle off any impurities that rise to the top.",0),
+ ("Simmer","Add {1}, {2}, {3}, {4}, {5}, {6} and {7}, lower the heat and simmer 5 hours, skimming as needed.",18000),
+ ("Strain and chill","Strain, let cool slightly and refrigerate uncovered until completely cool. Lift off the fat layer and cover.",0)],
+ notes="Keeps 3–5 days in the fridge or up to 3 months in the freezer.",
+ yu="cups",src="The Encyclopedia of Mediterranean",page=482)
+
+add("lobster-stock","Lobster Stock","appendix",8,30,270,"pot",[
+ I("lobster shells and bodies",5,"lb",2268,"lobster_shells",ng=150),
+ I("extra-virgin olive oil",2,"tbsp",27,"olive_oil",ng=10),
+ I("carrots, peeled and chopped",0.5,"lb",227,"carrot",ng=25),
+ I("onions, chopped",0.5,"lb",227,"onion",ng=25),
+ I("tomatoes, chopped",10,"",1230,"tomato",ng=150),
+ I("V8",1,"cup",240,"v8"),
+ I("sprigs of fresh thyme",5,"",2,"thyme"),
+ I("sprigs of fresh parsley",5,"",5,"parsley"),
+ I("sprigs of fresh tarragon",5,"",3,"tarragon"),
+ I("sprigs of fresh dill",5,"",3,"dill"),
+ I("garlic clove",1,"",3,"garlic"),
+ I("fish stock (in place of the wine)",2,"cup",480,"fish_stock_home")],[
+ ("Roast the shells","Heat the oven to 350°F. Spread {0} on two baking sheets and roast 30–45 minutes. Set aside.",2400),
+ ("Vegetables","Meanwhile, warm {1} in a stockpot over medium heat. Add {2} and {3} and cook, stirring occasionally, until the onions start to brown, about 10 minutes. Take off the heat.",600),
+ ("Simmer","Add the lobster shells, {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11}. Add enough water to cover, raise the heat to high and bring to a boil. Lower the heat and simmer at least 2 hours, skimming now and then.",7200),
+ ("Strain","When it tastes the way you like, strain through a fine-mesh sieve or a cheesecloth-lined colander. Refrigerate until completely cool.",0),
+ ("Skim the fat","Lift off the fat layer from the cooled stock.",0)],
+ notes="Made without wine: the book uses 2 cups white wine in step 3. Fish Stock: p. 482. Keeps 3–5 days in the fridge or up to 3 months in the freezer.",
+ yu="cups",src="The Encyclopedia of Mediterranean",page=483)
+
+add("vegetable-stock","Vegetable Stock","appendix",6,20,180,"pot",[
+ I("extra-virgin olive oil",2,"tbsp",27,"olive_oil",ng=8),
+ I("large leeks, trimmed and rinsed well",2,"",360,"leek",ng=36),
+ I("large carrots, peeled and sliced",2,"",140,"carrot",ng=14),
+ I("celery stalks, sliced",2,"",80,"celery",ng=8),
+ I("large yellow onions, sliced",2,"",300,"onion",ng=30),
+ I("garlic cloves, unpeeled but smashed",3,"",9,"garlic"),
+ I("sprigs of fresh parsley",2,"",2,"parsley"),
+ I("sprigs of fresh thyme",2,"",1,"thyme"),
+ I("bay leaf",1,"",0.2,"bay_leaf"),
+ I("water",8,"cup",1920,"water"),
+ I("black peppercorns",0.5,"tsp",1,"peppercorns"),
+ I("salt, to taste",None,"",3,"salt")],[
+ ("Sweat the vegetables","Put {0}, {1}, {2}, {3} and {4} in a stockpot and cook over low heat until the liquid they release has evaporated, which concentrates their flavor.",0),
+ ("Simmer","Add {5}, {6}, {7}, {8}, {9}, {10} and salt. Raise the heat to high and bring to a boil, then lower to a simmer and cook 2 hours, skimming off anything that floats up.",7200),
+ ("Strain and chill","Strain through a fine sieve, let cool slightly and refrigerate uncovered. Lift off the fat layer and cover.",0)],
+ notes="Keeps 3–5 days in the fridge or up to 3 months in the freezer.",
+ yu="cups",src="The Encyclopedia of Mediterranean",page=484)
+
+add("beef-stock","Beef Stock","appendix",8,20,360,"pot",[
+ I("beef bones, rinsed",7,"lb",3175,"beef_bones",ng=150),
+ I("chopped yellow onions",4,"cup",640,"onion",ng=40),
+ I("chopped carrots",2,"cup",256,"carrot",ng=25),
+ I("chopped celery",2,"cup",200,"celery",ng=20),
+ I("garlic cloves, crushed",3,"",9,"garlic"),
+ I("sprigs of fresh thyme",3,"",1,"thyme"),
+ I("black peppercorns",1,"tsp",2,"peppercorns"),
+ I("bay leaf",1,"",0.2,"bay_leaf")],[
+ ("Skim","Put {0} in a stockpot and cover with cold water. Bring to a simmer over medium-high heat and ladle off any impurities that rise to the top.",0),
+ ("Simmer","Add {1}, {2}, {3}, {4}, {5}, {6} and {7}, lower the heat and simmer 5 hours, skimming now and then.",18000),
+ ("Strain and chill","Strain, let cool slightly and refrigerate uncovered until completely cool. Lift off the fat layer and cover.",0)],
+ notes="Keeps 3–5 days in the fridge or up to 3 months in the freezer.",
+ yu="cups",src="The Encyclopedia of Mediterranean",page=484)
+
+add("confit-tuna","Confit Tuna","appendix",4,10,30,"fish",[
+ I("yellowfin tuna steak",0.5,"lb",227,"tuna_steak"),
+ I("extra-virgin olive oil, plus more as needed",1,"cup",216,"olive_oil",ng=30),
+ I("zest of 1 orange",1,"",6,"orange"),
+ I("garlic clove",1,"",3,"garlic"),
+ I("bay leaf",1,"",0.2,"bay_leaf"),
+ I("black peppercorns",5,"",0.3,"peppercorns"),
+ I("slices of baguette, toasted, for serving",None,"",120,"baguette",opt=True)],[
+ ("Cover with oil","Put {0} and {1} in a small saucepan. The tuna must be completely covered by the oil; add more if needed.",0),
+ ("Confit","Add {2}, {3}, {4} and {5} and warm over low heat until the tuna reaches 135°F inside.",0),
+ ("Serve","Take the tuna out of the oil and let it cool completely. Serve with {6} or chill in the fridge.",0)],
+ src="The Encyclopedia of Mediterranean",page=485)
+
+add("bouquet-garni","Bouquet Garni","appendix",1,2,2,"leaf",[
+ I("bay leaves",2,"",0.4,"bay_leaf"),
+ I("sprigs of fresh thyme",3,"",1,"thyme"),
+ I("sprigs of fresh parsley",3,"",3,"parsley")],[
+ ("Tie","Cut a 2-inch piece of kitchen twine. Tie one end tightly around {0}, {1} and {2}.",0),
+ ("Use","Tie the other end to one of the pot's handles and drop the herbs into the broth. Take out before serving.",0)],
+ yu="bouquet",src="The Encyclopedia of Mediterranean",page=485)
+
+add("dukkah","Dukkah","appendix",12,60,60,"jar",[
+ I("head of garlic",1,"",50,"garlic"),
+ I("large shallot",1,"",60,"shallot"),
+ I("extra-virgin olive oil",0.75,"cup",162,"olive_oil",ng=25),
+ I("shelled raw pistachios",1,"cup",123,"pistachios"),
+ I("coriander seeds",2,"tbsp",10,"coriander_seeds"),
+ I("black sesame seeds",2,"tbsp",18,"black_sesame"),
+ I("white sesame seeds",2,"tbsp",18,"sesame_seeds"),
+ I("pink peppercorns",1.5,"tbsp",8,"pink_peppercorns"),
+ I("Maldon sea salt",1,"tbsp",8,"maldon"),
+ I("sumac",2,"tsp",4,"sumac"),
+ I("Aleppo pepper",2,"tsp",4,"aleppo"),
+ I("dried mint",1.5,"tbsp",3,"mint_dried"),
+ I("dried thyme",1.5,"tbsp",3,"thyme_dried")],[
+ ("Heat the oven","Heat the oven to 325°F.",0),
+ ("Slice","Peel the cloves from {0}, trim the ends and slice them as thin and even as you can. Trim the ends of {1}, halve it lengthwise and slice it as thin as possible.",0),
+ ("Fry slowly","Put the garlic and shallot in a cold skillet, add {2} and cook over low heat until a deep, even golden brown, 30–40 minutes, stirring occasionally. Don't rush it with higher heat or they'll turn bitter.",2100),
+ ("Toast the pistachios","Meanwhile, roast {3} on a baking sheet until fragrant, 6–7 minutes. Let cool.",390),
+ ("Toast the seeds","Line a plate with paper towels. Strain the garlic and shallot over a clean bowl and spread them on the plate. Wipe out the skillet and pour the reserved oil back in. Add {4}, {5} and {6} and toast over low heat until crunchy and aromatic, about 8 minutes. Drain and add the seeds to the plate.",480),
+ ("Crush","Put the shallot, garlic, seeds and pistachios in a large resealable bag with {7}, {8}, {9}, {10}, {11} and {12}. Pound with a rolling pin or mallet until roughly crushed. Use right away or store airtight in the fridge.",0)],
+ notes="Makes about 1½ cups.",
+ yu="servings (2 tbsp)",src="The Encyclopedia of Mediterranean",page=486)
 
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
@@ -3372,7 +3535,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"fregola-con-salsiccia":["italian"],"pitta-di-patate":["italian"],"affunniatella-molisana":["italian"],"pasta-halibut-artichokes":["italian"],"monkfish-tagine":["north-african"],"gatto-di-patate":["italian"],"falafel-book":["middle-eastern"],"tuna-kibbeh-nayeh":["middle-eastern"],"marinated-artichokes":["italian"],"malloreddus":["italian"],"braised-fennel":["italian"],"slow-cooked-cherry-tomatoes":["italian"],"pasta-con-noci-e-pangrattato":["italian"],"frutti-di-mare-penne":["italian"],"moussaka-book":["greek"],"pan-roasted-monkfish-fennel":["italian"],"pita-bread-book":["middle-eastern"],"vegetable-kebabs":["greek"],"pasta-con-le-sarde":["italian"],"moroccan-cornish-hens":["north-african"],"chicken-walnut-sauce":["middle-eastern"],"spaghetti-alla-bottarga":["italian"],"fregola-con-le-vongole":["italian"],"pasta-alla-norma":["italian"],"lamb-shanks-pomegranate":["middle-eastern"],"pumpkin-cream-cheese-muffins":["american"],"easy-homemade-bread":["american"],"breakfast-casserole":["american"],"english-muffins":["british"],"french-toast":["american"],"healthy-banana-bread":["american"],"pumpkin-roll":["american"],"protein-pancakes":["american"],"agnello-cacio-e-ova":["italian"],"octopus-braised-red-wine":["greek"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"stuffed-acorn-squash":["middle-eastern"],"fregola":["italian"],"fish-stock":["italian"],"chicken-stock":["italian"],"lobster-stock":["italian"],"vegetable-stock":["italian"],"beef-stock":["italian"],"confit-tuna":["italian"],"bouquet-garni":["italian"],"dukkah":["north-african"],"fregola-con-salsiccia":["italian"],"pitta-di-patate":["italian"],"affunniatella-molisana":["italian"],"pasta-halibut-artichokes":["italian"],"monkfish-tagine":["north-african"],"gatto-di-patate":["italian"],"falafel-book":["middle-eastern"],"tuna-kibbeh-nayeh":["middle-eastern"],"marinated-artichokes":["italian"],"malloreddus":["italian"],"braised-fennel":["italian"],"slow-cooked-cherry-tomatoes":["italian"],"pasta-con-noci-e-pangrattato":["italian"],"frutti-di-mare-penne":["italian"],"moussaka-book":["greek"],"pan-roasted-monkfish-fennel":["italian"],"pita-bread-book":["middle-eastern"],"vegetable-kebabs":["greek"],"pasta-con-le-sarde":["italian"],"moroccan-cornish-hens":["north-african"],"chicken-walnut-sauce":["middle-eastern"],"spaghetti-alla-bottarga":["italian"],"fregola-con-le-vongole":["italian"],"pasta-alla-norma":["italian"],"lamb-shanks-pomegranate":["middle-eastern"],"pumpkin-cream-cheese-muffins":["american"],"easy-homemade-bread":["american"],"breakfast-casserole":["american"],"english-muffins":["british"],"french-toast":["american"],"healthy-banana-bread":["american"],"pumpkin-roll":["american"],"protein-pancakes":["american"],"agnello-cacio-e-ova":["italian"],"octopus-braised-red-wine":["greek"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

@@ -31745,11 +31745,11 @@
 "q": 0.75,
 "u": "lb",
 "g": 340,
-"k": "fregola",
+"k": "fregola_home",
 "f": [
-"grain",
 "gluten",
-"fodmap"
+"grain",
+"liq"
 ]
 },
 {
@@ -31808,35 +31808,35 @@
 ],
 "notes": "Homemade fregola: p. 201.",
 "nut": {
-"kcal": 630.618,
-"prot": 19.567,
-"fat": 29.079,
-"sfa": 4.057,
-"mufa": 19.949,
-"pufa": 3.574,
-"n3": 0.312,
-"n6": 3.222,
+"kcal": 506.242,
+"prot": 15.255,
+"fat": 28.367,
+"sfa": 3.899,
+"mufa": 19.869,
+"pufa": 3.328,
+"n3": 0.306,
+"n6": 2.981,
 "chol": 13.5,
-"carb": 73.712,
-"fib": 4.934,
-"sug": 7.308,
-"na": 812.048,
-"k": 553.087,
-"ca": 80.732,
-"fe": 5.245,
-"mg": 69.022,
-"p": 287.942,
-"zn": 2.105,
-"vA": 84.353,
-"vC": 12.337,
+"carb": 48.578,
+"fib": 4.298,
+"sug": 5.015,
+"na": 807.507,
+"k": 463.003,
+"ca": 72.129,
+"fe": 4.784,
+"mg": 48.971,
+"p": 199.49,
+"zn": 1.473,
+"vA": 84.471,
+"vC": 12.343,
 "vD": 0.0,
-"vE": 5.545,
-"vK": 40.066,
-"b1": 0.917,
-"b2": 0.489,
-"b3": 8.313,
-"b6": 0.327,
-"fol": 220.377,
+"vE": 5.592,
+"vK": 40.01,
+"b1": 0.59,
+"b2": 0.451,
+"b3": 5.376,
+"b6": 0.261,
+"fol": 115.94,
 "b12": 5.085
 },
 "photo": null,
@@ -35926,11 +35926,11 @@
 "q": 0.75,
 "u": "lb",
 "g": 340,
-"k": "fregola",
+"k": "fregola_home",
 "f": [
-"grain",
 "gluten",
-"fodmap"
+"grain",
+"liq"
 ]
 },
 {
@@ -36002,35 +36002,35 @@
 ],
 "notes": "Homemade fregola: p. 201. Homemade vegetable stock: p. 484.",
 "nut": {
-"kcal": 626.42,
-"prot": 20.805,
-"fat": 29.469,
-"sfa": 8.317,
-"mufa": 15.956,
-"pufa": 3.361,
-"n3": 0.228,
-"n6": 3.103,
+"kcal": 502.045,
+"prot": 16.493,
+"fat": 28.756,
+"sfa": 8.159,
+"mufa": 15.876,
+"pufa": 3.115,
+"n3": 0.222,
+"n6": 2.863,
 "chol": 39.98,
-"carb": 68.683,
-"fib": 3.236,
-"sug": 4.495,
-"na": 1326.268,
-"k": 391.885,
-"ca": 171.165,
-"fe": 3.727,
-"mg": 63.587,
-"p": 333.7,
-"zn": 2.264,
-"vA": 76.443,
-"vC": 4.375,
+"carb": 43.549,
+"fib": 2.601,
+"sug": 2.202,
+"na": 1321.727,
+"k": 301.801,
+"ca": 162.561,
+"fe": 3.266,
+"mg": 43.536,
+"p": 245.247,
+"zn": 1.632,
+"vA": 76.561,
+"vC": 4.38,
 "vD": 0.347,
-"vE": 2.167,
-"vK": 29.413,
-"b1": 0.989,
-"b2": 0.485,
-"b3": 7.958,
-"b6": 0.289,
-"fol": 212.68,
+"vE": 2.215,
+"vK": 29.357,
+"b1": 0.662,
+"b2": 0.447,
+"b3": 5.02,
+"b6": 0.223,
+"fol": 108.242,
 "b12": 0.457
 },
 "photo": null,
@@ -38442,6 +38442,1536 @@
 "active": 10,
 "total": 30
 }
+]
+},
+{
+"id": "stuffed-acorn-squash",
+"title": "Stuffed Acorn Squash",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 40,
+"total": 150,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 201,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "acorn squash",
+"q": 1,
+"u": "",
+"g": 600,
+"k": "acorn_squash",
+"f": []
+},
+{
+"n": "molasses",
+"q": 2,
+"u": "tbsp",
+"g": 40,
+"k": "molasses",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "split peas",
+"q": 0.25,
+"u": "cup",
+"g": 50,
+"k": "split_peas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "cooked basmati rice",
+"q": 0.5,
+"u": "cup",
+"g": 80,
+"k": "rice_cooked",
+"f": [
+"grain"
+]
+},
+{
+"n": "cinnamon",
+"q": 1,
+"u": "tsp",
+"g": 2.6,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "ground cloves",
+"q": 0.5,
+"u": "tsp",
+"g": 1.1,
+"k": "cloves",
+"f": []
+},
+{
+"n": "freshly grated nutmeg",
+"q": 0.5,
+"u": "tsp",
+"g": 1.1,
+"k": "nutmeg",
+"f": []
+},
+{
+"n": "pinch of cayenne pepper",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "unsalted butter",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the squash",
+"x": "Heat the oven to 425\u00b0F. Halve {0} and remove the top and seeds. Throw out the top and set the seeds aside.",
+"s": 0
+},
+{
+"t": "Roast the squash",
+"x": "Rub the cut sides with {1} and sprinkle with half of {2}. Rub the outside with some of {3}, set the squash cut side up on a baking sheet and roast until tender, about 40 minutes.",
+"s": 2400
+},
+{
+"t": "Roast the seeds",
+"x": "Meanwhile, clean, rinse and pat the seeds dry. Spread on a baking sheet, drizzle with the rest of the olive oil and season with the rest of the salt. Roast until golden brown, about 20 minutes, stirring halfway.",
+"s": 1200
+},
+{
+"t": "Split peas",
+"x": "Bring about 2 cups of water to a boil in a small saucepan. Add {4} and boil until tender, about 30 minutes. Drain and stir into {5}. Add {6}, {7}, {8}, {9} and {10} and stir.",
+"s": 1800
+},
+{
+"t": "Fill",
+"x": "Take the squash and seeds out of the oven. Fill the squash with the rice mixture, garnish with the roasted seeds and serve.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 472.903,
+"prot": 8.388,
+"fat": 21.617,
+"sfa": 5.901,
+"mufa": 11.764,
+"pufa": 2.624,
+"n3": 0.157,
+"n6": 2.474,
+"chol": 15.05,
+"carb": 65.89,
+"fib": 10.288,
+"sug": 29.293,
+"na": 1902.472,
+"k": 909.227,
+"ca": 110.957,
+"fe": 2.573,
+"mg": 54.298,
+"p": 160.799,
+"zn": 1.517,
+"vA": 1846.227,
+"vC": 13.928,
+"vD": 0.0,
+"vE": 3.848,
+"vK": 40.485,
+"b1": 0.339,
+"b2": 0.199,
+"b3": 3.15,
+"b6": 0.484,
+"fol": 204.649,
+"b12": 0.012
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "fregola",
+"title": "Fregola",
+"cat": "entrees",
+"serves": 5,
+"yu": "servings",
+"active": 60,
+"total": 90,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 201,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "saffron",
+"q": 0.75,
+"u": "tsp",
+"g": 0.5,
+"k": "saffron",
+"f": []
+},
+{
+"n": "lukewarm water (90\u00b0F)",
+"q": 9.5,
+"u": "oz",
+"g": 270,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "coarse durum wheat flour",
+"q": 15.8,
+"u": "oz",
+"g": 448,
+"k": "semolina",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Saffron water",
+"x": "Line a baking sheet with parchment. Steep {0} in {1} for 30 minutes.",
+"s": 1800
+},
+{
+"t": "Roll",
+"x": "Put 2 tablespoons of {2} and a tablespoon of the saffron water in a terracotta dish or shallow ceramic bowl. Rub the moistened flour against the bottom of the dish until it comes together in \u2159-inch balls. Move them to the baking sheet.",
+"s": 0
+},
+{
+"t": "Repeat",
+"x": "Keep going until all of the flour is used.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Heat the oven to 390\u00b0F and bake the fregola until lightly browned, about 20 minutes.",
+"s": 1200
+}
+],
+"notes": "Used in Fregola con le Vongole (p. 153) and Fregola con Salsiccia (p. 168).",
+"nut": {
+"kcal": 322.86,
+"prot": 11.391,
+"fat": 0.951,
+"sfa": 0.135,
+"mufa": 0.111,
+"pufa": 0.388,
+"n3": 0.018,
+"n6": 0.37,
+"chol": 0.0,
+"carb": 65.284,
+"fib": 3.524,
+"sug": 0.003,
+"na": 0.946,
+"k": 168.156,
+"ca": 15.632,
+"fe": 3.962,
+"mg": 42.262,
+"p": 122.056,
+"zn": 0.944,
+"vA": 0.2,
+"vC": 0.01,
+"vD": 0.0,
+"vE": 0.238,
+"vK": 0.05,
+"b1": 0.726,
+"b2": 0.511,
+"b3": 5.38,
+"b6": 0.09,
+"fol": 164.008,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "fish-stock",
+"title": "Fish Stock",
+"cat": "appendix",
+"serves": 6,
+"yu": "cups",
+"active": 20,
+"total": 240,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 482,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "leek, trimmed, rinsed well and chopped",
+"q": 1,
+"u": "",
+"g": 90,
+"k": "leek",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "large yellow onion, unpeeled, root cleaned, chopped",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "large carrots, peeled and chopped",
+"q": 2,
+"u": "",
+"g": 140,
+"k": "carrot",
+"f": []
+},
+{
+"n": "celery stalk, chopped",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "celery",
+"f": []
+},
+{
+"n": "whitefish bodies",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "whitefish_bodies",
+"f": [
+"fish"
+]
+},
+{
+"n": "sprigs of fresh parsley",
+"q": 4,
+"u": "",
+"g": 4,
+"k": "parsley",
+"f": []
+},
+{
+"n": "sprigs of fresh thyme",
+"q": 3,
+"u": "",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "bay leaves",
+"q": 2,
+"u": "",
+"g": 0.4,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "black peppercorns",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "peppercorns",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "water",
+"q": 8,
+"u": "cup",
+"g": 1920,
+"k": "water",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Sweat the vegetables",
+"x": "Warm {0} in a stockpot over low heat. Add {1}, {2}, {3} and {4} and cook until the liquid they release has evaporated.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {5}, {6}, {7}, {8}, {9}, {10} and {11}. Raise the heat to high and bring to a boil, then lower to a simmer and cook 3 hours, skimming off anything that floats to the top.",
+"s": 10800
+},
+{
+"t": "Strain and chill",
+"x": "Strain through a fine sieve, let cool slightly and refrigerate uncovered. When completely cool, lift off the fat layer and cover.",
+"s": 0
+}
+],
+"notes": "Keeps 3\u20135 days in the fridge or up to 3 months in the freezer.",
+"nut": {
+"kcal": 27.172,
+"prot": 1.922,
+"fat": 1.77,
+"sfa": 0.254,
+"mufa": 1.232,
+"pufa": 0.209,
+"n3": 0.033,
+"n6": 0.173,
+"chol": 4.3,
+"carb": 0.994,
+"fib": 0.299,
+"sug": 0.309,
+"na": 202.119,
+"k": 66.664,
+"ca": 7.414,
+"fe": 0.198,
+"mg": 5.245,
+"p": 23.709,
+"zn": 0.076,
+"vA": 25.721,
+"vC": 1.761,
+"vD": 0.09,
+"vE": 0.331,
+"vK": 13.032,
+"b1": 0.013,
+"b2": 0.012,
+"b3": 0.258,
+"b6": 0.037,
+"fol": 3.472,
+"b12": 0.091
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "chicken-stock",
+"title": "Chicken Stock",
+"cat": "appendix",
+"serves": 8,
+"yu": "cups",
+"active": 20,
+"total": 360,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 482,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "chicken bones, rinsed",
+"q": 7,
+"u": "lb",
+"g": 3175,
+"k": "chicken_bones",
+"f": [
+"poultry"
+]
+},
+{
+"n": "chopped yellow onions",
+"q": 4,
+"u": "cup",
+"g": 640,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chopped carrots",
+"q": 2,
+"u": "cup",
+"g": 256,
+"k": "carrot",
+"f": []
+},
+{
+"n": "chopped celery",
+"q": 2,
+"u": "cup",
+"g": 200,
+"k": "celery",
+"f": []
+},
+{
+"n": "garlic cloves, crushed",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sprigs of fresh thyme",
+"q": 3,
+"u": "",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "black peppercorns",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "peppercorns",
+"f": []
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Skim",
+"x": "Put {0} in a stockpot and cover with cold water. Bring to a simmer over medium-high heat and ladle off any impurities that rise to the top.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {1}, {2}, {3}, {4}, {5}, {6} and {7}, lower the heat and simmer 5 hours, skimming as needed.",
+"s": 18000
+},
+{
+"t": "Strain and chill",
+"x": "Strain, let cool slightly and refrigerate uncovered until completely cool. Lift off the fat layer and cover.",
+"s": 0
+}
+],
+"notes": "Keeps 3\u20135 days in the fridge or up to 3 months in the freezer.",
+"nut": {
+"kcal": 36.389,
+"prot": 5.133,
+"fat": 1.06,
+"sfa": 0.26,
+"mufa": 0.354,
+"pufa": 0.238,
+"n3": 0.013,
+"n6": 0.211,
+"chol": 23.5,
+"carb": 1.421,
+"fib": 0.323,
+"sug": 0.402,
+"na": 28.364,
+"k": 92.527,
+"ca": 8.79,
+"fe": 0.3,
+"mg": 7.839,
+"p": 52.921,
+"zn": 0.488,
+"vA": 29.336,
+"vC": 1.192,
+"vD": 0.025,
+"vE": 0.082,
+"vK": 2.069,
+"b1": 0.028,
+"b2": 0.052,
+"b3": 1.433,
+"b6": 0.153,
+"fol": 4.121,
+"b12": 0.15
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "lobster-stock",
+"title": "Lobster Stock",
+"cat": "appendix",
+"serves": 8,
+"yu": "cups",
+"active": 30,
+"total": 270,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 483,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lobster shells and bodies",
+"q": 5,
+"u": "lb",
+"g": 2268,
+"k": "lobster_shells",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "carrots, peeled and chopped",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "carrot",
+"f": []
+},
+{
+"n": "onions, chopped",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "tomatoes, chopped",
+"q": 10,
+"u": "",
+"g": 1230,
+"k": "tomato",
+"f": []
+},
+{
+"n": "V8",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "v8",
+"f": []
+},
+{
+"n": "sprigs of fresh thyme",
+"q": 5,
+"u": "",
+"g": 2,
+"k": "thyme",
+"f": []
+},
+{
+"n": "sprigs of fresh parsley",
+"q": 5,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+},
+{
+"n": "sprigs of fresh tarragon",
+"q": 5,
+"u": "",
+"g": 3,
+"k": "tarragon",
+"f": []
+},
+{
+"n": "sprigs of fresh dill",
+"q": 5,
+"u": "",
+"g": 3,
+"k": "dill",
+"f": []
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fish stock (in place of the wine)",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "fish_stock_home",
+"f": [
+"fish",
+"fodmap",
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Roast the shells",
+"x": "Heat the oven to 350\u00b0F. Spread {0} on two baking sheets and roast 30\u201345 minutes. Set aside.",
+"s": 2400
+},
+{
+"t": "Vegetables",
+"x": "Meanwhile, warm {1} in a stockpot over medium heat. Add {2} and {3} and cook, stirring occasionally, until the onions start to brown, about 10 minutes. Take off the heat.",
+"s": 600
+},
+{
+"t": "Simmer",
+"x": "Add the lobster shells, {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11}. Add enough water to cover, raise the heat to high and bring to a boil. Lower the heat and simmer at least 2 hours, skimming now and then.",
+"s": 7200
+},
+{
+"t": "Strain",
+"x": "When it tastes the way you like, strain through a fine-mesh sieve or a cheesecloth-lined colander. Refrigerate until completely cool.",
+"s": 0
+},
+{
+"t": "Skim the fat",
+"x": "Lift off the fat layer from the cooled stock.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses 2 cups white wine in step 3. Fish Stock: p. 482. Keeps 3\u20135 days in the fridge or up to 3 months in the freezer.",
+"nut": {
+"kcal": 59.763,
+"prot": 5.775,
+"fat": 2.72,
+"sfa": 0.389,
+"mufa": 1.819,
+"pufa": 0.355,
+"n3": 0.053,
+"n6": 0.295,
+"chol": 33.396,
+"carb": 3.584,
+"fib": 0.994,
+"sug": 1.932,
+"na": 34.845,
+"k": 241.001,
+"ca": 26.316,
+"fe": 0.377,
+"mg": 14.736,
+"p": 73.384,
+"zn": 0.411,
+"vA": 78.061,
+"vC": 9.471,
+"vD": 0.067,
+"vE": 0.955,
+"vK": 16.685,
+"b1": 0.04,
+"b2": 0.03,
+"b3": 0.637,
+"b6": 0.104,
+"fol": 13.272,
+"b12": 0.274
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "vegetable-stock",
+"title": "Vegetable Stock",
+"cat": "appendix",
+"serves": 6,
+"yu": "cups",
+"active": 20,
+"total": 180,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 484,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large leeks, trimmed and rinsed well",
+"q": 2,
+"u": "",
+"g": 360,
+"k": "leek",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "large carrots, peeled and sliced",
+"q": 2,
+"u": "",
+"g": 140,
+"k": "carrot",
+"f": []
+},
+{
+"n": "celery stalks, sliced",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "celery",
+"f": []
+},
+{
+"n": "large yellow onions, sliced",
+"q": 2,
+"u": "",
+"g": 300,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, unpeeled but smashed",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sprigs of fresh parsley",
+"q": 2,
+"u": "",
+"g": 2,
+"k": "parsley",
+"f": []
+},
+{
+"n": "sprigs of fresh thyme",
+"q": 2,
+"u": "",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "water",
+"q": 8,
+"u": "cup",
+"g": 1920,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "black peppercorns",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "peppercorns",
+"f": []
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Sweat the vegetables",
+"x": "Put {0}, {1}, {2}, {3} and {4} in a stockpot and cook over low heat until the liquid they release has evaporated, which concentrates their flavor.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {5}, {6}, {7}, {8}, {9}, {10} and salt. Raise the heat to high and bring to a boil, then lower to a simmer and cook 2 hours, skimming off anything that floats up.",
+"s": 7200
+},
+{
+"t": "Strain and chill",
+"x": "Strain through a fine sieve, let cool slightly and refrigerate uncovered. Lift off the fat layer and cover.",
+"s": 0
+}
+],
+"notes": "Keeps 3\u20135 days in the fridge or up to 3 months in the freezer.",
+"nut": {
+"kcal": 20.376,
+"prot": 0.287,
+"fat": 1.373,
+"sfa": 0.196,
+"mufa": 0.978,
+"pufa": 0.154,
+"n3": 0.011,
+"n6": 0.141,
+"chol": 0.0,
+"carb": 1.976,
+"fib": 0.39,
+"sug": 0.608,
+"na": 197.431,
+"k": 38.315,
+"ca": 8.833,
+"fe": 0.147,
+"mg": 2.665,
+"p": 7.293,
+"zn": 0.054,
+"vA": 21.725,
+"vC": 2.183,
+"vD": 0.0,
+"vE": 0.219,
+"vK": 7.308,
+"b1": 0.011,
+"b2": 0.009,
+"b3": 0.061,
+"b6": 0.038,
+"fol": 3.728,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "beef-stock",
+"title": "Beef Stock",
+"cat": "appendix",
+"serves": 8,
+"yu": "cups",
+"active": 20,
+"total": 360,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 484,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "beef bones, rinsed",
+"q": 7,
+"u": "lb",
+"g": 3175,
+"k": "beef_bones",
+"f": [
+"meat"
+]
+},
+{
+"n": "chopped yellow onions",
+"q": 4,
+"u": "cup",
+"g": 640,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chopped carrots",
+"q": 2,
+"u": "cup",
+"g": 256,
+"k": "carrot",
+"f": []
+},
+{
+"n": "chopped celery",
+"q": 2,
+"u": "cup",
+"g": 200,
+"k": "celery",
+"f": []
+},
+{
+"n": "garlic cloves, crushed",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sprigs of fresh thyme",
+"q": 3,
+"u": "",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "black peppercorns",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "peppercorns",
+"f": []
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Skim",
+"x": "Put {0} in a stockpot and cover with cold water. Bring to a simmer over medium-high heat and ladle off any impurities that rise to the top.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {1}, {2}, {3}, {4}, {5}, {6} and {7}, lower the heat and simmer 5 hours, skimming now and then.",
+"s": 18000
+},
+{
+"t": "Strain and chill",
+"x": "Strain, let cool slightly and refrigerate uncovered until completely cool. Lift off the fat layer and cover.",
+"s": 0
+}
+],
+"notes": "Keeps 3\u20135 days in the fridge or up to 3 months in the freezer.",
+"nut": {
+"kcal": 46.452,
+"prot": 3.695,
+"fat": 2.885,
+"sfa": 1.154,
+"mufa": 1.242,
+"pufa": 0.126,
+"n3": 0.01,
+"n6": 0.105,
+"chol": 13.125,
+"carb": 1.421,
+"fib": 0.323,
+"sug": 0.402,
+"na": 16.989,
+"k": 88.777,
+"ca": 8.727,
+"fe": 0.457,
+"mg": 5.464,
+"p": 37.296,
+"zn": 0.938,
+"vA": 27.086,
+"vC": 1.192,
+"vD": 0.019,
+"vE": 0.069,
+"vK": 1.857,
+"b1": 0.021,
+"b2": 0.037,
+"b3": 0.77,
+"b6": 0.084,
+"fol": 3.934,
+"b12": 0.45
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "confit-tuna",
+"title": "Confit Tuna",
+"cat": "appendix",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 30,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 485,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "yellowfin tuna steak",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "tuna_steak",
+"f": [
+"fish"
+]
+},
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 1,
+"u": "cup",
+"g": 216,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "zest of 1 orange",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "orange",
+"f": []
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "black peppercorns",
+"q": 5,
+"u": "",
+"g": 0.3,
+"k": "peppercorns",
+"f": []
+},
+{
+"n": "slices of baguette, toasted, for serving",
+"q": null,
+"u": "",
+"g": 120,
+"k": "baguette",
+"f": [
+"grain",
+"gluten"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Cover with oil",
+"x": "Put {0} and {1} in a small saucepan. The tuna must be completely covered by the oil; add more if needed.",
+"s": 0
+},
+{
+"t": "Confit",
+"x": "Add {2}, {3}, {4} and {5} and warm over low heat until the tuna reaches 135\u00b0F inside.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Take the tuna out of the oil and let it cool completely. Serve with {6} or chill in the fridge.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 130.325,
+"prot": 13.921,
+"fat": 7.796,
+"sfa": 1.135,
+"mufa": 5.528,
+"pufa": 0.877,
+"n3": 0.114,
+"n6": 0.744,
+"chol": 22.133,
+"carb": 0.51,
+"fib": 0.084,
+"sug": 0.149,
+"na": 25.842,
+"k": 257.326,
+"ca": 5.052,
+"fe": 0.522,
+"mg": 20.388,
+"p": 159.298,
+"zn": 0.222,
+"vA": 10.555,
+"vC": 1.054,
+"vD": 0.965,
+"vE": 1.22,
+"vK": 4.692,
+"b1": 0.247,
+"b2": 0.07,
+"b3": 10.453,
+"b6": 0.539,
+"fol": 1.71,
+"b12": 1.192
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "bouquet-garni",
+"title": "Bouquet Garni",
+"cat": "appendix",
+"serves": 1,
+"yu": "bouquet",
+"active": 2,
+"total": 2,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 485,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "bay leaves",
+"q": 2,
+"u": "",
+"g": 0.4,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "sprigs of fresh thyme",
+"q": 3,
+"u": "",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "sprigs of fresh parsley",
+"q": 3,
+"u": "",
+"g": 3,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Tie",
+"x": "Cut a 2-inch piece of kitchen twine. Tie one end tightly around {0}, {1} and {2}.",
+"s": 0
+},
+{
+"t": "Use",
+"x": "Tie the other end to one of the pot's handles and drop the herbs into the broth. Take out before serving.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 3.342,
+"prot": 0.176,
+"fat": 0.075,
+"sfa": 0.018,
+"mufa": 0.016,
+"pufa": 0.018,
+"n3": 0.001,
+"n6": 0.008,
+"chol": 0.0,
+"carb": 0.734,
+"fib": 0.343,
+"sug": 0.027,
+"na": 1.862,
+"k": 24.826,
+"ca": 11.526,
+"fe": 0.533,
+"mg": 3.58,
+"p": 3.252,
+"zn": 0.065,
+"vA": 16.246,
+"vC": 5.776,
+"vD": 0.0,
+"vE": 0.022,
+"vK": 49.2,
+"b1": 0.003,
+"b2": 0.009,
+"b3": 0.065,
+"b6": 0.013,
+"fol": 5.73,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "dukkah",
+"title": "Dukkah",
+"cat": "appendix",
+"serves": 12,
+"yu": "servings (2 tbsp)",
+"active": 60,
+"total": 60,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 486,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "head of garlic",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "large shallot",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.75,
+"u": "cup",
+"g": 162,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "shelled raw pistachios",
+"q": 1,
+"u": "cup",
+"g": 123,
+"k": "pistachios",
+"f": [
+"nut"
+]
+},
+{
+"n": "coriander seeds",
+"q": 2,
+"u": "tbsp",
+"g": 10,
+"k": "coriander_seeds",
+"f": []
+},
+{
+"n": "black sesame seeds",
+"q": 2,
+"u": "tbsp",
+"g": 18,
+"k": "black_sesame",
+"f": [
+"sesame"
+]
+},
+{
+"n": "white sesame seeds",
+"q": 2,
+"u": "tbsp",
+"g": 18,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "pink peppercorns",
+"q": 1.5,
+"u": "tbsp",
+"g": 8,
+"k": "pink_peppercorns",
+"f": []
+},
+{
+"n": "Maldon sea salt",
+"q": 1,
+"u": "tbsp",
+"g": 8,
+"k": "maldon",
+"f": []
+},
+{
+"n": "sumac",
+"q": 2,
+"u": "tsp",
+"g": 4,
+"k": "sumac",
+"f": []
+},
+{
+"n": "Aleppo pepper",
+"q": 2,
+"u": "tsp",
+"g": 4,
+"k": "aleppo",
+"f": []
+},
+{
+"n": "dried mint",
+"q": 1.5,
+"u": "tbsp",
+"g": 3,
+"k": "mint_dried",
+"f": []
+},
+{
+"n": "dried thyme",
+"q": 1.5,
+"u": "tbsp",
+"g": 3,
+"k": "thyme_dried",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 325\u00b0F.",
+"s": 0
+},
+{
+"t": "Slice",
+"x": "Peel the cloves from {0}, trim the ends and slice them as thin and even as you can. Trim the ends of {1}, halve it lengthwise and slice it as thin as possible.",
+"s": 0
+},
+{
+"t": "Fry slowly",
+"x": "Put the garlic and shallot in a cold skillet, add {2} and cook over low heat until a deep, even golden brown, 30\u201340 minutes, stirring occasionally. Don't rush it with higher heat or they'll turn bitter.",
+"s": 2100
+},
+{
+"t": "Toast the pistachios",
+"x": "Meanwhile, roast {3} on a baking sheet until fragrant, 6\u20137 minutes. Let cool.",
+"s": 390
+},
+{
+"t": "Toast the seeds",
+"x": "Line a plate with paper towels. Strain the garlic and shallot over a clean bowl and spread them on the plate. Wipe out the skillet and pour the reserved oil back in. Add {4}, {5} and {6} and toast over low heat until crunchy and aromatic, about 8 minutes. Drain and add the seeds to the plate.",
+"s": 480
+},
+{
+"t": "Crush",
+"x": "Put the shallot, garlic, seeds and pistachios in a large resealable bag with {7}, {8}, {9}, {10}, {11} and {12}. Pound with a rolling pin or mallet until roughly crushed. Use right away or store airtight in the fridge.",
+"s": 0
+}
+],
+"notes": "Makes about 1\u00bd cups.",
+"nut": {
+"kcal": 112.212,
+"prot": 3.401,
+"fat": 8.991,
+"sfa": 0.93,
+"mufa": 5.462,
+"pufa": 2.21,
+"n3": 0.034,
+"n6": 2.174,
+"chol": 0.0,
+"carb": 6.712,
+"fib": 2.816,
+"sug": 0.96,
+"na": 261.187,
+"k": 159.858,
+"ca": 86.071,
+"fe": 1.701,
+"mg": 46.512,
+"p": 84.595,
+"zn": 0.714,
+"vA": 12.744,
+"vC": 2.034,
+"vD": 0.0,
+"vE": 3.122,
+"vK": 8.73,
+"b1": 0.063,
+"b2": 0.141,
+"b3": 0.639,
+"b6": 0.122,
+"fol": 10.932,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"north-african"
 ]
 },
 {
