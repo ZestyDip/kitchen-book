@@ -185,6 +185,14 @@
 "g": 500,
 "usd": 3.48
 },
+"balsamic_glaze_home": {
+"n": "Balsamic Glaze (p. 508)",
+"a": "Make ahead",
+"p": "310 g batch",
+"g": 310,
+"usd": 1.91,
+"fixed": 1
+},
 "banana": {
 "n": "bananas",
 "a": "Produce",
@@ -1166,6 +1174,13 @@
 "g": 340,
 "usd": 3.48
 },
+"hummus": {
+"n": "hummus",
+"a": "Deli",
+"p": "10 oz",
+"g": 283,
+"usd": 3.48
+},
 "instant_yeast": {
 "n": "instant yeast",
 "a": "Baking",
@@ -1221,6 +1236,14 @@
 "p": "16 oz",
 "g": 454,
 "usd": 5.98
+},
+"labneh_home": {
+"n": "Labneh (p. 67)",
+"a": "Make ahead",
+"p": "962 g batch",
+"g": 961.5,
+"usd": 5.26,
+"fixed": 1
 },
 "lamb": {
 "n": "boneless leg of lamb",
@@ -1341,6 +1364,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 5.98
+},
+"mahimahi": {
+"n": "mahimahi fillets",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 9.98
 },
 "maldon": {
 "n": "Maldon sea salt flakes",
@@ -1715,6 +1745,21 @@
 "g": 454,
 "usd": 4.48
 },
+"pickled_applesauce_home": {
+"n": "Pickled Applesauce (p. 519)",
+"a": "Make ahead",
+"p": "1823 g batch",
+"g": 1823,
+"usd": 4.78,
+"fixed": 1
+},
+"pickles": {
+"n": "dill pickle spears",
+"a": "Canned & jarred",
+"p": "24 oz jar",
+"g": 680,
+"usd": 2.98
+},
 "pie_crust": {
 "n": "refrigerated pie crusts",
 "a": "Dairy & eggs",
@@ -1785,6 +1830,13 @@
 "p": "10 oz",
 "g": 283,
 "usd": 6.98
+},
+"pork_belly": {
+"n": "pork belly",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 5.98
 },
 "pork_ribs": {
 "n": "pork spareribs",
@@ -2146,6 +2198,13 @@
 "g": 40,
 "usd": 0.6
 },
+"shawarma_spice": {
+"n": "shawarma seasoning",
+"a": "Spices",
+"p": "2 oz",
+"g": 57,
+"usd": 3.98
+},
 "shrimp": {
 "n": "large shrimp, peeled and deveined (frozen)",
 "a": "Meat & seafood",
@@ -2328,6 +2387,14 @@
 "p": "94 g batch",
 "g": 94.5,
 "usd": 1.41,
+"fixed": 1
+},
+"tahini_yogurt_home": {
+"n": "Tahini & Yogurt Sauce (p. 495)",
+"a": "Make ahead",
+"p": "272 g batch",
+"g": 272,
+"usd": 2.33,
 "fixed": 1
 },
 "tarragon": {

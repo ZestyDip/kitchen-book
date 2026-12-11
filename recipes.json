@@ -38445,6 +38445,275 @@
 ]
 },
 {
+"id": "labneh",
+"title": "Labneh",
+"cat": "appetizers",
+"serves": 8,
+"yu": "servings",
+"active": 10,
+"total": 2880,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 67,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "full-fat Greek yogurt",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "kosher salt",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "za'atar (see page 501)",
+"q": 2,
+"u": "tsp",
+"g": 4,
+"k": "zaatar",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Season",
+"x": "Put {0} in a large bowl and stir in {1}; the salt helps pull out extra whey for a thicker, creamier labneh.",
+"s": 0
+},
+{
+"t": "Strain",
+"x": "Set a fine-mesh strainer over a medium bowl and line it with cheesecloth or a linen towel, letting a few inches hang over. Spoon in the yogurt and fold the cloth over the top so it isn't exposed to air.",
+"s": 0
+},
+{
+"t": "Chill",
+"x": "Refrigerate 24\u201348 hours, pouring off the whey halfway through if the bowl gets too full.",
+"s": 86400
+},
+{
+"t": "Store",
+"x": "Take the labneh out of the cloth and keep it in an airtight container.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "To serve, drizzle with {2} and sprinkle with {3}.",
+"s": 0
+}
+],
+"notes": "Za'atar: p. 501. Served with Mahshi Laban (p. 191).",
+"nut": {
+"kcal": 89.72,
+"prot": 6.81,
+"fat": 5.55,
+"sfa": 2.046,
+"mufa": 2.042,
+"pufa": 0.274,
+"n3": 0.03,
+"n6": 0.259,
+"chol": 9.75,
+"carb": 3.275,
+"fib": 0.15,
+"sug": 3.015,
+"na": 99.206,
+"k": 113.282,
+"ca": 77.062,
+"fe": 0.11,
+"mg": 9.002,
+"p": 102.25,
+"zn": 0.39,
+"vA": 20.5,
+"vC": 0.05,
+"vD": 0.0,
+"vE": 0.277,
+"vK": 1.3,
+"b1": 0.017,
+"b2": 0.212,
+"b3": 0.17,
+"b6": 0.048,
+"fol": 3.95,
+"b12": 0.562
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "scallop-ceviche",
+"title": "Scallop Ceviche",
+"cat": "appetizers",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 67,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "honey",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "pomegranate molasses",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "pomegranate_molasses",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "juice of 1 lime",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "splash of white vinegar",
+"q": 1,
+"u": "",
+"g": 5,
+"k": "white_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "pinch of kosher salt",
+"q": 1,
+"u": "",
+"g": 0.4,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "shallot, diced",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sliced scallions",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "diced jalape\u00f1o chile pepper",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "jalapeno",
+"f": []
+},
+{
+"n": "large sea scallops, rinsed, feet removed",
+"q": 6,
+"u": "",
+"g": 170,
+"k": "scallops",
+"f": [
+"shellfish"
+]
+}
+],
+"steps": [
+{
+"t": "Marinade",
+"x": "Mix {0}, {1}, {2} and {3} in a bowl. Add {4}, {5}, {6} and {7}, mix well and let rest 15 minutes.",
+"s": 900
+},
+{
+"t": "Cure",
+"x": "With a sharp knife, cut {8} into \u215b-inch slices. Add to the marinade and stir gently. In a minute or two they'll cure and turn fully white. Eat right away.",
+"s": 120
+}
+],
+"notes": "",
+"nut": {
+"kcal": 100.245,
+"prot": 17.477,
+"fat": 0.458,
+"sfa": 0.091,
+"mufa": 0.063,
+"pufa": 0.14,
+"n3": 0.087,
+"n6": 0.027,
+"chol": 136.85,
+"carb": 7.378,
+"fib": 0.51,
+"sug": 5.281,
+"na": 180.941,
+"k": 290.016,
+"ca": 63.038,
+"fe": 0.375,
+"mg": 22.952,
+"p": 191.8,
+"zn": 1.182,
+"vA": 8.61,
+"vC": 7.674,
+"vD": 0.0,
+"vE": 1.212,
+"vK": 6.657,
+"b1": 0.028,
+"b2": 0.027,
+"b3": 0.507,
+"b6": 0.135,
+"fol": 9.875,
+"b12": 0.935
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
 "id": "stuffed-acorn-squash",
 "title": "Stuffed Acorn Squash",
 "cat": "entrees",
@@ -47339,9 +47608,9 @@
 },
 {
 "n": "grated Parmesan cheese, plus more for topping",
-"q": 1.5,
+"q": 1.33,
 "u": "cup",
-"g": 150,
+"g": 133,
 "k": "parmesan",
 "f": [
 "dairy"
@@ -47392,36 +47661,36 @@
 ],
 "notes": "Tomato Sauce: p. 504.",
 "nut": {
-"kcal": 876.436,
-"prot": 43.364,
-"fat": 57.216,
-"sfa": 19.821,
-"mufa": 28.312,
-"pufa": 5.609,
-"n3": 0.551,
-"n6": 4.914,
-"chol": 261.863,
-"carb": 57.542,
+"kcal": 859.776,
+"prot": 41.843,
+"fat": 56.119,
+"sfa": 19.124,
+"mufa": 27.993,
+"pufa": 5.562,
+"n3": 0.534,
+"n6": 4.889,
+"chol": 258.973,
+"carb": 57.406,
 "fib": 18.42,
-"sug": 26.141,
-"na": 2066.476,
-"k": 1838.598,
-"ca": 929.778,
-"fe": 6.436,
-"mg": 148.358,
-"p": 782.48,
-"zn": 5.003,
-"vA": 360.446,
+"sug": 26.107,
+"na": 2001.494,
+"k": 1834.688,
+"ca": 879.458,
+"fe": 6.401,
+"mg": 146.488,
+"p": 752.985,
+"zn": 4.886,
+"vA": 351.649,
 "vC": 30.419,
-"vD": 1.442,
-"vE": 8.627,
-"vK": 56.905,
-"b1": 0.525,
-"b2": 0.897,
-"b3": 6.591,
-"b6": 0.85,
-"fol": 187.649,
-"b12": 2.361
+"vD": 1.421,
+"vE": 8.618,
+"vK": 56.833,
+"b1": 0.523,
+"b2": 0.883,
+"b3": 6.58,
+"b6": 0.846,
+"fol": 187.351,
+"b12": 2.31
 },
 "photo": null,
 "cz": [
@@ -47470,9 +47739,9 @@
 },
 {
 "n": "canned chickpeas, drained and rinsed",
-"q": 0.5,
+"q": 0.75,
 "u": "cup",
-"g": 80,
+"g": 120,
 "k": "chickpeas",
 "f": [
 "legume",
@@ -47491,9 +47760,9 @@
 },
 {
 "n": "black pepper",
-"q": 0.5,
+"q": 0.25,
 "u": "tsp",
-"g": 1.2,
+"g": 0.6,
 "k": "black_pepper",
 "f": []
 },
@@ -47522,7 +47791,7 @@
 "q": null,
 "u": "",
 "g": 0,
-"k": "labneh",
+"k": "labneh_home",
 "f": [
 "dairy"
 ],
@@ -47577,36 +47846,1393 @@
 ],
 "notes": "Labneh: p. 67.",
 "nut": {
-"kcal": 302.445,
-"prot": 5.733,
-"fat": 16.477,
-"sfa": 9.942,
-"mufa": 4.122,
-"pufa": 1.044,
-"n3": 0.171,
-"n6": 0.865,
+"kcal": 311.461,
+"prot": 6.189,
+"fat": 16.661,
+"sfa": 9.961,
+"mufa": 4.161,
+"pufa": 1.123,
+"n3": 0.174,
+"n6": 0.937,
 "chol": 40.492,
-"carb": 34.581,
-"fib": 3.49,
-"sug": 5.258,
-"na": 536.212,
-"k": 596.253,
-"ca": 52.573,
-"fe": 2.273,
-"mg": 49.339,
-"p": 131.628,
-"zn": 1.124,
-"vA": 149.091,
-"vC": 39.038,
+"carb": 36.017,
+"fib": 3.971,
+"sug": 5.257,
+"na": 552.192,
+"k": 606.391,
+"ca": 54.996,
+"fe": 2.35,
+"mg": 51.369,
+"p": 138.803,
+"zn": 1.183,
+"vA": 149.13,
+"vC": 39.045,
 "vD": 0.0,
-"vE": 0.762,
-"vK": 10.744,
-"b1": 0.287,
-"b2": 0.206,
-"b3": 2.232,
-"b6": 0.454,
-"fol": 129.224,
+"vE": 0.781,
+"vK": 10.813,
+"b1": 0.288,
+"b2": 0.207,
+"b3": 2.241,
+"b6": 0.494,
+"fol": 133.074,
 "b12": 0.032
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "sumac-lime-mahimahi",
+"title": "Sumac & Lime Mahimahi",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 25,
+"total": 180,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 192,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "juice of 2 limes",
+"q": 2,
+"u": "",
+"g": 60,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "sumac",
+"q": 1,
+"u": "tbsp",
+"g": 7,
+"k": "sumac",
+"f": []
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "mahimahi fillets (6 oz each)",
+"q": 2,
+"u": "",
+"g": 340,
+"k": "mahimahi",
+"f": [
+"fish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "couscous, for serving",
+"q": null,
+"u": "",
+"g": 160,
+"k": "couscous",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Marinate",
+"x": "Whisk {0}, {1}, {2}, {3} and {4} in a small bowl. Add {5} and turn to coat. Refrigerate 2 hours.",
+"s": 7200
+},
+{
+"t": "Cook",
+"x": "Warm {6} in a large skillet over medium heat. Cook the mahimahi until browned on both sides and it flakes easily with a fork, 8\u201310 minutes.",
+"s": 540
+},
+{
+"t": "Serve",
+"x": "Serve over {7}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 232.155,
+"prot": 30.907,
+"fat": 8.518,
+"sfa": 1.226,
+"mufa": 5.371,
+"pufa": 1.241,
+"n3": 0.407,
+"n6": 0.797,
+"chol": 73.1,
+"carb": 7.824,
+"fib": 1.208,
+"sug": 3.503,
+"na": 676.055,
+"k": 797.725,
+"ca": 48.755,
+"fe": 1.457,
+"mg": 62.51,
+"p": 358.735,
+"zn": 0.921,
+"vA": 28.0,
+"vC": 11.532,
+"vD": 1.53,
+"vE": 2.338,
+"vK": 6.325,
+"b1": 0.155,
+"b2": 0.142,
+"b3": 3.767,
+"b6": 0.474,
+"fol": 16.415,
+"b12": 1.547
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "juice of 2 limes",
+"q": 2,
+"u": "",
+"g": 60,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "sumac",
+"q": 1,
+"u": "tbsp",
+"g": 7,
+"k": "sumac",
+"f": []
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cod fillets (6 oz each)",
+"q": 2,
+"u": "",
+"g": 340,
+"k": "cod",
+"f": [
+"fish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "couscous, for serving",
+"q": null,
+"u": "",
+"g": 160,
+"k": "couscous",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Marinate",
+"x": "Whisk {0}, {1}, {2}, {3} and {4} in a small bowl. Add {5} and turn to coat. Refrigerate 2 hours.",
+"s": 7200
+},
+{
+"t": "Cook",
+"x": "Warm {6} in a large skillet over medium heat. Cook the mahimahi until browned on both sides and it flakes easily with a fork, 8\u201310 minutes.",
+"s": 540
+},
+{
+"t": "Serve",
+"x": "Serve over {7}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 232.155,
+"prot": 30.907,
+"fat": 8.518,
+"sfa": 1.226,
+"mufa": 5.371,
+"pufa": 1.241,
+"n3": 0.407,
+"n6": 0.797,
+"chol": 73.1,
+"carb": 7.824,
+"fib": 1.208,
+"sug": 3.503,
+"na": 676.055,
+"k": 797.725,
+"ca": 48.755,
+"fe": 1.457,
+"mg": 62.51,
+"p": 358.735,
+"zn": 0.921,
+"vA": 28.0,
+"vC": 11.532,
+"vD": 1.53,
+"vE": 2.338,
+"vK": 6.325,
+"b1": 0.155,
+"b2": 0.142,
+"b3": 3.767,
+"b6": 0.474,
+"fol": 16.415,
+"b12": 1.547
+},
+"notes": "Cod in place of mahimahi."
+}
+]
+},
+{
+"id": "braised-halibut-polenta",
+"title": "Braised Halibut with Crispy Polenta Cakes",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 90,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 192,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "center-cut halibut fillets",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "halibut",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "leek, trimmed, halved, rinsed well and sliced thin",
+"q": 1,
+"u": "",
+"g": 90,
+"k": "leek",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Dijon mustard",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "dijon",
+"f": []
+},
+{
+"n": "vegetable stock (in place of the wine)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+},
+{
+"n": "Crispy Polenta Cakes (see page 361), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "lemon wedges, for serving",
+"q": null,
+"u": "",
+"g": 30,
+"k": "lemon_juice",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Sear",
+"x": "Warm {0} in a Dutch oven over medium-high heat. Pat {1} dry and season with salt and pepper. Sear until the bottom is golden brown, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Set aside",
+"x": "Gently lift the halibut out onto a plate.",
+"s": 0
+},
+{
+"t": "Leek",
+"x": "Add {3} and cook, stirring occasionally, until it starts to brown, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Braise",
+"x": "Stir in {4} and {5} and bring to a simmer. Return the halibut, seared side up. Cover and cook until cooked through (140\u00b0F inside), about 8 minutes.",
+"s": 480
+},
+{
+"t": "Finish",
+"x": "Lift out the halibut. Boil the sauce over high heat until thickened, about 2 minutes. Pour into a serving dish, set the halibut on top and garnish with {6}. Serve with {7} and {8}.",
+"s": 120
+}
+],
+"notes": "Made without wine: the book uses \u00bd cup white wine in step 4. Crispy Polenta Cakes: p. 361.",
+"nut": {
+"kcal": 242.175,
+"prot": 30.755,
+"fat": 11.426,
+"sfa": 1.633,
+"mufa": 7.618,
+"pufa": 1.503,
+"n3": 0.436,
+"n6": 1.037,
+"chol": 73.1,
+"carb": 2.641,
+"fib": 0.524,
+"sug": 1.126,
+"na": 498.785,
+"k": 751.535,
+"ca": 37.53,
+"fe": 0.894,
+"mg": 59.133,
+"p": 356.25,
+"zn": 0.832,
+"vA": 34.737,
+"vC": 5.027,
+"vD": 1.53,
+"vE": 2.554,
+"vK": 26.795,
+"b1": 0.151,
+"b2": 0.131,
+"b3": 3.656,
+"b6": 0.458,
+"fol": 18.55,
+"b12": 1.547
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "cod fillets",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "cod",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "leek, trimmed, halved, rinsed well and sliced thin",
+"q": 1,
+"u": "",
+"g": 90,
+"k": "leek",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Dijon mustard",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "dijon",
+"f": []
+},
+{
+"n": "vegetable stock (in place of the wine)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh parsley, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "parsley",
+"f": []
+},
+{
+"n": "Crispy Polenta Cakes (see page 361), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "lemon wedges, for serving",
+"q": null,
+"u": "",
+"g": 30,
+"k": "lemon_juice",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Sear",
+"x": "Warm {0} in a Dutch oven over medium-high heat. Pat {1} dry and season with salt and pepper. Sear until the bottom is golden brown, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Set aside",
+"x": "Gently lift the halibut out onto a plate.",
+"s": 0
+},
+{
+"t": "Leek",
+"x": "Add {3} and cook, stirring occasionally, until it starts to brown, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Braise",
+"x": "Stir in {4} and {5} and bring to a simmer. Return the halibut, seared side up. Cover and cook until cooked through (140\u00b0F inside), about 8 minutes.",
+"s": 480
+},
+{
+"t": "Finish",
+"x": "Lift out the halibut. Boil the sauce over high heat until thickened, about 2 minutes. Pour into a serving dish, set the halibut on top and garnish with {6}. Serve with {7} and {8}.",
+"s": 120
+}
+],
+"nut": {
+"kcal": 242.175,
+"prot": 30.755,
+"fat": 11.426,
+"sfa": 1.633,
+"mufa": 7.618,
+"pufa": 1.503,
+"n3": 0.436,
+"n6": 1.037,
+"chol": 73.1,
+"carb": 2.641,
+"fib": 0.524,
+"sug": 1.126,
+"na": 498.785,
+"k": 751.535,
+"ca": 37.53,
+"fe": 0.894,
+"mg": 59.133,
+"p": 356.25,
+"zn": 0.832,
+"vA": 34.737,
+"vC": 5.027,
+"vD": 1.53,
+"vE": 2.554,
+"vK": 26.795,
+"b1": 0.151,
+"b2": 0.131,
+"b3": 3.656,
+"b6": 0.458,
+"fol": 18.55,
+"b12": 1.547
+},
+"notes": "Cod in place of halibut. Made without wine: the book uses \u00bd cup white wine in step 4."
+}
+]
+},
+{
+"id": "roasted-grapes-sausage",
+"title": "Roasted Grapes & Sausage",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 45,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 193,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "spicy sausage",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "italian_sausage",
+"f": [
+"meat"
+]
+},
+{
+"n": "bunch of Muscat grapes",
+"q": 1,
+"u": "",
+"g": 450,
+"k": "grapes",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh mozzarella cheese, torn",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "mozzarella",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Balsamic Glaze (see page 508)",
+"q": 2,
+"u": "tbsp",
+"g": 40,
+"k": "balsamic_glaze_home",
+"f": [
+"liq",
+"sugar"
+]
+}
+],
+"steps": [
+{
+"t": "Prep",
+"x": "Heat the oven to 500\u00b0F. Cut {0} into \u00bc-inch slices, put in a baking dish with {1} and toss.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Roast until the sausage is well browned and cooked through, 15\u201320 minutes.",
+"s": 1050
+},
+{
+"t": "Plate",
+"x": "Move everything to a serving platter.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Scatter {2} over the top and drizzle with {3}.",
+"s": 0
+}
+],
+"notes": "Balsamic Glaze: p. 508.",
+"nut": {
+"kcal": 779.63,
+"prot": 34.07,
+"fat": 62.718,
+"sfa": 24.758,
+"mufa": 26.44,
+"pufa": 6.901,
+"n3": 0.383,
+"n6": 6.281,
+"chol": 162.775,
+"carb": 20.818,
+"fib": 3.487,
+"sug": 14.191,
+"na": 1414.98,
+"k": 685.168,
+"ca": 257.316,
+"fe": 2.479,
+"mg": 47.464,
+"p": 470.679,
+"zn": 4.578,
+"vA": 87.4,
+"vC": 8.109,
+"vD": 1.53,
+"vE": 0.641,
+"vK": 7.628,
+"b1": 1.044,
+"b2": 0.493,
+"b3": 7.874,
+"b6": 0.561,
+"fol": 17.668,
+"b12": 2.507
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "calamari-ripieni",
+"title": "Calamari Ripieni",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 60,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 193,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "squid, cleaned (see page 199)",
+"q": 8,
+"u": "",
+"g": 680,
+"k": "squid",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "pitted black olives, minced",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "black_olives",
+"f": []
+},
+{
+"n": "capers in brine, drained and rinsed",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "capers",
+"f": []
+},
+{
+"n": "anchovies in olive oil, drained and chopped",
+"q": 10,
+"u": "",
+"g": 40,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "garlic cloves, finely minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "finely chopped fresh parsley, plus more for topping",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "bread crumbs, plus more for topping",
+"q": 0.25,
+"u": "cup",
+"g": 27,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Tentacles",
+"x": "Heat the oven to 390\u00b0F. Warm 2 tablespoons of {0} in a large skillet over medium-low heat. Dice the tentacles of {1}, pat dry and cook, stirring often, until cooked through, about 2 minutes. Move to a bowl.",
+"s": 120
+},
+{
+"t": "Filling",
+"x": "Add 2 tablespoons of the oil, {2}, {3}, {4}, {5}, {6} and {7} to the bowl, season with salt and pepper and stir.",
+"s": 0
+},
+{
+"t": "Stuff",
+"x": "Spoon the filling onto the squid bodies, roll them up and secure with toothpicks.",
+"s": 0
+},
+{
+"t": "Dish",
+"x": "Coat a baking dish with some of the remaining oil. Add the squid, season with salt, top with more parsley and bread crumbs and drizzle with the rest of the oil.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until they just start to brown, 15\u201320 minutes; don't overcook or they'll toughen. Serve right away.",
+"s": 1050
+}
+],
+"notes": "Cleaning squid: p. 199.",
+"nut": {
+"kcal": 472.708,
+"prot": 30.747,
+"fat": 33.433,
+"sfa": 4.999,
+"mufa": 22.329,
+"pufa": 4.363,
+"n3": 1.274,
+"n6": 3.077,
+"chol": 404.6,
+"carb": 11.774,
+"fib": 1.067,
+"sug": 0.556,
+"na": 1108.868,
+"k": 514.512,
+"ca": 107.235,
+"fe": 2.382,
+"mg": 70.14,
+"p": 417.565,
+"zn": 2.953,
+"vA": 30.277,
+"vC": 11.444,
+"vD": 0.17,
+"vE": 6.967,
+"vK": 51.452,
+"b1": 0.106,
+"b2": 0.765,
+"b3": 6.274,
+"b6": 0.164,
+"fol": 21.443,
+"b12": 2.3
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "fusilli-al-ferro",
+"title": "Fusilli al Ferro",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 90,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 196,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "finely ground durum wheat flour, plus more as needed",
+"q": 15.8,
+"u": "oz",
+"g": 448,
+"k": "semolina",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "water, at room temperature",
+"q": 7.9,
+"u": "oz",
+"g": 224,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "pinch of fine sea salt, plus more as needed",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Put {0}, {1} and the salt in a large bowl and work it until it starts to come together as a dough.",
+"s": 0
+},
+{
+"t": "Knead",
+"x": "Knead hard on a flour-dusted surface until smooth and even, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Rest",
+"x": "Cover with plastic wrap and rest at room temperature 30 minutes.",
+"s": 1800
+},
+{
+"t": "Cut",
+"x": "Tear off small pieces, roll into logs about \u2155 inch thick and cut into 3-inch lengths.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Flour a long, thin metal rod or wooden skewer. Wrap each piece around it in a spiral, slide it off without undoing the spiral and lay on a flour-dusted baking sheet to dry.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Boil a large saucepan of water, salt it, return to a boil and add the fusilli. Once they float, cook 3 minutes more.",
+"s": 180
+}
+],
+"notes": "Makes about 1\u00bd lb.",
+"nut": {
+"kcal": 403.2,
+"prot": 14.224,
+"fat": 1.176,
+"sfa": 0.168,
+"mufa": 0.134,
+"pufa": 0.482,
+"n3": 0.022,
+"n6": 0.459,
+"chol": 0.0,
+"carb": 81.536,
+"fib": 4.368,
+"sug": 0.0,
+"na": 388.7,
+"k": 208.4,
+"ca": 19.28,
+"fe": 4.931,
+"mg": 52.65,
+"p": 152.32,
+"zn": 1.177,
+"vA": 0.0,
+"vC": 0.0,
+"vD": 0.0,
+"vE": 0.291,
+"vK": 0.0,
+"b1": 0.907,
+"b2": 0.638,
+"b3": 6.72,
+"b6": 0.112,
+"fol": 204.96,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "roasted-eggplant-pitas",
+"title": "Roasted Eggplant Pitas",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 30,
+"total": 90,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 198,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "eggplant, trimmed, seeded and chopped into \u00bd-inch cubes",
+"q": 1,
+"u": "",
+"g": 450,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "cherry tomatoes, halved",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "pickle spears, sliced thin",
+"q": 3,
+"u": "",
+"g": 100,
+"k": "pickles",
+"f": []
+},
+{
+"n": "chopped red onion",
+"q": 0.25,
+"u": "cup",
+"g": 40,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "scallion, trimmed and sliced thin",
+"q": 1,
+"u": "",
+"g": 15,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Marinated Artichokes (see page 61), quartered",
+"q": 0.25,
+"u": "cup",
+"g": 40,
+"k": "marinated_artichokes_home",
+"f": [
+"fodmap",
+"liq"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"k": "parsley",
+"f": []
+},
+{
+"n": "za'atar (see page 501)",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "zaatar",
+"f": []
+},
+{
+"n": "pieces of Pita Bread (see page 338)",
+"q": 6,
+"u": "",
+"g": 360,
+"k": "pita_home",
+"f": [
+"fodmap",
+"gluten",
+"grain",
+"liq",
+"sugar"
+]
+},
+{
+"n": "hummus (see page 15)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "hummus",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "hard-boiled eggs",
+"q": 6,
+"u": "",
+"g": 300,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "Tahini & Yogurt Sauce (see page 495)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "tahini_yogurt_home",
+"f": [
+"dairy",
+"fodmap",
+"liq",
+"sesame"
+]
+},
+{
+"n": "Green Zhug (see page 500)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "green_zhug_home",
+"f": [
+"fodmap",
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Eggplant",
+"x": "Warm 2 tablespoons of {0} in a large saucepan over medium heat. Add {1} and cook, stirring occasionally, until browned and soft, about 10 minutes. Add {2} and cook, stirring constantly, 1 minute.",
+"s": 660
+},
+{
+"t": "Cool",
+"x": "Season with salt and pepper, take off the heat and let cool.",
+"s": 0
+},
+{
+"t": "Tomato-artichoke mix",
+"x": "Stir {4}, {5}, {6}, {7}, {8}, {9}, {10} and the rest of the olive oil together in a bowl. Refrigerate at least 30 minutes.",
+"s": 1800
+},
+{
+"t": "Build",
+"x": "Build pitas from {11}, the eggplant, the tomato-and-artichoke mixture and any or all of {12}, {13}, {14} and {15}.",
+"s": 0
+}
+],
+"notes": "Marinated Artichokes: p. 61. Za'atar: p. 501. Pita Bread: p. 338. Tahini & Yogurt Sauce: p. 495. Green Zhug: p. 500. Hummus (p. 15) isn't in the app yet.",
+"nut": {
+"kcal": 456.688,
+"prot": 16.506,
+"fat": 24.05,
+"sfa": 4.437,
+"mufa": 14.066,
+"pufa": 3.906,
+"n3": 0.22,
+"n6": 3.578,
+"chol": 187.721,
+"carb": 46.367,
+"fib": 8.81,
+"sug": 6.717,
+"na": 872.223,
+"k": 598.654,
+"ca": 108.711,
+"fe": 3.991,
+"mg": 66.841,
+"p": 291.381,
+"zn": 2.048,
+"vA": 126.981,
+"vC": 21.045,
+"vD": 1.0,
+"vE": 3.535,
+"vK": 122.731,
+"b1": 0.454,
+"b2": 0.506,
+"b3": 3.32,
+"b6": 0.558,
+"fol": 152.465,
+"b12": 0.545
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "smoked-pork-belly-applesauce",
+"title": "Smoked Pork Belly in Pickled Applesauce",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 30,
+"total": 660,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 199,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "applewood chips, as needed",
+"q": null,
+"u": "",
+"g": 0,
+"k": "wood_chips",
+"f": []
+},
+{
+"n": "Shawarma Seasoning (see page 199)",
+"q": 0.5,
+"u": "cup",
+"g": 50,
+"k": "shawarma_spice",
+"f": []
+},
+{
+"n": "brown sugar",
+"q": 1,
+"u": "tbsp",
+"g": 13,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "center-cut pork belly",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "pork_belly",
+"f": [
+"meat"
+]
+},
+{
+"n": "Pickled Applesauce (see page 519)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "pickled_applesauce_home",
+"f": [
+"fodmap",
+"liq",
+"sugar"
+]
+}
+],
+"steps": [
+{
+"t": "Heat the smoker",
+"x": "Heat your smoker to 225\u00b0F with {0}.",
+"s": 0
+},
+{
+"t": "Rub and smoke",
+"x": "Mix {1} and {2} in a small bowl, rub it all over {3} and set it fat side up on a rack in the smoker. Smoke until crispy and tender, about 10 hours.",
+"s": 36000
+},
+{
+"t": "Rest",
+"x": "Take out the pork belly and rest 30 minutes.",
+"s": 1800
+},
+{
+"t": "Serve",
+"x": "Divide {4} between plates, slice the pork belly and arrange it on top.",
+"s": 0
+}
+],
+"notes": "Pickled Applesauce: p. 519. The book points to page 199 for Shawarma Seasoning, but no recipe for it is on that page.",
+"nut": {
+"kcal": 614.899,
+"prot": 36.033,
+"fat": 41.334,
+"sfa": 12.284,
+"mufa": 19.23,
+"pufa": 4.668,
+"n3": 0.304,
+"n6": 4.358,
+"chol": 93.5,
+"carb": 27.722,
+"fib": 3.259,
+"sug": 14.687,
+"na": 1503.55,
+"k": 976.909,
+"ca": 251.466,
+"fe": 17.881,
+"mg": 122.953,
+"p": 583.521,
+"zn": 4.202,
+"vA": 26.26,
+"vC": 3.719,
+"vD": 0.34,
+"vE": 1.105,
+"vK": 1.649,
+"b1": 0.507,
+"b2": 0.309,
+"b3": 10.207,
+"b6": 0.428,
+"fol": 4.271,
+"b12": 1.02
 },
 "photo": null,
 "cz": [

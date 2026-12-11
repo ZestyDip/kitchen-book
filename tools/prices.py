@@ -186,6 +186,11 @@ PRICES = {
  "basmati":       ("basmati rice","Grains, beans & pasta","2 lb bag",907,3.98),
  "butter_salted": ("salted butter","Dairy & eggs","1 lb",454,4.48),
  "labneh":        ("labneh","Dairy & eggs","16 oz",454,5.98),
+ "mahimahi":      ("mahimahi fillets","Meat & seafood","1 lb",454,9.98),
+ "pork_belly":    ("pork belly","Meat & seafood","1 lb",454,5.98),
+ "pickles":       ("dill pickle spears","Canned & jarred","24 oz jar",680,2.98),
+ "hummus":        ("hummus","Deli","10 oz",283,3.48),
+ "shawarma_spice":("shawarma seasoning","Spices","2 oz",57,3.98),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
@@ -371,6 +376,10 @@ COMPOSITE = {  # homemade Appendix items: priced from their parts
  "cornbread_stuffing_home":("Cornbread Stuffing (p. 357)","Make ahead",[("flour",31),("baking_powder",6),("baking_soda",1.2),("salt",3),("cornmeal",70),("egg",50),("yogurt",120),("honey",10),("milk",120),("butter",21),("red_onion",40),("celery",40),("garlic",3),("thyme",2)]),
  "green_zhug_home":("Green Zhug (p. 500)","Make ahead",[("jalapeno",56),("parsley",120),("cilantro",4),("mint",1),("onion",110),("garlic",15),("lemon_juice",45),("kosher_salt",9),("olive_oil",108)]),
  "salsa_verde_home":("Salsa Verde (p. 505)","Make ahead",[("parsley",60),("garlic",3),("lemon_juice",15),("rosemary",2),("salt",6),("capers",9),("red_pepper_flakes",1),("olive_oil",54)]),
+ "labneh_home":   ("Labneh (p. 67)","Make ahead",[("greek_yogurt",960),("kosher_salt",1.5)]),
+ "balsamic_glaze_home":("Balsamic Glaze (p. 508)","Make ahead",[("balsamic",255),("brown_sugar",55)]),
+ "pickled_applesauce_home":("Pickled Applesauce (p. 519)","Make ahead",[("apple",1360),("sugar",100),("white_vinegar",360),("cinnamon",3)]),
+ "tahini_yogurt_home":("Tahini & Yogurt Sauce (p. 495)","Make ahead",[("greek_yogurt",180),("tahini",30),("lemon_juice",45),("garlic",3),("olive_oil",14)]),
  "maccheroni_home":("Maccheroni al Ferretto (p. 188)","Make ahead",[("semolina",448),("water",224),("salt",2)]),
 }
 AISLES = ["Produce","Meat & seafood","Dairy & eggs","Bakery","Canned & jarred","Grains, beans & pasta","Frozen","Baking","Oils, vinegar & sauces","Spices","Nuts, seeds & dried fruit","Drinks & juice","Make ahead","Other"]
