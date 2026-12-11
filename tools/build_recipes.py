@@ -237,7 +237,7 @@ F = {
 }
 
 # ---------- keys that copy another key's nutrition, and homemade "make ahead" items computed from their parts
-for _k,_src in {"bottarga":"anchovies","fregola":"spaghetti","pearl_couscous":"spaghetti","rigatoni":"spaghetti","ricotta_salata":"feta","lamb_shank":"lamb","canola_oil":"avocado_oil","kosher_salt":"salt","pumpkin_pie_spice":"cinnamon","coconut_sugar":"sugar","juniper":"black_pepper","tomino":"pecorino","anelletti":"pasta_short","smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
+for _k,_src in {"couscous":"spaghetti","cornish_hen":"chicken_thigh","chives":"parsley","wild_fennel":"fennel","red_pepper_flakes":"cayenne","bottarga":"anchovies","fregola":"spaghetti","pearl_couscous":"spaghetti","rigatoni":"spaghetti","ricotta_salata":"feta","lamb_shank":"lamb","canola_oil":"avocado_oil","kosher_salt":"salt","pumpkin_pie_spice":"cinnamon","coconut_sugar":"sugar","juniper":"black_pepper","tomino":"pecorino","anelletti":"pasta_short","smoked_ricotta":"pecorino","lobster":"langoustine","lobster_tail":"langoustine",'provola': 'provolone', 'caciocavallo': 'provolone', 'ventricina': 'salami', 'soppressata': 'salami', 'gaeta_olives': 'olives', 'anchovies_salt': 'anchovies', 'red_onion': 'onion', 'white_onion': 'onion', 'san_marzano': 'whole_tomatoes', 'bucatini': 'spaghetti', 'tagliatelle': 'spaghetti', 'bread_flour': 'flour', 'maldon': 'salt', 'instant_yeast': 'yeast', 'bone_in_pork': 'pork_shoulder', 'bone_in_meat': 'beef_chuck'}.items():
     T.setdefault(_k,T[_src]); F.setdefault(_k,F.get(_src,[]))
 F.update({"sour_cream":["dairy"],"cornmeal":["grain"],"pork_sausage":["meat"]})
 from prices import COMPOSITE as _COMP
@@ -2569,6 +2569,81 @@ add("lamb-shanks-pomegranate","Lamb Shanks with Pomegranate Sauce","entrees",4,3
  notes="Made without wine: the book uses 1 cup sweet red wine in step 3. Homemade beef stock: p. 484.",
  src="The Encyclopedia of Mediterranean",page=157)
 
+add("pasta-con-le-sarde","Pasta con le Sarde","entrees",4,50,120,"pot",[
+ I("fresh sardines",1,"lb",454,"sardines",ng=250),
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("wild fennel, rinsed well",7,"oz",198,"wild_fennel"),
+ I("pinch of saffron threads",1,"",0.1,"saffron"),
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
+ I("large white onion, finely diced",1,"",150,"white_onion"),
+ I("anchovies in olive oil, drained, rinsed and chopped",5,"",20,"anchovies"),
+ I("raisins, soaked in warm water",3,"tbsp",27,"raisins"),
+ I("bread crumbs",3,"tbsp",20,"breadcrumbs"),
+ I("bucatini",1,"lb",454,"bucatini"),
+ I("pine nuts",3,"tbsp",25,"pine_nuts"),
+ I("blanched almonds, finely chopped",3,"tbsp",27,"almonds")],[
+ ("Clean the sardines","Scrub {0}, remove the heads, guts and spines, and open them out flat. Rinse under running water and pat dry with paper towels.",0),
+ ("Cook the fennel","Bring a large saucepan of water to a boil. Add salt and {2} and cook until tender, about 10 minutes. Lift the fennel out with a strainer or slotted spoon and set aside; chop it once it has cooled a little. Keep the water at a gentle boil.",600),
+ ("Saffron","Put {3} in ½ cup water and let it steep.",0),
+ ("Onion and anchovies","Warm {4} in a large skillet over medium heat. Add {5} and {6} and cook, stirring occasionally, until the onion is soft and the anchovies have dissolved, about 5 minutes.",300),
+ ("Sauce","Add the saffron and its water, the sardines and the fennel. Drain {7}, squeeze out the extra liquid and add them to the pan. Cook until the sardines are cooked through and the sauce has thickened, about 10 minutes.",600),
+ ("Toast the crumbs","While the sauce cooks, toast {8} in a dry skillet over medium heat until browned, shaking the pan now and then.",0),
+ ("Cook the pasta","Add {9} to the boiling water and cook until al dente.",0),
+ ("Finish","Drain the pasta and add it to the sauce with the bread crumbs, {10} and {11}. Toss, season with salt and pepper, take the pan off the heat and let it sit a few minutes before serving.",180)],
+ src="The Encyclopedia of Mediterranean",page=158)
+
+add("moroccan-cornish-hens","Moroccan Cornish Hens with Pine Nut Couscous","entrees",8,25,160,"skillet",[
+ I("couscous",2,"cup",350,"couscous"),
+ I("pine nuts",4,"oz",113,"pine_nuts"),
+ I("avocado oil",3,"tbsp",42,"avocado_oil"),
+ I("salt, to taste",None,"",4,"salt"),
+ I("onions, halved and sliced",2,"",300,"onion"),
+ I("grated fresh ginger",1,"tsp",2,"ginger_fresh"),
+ I("garlic cloves, crushed",4,"",12,"garlic"),
+ I("chopped fresh mint",1,"tbsp",3,"mint"),
+ I("chopped fresh cilantro",1,"tbsp",2,"cilantro"),
+ I("cumin",1,"tsp",2,"cumin"),
+ I("paprika",1,"tsp",2.3,"paprika"),
+ I("honey",1,"tbsp",21,"honey"),
+ I("can of diced tomatoes (14 oz), with their liquid",1,"",397,"diced_tomatoes"),
+ I("red pepper flakes",1,"tsp",1.8,"red_pepper_flakes"),
+ I("dried oregano",1,"tsp",1,"oregano"),
+ I("Cornish game hens",8,"",5440,"cornish_hen",ng=2700),
+ I("black pepper",1,"tsp",2.3,"black_pepper")],[
+ ("Couscous","Heat the oven to 350°F. Make {0} according to the package directions.",0),
+ ("Toast the pine nuts","Spread {1} on a rimmed baking sheet and toast in the oven until golden brown, 8–10 minutes. Set aside.",540),
+ ("Stuffing","When the couscous is ready, set aside ½ cup of it and mix that with 2 tablespoons of {2}. Fold the pine nuts into the rest of the couscous, season with {3} and set aside.",0),
+ ("Sauce","Warm the rest of the avocado oil in a large skillet over medium-high heat. Add {4} and cook, stirring occasionally, until translucent, about 3 minutes. Add {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13} and {14} and simmer, stirring occasionally, until the tomato liquid has reduced slightly.",180),
+ ("Stuff the hens","Season {15} with {16} and stuff them with the pine nut couscous, packing it in firmly. Set the hens in large baking dishes.",0),
+ ("Roast covered","Spoon the warm onion-and-herb sauce over the hens and sprinkle the reserved couscous on top. Cover the dishes with foil and roast for 1½ hours.",5400),
+ ("Roast uncovered","Take off the foil and roast until the hens are cooked through and the couscous on top is crispy, about 45 minutes, basting now and then.",2700),
+ ("Rest","Take the hens out of the oven and let them rest 5–10 minutes before serving.",450)],
+ src="The Encyclopedia of Mediterranean",page=159)
+
+add("chicken-walnut-sauce","Chicken in Walnut Sauce with Vegetable Kebabs","entrees",4,30,75,"pot",[
+ I("extra-virgin olive oil",2,"tbsp",27,"olive_oil"),
+ I("boneless, skinless chicken breasts, pounded thin and cut into 1-inch cubes",1.5,"lb",680,"chicken_breast"),
+ I("salt and pepper, to taste",None,"",4,"salt"),
+ I("onion, chopped",1,"",110,"onion"),
+ I("garlic cloves, minced",3,"",9,"garlic"),
+ I("chicken stock (in place of the wine)",0.5,"cup",120,"chicken_broth"),
+ I("chicken stock (see page 482), plus more as needed",4,"cup",960,"chicken_broth"),
+ I("paprika",1,"tbsp",7,"paprika"),
+ I("cayenne pepper",0.25,"tsp",0.5,"cayenne"),
+ I("day-old bread pieces",1,"cup",40,"bread"),
+ I("walnuts, toasted",2,"cup",234,"walnuts"),
+ I("fresh chives, chopped, for garnish",None,"",3,"chives"),
+ I("pieces of pita bread (see page 338), cut into triangles, for serving",2,"",120,"pita",opt=True),
+ I("Vegetable Kebabs (see page 368), for serving",None,"",0,"water",opt=True)],[
+ ("Brown the chicken","Warm {0} in a Dutch oven over medium-high heat. Season {1} with salt and pepper, add it to the pot and cook, stirring occasionally, until browned, about 6 minutes.",360),
+ ("Onion and garlic","Lower the heat to medium, add {3} and cook, stirring occasionally, until soft, about 5 minutes. Add {4} and cook, stirring constantly, for 1 minute. Add {5} and cook 3 minutes, scraping up the browned bits from the bottom of the pot.",480),
+ ("Simmer","Add {6}, {7} and {8} and bring to a boil. Cover, lower the heat and simmer until the chicken is very tender, 10–15 minutes.",750),
+ ("Shred","Take the pot off the heat and strain the braising liquid into a bowl. Move the chicken to a cutting board and shred it with a fork.",0),
+ ("Walnut sauce","Blend the braising liquid, {9} and {10} in a food processor until smooth and thick, adding more stock as needed to get the consistency you want.",0),
+ ("Serve","Put the sauce back in the Dutch oven, add the chicken and cook until warmed through. Garnish with {11} and serve with {12} and {13}.",0)],
+ notes="Made without wine: the book uses ½ cup white wine in step 2. Homemade chicken stock: p. 482. Pita bread: p. 338. Vegetable Kebabs: p. 368.",
+ src="The Encyclopedia of Mediterranean",page=160)
+
 # ---------- composite ingredients (per 100 g, from the Appendix recipes) ----------
 def composite(parts):
     tot=[0.0]*30; g=sum(w for _,w in parts)
@@ -2608,6 +2683,10 @@ VEG_BROTH=lambda q,g: I("vegetable broth",q,"cup",g,"veg_broth")
 TAHINI=lambda q,g: I("lemon tahini sauce (see Appendix)",q,"cup",g,"tahini_sauce")
 
 VARS={
+"pasta-con-le-sarde":[
+ dict(k="easy",label="Easy",active=35,total=60,repl={0:I("canned sardines in olive oil, drained",2,"cans (3.75 oz)",212,"sardines_canned"),2:I("fennel bulb with fronds, sliced",1,"",230,"fennel")},steps={
+  0:("Prep the sardines","Drain {0} and break them into large pieces.",0),
+  4:("Sauce","Add the saffron and its water and the fennel. Drain {7}, squeeze out the extra liquid and add them to the pan. Cook until the sauce has thickened, about 10 minutes, then gently fold in the sardines just to warm through.",600)},notes="Canned sardines in place of fresh, and a fennel bulb with its fronds in place of wild fennel.")],
 "fregola-con-le-vongole":[
  dict(k="easy",label="Easy",repl={4:I("pearl (Israeli) couscous",0.75,"lb",340,"pearl_couscous")},steps={},notes="Pearl couscous in place of fregola. Homemade fregola: p. 201.")],
 "pasta-alla-norma":[
@@ -2914,7 +2993,7 @@ CZ={
  "tzatziki":["greek"],"apple-cider-spice-muffins":["new-england"],"maple-bacon-doughnuts":["american"],
  "healthy-berry-streusel-bars":["american"],"greek-chicken-lemon-potatoes":["greek"],"baked-maple-doughnuts":["american"],
  "fig-date-tahini-smoothie":["middle-eastern"],"pomegranate-berry-smoothie":["middle-eastern"],
- "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"spaghetti-alla-bottarga":["italian"],"fregola-con-le-vongole":["italian"],"pasta-alla-norma":["italian"],"lamb-shanks-pomegranate":["middle-eastern"],"pumpkin-cream-cheese-muffins":["american"],"easy-homemade-bread":["american"],"breakfast-casserole":["american"],"english-muffins":["british"],"french-toast":["american"],"healthy-banana-bread":["american"],"pumpkin-roll":["american"],"protein-pancakes":["american"],"agnello-cacio-e-ova":["italian"],"octopus-braised-red-wine":["greek"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
+ "sesame-ginger-stir-fry":["chinese"],"crispy-chickpea-carrot-bowl":["middle-eastern"],"lentil-grain-bowl-yogurt-peppers":["middle-eastern"],"spaghetti-alla-nerano":["italian"],"chicken-tagine-couscous":["north-african"],"garlic-lime-calamari":["greek"],"spinach-fennel-apple-trout":["french"],"frittata-di-zucchine":["italian"],"sarde-a-beccafico":["italian"],"spaghetti-al-tonno":["italian"],"scurdijata":["italian"],"chicken-bstilla":["north-african"],"braised-pork-horiatiki-skordalia":["greek"],"tiella-barese":["italian"],"stuffed-mackerel":["italian"],"risi-e-bisi":["italian"],"toasted-pasta-crab":["spanish"],"ratatouille-poached-eggs":["french"],"gnocchi-alla-sorrentina":["italian"],"gnocchi-di-patate":["italian"],"shakshuka-book":["north-african"],"pasta-con-le-sarde":["italian"],"moroccan-cornish-hens":["north-african"],"chicken-walnut-sauce":["middle-eastern"],"spaghetti-alla-bottarga":["italian"],"fregola-con-le-vongole":["italian"],"pasta-alla-norma":["italian"],"lamb-shanks-pomegranate":["middle-eastern"],"pumpkin-cream-cheese-muffins":["american"],"easy-homemade-bread":["american"],"breakfast-casserole":["american"],"english-muffins":["british"],"french-toast":["american"],"healthy-banana-bread":["american"],"pumpkin-roll":["american"],"protein-pancakes":["american"],"agnello-cacio-e-ova":["italian"],"octopus-braised-red-wine":["greek"],"anelletti-al-forno":["italian"],"pasta-ncasciata":["italian"],"maccheroni-al-ferretto":["italian"],"maccheroni-with-sausage":["italian"],"spaghetti-allaragosta":["italian"],"fusilli-alla-silana":["italian"],"maccheroni-nduja-soppressata":["italian"],"cavatelli":["italian"],"culurgiones":["italian"],"cavatelli-alla-ventricina":["italian"],"friarielli-e-salsiccia":["italian"],"pasta-al-pesto-calabrese":["italian"],"culurgiones-al-pomodoro":["italian"],"brodetto-abruzzese":["italian"],"bucatini-asparagus-sausage":["italian"],"pides":["turkish"],"pasta-alla-mugnaia":["italian"],"timballo-abruzzese":["italian"],"garlic-oregano-beef-liver":["greek"],"cold-sesame-peanut-noodles":["chinese"],"soy-maple-chicken-rice-bowls":["japanese"],"paella-book":["spanish"],"seppie-con-i-piselli":["italian"],"pasta-allo-scarpariello":["italian"],"pasta-fagioli-e-cozze":["italian"],"scialatielli-amalfitana":["italian"],"pasta-alla-genovese":["italian"],"pasta-al-forno-napoletana":["italian"],"pasta-al-ragu-napoletano":["italian"],"honey-glazed-tuna-asparagus":["spanish"],"romesco-sauce":["spanish"],"pasta-e-patate":["italian"],"cicelievitati":["italian"],"spaghetti-allo-scoglio":["italian"],"green-zhug":["israeli"],"tahini-sauce-book":["middle-eastern"],"zaatar":["middle-eastern"],"salsa-verde":["italian"],"ras-el-hanout":["north-african"],"spaghetti-alla-puttanesca":["italian"],"salmon-dill-yogurt-sweet-potatoes":["greek"],"greek-pork-rice-bowls":["greek"],"spinach-feta-orzo-chickpeas":["greek"],"pasta-ragu-di-polpo":["italian"],"orecchiette-cime-di-rapa":["italian"],"pampanella-molisana":["italian"],"pasta-con-mollica-pepe-rosso":["italian"],"coconut-curry-lentils-rice":["indian"],"green-lentil-carrot-quinoa-bowl":["middle-eastern"],"corn-broccoli-fried-rice":["chinese"],"crispy-tofu-veg-quinoa-peanut":["asian"],
 }
 
 import re

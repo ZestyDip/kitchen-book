@@ -32557,6 +32557,896 @@
 ]
 },
 {
+"id": "pasta-con-le-sarde",
+"title": "Pasta con le Sarde",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 50,
+"total": 120,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 158,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "fresh sardines",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "sardines",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "wild fennel, rinsed well",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "wild_fennel",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "pinch of saffron threads",
+"q": 1,
+"u": "",
+"g": 0.1,
+"k": "saffron",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large white onion, finely diced",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "white_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "anchovies in olive oil, drained, rinsed and chopped",
+"q": 5,
+"u": "",
+"g": 20,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "raisins, soaked in warm water",
+"q": 3,
+"u": "tbsp",
+"g": 27,
+"k": "raisins",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "bread crumbs",
+"q": 3,
+"u": "tbsp",
+"g": 20,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "bucatini",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "bucatini",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pine nuts",
+"q": 3,
+"u": "tbsp",
+"g": 25,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "blanched almonds, finely chopped",
+"q": 3,
+"u": "tbsp",
+"g": 27,
+"k": "almonds",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Clean the sardines",
+"x": "Scrub {0}, remove the heads, guts and spines, and open them out flat. Rinse under running water and pat dry with paper towels.",
+"s": 0
+},
+{
+"t": "Cook the fennel",
+"x": "Bring a large saucepan of water to a boil. Add salt and {2} and cook until tender, about 10 minutes. Lift the fennel out with a strainer or slotted spoon and set aside; chop it once it has cooled a little. Keep the water at a gentle boil.",
+"s": 600
+},
+{
+"t": "Saffron",
+"x": "Put {3} in \u00bd cup water and let it steep.",
+"s": 0
+},
+{
+"t": "Onion and anchovies",
+"x": "Warm {4} in a large skillet over medium heat. Add {5} and {6} and cook, stirring occasionally, until the onion is soft and the anchovies have dissolved, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Sauce",
+"x": "Add the saffron and its water, the sardines and the fennel. Drain {7}, squeeze out the extra liquid and add them to the pan. Cook until the sardines are cooked through and the sauce has thickened, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Toast the crumbs",
+"x": "While the sauce cooks, toast {8} in a dry skillet over medium heat until browned, shaking the pan now and then.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Add {9} to the boiling water and cook until al dente.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Drain the pasta and add it to the sauce with the bread crumbs, {10} and {11}. Toss, season with salt and pepper, take the pan off the heat and let it sit a few minutes before serving.",
+"s": 180
+}
+],
+"notes": "",
+"nut": {
+"kcal": 805.547,
+"prot": 32.751,
+"fat": 29.769,
+"sfa": 4.54,
+"mufa": 15.638,
+"pufa": 7.157,
+"n3": 1.497,
+"n6": 5.235,
+"chol": 42.375,
+"carb": 103.443,
+"fib": 7.361,
+"sug": 11.385,
+"na": 707.847,
+"k": 935.847,
+"ca": 153.597,
+"fe": 7.27,
+"mg": 138.415,
+"p": 652.513,
+"zn": 3.391,
+"vA": 44.473,
+"vC": 8.923,
+"vD": 3.085,
+"vE": 6.102,
+"vK": 44.097,
+"b1": 1.171,
+"b2": 0.758,
+"b3": 13.68,
+"b6": 0.377,
+"fol": 307.378,
+"b12": 5.607
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "canned sardines in olive oil, drained",
+"q": 2,
+"u": "cans (3.75 oz)",
+"g": 212,
+"k": "sardines_canned",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "fennel bulb with fronds, sliced",
+"q": 1,
+"u": "",
+"g": 230,
+"k": "fennel",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "pinch of saffron threads",
+"q": 1,
+"u": "",
+"g": 0.1,
+"k": "saffron",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large white onion, finely diced",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "white_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "anchovies in olive oil, drained, rinsed and chopped",
+"q": 5,
+"u": "",
+"g": 20,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "raisins, soaked in warm water",
+"q": 3,
+"u": "tbsp",
+"g": 27,
+"k": "raisins",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "bread crumbs",
+"q": 3,
+"u": "tbsp",
+"g": 20,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "bucatini",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "bucatini",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pine nuts",
+"q": 3,
+"u": "tbsp",
+"g": 25,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "blanched almonds, finely chopped",
+"q": 3,
+"u": "tbsp",
+"g": 27,
+"k": "almonds",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the sardines",
+"x": "Drain {0} and break them into large pieces.",
+"s": 0
+},
+{
+"t": "Cook the fennel",
+"x": "Bring a large saucepan of water to a boil. Add salt and {2} and cook until tender, about 10 minutes. Lift the fennel out with a strainer or slotted spoon and set aside; chop it once it has cooled a little. Keep the water at a gentle boil.",
+"s": 600
+},
+{
+"t": "Saffron",
+"x": "Put {3} in \u00bd cup water and let it steep.",
+"s": 0
+},
+{
+"t": "Onion and anchovies",
+"x": "Warm {4} in a large skillet over medium heat. Add {5} and {6} and cook, stirring occasionally, until the onion is soft and the anchovies have dissolved, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Sauce",
+"x": "Add the saffron and its water and the fennel. Drain {7}, squeeze out the extra liquid and add them to the pan. Cook until the sauce has thickened, about 10 minutes, then gently fold in the sardines just to warm through.",
+"s": 600
+},
+{
+"t": "Toast the crumbs",
+"x": "While the sauce cooks, toast {8} in a dry skillet over medium heat until browned, shaking the pan now and then.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Add {9} to the boiling water and cook until al dente.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Drain the pasta and add it to the sauce with the bread crumbs, {10} and {11}. Toss, season with salt and pepper, take the pan off the heat and let it sit a few minutes before serving.",
+"s": 180
+}
+],
+"nut": {
+"kcal": 815.142,
+"prot": 33.51,
+"fat": 29.88,
+"sfa": 3.78,
+"mufa": 15.711,
+"pufa": 8.061,
+"n3": 1.043,
+"n6": 6.915,
+"chol": 79.51,
+"carb": 104.027,
+"fib": 7.609,
+"sug": 11.697,
+"na": 809.717,
+"k": 931.252,
+"ca": 306.852,
+"fe": 7.053,
+"mg": 136.07,
+"p": 609.962,
+"zn": 3.284,
+"vA": 45.273,
+"vC": 9.883,
+"vD": 2.629,
+"vE": 5.958,
+"vK": 50.374,
+"b1": 1.165,
+"b2": 0.738,
+"b3": 13.237,
+"b6": 0.364,
+"fol": 308.588,
+"b12": 4.762
+},
+"notes": "Canned sardines in place of fresh, and a fennel bulb with its fronds in place of wild fennel.",
+"active": 35,
+"total": 60
+}
+]
+},
+{
+"id": "moroccan-cornish-hens",
+"title": "Moroccan Cornish Hens with Pine Nut Couscous",
+"cat": "entrees",
+"serves": 8,
+"yu": "servings",
+"active": 25,
+"total": 160,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 159,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "couscous",
+"q": 2,
+"u": "cup",
+"g": 350,
+"k": "couscous",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pine nuts",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "avocado oil",
+"q": 3,
+"u": "tbsp",
+"g": 42,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "onions, halved and sliced",
+"q": 2,
+"u": "",
+"g": 300,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "grated fresh ginger",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic cloves, crushed",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chopped fresh mint",
+"q": 1,
+"u": "tbsp",
+"g": 3,
+"k": "mint",
+"f": []
+},
+{
+"n": "chopped fresh cilantro",
+"q": 1,
+"u": "tbsp",
+"g": 2,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "cumin",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "cumin",
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tbsp",
+"g": 21,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "can of diced tomatoes (14 oz), with their liquid",
+"q": 1,
+"u": "",
+"g": 397,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "red pepper flakes",
+"q": 1,
+"u": "tsp",
+"g": 1.8,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "oregano",
+"f": []
+},
+{
+"n": "Cornish game hens",
+"q": 8,
+"u": "",
+"g": 5440,
+"k": "cornish_hen",
+"f": [
+"poultry"
+]
+},
+{
+"n": "black pepper",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Couscous",
+"x": "Heat the oven to 350\u00b0F. Make {0} according to the package directions.",
+"s": 0
+},
+{
+"t": "Toast the pine nuts",
+"x": "Spread {1} on a rimmed baking sheet and toast in the oven until golden brown, 8\u201310 minutes. Set aside.",
+"s": 540
+},
+{
+"t": "Stuffing",
+"x": "When the couscous is ready, set aside \u00bd cup of it and mix that with 2 tablespoons of {2}. Fold the pine nuts into the rest of the couscous, season with {3} and set aside.",
+"s": 0
+},
+{
+"t": "Sauce",
+"x": "Warm the rest of the avocado oil in a large skillet over medium-high heat. Add {4} and cook, stirring occasionally, until translucent, about 3 minutes. Add {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13} and {14} and simmer, stirring occasionally, until the tomato liquid has reduced slightly.",
+"s": 180
+},
+{
+"t": "Stuff the hens",
+"x": "Season {15} with {16} and stuff them with the pine nut couscous, packing it in firmly. Set the hens in large baking dishes.",
+"s": 0
+},
+{
+"t": "Roast covered",
+"x": "Spoon the warm onion-and-herb sauce over the hens and sprinkle the reserved couscous on top. Cover the dishes with foil and roast for 1\u00bd hours.",
+"s": 5400
+},
+{
+"t": "Roast uncovered",
+"x": "Take off the foil and roast until the hens are cooked through and the couscous on top is crispy, about 45 minutes, basting now and then.",
+"s": 2700
+},
+{
+"t": "Rest",
+"x": "Take the hens out of the oven and let them rest 5\u201310 minutes before serving.",
+"s": 450
+}
+],
+"notes": "",
+"nut": {
+"kcal": 757.193,
+"prot": 75.596,
+"fat": 29.752,
+"sfa": 4.859,
+"mufa": 11.236,
+"pufa": 8.93,
+"n3": 0.25,
+"n6": 8.389,
+"chol": 317.25,
+"carb": 45.165,
+"fib": 3.891,
+"sug": 7.69,
+"na": 584.727,
+"k": 1224.47,
+"ca": 71.105,
+"fe": 6.048,
+"mg": 153.38,
+"p": 838.19,
+"zn": 7.87,
+"vA": 61.1,
+"vC": 8.258,
+"vD": 0.338,
+"vE": 3.592,
+"vK": 18.082,
+"b1": 0.776,
+"b2": 0.863,
+"b3": 23.065,
+"b6": 1.916,
+"fol": 143.74,
+"b12": 2.025
+},
+"photo": null,
+"cz": [
+"north-african"
+]
+},
+{
+"id": "chicken-walnut-sauce",
+"title": "Chicken in Walnut Sauce with Vegetable Kebabs",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 75,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 160,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "boneless, skinless chicken breasts, pounded thin and cut into 1-inch cubes",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "chicken_breast",
+"f": [
+"poultry"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chicken stock (in place of the wine)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "chicken stock (see page 482), plus more as needed",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tbsp",
+"g": 7,
+"k": "paprika",
+"f": []
+},
+{
+"n": "cayenne pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "day-old bread pieces",
+"q": 1,
+"u": "cup",
+"g": 40,
+"k": "bread",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "walnuts, toasted",
+"q": 2,
+"u": "cup",
+"g": 234,
+"k": "walnuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "fresh chives, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 3,
+"k": "chives",
+"f": []
+},
+{
+"n": "pieces of pita bread (see page 338), cut into triangles, for serving",
+"q": 2,
+"u": "",
+"g": 120,
+"k": "pita",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+],
+"o": 1
+},
+{
+"n": "Vegetable Kebabs (see page 368), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Brown the chicken",
+"x": "Warm {0} in a Dutch oven over medium-high heat. Season {1} with salt and pepper, add it to the pot and cook, stirring occasionally, until browned, about 6 minutes.",
+"s": 360
+},
+{
+"t": "Onion and garlic",
+"x": "Lower the heat to medium, add {3} and cook, stirring occasionally, until soft, about 5 minutes. Add {4} and cook, stirring constantly, for 1 minute. Add {5} and cook 3 minutes, scraping up the browned bits from the bottom of the pot.",
+"s": 480
+},
+{
+"t": "Simmer",
+"x": "Add {6}, {7} and {8} and bring to a boil. Cover, lower the heat and simmer until the chicken is very tender, 10\u201315 minutes.",
+"s": 750
+},
+{
+"t": "Shred",
+"x": "Take the pot off the heat and strain the braising liquid into a bowl. Move the chicken to a cutting board and shred it with a fork.",
+"s": 0
+},
+{
+"t": "Walnut sauce",
+"x": "Blend the braising liquid, {9} and {10} in a food processor until smooth and thick, adding more stock as needed to get the consistency you want.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Put the sauce back in the Dutch oven, add the chicken and cook until warmed through. Garnish with {11} and serve with {12} and {13}.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses \u00bd cup white wine in step 2. Homemade chicken stock: p. 482. Pita bread: p. 338. Vegetable Kebabs: p. 368.",
+"nut": {
+"kcal": 712.215,
+"prot": 51.453,
+"fat": 50.494,
+"sfa": 5.817,
+"mufa": 11.648,
+"pufa": 29.408,
+"n3": 5.445,
+"n6": 23.929,
+"chol": 126.8,
+"carb": 18.727,
+"fib": 5.374,
+"sug": 3.868,
+"na": 958.915,
+"k": 1162.178,
+"ca": 100.362,
+"fe": 3.496,
+"mg": 155.132,
+"p": 673.524,
+"zn": 3.389,
+"vA": 64.746,
+"vC": 4.602,
+"vD": 0.17,
+"vE": 2.311,
+"vK": 19.958,
+"b1": 0.451,
+"b2": 0.436,
+"b3": 19.27,
+"b6": 1.836,
+"fol": 86.953,
+"b12": 0.475
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

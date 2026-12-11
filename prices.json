@@ -417,6 +417,13 @@
 "g": 71,
 "usd": 1.48
 },
+"chives": {
+"n": "fresh chives",
+"a": "Produce",
+"p": "0.75 oz pack",
+"g": 21,
+"usd": 1.98
+},
 "chorizo": {
 "n": "Spanish chorizo (cured)",
 "a": "Meat & seafood",
@@ -508,6 +515,13 @@
 "g": 340,
 "usd": 1.08
 },
+"cornish_hen": {
+"n": "Cornish game hens",
+"a": "Meat & seafood",
+"p": "1 hen (about 1.5 lb)",
+"g": 680,
+"usd": 5.48
+},
 "cornmeal": {
 "n": "yellow cornmeal",
 "a": "Baking",
@@ -521,6 +535,13 @@
 "p": "16 oz",
 "g": 454,
 "usd": 1.48
+},
+"couscous": {
+"n": "couscous",
+"a": "Grains, beans & pasta",
+"p": "10 oz box",
+"g": 283,
+"usd": 2.48
 },
 "crab": {
 "n": "lump crabmeat (pasteurized)",
@@ -1366,6 +1387,13 @@
 "g": 200,
 "usd": 0.98
 },
+"red_pepper_flakes": {
+"n": "crushed red pepper flakes",
+"a": "Spices",
+"p": "1.5 oz",
+"g": 42,
+"usd": 1.98
+},
 "rice_cooked": {
 "n": "rice (for cooked rice)",
 "a": "Grains, beans & pasta",
@@ -1866,6 +1894,13 @@
 "p": "5 lb bag",
 "g": 2268,
 "usd": 6.48
+},
+"wild_fennel": {
+"n": "wild fennel",
+"a": "Produce",
+"p": "bunch",
+"g": 200,
+"usd": 3.98
 },
 "wood_chips": {
 "n": "wood chips (for smoking)",
