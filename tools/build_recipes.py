@@ -2494,7 +2494,7 @@ add("pumpkin-cream-cheese-muffins","Pumpkin Cream Cheese Muffins","desserts",18,
 add("spaghetti-alla-bottarga","Spaghetti alla Bottarga","entrees",4,10,30,"pot",[
  I("salt and pepper, to taste",None,"",4,"salt"),
  I("spaghetti",1,"lb",454,"spaghetti"),
- I("extra-virgin olive oil",0.5,"cup",108,"olive_oil"),
+ I("extra-virgin olive oil",0.25,"cup",54,"olive_oil"),
  I("garlic cloves",2,"",6,"garlic"),
  I("mullet bottarga, grated",1.5,"oz",43,"bottarga"),
  I("chopped fresh parsley",0.25,"cup",15,"parsley")],[
@@ -2523,7 +2523,7 @@ add("fregola-con-le-vongole","Fregola con le Vongole","entrees",4,30,50,"pot",[
  notes="Homemade fregola: p. 201.",
  src="The Encyclopedia of Mediterranean",page=153)
 
-add("pasta-alla-norma","Pasta alla Norma","entrees",4,30,120,"pot",[
+add("pasta-alla-norma","Pasta alla Norma","entrees",4,50,120,"pot",[
  I("large eggplants, cut into chunks",2,"",900,"eggplant"),
  I("coarse kosher salt",0.5,"cup",4,"kosher_salt"),
  I("tomatoes",2,"lb",907,"tomato"),
