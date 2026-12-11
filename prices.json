@@ -748,6 +748,13 @@
 "g": 227,
 "usd": 1.98
 },
+"creme_fraiche": {
+"n": "cr\u00e8me fra\u00eeche",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 4.98
+},
 "crepes": {
 "n": "scrippelle (thin crepes)",
 "a": "Bakery",
@@ -1229,6 +1236,13 @@
 "g": 255,
 "usd": 2.28
 },
+"lasagna_sheets": {
+"n": "lasagna noodles",
+"a": "Grains, beans & pasta",
+"p": "16 oz box",
+"g": 454,
+"usd": 1.98
+},
 "leek": {
 "n": "leeks",
 "a": "Produce",
@@ -1336,6 +1350,13 @@
 "g": 490,
 "usd": 7.48
 },
+"marinara": {
+"n": "jarred marinara sauce",
+"a": "Canned & jarred",
+"p": "24 oz jar",
+"g": 680,
+"usd": 2.48
+},
 "marinated_artichokes_home": {
 "n": "Marinated Artichokes (p. 61)",
 "a": "Make ahead",
@@ -1357,6 +1378,13 @@
 "p": "26 oz bag",
 "g": 737,
 "usd": 6.98
+},
+"mesclun": {
+"n": "mesclun greens (spring mix)",
+"a": "Produce",
+"p": "5 oz",
+"g": 142,
+"usd": 3.48
 },
 "meyer_lemon": {
 "n": "Meyer lemons",
@@ -1469,6 +1497,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 9.98
+},
+"okra": {
+"n": "okra",
+"a": "Produce",
+"p": "1 lb",
+"g": 454,
+"usd": 3.48
 },
 "olive_oil": {
 "n": "olive oil",
@@ -1835,6 +1870,13 @@
 "g": 200,
 "usd": 2.48
 },
+"radishes": {
+"n": "radishes",
+"a": "Produce",
+"p": "1 bunch",
+"g": 200,
+"usd": 1.28
+},
 "ragu_home": {
 "n": "Rag\u00f9 Napoletano (p. 206)",
 "a": "Make ahead",
@@ -1975,6 +2017,14 @@
 "p": "1 lb",
 "g": 454,
 "usd": 8.98
+},
+"salsa_verde_home": {
+"n": "Salsa Verde (p. 505)",
+"a": "Make ahead",
+"p": "150 g batch",
+"g": 150,
+"usd": 2.56,
+"fixed": 1
 },
 "salt": {
 "n": "sea salt",

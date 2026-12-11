@@ -46082,6 +46082,1653 @@
 ]
 },
 {
+"id": "lamb-meatballs-eggplant",
+"title": "Lamb Meatballs over Eggplant",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 45,
+"total": 60,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 182,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "full-fat Greek yogurt (meatballs)",
+"q": 0.33,
+"u": "cup",
+"g": 80,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs (meatballs)",
+"q": 3,
+"u": "tbsp",
+"g": 20,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "water (meatballs)",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "ground lamb (meatballs)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ground_lamb",
+"f": [
+"meat"
+]
+},
+{
+"n": "chopped fresh mint (meatballs)",
+"q": 2,
+"u": "tbsp",
+"g": 6,
+"k": "mint",
+"f": []
+},
+{
+"n": "egg yolk (meatballs)",
+"q": 1,
+"u": "",
+"g": 17,
+"k": "egg_yolk",
+"f": [
+"egg"
+]
+},
+{
+"n": "garlic clove, minced (meatballs)",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cumin (meatballs)",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "cumin",
+"f": []
+},
+{
+"n": "cinnamon (meatballs)",
+"q": 0.75,
+"u": "tsp",
+"g": 2,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "ground cloves (meatballs)",
+"q": 0.125,
+"u": "tsp",
+"g": 0.3,
+"k": "cloves",
+"f": []
+},
+{
+"n": "salt and pepper, to taste (meatballs)",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil (meatballs)",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra-virgin olive oil (sauce)",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "leek, trimmed, halved, rinsed well and sliced thin (sauce)",
+"q": 1,
+"u": "",
+"g": 90,
+"k": "leek",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced (sauce)",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chicken stock (see page 482) (sauce)",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "juice of 2 lemons (sauce)",
+"q": 2,
+"u": "",
+"g": 90,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "tahini paste (sauce)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "tahini",
+"f": [
+"sesame"
+]
+},
+{
+"n": "full-fat Greek yogurt (sauce)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "black sesame seeds (sauce)",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "black_sesame",
+"f": [
+"sesame"
+]
+},
+{
+"n": "salt and pepper, to taste (sauce)",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+},
+{
+"n": "Smoked & Seared Eggplant (see page 349), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Meatball mix",
+"x": "Work {0}, {1} and {2} with a fork in a mixing bowl until pasty. Add {3}, {4}, {5}, {6}, {7}, {8} and {9}, season with salt and pepper and mix well with your hands. Form into 12 meatballs.",
+"s": 0
+},
+{
+"t": "Brown",
+"x": "Warm {11} in a large skillet over medium heat. In batches so the pan isn't crowded, brown the meatballs all over, about 6 minutes, turning as needed. Set aside.",
+"s": 360
+},
+{
+"t": "Leek",
+"x": "For the sauce, warm {12} in a medium saucepan over medium-high heat. Add {13} and cook, stirring occasionally, until soft, about 5 minutes. Add {14} and cook, stirring constantly, 1 minute.",
+"s": 360
+},
+{
+"t": "Reduce",
+"x": "Add \u00bd cup of {15} and bring to a boil. Lower the heat and simmer until reduced, about 10 minutes. Take off the heat.",
+"s": 600
+},
+{
+"t": "Tahini",
+"x": "Stir the rest of the stock, {16}, {17}, {18} and {19} together in a bowl. Add to the saucepan and bring to a simmer over low heat.",
+"s": 0
+},
+{
+"t": "Simmer the meatballs",
+"x": "Add the meatballs to the sauce, cover and cook until cooked through, 8\u201310 minutes.",
+"s": 540
+},
+{
+"t": "Serve",
+"x": "Season the sauce with salt and pepper and serve the meatballs with {21}.",
+"s": 0
+}
+],
+"notes": "Homemade chicken stock: p. 482. Smoked & Seared Eggplant: p. 349.",
+"nut": {
+"kcal": 774.146,
+"prot": 40.75,
+"fat": 59.809,
+"sfa": 12.841,
+"mufa": 26.187,
+"pufa": 17.056,
+"n3": 0.535,
+"n6": 16.465,
+"chol": 130.993,
+"carb": 24.786,
+"fib": 7.013,
+"sug": 4.436,
+"na": 875.493,
+"k": 847.642,
+"ca": 381.309,
+"fe": 8.826,
+"mg": 109.844,
+"p": 812.888,
+"zn": 7.973,
+"vA": 34.663,
+"vC": 11.327,
+"vD": 0.343,
+"vE": 2.049,
+"vK": 10.983,
+"b1": 0.98,
+"b2": 0.793,
+"b3": 11.44,
+"b6": 0.424,
+"fol": 110.854,
+"b12": 3.355
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "seafood-risotto",
+"title": "Seafood Risotto",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 45,
+"total": 45,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 184,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "chicken stock (see page 482)",
+"q": 3.5,
+"u": "cup",
+"g": 840,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "clam juice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "clam_juice",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "shallots, minced",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Arborio rice",
+"q": 2,
+"u": "cup",
+"g": 400,
+"k": "arborio",
+"f": [
+"grain"
+]
+},
+{
+"n": "chicken stock (in place of the wine)",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "scallops",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "scallops",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "squid, cleaned (see page 199), tentacles left whole, bodies halved",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "squid",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "large shrimp, shells removed, deveined",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "grated Parmesan cheese",
+"q": 1.5,
+"u": "cup",
+"g": 150,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "cr\u00e8me fra\u00eeche",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "creme_fraiche",
+"f": []
+},
+{
+"n": "chopped fresh chives, for garnish",
+"q": 0.25,
+"u": "cup",
+"g": 12,
+"k": "chives",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Warm the stock",
+"x": "Bring {0} and {1} to a simmer in a saucepan and take off the heat.",
+"s": 0
+},
+{
+"t": "Shallots",
+"x": "Warm 1 tablespoon of {2} in a large, deep skillet over medium-high heat. Add {3} and cook, stirring occasionally, until they start to soften, about 3 minutes.",
+"s": 180
+},
+{
+"t": "Rice",
+"x": "Add {4} and cook, stirring often, 2 minutes. Add {5} and cook, stirring often, until the rice absorbs it.",
+"s": 120
+},
+{
+"t": "Add the stock",
+"x": "Stirring constantly, add the stock mixture 2 tablespoons at a time, waiting until each addition is absorbed before adding more. Keep going until the rice is al dente, about 15 minutes.",
+"s": 900
+},
+{
+"t": "Sear the seafood",
+"x": "Warm the rest of the oil in another skillet over medium-high heat. Season {7}, {8} and {9} with salt and sear until cooked through, about 1\u00bd minutes per side (sear large scallops separately). Set aside.",
+"s": 180
+},
+{
+"t": "Finish",
+"x": "Stir {10}, {11} and 2 tablespoons of {12} into the risotto. Season with salt and pepper and ladle into warmed bowls. Top with the seafood, {13} and the rest of the cr\u00e8me fra\u00eeche.",
+"s": 0
+}
+],
+"notes": "The book gives 3 to 4 cups chicken stock. Made without wine: the book uses \u00bc cup white wine in step 3. Cleaning squid: p. 199. Homemade chicken stock: p. 482.",
+"nut": {
+"kcal": 818.745,
+"prot": 56.336,
+"fat": 24.801,
+"sfa": 10.76,
+"mufa": 9.668,
+"pufa": 2.124,
+"n3": 0.654,
+"n6": 1.368,
+"chol": 360.412,
+"carb": 90.585,
+"fib": 2.367,
+"sug": 4.473,
+"na": 1633.225,
+"k": 1009.182,
+"ca": 618.027,
+"fe": 6.234,
+"mg": 102.968,
+"p": 860.237,
+"zn": 4.873,
+"vA": 151.21,
+"vC": 10.287,
+"vD": 0.217,
+"vE": 3.876,
+"vK": 55.45,
+"b1": 0.68,
+"b2": 0.564,
+"b3": 7.935,
+"b6": 0.489,
+"fol": 259.387,
+"b12": 3.119
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "chicken stock (see page 482)",
+"q": 3.5,
+"u": "cup",
+"g": 840,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "clam juice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "clam_juice",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "shallots, minced",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Arborio rice",
+"q": 2,
+"u": "cup",
+"g": 400,
+"k": "arborio",
+"f": [
+"grain"
+]
+},
+{
+"n": "chicken stock (in place of the wine)",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "frozen seafood mix (squid, scallops), thawed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "seafood_mix",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "large shrimp, shells removed, deveined",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "grated Parmesan cheese",
+"q": 1.5,
+"u": "cup",
+"g": 150,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "cr\u00e8me fra\u00eeche",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "creme_fraiche",
+"f": []
+},
+{
+"n": "chopped fresh chives, for garnish",
+"q": 0.25,
+"u": "cup",
+"g": 12,
+"k": "chives",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Warm the stock",
+"x": "Bring {0} and {1} to a simmer in a saucepan and take off the heat.",
+"s": 0
+},
+{
+"t": "Shallots",
+"x": "Warm 1 tablespoon of {2} in a large, deep skillet over medium-high heat. Add {3} and cook, stirring occasionally, until they start to soften, about 3 minutes.",
+"s": 180
+},
+{
+"t": "Rice",
+"x": "Add {4} and cook, stirring often, 2 minutes. Add {5} and cook, stirring often, until the rice absorbs it.",
+"s": 120
+},
+{
+"t": "Add the stock",
+"x": "Stirring constantly, add the stock mixture 2 tablespoons at a time, waiting until each addition is absorbed before adding more. Keep going until the rice is al dente, about 15 minutes.",
+"s": 900
+},
+{
+"t": "Sear the seafood",
+"x": "Warm the rest of the oil in another skillet over medium-high heat. Season {7} and {8} with salt and sear until cooked through, about 3 minutes. Set aside.",
+"s": 180
+},
+{
+"t": "Finish",
+"x": "Stir {9}, {10} and 2 tablespoons of {11} into the risotto. Season with salt and pepper and ladle into warmed bowls. Top with the seafood, {12} and the rest of the cr\u00e8me fra\u00eeche.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 814.772,
+"prot": 53.101,
+"fat": 25.085,
+"sfa": 10.84,
+"mufa": 9.793,
+"pufa": 2.198,
+"n3": 0.66,
+"n6": 1.379,
+"chol": 273.017,
+"carb": 91.663,
+"fib": 2.367,
+"sug": 4.473,
+"na": 1937.973,
+"k": 1003.507,
+"ca": 608.947,
+"fe": 7.437,
+"mg": 111.48,
+"p": 840.375,
+"zn": 4.646,
+"vA": 168.235,
+"vC": 9.89,
+"vD": 0.217,
+"vE": 3.592,
+"vK": 55.563,
+"b1": 0.691,
+"b2": 0.433,
+"b3": 8.673,
+"b6": 0.511,
+"fol": 271.873,
+"b12": 5.162
+},
+"notes": "Frozen seafood mix in place of fresh scallops and squid. The book gives 3 to 4 cups chicken stock. Made without wine: the book uses \u00bc cup white wine in step 3."
+}
+]
+},
+{
+"id": "lasagne-alla-napoletana",
+"title": "Lasagne alla Napoletana",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 60,
+"total": 120,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 186,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "ground beef (meatballs)",
+"q": 5.5,
+"u": "oz",
+"g": 156,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground pork (meatballs)",
+"q": 5.5,
+"u": "oz",
+"g": 156,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "eggs (meatballs)",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "fresh bread crumbs (meatballs)",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "pecorino or Parmesan cheese, grated (meatballs)",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "salt and pepper, to taste (meatballs)",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil, as needed (meatballs)",
+"q": null,
+"u": "",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, to taste (lasagna)",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "lasagna sheets (lasagna)",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "lasagna_sheets",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "ricotta cheese (lasagna)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ricotta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Rag\u00f9 Napoletano (see page 206), plus more (lasagna)",
+"q": 4,
+"u": "cup",
+"g": 1000,
+"k": "ragu_home",
+"f": [
+"fodmap",
+"liq",
+"meat"
+]
+},
+{
+"n": "provola cheese, cubed (topping)",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "provola",
+"f": [
+"dairy"
+]
+},
+{
+"n": "hard-boiled eggs, sliced (optional) (topping)",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+],
+"o": 1
+},
+{
+"n": "pecorino or Parmesan cheese, grated, plus more for topping (topping)",
+"q": 3,
+"u": "oz",
+"g": 85,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Meatballs",
+"x": "Mix {0}, {1}, {2}, {3}, {4} and salt and pepper in a bowl until well combined. Roll into small walnut-sized meatballs.",
+"s": 0
+},
+{
+"t": "Fry the meatballs",
+"x": "Add olive oil to a large, deep skillet until about 1 inch deep and warm over medium heat. Brown the meatballs all over, turning as needed. Drain on paper towel\u2013lined plates.",
+"s": 0
+},
+{
+"t": "Cook the sheets",
+"x": "Heat the oven to 360\u00b0F. Bring a large saucepan of water to a boil, salt it and return to a full boil. Cook {8} a few at a time until al dente. Drain and lay on kitchen towels to dry.",
+"s": 0
+},
+{
+"t": "Ricotta",
+"x": "Stir {9} with 1 cup of {10} in a large bowl.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Spread some rag\u00f9 over the bottom of a 13 x 9\u2013inch baking dish. Layer one-third of the sheets, one-third of the ricotta mixture, one-third of {11}, one-third of the meatballs, one-third of {12} (if using) and half of {13}. Repeat twice more with the rest.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Top with more rag\u00f9 and pecorino and bake for 50 minutes.",
+"s": 3000
+},
+{
+"t": "Rest",
+"x": "Let rest 10\u201315 minutes before serving.",
+"s": 750
+}
+],
+"notes": "Rag\u00f9 Napoletano: p. 206.",
+"nut": {
+"kcal": 1415.534,
+"prot": 74.141,
+"fat": 74.594,
+"sfa": 32.95,
+"mufa": 30.427,
+"pufa": 5.217,
+"n3": 0.546,
+"n6": 4.549,
+"chol": 255.657,
+"carb": 110.316,
+"fib": 6.271,
+"sug": 9.286,
+"na": 1674.457,
+"k": 1102.579,
+"ca": 1023.46,
+"fe": 8.739,
+"mg": 145.468,
+"p": 1126.971,
+"zn": 10.254,
+"vA": 333.62,
+"vC": 8.84,
+"vD": 1.263,
+"vE": 3.954,
+"vK": 15.993,
+"b1": 1.608,
+"b2": 1.303,
+"b3": 15.473,
+"b6": 0.824,
+"fol": 334.421,
+"b12": 3.477
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "ground beef (meatballs)",
+"q": 5.5,
+"u": "oz",
+"g": 156,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground pork (meatballs)",
+"q": 5.5,
+"u": "oz",
+"g": 156,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "eggs (meatballs)",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "fresh bread crumbs (meatballs)",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "pecorino or Parmesan cheese, grated (meatballs)",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "salt and pepper, to taste (meatballs)",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil, as needed (meatballs)",
+"q": null,
+"u": "",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, to taste (lasagna)",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "lasagna sheets (lasagna)",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "lasagna_sheets",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "ricotta cheese (lasagna)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ricotta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "jarred marinara sauce, plus more",
+"q": 4,
+"u": "cup",
+"g": 1000,
+"k": "marinara",
+"f": []
+},
+{
+"n": "provolone cheese, cubed (topping)",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "hard-boiled eggs, sliced (optional) (topping)",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+],
+"o": 1
+},
+{
+"n": "pecorino or Parmesan cheese, grated, plus more for topping (topping)",
+"q": 3,
+"u": "oz",
+"g": 85,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Meatballs",
+"x": "Mix {0}, {1}, {2}, {3}, {4} and salt and pepper in a bowl until well combined. Roll into small walnut-sized meatballs.",
+"s": 0
+},
+{
+"t": "Fry the meatballs",
+"x": "Add olive oil to a large, deep skillet until about 1 inch deep and warm over medium heat. Brown the meatballs all over, turning as needed. Drain on paper towel\u2013lined plates.",
+"s": 0
+},
+{
+"t": "Cook the sheets",
+"x": "Heat the oven to 360\u00b0F. Bring a large saucepan of water to a boil, salt it and return to a full boil. Cook {8} a few at a time until al dente. Drain and lay on kitchen towels to dry.",
+"s": 0
+},
+{
+"t": "Ricotta",
+"x": "Stir {9} with 1 cup of {10} in a large bowl.",
+"s": 0
+},
+{
+"t": "Layer",
+"x": "Spread some rag\u00f9 over the bottom of a 13 x 9\u2013inch baking dish. Layer one-third of the sheets, one-third of the ricotta mixture, one-third of {11}, one-third of the meatballs, one-third of {12} (if using) and half of {13}. Repeat twice more with the rest.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Top with more rag\u00f9 and pecorino and bake for 50 minutes.",
+"s": 3000
+},
+{
+"t": "Rest",
+"x": "Let rest 10\u201315 minutes before serving.",
+"s": 750
+}
+],
+"nut": {
+"kcal": 1250.873,
+"prot": 63.571,
+"fat": 57.964,
+"sfa": 27.985,
+"mufa": 20.494,
+"pufa": 4.625,
+"n3": 0.481,
+"n6": 4.103,
+"chol": 208.038,
+"carb": 116.521,
+"fib": 7.641,
+"sug": 13.418,
+"na": 2248.273,
+"k": 1173.727,
+"ca": 1026.555,
+"fe": 7.853,
+"mg": 146.088,
+"p": 1042.462,
+"zn": 7.718,
+"vA": 353.202,
+"vC": 10.182,
+"vD": 1.09,
+"vE": 4.327,
+"vK": 20.189,
+"b1": 1.463,
+"b2": 1.244,
+"b3": 13.827,
+"b6": 0.668,
+"fol": 337.812,
+"b12": 2.308
+},
+"notes": "Jarred marinara in place of homemade rag\u00f9, and provolone in place of provola. Rag\u00f9 Napoletano: p. 206."
+}
+]
+},
+{
+"id": "octopus-salad",
+"title": "Octopus Salad",
+"cat": "sides",
+"serves": 8,
+"yu": "servings",
+"active": 30,
+"total": 150,
+"icon": "fish",
+"src": "The Encyclopedia of Mediterranean",
+"page": 348,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "whole octopus",
+"q": 1,
+"u": "",
+"g": 1360,
+"k": "octopus",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "radishes, sliced thin",
+"q": 3,
+"u": "",
+"g": 45,
+"k": "radishes",
+"f": []
+},
+{
+"n": "kosher salt",
+"q": 2,
+"u": "tsp",
+"g": 6,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "white vinegar",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "white_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "pear, cored and sliced",
+"q": 1,
+"u": "",
+"g": 180,
+"k": "pear",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "Salsa Verde (see page 505)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "salsa_verde_home",
+"f": [
+"fodmap",
+"liq"
+]
+},
+{
+"n": "mesclun greens",
+"q": 2,
+"u": "cup",
+"g": 60,
+"k": "mesclun",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Simmer the octopus",
+"x": "Bring a pot of water big enough to submerge {0} to a simmer. Add the octopus, cover and simmer until very tender, 45 minutes to 1 hour. Cut off the tentacles and let cool.",
+"s": 3300
+},
+{
+"t": "Radishes",
+"x": "Meanwhile, toss {1} with half of {2} in a bowl, cover with some of {3} and let sit.",
+"s": 0
+},
+{
+"t": "Pear",
+"x": "Toss {4} with the rest of the salt in another bowl, cover with some of the vinegar and let sit.",
+"s": 0
+},
+{
+"t": "Sear",
+"x": "Heat a large cast-iron skillet over high heat and brush with {5}. Pat the tentacles dry and sear until slightly charred all over, 3\u20134 minutes.",
+"s": 210
+},
+{
+"t": "Serve",
+"x": "Spread some {6} on each plate and lay a tentacle beside it. Add a small pile of {7} and scatter the radishes and pear on top.",
+"s": 0
+}
+],
+"notes": "Salsa Verde: p. 505.",
+"nut": {
+"kcal": 154.749,
+"prot": 13.617,
+"fat": 8.183,
+"sfa": 1.219,
+"mufa": 5.402,
+"pufa": 1.008,
+"n3": 0.208,
+"n6": 0.739,
+"chol": 42.0,
+"carb": 6.542,
+"fib": 1.184,
+"sug": 2.441,
+"na": 755.603,
+"k": 422.421,
+"ca": 67.4,
+"fe": 5.356,
+"mg": 38.328,
+"p": 175.199,
+"zn": 1.636,
+"vA": 102.769,
+"vC": 16.412,
+"vD": 0.0,
+"vE": 2.344,
+"vK": 141.221,
+"b1": 0.043,
+"b2": 0.067,
+"b3": 2.031,
+"b6": 0.352,
+"fol": 40.479,
+"b12": 17.5
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "bamies",
+"title": "Bamies",
+"cat": "sides",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 40,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 349,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "okra, rinsed well and chopped",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "okra",
+"f": []
+},
+{
+"n": "potato, peeled and minced",
+"q": 1,
+"u": "",
+"g": 200,
+"k": "potato",
+"f": []
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "tomatoes, chopped",
+"q": 2,
+"u": "",
+"g": 246,
+"k": "tomato",
+"f": []
+},
+{
+"n": "vegetable stock (in place of the wine)",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "vegetable stock (see page 484)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "sugar",
+"q": 2,
+"u": "tsp",
+"g": 8,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "salt, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "feta cheese, crumbled, for garnish",
+"q": null,
+"u": "",
+"g": 30,
+"k": "feta",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Onion",
+"x": "Warm {0} in a medium skillet over medium heat. Add {1} and cook, stirring occasionally, until it starts to brown, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Okra",
+"x": "Add {2} and {3} and cook, stirring often, until they start to brown, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Tomatoes",
+"x": "Add {4} and cook 1 minute. Stir in {5}, {6}, {7}, {8} and {9}.",
+"s": 60
+},
+{
+"t": "Simmer",
+"x": "Cook until the tomatoes collapse and the okra and potato are tender, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Serve",
+"x": "Season with salt and garnish with {11}.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses 3 tablespoons white wine in step 3. Homemade vegetable stock: p. 484.",
+"nut": {
+"kcal": 171.05,
+"prot": 4.473,
+"fat": 8.95,
+"sfa": 2.2,
+"mufa": 5.323,
+"pufa": 0.989,
+"n3": 0.134,
+"n6": 0.854,
+"chol": 6.675,
+"carb": 20.262,
+"fib": 3.472,
+"sug": 8.489,
+"na": 513.467,
+"k": 721.795,
+"ca": 79.233,
+"fe": 1.309,
+"mg": 44.89,
+"p": 123.185,
+"zn": 0.913,
+"vA": 67.35,
+"vC": 43.519,
+"vD": 0.03,
+"vE": 1.48,
+"vK": 47.847,
+"b1": 0.15,
+"b2": 0.208,
+"b3": 1.579,
+"b6": 0.461,
+"fol": 55.065,
+"b12": 0.127
+},
+"photo": null,
+"cz": [
+"greek"
+]
+},
+{
+"id": "smoked-seared-eggplant",
+"title": "Smoked & Seared Eggplant",
+"cat": "sides",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 30,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 349,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "wood chips",
+"q": 1,
+"u": "cup",
+"g": 0,
+"k": "wood_chips",
+"f": []
+},
+{
+"n": "onion, quartered",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kosher salt",
+"q": 2,
+"u": "tsp",
+"g": 6,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "avocado oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "small eggplant, trimmed and cubed",
+"q": 1,
+"u": "",
+"g": 300,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "red bell pepper, stem and seeds removed, diced",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "balsamic vinegar",
+"q": 0.25,
+"u": "cup",
+"g": 64,
+"k": "balsamic",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Smoke the onion",
+"x": "Light {0} on fire in a small cast-iron skillet. Set the skillet in a roasting pan with {1} beside it, cover the roasting pan with foil and smoke the onion for 20 minutes.",
+"s": 1200
+},
+{
+"t": "Puree",
+"x": "Puree the onion in a food processor until smooth. Stir in 1 teaspoon of {2} and set aside.",
+"s": 0
+},
+{
+"t": "Sear",
+"x": "Warm {3} in a large skillet over high heat. Add {4}, season with the rest of the salt and sear 1 minute. Turn the eggplant, add {5} and cook another minute.",
+"s": 120
+},
+{
+"t": "Serve",
+"x": "Add {6} and toss to coat. Spoon the onion puree onto plates and top with the vegetables.",
+"s": 0
+}
+],
+"notes": "Served with Lamb Meatballs over Eggplant (p. 182).",
+"nut": {
+"kcal": 163.755,
+"prot": 1.419,
+"fat": 13.775,
+"sfa": 1.611,
+"mufa": 9.549,
+"pufa": 1.914,
+"n3": 0.154,
+"n6": 1.758,
+"chol": 0.0,
+"carb": 9.276,
+"fib": 3.505,
+"sug": 5.355,
+"na": 586.75,
+"k": 297.385,
+"ca": 17.02,
+"fe": 0.466,
+"mg": 18.405,
+"p": 37.005,
+"zn": 0.267,
+"vA": 59.625,
+"vC": 51.765,
+"vD": 0.0,
+"vE": 2.713,
+"vK": 4.572,
+"b1": 0.062,
+"b2": 0.072,
+"b3": 0.895,
+"b6": 0.202,
+"fol": 38.975,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
 "id": "pizza-sauce",
 "title": "Pizza Sauce",
 "cat": "appendix",
