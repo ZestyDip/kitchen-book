@@ -33765,6 +33765,1699 @@
 ]
 },
 {
+"id": "pasta-con-noci-e-pangrattato",
+"title": "Pasta con Noci e Pangrattato",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 35,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 162,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "walnuts, ground",
+"q": 5.5,
+"u": "oz",
+"g": 156,
+"k": "walnuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "bread crumbs",
+"q": 1,
+"u": "cup",
+"g": 108,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "malloreddus (see page 212)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "malloreddus",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Garlic",
+"x": "Warm {0} in a large skillet over medium-low heat. Add {1} and cook 2 minutes.",
+"s": 120
+},
+{
+"t": "Walnuts",
+"x": "Add {2} and {3} and cook, stirring often, for 2 minutes. Take the pan off the heat and set aside.",
+"s": 120
+},
+{
+"t": "Toast the crumbs",
+"x": "Toast {4} in a small skillet over low heat until browned, shaking the pan now and then. Take off the heat and set aside.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, add salt and let it come back to a full boil. Add {6} and cook until al dente.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Reserve 1 cup of pasta water, drain the pasta and add it to the walnut skillet. Stir in the toasted crumbs, set the pan over medium-high heat and cook 2\u20133 minutes, tossing and adding pasta water as needed for the texture you want. Season with salt and pepper and serve right away.",
+"s": 150
+}
+],
+"notes": "Homemade malloreddus: p. 212.",
+"nut": {
+"kcal": 903.973,
+"prot": 24.409,
+"fat": 42.081,
+"sfa": 4.887,
+"mufa": 13.795,
+"pufa": 21.032,
+"n3": 3.702,
+"n6": 17.339,
+"chol": 0.0,
+"carb": 110.281,
+"fib": 7.542,
+"sug": 5.778,
+"na": 594.327,
+"k": 492.318,
+"ca": 115.957,
+"fe": 6.388,
+"mg": 134.582,
+"p": 396.312,
+"zn": 3.234,
+"vA": 8.81,
+"vC": 3.4,
+"vD": 0.0,
+"vE": 2.384,
+"vK": 43.699,
+"b1": 1.362,
+"b2": 0.604,
+"b3": 10.414,
+"b6": 0.408,
+"fol": 340.248,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "walnuts, ground",
+"q": 5.5,
+"u": "oz",
+"g": 156,
+"k": "walnuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "bread crumbs",
+"q": 1,
+"u": "cup",
+"g": 108,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "dried cavatelli or small shells",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Garlic",
+"x": "Warm {0} in a large skillet over medium-low heat. Add {1} and cook 2 minutes.",
+"s": 120
+},
+{
+"t": "Walnuts",
+"x": "Add {2} and {3} and cook, stirring often, for 2 minutes. Take the pan off the heat and set aside.",
+"s": 120
+},
+{
+"t": "Toast the crumbs",
+"x": "Toast {4} in a small skillet over low heat until browned, shaking the pan now and then. Take off the heat and set aside.",
+"s": 0
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, add salt and let it come back to a full boil. Add {6} and cook until al dente.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Reserve 1 cup of pasta water, drain the pasta and add it to the walnut skillet. Stir in the toasted crumbs, set the pan over medium-high heat and cook 2\u20133 minutes, tossing and adding pasta water as needed for the texture you want. Season with salt and pepper and serve right away.",
+"s": 150
+}
+],
+"nut": {
+"kcal": 903.973,
+"prot": 24.409,
+"fat": 42.081,
+"sfa": 4.887,
+"mufa": 13.795,
+"pufa": 21.032,
+"n3": 3.702,
+"n6": 17.339,
+"chol": 0.0,
+"carb": 110.281,
+"fib": 7.542,
+"sug": 5.778,
+"na": 594.327,
+"k": 492.318,
+"ca": 115.957,
+"fe": 6.388,
+"mg": 134.582,
+"p": 396.312,
+"zn": 3.234,
+"vA": 8.81,
+"vC": 3.4,
+"vD": 0.0,
+"vE": 2.384,
+"vK": 43.699,
+"b1": 1.362,
+"b2": 0.604,
+"b3": 10.414,
+"b6": 0.408,
+"fol": 340.248,
+"b12": 0.0
+},
+"notes": "Dried cavatelli or small shells in place of malloreddus. Homemade malloreddus: p. 212."
+}
+]
+},
+{
+"id": "frutti-di-mare-penne",
+"title": "Frutti di Mare with Penne",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 30,
+"total": 90,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 163,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large shrimp, shells removed and reserved, deveined",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "vegetable stock (in place of the wine)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, sliced thin",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "red pepper flakes",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "pinch of saffron",
+"q": 1,
+"u": "",
+"g": 0.1,
+"k": "saffron",
+"f": []
+},
+{
+"n": "can of chopped tomatoes (28 oz), with their liquid",
+"q": 1,
+"u": "",
+"g": 794,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "clam juice",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "clam_juice",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "penne",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "mussels, rinsed well and debearded",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "mussels",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "scallops, feet removed",
+"q": 8,
+"u": "",
+"g": 227,
+"k": "scallops",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "squid, cleaned (see page 199) and sliced",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "squid",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "chopped fresh parsley, for garnish",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "parsley",
+"f": []
+},
+{
+"n": "panko, toasted, for garnish",
+"q": 1,
+"u": "cup",
+"g": 60,
+"k": "panko",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Shrimp stock",
+"x": "Warm 2 tablespoons of {0} in a medium saucepan over medium heat. Add the reserved shrimp shells and cook 4 minutes. Add {2}, lower the heat and simmer 4 minutes, scraping up the browned bits. Strain the stock into a bowl and set aside.",
+"s": 480
+},
+{
+"t": "Aromatics",
+"x": "Warm the rest of the olive oil in a large skillet over medium heat. Add {3} and cook, stirring occasionally, until soft, about 5 minutes. Add {4}, {5}, {6} and {7} and cook, stirring constantly, for 1 minute.",
+"s": 360
+},
+{
+"t": "Sauce",
+"x": "Add the shrimp stock, {8} and {9} and bring to a boil. Lower the heat and simmer 20 minutes.",
+"s": 1200
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, add salt and {11}, and cook until al dente, 6\u20138 minutes. Reserve \u00bd cup of pasta water and drain.",
+"s": 420
+},
+{
+"t": "Mussels",
+"x": "Add {12} to the sauce hinge-side down and cover. Cook until most have opened, about 5 minutes. Lift them out with a slotted spoon, throwing out any that stay closed.",
+"s": 300
+},
+{
+"t": "Scallops, shrimp and squid",
+"x": "Add {13} and the shrimp to the sauce and cook until cooked through, about 2 minutes. Take the pan off the heat, add {14} and cover. Let sit until the squid is cooked through, about 2 minutes.",
+"s": 240
+},
+{
+"t": "Finish",
+"x": "Add the mussels and penne to the sauce and toss, adding the reserved pasta water as needed. Season with salt and pepper and garnish with {15} and {16}.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses 1 cup white wine in step 1. Cleaning squid: p. 199.",
+"nut": {
+"kcal": 569.355,
+"prot": 36.641,
+"fat": 12.321,
+"sfa": 1.914,
+"mufa": 7.025,
+"pufa": 2.132,
+"n3": 0.401,
+"n6": 1.683,
+"chol": 212.775,
+"carb": 79.18,
+"fib": 6.068,
+"sug": 10.118,
+"na": 937.283,
+"k": 1049.692,
+"ca": 158.763,
+"fe": 6.069,
+"mg": 111.783,
+"p": 490.826,
+"zn": 3.474,
+"vA": 81.922,
+"vC": 21.293,
+"vD": 0.0,
+"vE": 4.815,
+"vK": 51.581,
+"b1": 0.917,
+"b2": 0.624,
+"b3": 9.508,
+"b6": 0.493,
+"fol": 225.273,
+"b12": 3.164
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large shrimp, shells removed and reserved, deveined",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "vegetable stock (in place of the wine)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, sliced thin",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "red pepper flakes",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "pinch of saffron",
+"q": 1,
+"u": "",
+"g": 0.1,
+"k": "saffron",
+"f": []
+},
+{
+"n": "can of chopped tomatoes (28 oz), with their liquid",
+"q": 1,
+"u": "",
+"g": 794,
+"k": "diced_tomatoes",
+"f": []
+},
+{
+"n": "clam juice",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "clam_juice",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "penne",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "frozen seafood mix (squid, mussels, scallops), thawed",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "seafood_mix",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "chopped fresh parsley, for garnish",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "parsley",
+"f": []
+},
+{
+"n": "panko, toasted, for garnish",
+"q": 1,
+"u": "cup",
+"g": 60,
+"k": "panko",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Shrimp stock",
+"x": "Warm 2 tablespoons of {0} in a medium saucepan over medium heat. Add the reserved shrimp shells and cook 4 minutes. Add {2}, lower the heat and simmer 4 minutes, scraping up the browned bits. Strain the stock into a bowl and set aside.",
+"s": 480
+},
+{
+"t": "Aromatics",
+"x": "Warm the rest of the olive oil in a large skillet over medium heat. Add {3} and cook, stirring occasionally, until soft, about 5 minutes. Add {4}, {5}, {6} and {7} and cook, stirring constantly, for 1 minute.",
+"s": 360
+},
+{
+"t": "Sauce",
+"x": "Add the shrimp stock, {8} and {9} and bring to a boil. Lower the heat and simmer 20 minutes.",
+"s": 1200
+},
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil, add salt and {11}, and cook until al dente, 6\u20138 minutes. Reserve \u00bd cup of pasta water and drain.",
+"s": 420
+},
+{
+"t": "Seafood",
+"x": "Add {12} and the shrimp to the sauce and cook until cooked through, about 3 minutes.",
+"s": 180
+},
+{
+"t": "Finish",
+"x": "Add the penne to the sauce and toss, adding the reserved pasta water as needed. Season with salt and pepper and garnish with {13} and {14}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 590.123,
+"prot": 38.944,
+"fat": 12.742,
+"sfa": 2.037,
+"mufa": 7.133,
+"pufa": 2.272,
+"n3": 0.473,
+"n6": 1.699,
+"chol": 196.912,
+"carb": 80.471,
+"fib": 6.068,
+"sug": 10.118,
+"na": 1243.682,
+"k": 1108.075,
+"ca": 165.177,
+"fe": 7.041,
+"mg": 127.242,
+"p": 533.217,
+"zn": 3.615,
+"vA": 96.006,
+"vC": 20.982,
+"vD": 0.0,
+"vE": 4.948,
+"vK": 51.685,
+"b1": 0.92,
+"b2": 0.554,
+"b3": 10.594,
+"b6": 0.541,
+"fol": 235.047,
+"b12": 4.456
+},
+"notes": "Frozen seafood mix in place of fresh mussels, scallops and squid. Made without wine: the book uses 1 cup white wine in step 1.",
+"active": 20,
+"total": 75
+}
+]
+},
+{
+"id": "moussaka-book",
+"title": "Moussaka",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 75,
+"total": 120,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 164,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "cold water (filling)",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "kosher salt, plus more to taste (filling)",
+"q": 0.25,
+"u": "cup",
+"g": 6,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "large eggplants, trimmed and cut into cubes (filling)",
+"q": 3,
+"u": "",
+"g": 1350,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "extra-virgin olive oil (filling)",
+"q": 5,
+"u": "tbsp",
+"g": 68,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "ground lamb (filling)",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "ground_lamb",
+"f": [
+"meat"
+]
+},
+{
+"n": "onions, diced (filling)",
+"q": 2,
+"u": "",
+"g": 220,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced (filling)",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chicken stock, in place of the wine (filling)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "Tomato Sauce (see page 504) (filling)",
+"q": 1,
+"u": "cup",
+"g": 250,
+"k": "tomato_sauce_home",
+"f": [
+"fodmap",
+"liq"
+]
+},
+{
+"n": "chopped fresh parsley (filling)",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "dried oregano (filling)",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "oregano",
+"f": []
+},
+{
+"n": "cinnamon (filling)",
+"q": 0.5,
+"u": "tsp",
+"g": 1.3,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "black pepper, to taste (filling)",
+"q": null,
+"u": "",
+"g": 1,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "freshly grated nutmeg, to taste (filling)",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "nutmeg",
+"f": []
+},
+{
+"n": "eggs (crust)",
+"q": 5,
+"u": "",
+"g": 250,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "unsalted butter (crust)",
+"q": 6,
+"u": "tbsp",
+"g": 85,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "all-purpose flour (crust)",
+"q": 0.33,
+"u": "cup",
+"g": 42,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "milk (crust)",
+"q": 2.5,
+"u": "cup",
+"g": 600,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "grated kefalotyri cheese (crust)",
+"q": 0.67,
+"u": "cup",
+"g": 67,
+"k": "kefalotyri",
+"f": [
+"dairy"
+]
+},
+{
+"n": "fresh dill or parsley, chopped (crust)",
+"q": 0.33,
+"u": "cup",
+"g": 12,
+"k": "dill",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Soak the eggplant",
+"x": "Heat the oven to 350\u00b0F. Stir {1} into {0} in a bowl until dissolved. Add {2} and soak about 20 minutes. Drain, rinse with cold water and squeeze out as much water as you can. Blot dry on paper towels and set aside.",
+"s": 1200
+},
+{
+"t": "Brown the lamb",
+"x": "While the eggplant soaks, warm 1 tablespoon of {3} in a large cast-iron skillet over medium-high heat. When it shimmers, add {4} and cook, breaking it up with a wooden spoon, until browned, about 8 minutes. Move the lamb to a bowl.",
+"s": 480
+},
+{
+"t": "Filling",
+"x": "Add 2 tablespoons of the olive oil and the eggplant to the skillet and cook, stirring often, until it starts to brown, about 5 minutes. Add it to the lamb. Put the rest of the olive oil, {5} and {6} in the skillet and cook, stirring often, until the onions are translucent, about 3 minutes. Return the lamb and eggplant and stir in {7}, {8}, {9}, {10} and {11}. Lower the heat and simmer about 15 minutes, stirring occasionally. Season with salt, {12} and {13} and spread in a 13 x 9\u2013inch baking dish.",
+"s": 1380
+},
+{
+"t": "Crust",
+"x": "Lightly beat {14} in a large bowl. Melt {15} in a saucepan over medium heat, lower to medium-low and stir in {16} until smooth. Stirring constantly, slowly add {17} and bring to a boil, then take off the heat. Stir about half of the hot mixture into the eggs, then pour the eggs back into the saucepan. Add {18} and {19}, stir and pour over the lamb.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until the crust is set and golden brown, about 35 minutes. Let rest 5 minutes before serving.",
+"s": 2100
+}
+],
+"notes": "Made without wine: the book uses \u00bd cup dry white wine in step 3. Tomato Sauce: p. 504.",
+"nut": {
+"kcal": 1145.157,
+"prot": 69.675,
+"fat": 76.312,
+"sfa": 31.318,
+"mufa": 32.997,
+"pufa": 6.519,
+"n3": 0.825,
+"n6": 5.457,
+"chol": 465.098,
+"carb": 47.88,
+"fib": 13.155,
+"sug": 24.874,
+"na": 1304.063,
+"k": 2057.988,
+"ca": 500.125,
+"fe": 7.987,
+"mg": 157.081,
+"p": 958.245,
+"zn": 11.672,
+"vA": 378.448,
+"vC": 23.03,
+"vD": 3.511,
+"vE": 6.321,
+"vK": 69.536,
+"b1": 0.688,
+"b2": 1.413,
+"b3": 17.704,
+"b6": 1.002,
+"fol": 204.682,
+"b12": 7.135
+},
+"photo": null,
+"cz": [
+"greek"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "cold water (filling)",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "kosher salt, plus more to taste (filling)",
+"q": 0.25,
+"u": "cup",
+"g": 6,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "large eggplants, trimmed and cut into cubes (filling)",
+"q": 3,
+"u": "",
+"g": 1350,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "extra-virgin olive oil (filling)",
+"q": 5,
+"u": "tbsp",
+"g": 68,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "ground lamb (filling)",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "ground_lamb",
+"f": [
+"meat"
+]
+},
+{
+"n": "onions, diced (filling)",
+"q": 2,
+"u": "",
+"g": 220,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced (filling)",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chicken stock, in place of the wine (filling)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "Tomato Sauce (see page 504) (filling)",
+"q": 1,
+"u": "cup",
+"g": 250,
+"k": "tomato_sauce_home",
+"f": [
+"fodmap",
+"liq"
+]
+},
+{
+"n": "chopped fresh parsley (filling)",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "dried oregano (filling)",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "oregano",
+"f": []
+},
+{
+"n": "cinnamon (filling)",
+"q": 0.5,
+"u": "tsp",
+"g": 1.3,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "black pepper, to taste (filling)",
+"q": null,
+"u": "",
+"g": 1,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "freshly grated nutmeg, to taste (filling)",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "nutmeg",
+"f": []
+},
+{
+"n": "eggs (crust)",
+"q": 5,
+"u": "",
+"g": 250,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "unsalted butter (crust)",
+"q": 6,
+"u": "tbsp",
+"g": 85,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "all-purpose flour (crust)",
+"q": 0.33,
+"u": "cup",
+"g": 42,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "milk (crust)",
+"q": 2.5,
+"u": "cup",
+"g": 600,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "grated pecorino cheese (crust)",
+"q": 0.67,
+"u": "cup",
+"g": 67,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "fresh dill or parsley, chopped (crust)",
+"q": 0.33,
+"u": "cup",
+"g": 12,
+"k": "dill",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Soak the eggplant",
+"x": "Heat the oven to 350\u00b0F. Stir {1} into {0} in a bowl until dissolved. Add {2} and soak about 20 minutes. Drain, rinse with cold water and squeeze out as much water as you can. Blot dry on paper towels and set aside.",
+"s": 1200
+},
+{
+"t": "Brown the lamb",
+"x": "While the eggplant soaks, warm 1 tablespoon of {3} in a large cast-iron skillet over medium-high heat. When it shimmers, add {4} and cook, breaking it up with a wooden spoon, until browned, about 8 minutes. Move the lamb to a bowl.",
+"s": 480
+},
+{
+"t": "Filling",
+"x": "Add 2 tablespoons of the olive oil and the eggplant to the skillet and cook, stirring often, until it starts to brown, about 5 minutes. Add it to the lamb. Put the rest of the olive oil, {5} and {6} in the skillet and cook, stirring often, until the onions are translucent, about 3 minutes. Return the lamb and eggplant and stir in {7}, {8}, {9}, {10} and {11}. Lower the heat and simmer about 15 minutes, stirring occasionally. Season with salt, {12} and {13} and spread in a 13 x 9\u2013inch baking dish.",
+"s": 1380
+},
+{
+"t": "Crust",
+"x": "Lightly beat {14} in a large bowl. Melt {15} in a saucepan over medium heat, lower to medium-low and stir in {16} until smooth. Stirring constantly, slowly add {17} and bring to a boil, then take off the heat. Stir about half of the hot mixture into the eggs, then pour the eggs back into the saucepan. Add {18} and {19}, stir and pour over the lamb.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until the crust is set and golden brown, about 35 minutes. Let rest 5 minutes before serving.",
+"s": 2100
+}
+],
+"nut": {
+"kcal": 1145.157,
+"prot": 69.675,
+"fat": 76.312,
+"sfa": 31.318,
+"mufa": 32.997,
+"pufa": 6.519,
+"n3": 0.825,
+"n6": 5.457,
+"chol": 465.098,
+"carb": 47.88,
+"fib": 13.155,
+"sug": 24.874,
+"na": 1304.063,
+"k": 2057.988,
+"ca": 500.125,
+"fe": 7.987,
+"mg": 157.081,
+"p": 958.245,
+"zn": 11.672,
+"vA": 378.448,
+"vC": 23.03,
+"vD": 3.511,
+"vE": 6.321,
+"vK": 69.536,
+"b1": 0.688,
+"b2": 1.413,
+"b3": 17.704,
+"b6": 1.002,
+"fol": 204.682,
+"b12": 7.135
+},
+"notes": "Pecorino in place of kefalotyri. Made without wine: the book uses \u00bd cup dry white wine in step 3. Tomato Sauce: p. 504."
+}
+]
+},
+{
+"id": "pan-roasted-monkfish-fennel",
+"title": "Pan-Roasted Monkfish with Braised Fennel",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 60,
+"icon": "skillet",
+"src": "The Encyclopedia of Mediterranean",
+"page": 165,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 6,
+"u": "tbsp",
+"g": 81,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tbsp",
+"g": 3,
+"k": "oregano",
+"f": []
+},
+{
+"n": "red wine vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, finely diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Dijon mustard",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "dijon",
+"f": []
+},
+{
+"n": "minced kalamata olives",
+"q": 2,
+"u": "tbsp",
+"g": 17,
+"k": "olives",
+"f": []
+},
+{
+"n": "minced green olives",
+"q": 2,
+"u": "tbsp",
+"g": 17,
+"k": "green_olives",
+"f": []
+},
+{
+"n": "minced capers",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "capers",
+"f": []
+},
+{
+"n": "chopped fresh parsley",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"k": "parsley",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "monkfish fillets, cut into 2-inch cubes",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "monkfish",
+"f": [
+"fish"
+]
+},
+{
+"n": "pine nuts, toasted and chopped, for garnish",
+"q": null,
+"u": "",
+"g": 10,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "Parmesan cheese, shaved, for garnish",
+"q": null,
+"u": "",
+"g": 10,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Braised Fennel (see page 345), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "lemon wedges, for serving",
+"q": null,
+"u": "",
+"g": 30,
+"k": "lemon_juice",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Oregano oil",
+"x": "Warm \u00bc cup of {0} in a small saucepan over low heat. Add {1}, take the pan off the heat, cover and let steep 5 minutes.",
+"s": 300
+},
+{
+"t": "Olive relish",
+"x": "Stir in {2}, {3}, {4}, {5}, {6}, {7} and {8}. Season with salt and pepper and move the relish to a bowl.",
+"s": 0
+},
+{
+"t": "Sear the monkfish",
+"x": "Warm the rest of the olive oil in a large cast-iron skillet over medium-high heat. Pat {10} dry and season with salt and pepper. Cook until golden brown, 3\u20134 minutes, then turn and cook until cooked through (160\u00b0F inside), another 3\u20134 minutes.",
+"s": 420
+},
+{
+"t": "Serve",
+"x": "Move the monkfish to a platter, garnish with {11} and {12}, and serve with the olive relish, {13} and {14}.",
+"s": 0
+}
+],
+"notes": "Braised Fennel: p. 345.",
+"nut": {
+"kcal": 360.375,
+"prot": 26.428,
+"fat": 26.755,
+"sfa": 4.043,
+"mufa": 16.986,
+"pufa": 4.038,
+"n3": 0.881,
+"n6": 3.059,
+"chol": 44.2,
+"carb": 2.918,
+"fib": 1.13,
+"sug": 0.829,
+"na": 671.347,
+"k": 743.467,
+"ca": 68.582,
+"fe": 1.336,
+"mg": 50.213,
+"p": 381.567,
+"zn": 1.011,
+"vA": 32.38,
+"vC": 4.219,
+"vD": 0.862,
+"vE": 4.507,
+"vK": 35.537,
+"b1": 0.058,
+"b2": 0.13,
+"b3": 3.458,
+"b6": 0.425,
+"fol": 19.783,
+"b12": 1.56
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 6,
+"u": "tbsp",
+"g": 81,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tbsp",
+"g": 3,
+"k": "oregano",
+"f": []
+},
+{
+"n": "red wine vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion, finely diced",
+"q": 0.5,
+"u": "",
+"g": 55,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Dijon mustard",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "dijon",
+"f": []
+},
+{
+"n": "minced kalamata olives",
+"q": 2,
+"u": "tbsp",
+"g": 17,
+"k": "olives",
+"f": []
+},
+{
+"n": "minced green olives",
+"q": 2,
+"u": "tbsp",
+"g": 17,
+"k": "green_olives",
+"f": []
+},
+{
+"n": "minced capers",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "capers",
+"f": []
+},
+{
+"n": "chopped fresh parsley",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"k": "parsley",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "cod fillets, cut into 2-inch pieces",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "cod",
+"f": [
+"fish"
+]
+},
+{
+"n": "pine nuts, toasted and chopped, for garnish",
+"q": null,
+"u": "",
+"g": 10,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "Parmesan cheese, shaved, for garnish",
+"q": null,
+"u": "",
+"g": 10,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Braised Fennel (see page 345), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "lemon wedges, for serving",
+"q": null,
+"u": "",
+"g": 30,
+"k": "lemon_juice",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Oregano oil",
+"x": "Warm \u00bc cup of {0} in a small saucepan over low heat. Add {1}, take the pan off the heat, cover and let steep 5 minutes.",
+"s": 300
+},
+{
+"t": "Olive relish",
+"x": "Stir in {2}, {3}, {4}, {5}, {6}, {7} and {8}. Season with salt and pepper and move the relish to a bowl.",
+"s": 0
+},
+{
+"t": "Sear the cod",
+"x": "Warm the rest of the olive oil in a large cast-iron skillet over medium-high heat. Pat {10} dry and season with salt and pepper. Cook until golden brown, about 3 minutes, then turn and cook until it flakes easily, another 2\u20133 minutes.",
+"s": 330
+},
+{
+"t": "Serve",
+"x": "Move the monkfish to a platter, garnish with {11} and {12}, and serve with the olive relish, {13} and {14}.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 370.575,
+"prot": 32.038,
+"fat": 25.344,
+"sfa": 3.754,
+"mufa": 16.714,
+"pufa": 3.579,
+"n3": 0.541,
+"n6": 2.991,
+"chol": 74.8,
+"carb": 2.918,
+"fib": 1.13,
+"sug": 0.829,
+"na": 732.547,
+"k": 765.567,
+"ca": 82.182,
+"fe": 1.438,
+"mg": 68.912,
+"p": 386.668,
+"zn": 1.079,
+"vA": 32.38,
+"vC": 4.219,
+"vD": 1.542,
+"vE": 4.745,
+"vK": 35.537,
+"b1": 0.16,
+"b2": 0.147,
+"b3": 3.798,
+"b6": 0.459,
+"fol": 19.783,
+"b12": 1.577
+},
+"notes": "Cod in place of monkfish. Braised Fennel: p. 345."
+}
+]
+},
+{
 "id": "greek-chicken-lemon-potatoes",
 "title": "Sheet-Pan Greek Chicken & Lemon Potatoes",
 "cat": "lunches",

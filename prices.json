@@ -790,6 +790,13 @@
 "g": 454,
 "usd": 5.48
 },
+"ground_lamb": {
+"n": "ground lamb",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 8.98
+},
 "ground_pork": {
 "n": "ground pork",
 "a": "Meat & seafood",
@@ -859,6 +866,13 @@
 "p": "1 oz",
 "g": 28,
 "usd": 6.99
+},
+"kefalotyri": {
+"n": "kefalotyri cheese",
+"a": "Dairy & eggs",
+"p": "8 oz",
+"g": 227,
+"usd": 7.98
 },
 "kosher_salt": {
 "n": "kosher salt",
@@ -965,6 +979,13 @@
 "p": "8.5 oz",
 "g": 240,
 "usd": 7.98
+},
+"malloreddus": {
+"n": "malloreddus (Sardinian gnocchetti)",
+"a": "Grains, beans & pasta",
+"p": "17.6 oz",
+"g": 500,
+"usd": 4.98
 },
 "maple_syrup": {
 "n": "pure maple syrup",
@@ -1126,6 +1147,13 @@
 "p": "16 oz box",
 "g": 454,
 "usd": 1.48
+},
+"panko": {
+"n": "panko bread crumbs",
+"a": "Baking",
+"p": "8 oz",
+"g": 227,
+"usd": 2.28
 },
 "paprika": {
 "n": "paprika",
@@ -1527,6 +1555,13 @@
 "p": "bunch",
 "g": 100,
 "usd": 0.78
+},
+"scallops": {
+"n": "sea scallops",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 16.98
 },
 "scialatielli_home": {
 "n": "scialatielli (homemade, p. 229)",
