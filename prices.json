@@ -283,6 +283,13 @@
 "g": 80,
 "usd": 24.0
 },
+"branzino": {
+"n": "whole branzino (about 1 lb)",
+"a": "Meat & seafood",
+"p": "each",
+"g": 454,
+"usd": 12.98
+},
 "bread": {
 "n": "Italian or French bread",
 "a": "Bakery",
@@ -423,6 +430,14 @@
 "p": "8 oz",
 "g": 227,
 "usd": 2.48
+},
+"chermoula_home": {
+"n": "Chermoula Sauce (p. 504)",
+"a": "Make ahead",
+"p": "992 g batch",
+"g": 992,
+"usd": 19.69,
+"fixed": 1
 },
 "cherry_tomatoes": {
 "n": "cherry tomatoes",
@@ -613,6 +628,13 @@
 "g": 340,
 "usd": 1.08
 },
+"cornbread_stuffing": {
+"n": "cornbread stuffing mix",
+"a": "Bakery",
+"p": "6 oz box",
+"g": 170,
+"usd": 1.98
+},
 "cornish_hen": {
 "n": "Cornish game hens",
 "a": "Meat & seafood",
@@ -725,6 +747,13 @@
 "p": "0.75 oz",
 "g": 21,
 "usd": 1.98
+},
+"dogfish": {
+"n": "dogfish fillet",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 7.98
 },
 "dried_apricots": {
 "n": "dried apricots",
@@ -1064,6 +1093,13 @@
 "p": "each",
 "g": 180,
 "usd": 1.28
+},
+"leg_of_lamb": {
+"n": "semi-boneless leg of lamb (about 7 lb)",
+"a": "Meat & seafood",
+"p": "each",
+"g": 3175,
+"usd": 62.0
 },
 "lemon_juice": {
 "n": "lemons",
@@ -1510,6 +1546,13 @@
 "g": 473,
 "usd": 4.48
 },
+"pomegranate_molasses": {
+"n": "pomegranate molasses",
+"a": "Oils, vinegar & sauces",
+"p": "10 oz",
+"g": 283,
+"usd": 6.98
+},
 "pork_ribs": {
 "n": "pork spareribs",
 "a": "Meat & seafood",
@@ -1742,6 +1785,13 @@
 "g": 454,
 "usd": 9.5
 },
+"salmon_belly": {
+"n": "salmon belly",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 8.98
+},
 "salt": {
 "n": "sea salt",
 "a": "Spices",
@@ -1791,6 +1841,13 @@
 "g": 505,
 "usd": 3.62,
 "fixed": 1
+},
+"sea_bass": {
+"n": "sea bass fillets",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 14.98
 },
 "seafood_mix": {
 "n": "frozen seafood mix",
@@ -2053,6 +2110,13 @@
 "p": "7 oz",
 "g": 198,
 "usd": 8.99
+},
+"trout_whole": {
+"n": "whole rainbow trout",
+"a": "Meat & seafood",
+"p": "each",
+"g": 454,
+"usd": 7.98
 },
 "tuna_oil": {
 "n": "tuna in olive oil",
