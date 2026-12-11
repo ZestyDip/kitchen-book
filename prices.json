@@ -178,6 +178,13 @@
 "g": 454,
 "usd": 0.98
 },
+"balsamic": {
+"n": "balsamic vinegar",
+"a": "Oils, vinegar & sauces",
+"p": "16.9 fl oz",
+"g": 500,
+"usd": 3.48
+},
 "banana": {
 "n": "bananas",
 "a": "Produce",
@@ -444,6 +451,13 @@
 "p": "bunch",
 "g": 450,
 "usd": 1.97
+},
+"champagne_vinegar": {
+"n": "champagne vinegar",
+"a": "Oils, vinegar & sauces",
+"p": "12.7 fl oz",
+"g": 375,
+"usd": 3.98
 },
 "cheddar": {
 "n": "mild cheddar cheese (block)",
@@ -874,6 +888,20 @@
 "p": "6 oz",
 "g": 170,
 "usd": 3.24
+},
+"fig_jam": {
+"n": "fig jam",
+"a": "Canned & jarred",
+"p": "8.5 oz jar",
+"g": 240,
+"usd": 4.98
+},
+"figs": {
+"n": "figs (fresh or dried)",
+"a": "Produce",
+"p": "8 oz",
+"g": 227,
+"usd": 4.48
 },
 "fish_stock_home": {
 "n": "Fish Stock (p. 482)",
