@@ -614,6 +614,13 @@
 "g": 260,
 "usd": 0.98
 },
+"dijon": {
+"n": "Dijon mustard",
+"a": "Oils, vinegar & sauces",
+"p": "8 oz jar",
+"g": 227,
+"usd": 1.98
+},
 "dill": {
 "n": "fresh dill",
 "a": "Produce",
@@ -1232,6 +1239,14 @@
 "g": 340,
 "usd": 2.98
 },
+"pita_home": {
+"n": "Pita Bread (p. 338)",
+"a": "Make ahead",
+"p": "610 g batch",
+"g": 609.5,
+"usd": 1.29,
+"fixed": 1
+},
 "pizza_dough": {
 "n": "pizza dough (refrigerated ball)",
 "a": "Bakery",
@@ -1280,6 +1295,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 3.47
+},
+"portobello": {
+"n": "portobello mushroom caps",
+"a": "Produce",
+"p": "2 caps",
+"g": 170,
+"usd": 3.48
 },
 "potato": {
 "n": "potatoes",

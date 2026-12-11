@@ -33356,11 +33356,13 @@
 "q": 2,
 "u": "",
 "g": 120,
-"k": "pita",
+"k": "pita_home",
 "f": [
-"grain",
+"fodmap",
 "gluten",
-"fodmap"
+"grain",
+"liq",
+"sugar"
 ],
 "o": 1
 },
@@ -33408,7 +33410,7 @@
 "s": 0
 }
 ],
-"notes": "Made without wine: the book uses \u00bd cup white wine in step 2. Homemade chicken stock: p. 482. Pita bread: p. 338. Vegetable Kebabs: p. 368.",
+"notes": "Made without wine: the book uses \u00bd cup white wine in step 2. Homemade chicken stock: p. 482. Pita Bread (p. 338) and Vegetable Kebabs (p. 368) are in Salads & Sides.",
 "nut": {
 "kcal": 712.215,
 "prot": 51.453,
@@ -33444,6 +33446,322 @@
 "photo": null,
 "cz": [
 "middle-eastern"
+]
+},
+{
+"id": "pita-bread-book",
+"title": "Pita Bread",
+"cat": "sides",
+"serves": 8,
+"yu": "pitas",
+"active": 60,
+"total": 180,
+"icon": "loaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 338,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lukewarm water (90\u00b0F)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "active dry yeast",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "yeast",
+"f": []
+},
+{
+"n": "sugar",
+"q": 1,
+"u": "tbsp",
+"g": 12.5,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "all-purpose flour, plus more as needed",
+"q": 1.75,
+"u": "cup",
+"g": 219,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "whole wheat flour",
+"q": 1,
+"u": "cup",
+"g": 120,
+"k": "whole_wheat_flour",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "kosher_salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Proof the yeast",
+"x": "In a large mixing bowl, combine {0}, {1} and {2}. Let sit until it starts to foam, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Make the dough",
+"x": "Add {3}, {4} and {5} and work the mixture until it comes together as a smooth dough. Cover the bowl with a linen towel and let it rise about 15 minutes.",
+"s": 900
+},
+{
+"t": "Heat the oven",
+"x": "Heat the oven to 500\u00b0F with a baking stone on the oven floor.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Divide the dough into 8 pieces and roll them into balls. On a flour-dusted surface, press each one down and roll it out about \u00bc inch thick.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "One at a time, put a pita on the baking stone and bake until puffy and brown, about 8 minutes.",
+"s": 480
+},
+{
+"t": "Serve",
+"x": "Take the pita out of the oven and serve warm or at room temperature.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 160.348,
+"prot": 5.254,
+"fat": 0.734,
+"sfa": 0.12,
+"mufa": 0.115,
+"pufa": 0.252,
+"n3": 0.016,
+"n6": 0.242,
+"chol": 0.0,
+"carb": 33.713,
+"fib": 2.647,
+"sug": 1.696,
+"na": 437.464,
+"k": 94.606,
+"ca": 9.829,
+"fe": 1.828,
+"mg": 27.191,
+"p": 90.281,
+"zn": 0.672,
+"vA": 0.0,
+"vC": 0.003,
+"vD": 0.0,
+"vE": 0.121,
+"vK": 0.367,
+"b1": 0.415,
+"b2": 0.205,
+"b3": 2.817,
+"b6": 0.088,
+"fol": 83.021,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "vegetable-kebabs",
+"title": "Vegetable Kebabs",
+"cat": "sides",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 90,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 368,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil (\u00bc cup plus 1 tablespoon)",
+"q": 5,
+"u": "tbsp",
+"g": 68,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "Dijon mustard",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "dijon",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red wine vinegar",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "honey",
+"q": 2,
+"u": "tsp",
+"g": 14,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "chopped fresh rosemary",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "rosemary",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "portobello mushrooms, stems removed, cut into 1-inch cubes",
+"q": 2,
+"u": "",
+"g": 170,
+"k": "portobello",
+"f": []
+},
+{
+"n": "zucchini, cut into 1-inch cubes",
+"q": 2,
+"u": "",
+"g": 400,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "red bell pepper, stem and seeds removed, cut into 1-inch cubes",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "green bell pepper, stem and seeds removed, cut into 1-inch cubes",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "bell_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Dressing",
+"x": "Whisk \u00bc cup of {0} with {1}, {2}, {3}, {4} and {5}. Season with salt and pepper and set aside.",
+"s": 0
+},
+{
+"t": "Marinate",
+"x": "Thread {7}, {8}, {9} and {10} onto skewers and lay them on a baking sheet. Pour the dressing over, cover with plastic wrap and marinate at room temperature for 1 hour, turning now and then.",
+"s": 3600
+},
+{
+"t": "Sear",
+"x": "Warm the remaining olive oil in a large skillet over medium-high heat. Lift the skewers out of the dressing, keeping the dressing. Cook the skewers until golden brown all over and tender, about 8 minutes, turning as needed.",
+"s": 480
+},
+{
+"t": "Serve",
+"x": "Put the skewers in a serving dish and pour the reserved dressing over them.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 214.857,
+"prot": 2.726,
+"fat": 17.9,
+"sfa": 2.503,
+"mufa": 12.577,
+"pufa": 2.079,
+"n3": 0.243,
+"n6": 1.845,
+"chol": 0.0,
+"carb": 12.555,
+"fib": 3.174,
+"sug": 9.651,
+"na": 333.585,
+"k": 544.385,
+"ca": 34.517,
+"fe": 1.053,
+"mg": 36.68,
+"p": 79.45,
+"zn": 0.687,
+"vA": 132.442,
+"vC": 122.057,
+"vD": 0.0,
+"vE": 3.818,
+"vK": 20.063,
+"b1": 0.114,
+"b2": 0.2,
+"b3": 1.421,
+"b6": 0.467,
+"fol": 69.263,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"greek"
 ]
 },
 {

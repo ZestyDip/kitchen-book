@@ -102,6 +102,8 @@ PRICES = {
  "chives":        ("fresh chives","Produce","0.75 oz pack",21,1.98),
  "wild_fennel":   ("wild fennel","Produce","bunch",200,3.98),
  "red_pepper_flakes":("crushed red pepper flakes","Spices","1.5 oz",42,1.98),
+ "dijon":         ("Dijon mustard","Oils, vinegar & sauces","8 oz jar",227,1.98),
+ "portobello":    ("portobello mushroom caps","Produce","2 caps",170,3.48),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),
@@ -277,6 +279,7 @@ COMPOSITE = {  # homemade Appendix items: priced from their parts
  "cavatelli_home":("Cavatelli (p. 203)","Make ahead",[("semolina",448),("water",224),("salt",2)]),
  "culurgiones_home":("Culurgiones (p. 211)","Make ahead",[("potato",680),("pecorino",150),("semolina",250),("flour",128),("water",165),("olive_oil",40),("mint",6),("garlic",6)]),
  "scialatielli_home":("scialatielli (homemade, p. 229)","Make ahead",[("semolina",300),("egg",50),("milk",120),("pecorino",20),("basil",5),("olive_oil",10)]),
+ "pita_home":     ("Pita Bread (p. 338)","Make ahead",[("flour",219),("whole_wheat_flour",120),("water",240),("yeast",9),("sugar",12.5),("salt",9)]),
  "maccheroni_home":("Maccheroni al Ferretto (p. 188)","Make ahead",[("semolina",448),("water",224),("salt",2)]),
 }
 AISLES = ["Produce","Meat & seafood","Dairy & eggs","Bakery","Canned & jarred","Grains, beans & pasta","Frozen","Baking","Oils, vinegar & sauces","Spices","Nuts, seeds & dried fruit","Drinks & juice","Make ahead","Other"]
