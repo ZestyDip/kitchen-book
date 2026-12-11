@@ -33840,11 +33840,11 @@
 "q": 1,
 "u": "lb",
 "g": 454,
-"k": "malloreddus",
+"k": "malloreddus_home",
 "f": [
-"grain",
 "gluten",
-"fodmap"
+"grain",
+"liq"
 ]
 }
 ],
@@ -33877,35 +33877,35 @@
 ],
 "notes": "Homemade malloreddus: p. 212.",
 "nut": {
-"kcal": 903.973,
-"prot": 24.409,
-"fat": 42.081,
-"sfa": 4.887,
-"mufa": 13.795,
-"pufa": 21.032,
-"n3": 3.702,
-"n6": 17.339,
+"kcal": 754.479,
+"prot": 19.235,
+"fat": 41.171,
+"sfa": 4.682,
+"mufa": 13.692,
+"pufa": 20.721,
+"n3": 3.694,
+"n6": 17.035,
 "chol": 0.0,
-"carb": 110.281,
-"fib": 7.542,
-"sug": 5.778,
-"na": 594.327,
-"k": 492.318,
-"ca": 115.957,
-"fe": 6.388,
-"mg": 134.582,
-"p": 396.312,
-"zn": 3.234,
+"carb": 80.078,
+"fib": 6.852,
+"sug": 2.714,
+"na": 718.807,
+"k": 379.562,
+"ca": 105.028,
+"fe": 5.963,
+"mg": 109.889,
+"p": 284.399,
+"zn": 2.438,
 "vA": 8.81,
 "vC": 3.4,
 "vD": 0.0,
-"vE": 2.384,
-"vK": 43.699,
-"b1": 1.362,
-"b2": 0.604,
-"b3": 10.414,
-"b6": 0.408,
-"fol": 340.248,
+"vE": 2.456,
+"vK": 43.586,
+"b1": 0.963,
+"b2": 0.58,
+"b3": 6.769,
+"b6": 0.324,
+"fol": 209.312,
 "b12": 0.0
 },
 "photo": null,
@@ -35455,6 +35455,426 @@
 },
 "notes": "Cod in place of monkfish. Braised Fennel: p. 345."
 }
+]
+},
+{
+"id": "malloreddus",
+"title": "Malloreddus",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 180,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 212,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "finely ground durum wheat flour, plus more as needed",
+"q": 15.8,
+"u": "oz",
+"g": 448,
+"k": "semolina",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "lukewarm water (90\u00b0F)",
+"q": 7.9,
+"u": "oz",
+"g": 224,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "pinch of fine sea salt, plus more as needed",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Put {0}, {1} and the salt in a large bowl and work the mixture until it starts to come together as a dough.",
+"s": 0
+},
+{
+"t": "Knead",
+"x": "Move the dough to a flour-dusted surface and knead it hard until smooth and even, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Rest",
+"x": "Cover the dough with plastic wrap and let it rest at room temperature for 15 minutes.",
+"s": 900
+},
+{
+"t": "Divide",
+"x": "Cut the dough into 3 pieces. Cover 2 with plastic wrap and put the third on a flour-dusted surface.",
+"s": 0
+},
+{
+"t": "Cut",
+"x": "Roll the dough into a log about \u2156 inch thick and cut it into \u2156-inch pieces.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Roll each piece over a gnocchi board or the back of a fork, pressing down gently, to shape the malloreddus. Lay them on a flour-dusted baking sheet, cover with a kitchen towel and let rest 1 hour.",
+"s": 3600
+},
+{
+"t": "Repeat",
+"x": "Shape the rest of the dough the same way.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a boil and add the malloreddus. Once they float to the surface, cook 1 more minute.",
+"s": 60
+}
+],
+"notes": "Makes about 1\u00bd lb. Used in Pasta con Noci e Pangrattato (p. 162).",
+"nut": {
+"kcal": 403.2,
+"prot": 14.224,
+"fat": 1.176,
+"sfa": 0.168,
+"mufa": 0.134,
+"pufa": 0.482,
+"n3": 0.022,
+"n6": 0.459,
+"chol": 0.0,
+"carb": 81.536,
+"fib": 4.368,
+"sug": 0.0,
+"na": 388.7,
+"k": 208.4,
+"ca": 19.28,
+"fe": 4.931,
+"mg": 52.65,
+"p": 152.32,
+"zn": 1.177,
+"vA": 0.0,
+"vC": 0.0,
+"vD": 0.0,
+"vE": 0.291,
+"vK": 0.0,
+"b1": 0.907,
+"b2": 0.638,
+"b3": 6.72,
+"b6": 0.112,
+"fol": 204.96,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "braised-fennel",
+"title": "Braised Fennel",
+"cat": "sides",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 345,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "fennel bulbs, trimmed and halved",
+"q": 2,
+"u": "",
+"g": 460,
+"k": "fennel",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chicken stock (in place of the wine)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "zest and juice of \u00bd lemon",
+"q": 1,
+"u": "",
+"g": 22,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "chicken stock (see page 482)",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tbsp",
+"g": 21,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "radicchio, core removed, sliced thin",
+"q": 1,
+"u": "",
+"g": 200,
+"k": "radicchio",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Brown the fennel",
+"x": "Warm {0} in a Dutch oven over medium-high heat. Add {1} and cook until golden brown on both sides, 6\u20138 minutes.",
+"s": 420
+},
+{
+"t": "Deglaze",
+"x": "Add {2} and cook until it has almost evaporated, about 3 minutes, scraping up the browned bits from the bottom.",
+"s": 180
+},
+{
+"t": "Braise",
+"x": "Add {3}, {4} and {5}, bring to a simmer and cover. Simmer until the fennel is tender, about 10 minutes. Lift the fennel out with a slotted spoon into a bowl.",
+"s": 600
+},
+{
+"t": "Radicchio",
+"x": "Add {6} to the Dutch oven and cook over medium heat, stirring often, until softened, about 5 minutes. Pile it on top of the fennel, season with salt and pepper and serve.",
+"s": 300
+}
+],
+"notes": "Made without wine: the book uses \u00bd cup white wine in step 2. Homemade chicken stock: p. 482.",
+"nut": {
+"kcal": 134.49,
+"prot": 4.365,
+"fat": 7.493,
+"sfa": 1.157,
+"mufa": 5.134,
+"pufa": 1.05,
+"n3": 0.133,
+"n6": 0.922,
+"chol": 1.5,
+"carb": 15.651,
+"fib": 4.692,
+"sug": 9.433,
+"na": 630.385,
+"k": 891.122,
+"ca": 112.743,
+"fe": 2.406,
+"mg": 62.492,
+"p": 127.65,
+"zn": 0.57,
+"vA": 289.755,
+"vC": 29.955,
+"vD": 0.0,
+"vE": 2.647,
+"vK": 317.77,
+"b1": 0.068,
+"b2": 0.178,
+"b3": 2.007,
+"b6": 0.191,
+"fol": 132.255,
+"b12": 0.075
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "slow-cooked-cherry-tomatoes",
+"title": "Slow-Cooked Cherry Tomatoes",
+"cat": "sides",
+"serves": 6,
+"yu": "servings",
+"active": 10,
+"total": 60,
+"icon": "leaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 345,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "heirloom cherry tomatoes",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "head of garlic, top \u00bd inch trimmed",
+"q": 0.5,
+"u": "",
+"g": 25,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sprigs of fresh rosemary",
+"q": 2,
+"u": "",
+"g": 2,
+"k": "rosemary",
+"f": []
+},
+{
+"n": "avocado oil",
+"q": 0.5,
+"u": "cup",
+"g": 109,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "coriander seeds",
+"q": 0.75,
+"u": "tsp",
+"g": 1.4,
+"k": "coriander",
+"f": []
+},
+{
+"n": "sugar",
+"q": 0.5,
+"u": "tsp",
+"g": 2,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "kosher salt",
+"q": 0.75,
+"u": "tsp",
+"g": 2.3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "red wine vinegar",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "vinegar",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Roast",
+"x": "Heat the oven to 350\u00b0F with a rack in the middle. Toss {0}, {1}, {2}, {3}, {4}, {5} and {6} in a baking dish. Turn the garlic cut side down and roast until the tomatoes are browned and very tender, about 50 minutes, tossing 2 or 3 times.",
+"s": 3000
+},
+{
+"t": "Cool",
+"x": "Take the dish out of the oven and let it cool slightly.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Stir in {7} and serve.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 190.099,
+"prot": 1.328,
+"fat": 18.475,
+"sfa": 2.157,
+"mufa": 12.896,
+"pufa": 2.561,
+"n3": 0.183,
+"n6": 2.378,
+"chol": 0.0,
+"carb": 6.332,
+"fib": 1.592,
+"sug": 3.322,
+"na": 155.319,
+"k": 291.504,
+"ca": 21.831,
+"fe": 0.45,
+"mg": 14.685,
+"p": 34.949,
+"zn": 0.256,
+"vA": 48.09,
+"vC": 16.953,
+"vD": 0.0,
+"vE": 3.159,
+"vK": 9.024,
+"b1": 0.054,
+"b2": 0.028,
+"b3": 0.717,
+"b6": 0.143,
+"fol": 17.488,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
 ]
 },
 {

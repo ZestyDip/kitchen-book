@@ -987,6 +987,14 @@
 "g": 500,
 "usd": 4.98
 },
+"malloreddus_home": {
+"n": "Malloreddus (p. 212)",
+"a": "Make ahead",
+"p": "674 g batch",
+"g": 674,
+"usd": 3.29,
+"fixed": 1
+},
 "maple_syrup": {
 "n": "pure maple syrup",
 "a": "Canned & jarred",
@@ -1393,6 +1401,13 @@
 "p": "16 oz bag",
 "g": 454,
 "usd": 3.44
+},
+"radicchio": {
+"n": "radicchio",
+"a": "Produce",
+"p": "1 head",
+"g": 200,
+"usd": 2.48
 },
 "ragu_home": {
 "n": "Rag\u00f9 Napoletano (p. 206)",
