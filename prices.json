@@ -1922,6 +1922,20 @@
 "g": 227,
 "usd": 2.98
 },
+"prune_juice": {
+"n": "prune juice",
+"a": "Drinks & juice",
+"p": "32 fl oz",
+"g": 946,
+"usd": 3.98
+},
+"prunes": {
+"n": "prunes",
+"a": "Nuts, seeds & dried fruit",
+"p": "8 oz",
+"g": 227,
+"usd": 3.48
+},
 "pumpkin": {
 "n": "canned pumpkin",
 "a": "Canned & jarred",
@@ -2211,6 +2225,13 @@
 "p": "2 oz",
 "g": 57,
 "usd": 3.98
+},
+"short_ribs": {
+"n": "bone-in beef short ribs",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 8.98
 },
 "shrimp": {
 "n": "large shrimp, peeled and deveined (frozen)",

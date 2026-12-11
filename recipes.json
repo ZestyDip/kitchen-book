@@ -50097,6 +50097,839 @@
 ]
 },
 {
+"id": "pizza-di-scarola",
+"title": "Pizza di Scarola",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 40,
+"total": 240,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 210,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "sachet of active dry yeast (dough)",
+"q": 1,
+"u": "",
+"g": 7,
+"k": "yeast",
+"f": []
+},
+{
+"n": "lukewarm water (90\u00b0F) (dough)",
+"q": 15.8,
+"u": "oz",
+"g": 448,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "sugar (dough)",
+"q": 1,
+"u": "tbsp",
+"g": 12.5,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "all-purpose flour, plus more as needed (dough)",
+"q": 28.2,
+"u": "oz",
+"g": 800,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "extra-virgin olive oil (dough)",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "fine sea salt (dough)",
+"q": 0.33,
+"u": "oz",
+"g": 9,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil, plus more as needed (filling)",
+"q": 5,
+"u": "tbsp",
+"g": 68,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, minced (filling)",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "anchovies in olive oil, drained and chopped (filling)",
+"q": 3,
+"u": "",
+"g": 12,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "red pepper flakes, to taste (filling)",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "large head of escarole, rinsed well and chopped (filling)",
+"q": 1,
+"u": "",
+"g": 500,
+"k": "escarole",
+"f": []
+},
+{
+"n": "pitted black olives (filling)",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "black_olives",
+"f": []
+},
+{
+"n": "capers, rinsed if packed in salt or drained if packed in brine (filling)",
+"q": 2,
+"u": "tbsp",
+"g": 18,
+"k": "capers",
+"f": []
+},
+{
+"n": "salt, to taste (filling)",
+"q": null,
+"u": "",
+"g": 2,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Proof",
+"x": "Stir {0}, {1} and {2} gently in a large bowl and let sit until foamy, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Dough",
+"x": "Add {3} and work it until it just comes together as a dough.",
+"s": 0
+},
+{
+"t": "Knead",
+"x": "Add {4} and {5} and knead until smooth and elastic.",
+"s": 0
+},
+{
+"t": "Rise",
+"x": "Shape into a round, put in a clean bowl and cover with plastic wrap. Let rise at room temperature until almost doubled, about 3 hours.",
+"s": 10800
+},
+{
+"t": "Filling",
+"x": "Warm {6} in a large skillet over medium-low heat. Add {7} and {8}, season with {9} and cook 2 minutes.",
+"s": 120
+},
+{
+"t": "Escarole",
+"x": "Add {10}, cover and cook until wilted, about 15 minutes.",
+"s": 900
+},
+{
+"t": "Finish the filling",
+"x": "Add {11} and {12}, season lightly with salt and cook 5 minutes more. Take off the heat and let cool.",
+"s": 300
+},
+{
+"t": "Roll",
+"x": "Heat the oven to 430\u00b0F. Divide the dough on a flour-dusted surface into 2 pieces, one bigger than the other. Roll the bigger piece into a \u00bc-inch-thick, 10-inch round.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Oil a 9-inch pie plate and lay the 10-inch round in it. Add the filling, roll out the other piece and lay it on top. Fold the bottom crust over the top and press to seal. Brush the top with olive oil.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake until golden brown, about 30 minutes. Serve warm or at room temperature.",
+"s": 1800
+}
+],
+"notes": "",
+"nut": {
+"kcal": 679.137,
+"prot": 17.43,
+"fat": 19.612,
+"sfa": 2.747,
+"mufa": 13.135,
+"pufa": 2.558,
+"n3": 0.32,
+"n6": 2.272,
+"chol": 1.7,
+"carb": 108.1,
+"fib": 6.261,
+"sug": 2.861,
+"na": 1105.439,
+"k": 639.818,
+"ca": 116.404,
+"fe": 8.721,
+"mg": 99.72,
+"p": 199.081,
+"zn": 1.514,
+"vA": 395.351,
+"vC": 23.684,
+"vD": 0.034,
+"vE": 4.588,
+"vK": 413.618,
+"b1": 1.254,
+"b2": 0.873,
+"b3": 9.392,
+"b6": 0.254,
+"fol": 434.37,
+"b12": 0.018
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "short-ribs-cauliflower-tomatoes",
+"title": "Short Ribs with Braised Cauliflower & Stuffed Tomatoes",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 45,
+"total": 240,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 214,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "bone-in short ribs",
+"q": 3,
+"u": "lb",
+"g": 1361,
+"k": "short_ribs",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "onion, chopped",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "carrot, peeled and chopped",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "carrot",
+"f": []
+},
+{
+"n": "celery stalks, chopped",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "celery",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "tomato paste",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "Ras el Hanout (see page 505)",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "ras_el_hanout",
+"f": []
+},
+{
+"n": "fresh thyme",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "thyme",
+"f": []
+},
+{
+"n": "beef stock (in place of the wine)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "prune juice",
+"q": 2,
+"u": "cup",
+"g": 512,
+"k": "prune_juice",
+"f": [
+"fodmap",
+"liq"
+]
+},
+{
+"n": "beef stock (see page 484)",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "prunes",
+"q": 1,
+"u": "cup",
+"g": 174,
+"k": "prunes",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red wine vinegar",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh cilantro, chopped, for garnish",
+"q": null,
+"u": "",
+"g": 4,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "sesame seeds, toasted, for garnish",
+"q": null,
+"u": "",
+"g": 5,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "Braised Cauliflower (see page 378), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "Couscous-Stuffed Tomatoes (see page 65), for serving",
+"q": null,
+"u": "",
+"g": 0,
+"k": "water",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Sear",
+"x": "Heat the oven to 300\u00b0F. Warm {0} in a Dutch oven over medium-high heat. Season {1} with salt and pepper and sear 1 minute per side. Set aside.",
+"s": 0
+},
+{
+"t": "Vegetables",
+"x": "Lower the heat to medium, add {3}, {4} and {5} and cook, stirring occasionally, until soft, about 5 minutes. Add {6}, {7}, {8} and {9} and cook, stirring constantly, 1 minute.",
+"s": 360
+},
+{
+"t": "Deglaze",
+"x": "Add {10} and cook about 3 minutes, scraping up the browned bits.",
+"s": 180
+},
+{
+"t": "Braise",
+"x": "Add {11}, {12}, {13} and {14} and bring to a boil. Return the short ribs, cover and braise in the oven until very tender, 3\u20134 hours.",
+"s": 12600
+},
+{
+"t": "Blend the sauce",
+"x": "Take out the short ribs, the bay leaf and half the prunes and set aside. Blitz what's left in the pot in a food processor until smooth.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Return the sauce to the pot with the reserved prunes and short ribs and stir in {15}. Bring to a simmer, taste and adjust the seasoning.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Garnish with {16} and {17} and serve with {18} and {19}.",
+"s": 0
+}
+],
+"notes": "Made without wine: the book uses \u00bd cup red wine in step 3. Ras el Hanout: p. 505. Homemade beef stock: p. 484. Braised Cauliflower (p. 378) and Couscous-Stuffed Tomatoes (p. 65) aren't in the app yet.",
+"nut": {
+"kcal": 729.592,
+"prot": 41.709,
+"fat": 38.751,
+"sfa": 13.47,
+"mufa": 18.609,
+"pufa": 2.353,
+"n3": 0.179,
+"n6": 2.075,
+"chol": 140.0,
+"carb": 56.582,
+"fib": 3.973,
+"sug": 40.649,
+"na": 1086.522,
+"k": 1374.304,
+"ca": 104.38,
+"fe": 6.009,
+"mg": 75.968,
+"p": 453.194,
+"zn": 10.044,
+"vA": 139.81,
+"vC": 8.358,
+"vD": 0.2,
+"vE": 1.873,
+"vK": 20.68,
+"b1": 0.261,
+"b2": 0.478,
+"b3": 9.446,
+"b6": 0.864,
+"fol": 37.655,
+"b12": 4.95
+},
+"photo": null,
+"cz": [
+"north-african"
+]
+},
+{
+"id": "stuffed-zucchini",
+"title": "Stuffed Zucchini",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 25,
+"total": 45,
+"icon": "bake",
+"src": "The Encyclopedia of Mediterranean",
+"page": 215,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "zucchini, trimmed and halved, seeds scooped out with a spoon",
+"q": 4,
+"u": "",
+"g": 800,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "ground lamb",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "ground_lamb",
+"f": [
+"meat"
+]
+},
+{
+"n": "shallots, minced",
+"q": 4,
+"u": "",
+"g": 160,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Ras el Hanout (see page 505)",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "ras_el_hanout",
+"f": []
+},
+{
+"n": "chicken stock (see page 482)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "couscous",
+"q": 0.5,
+"u": "cup",
+"g": 90,
+"k": "couscous",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "dried apricots, chopped",
+"q": 0.5,
+"u": "cup",
+"g": 65,
+"k": "dried_apricots",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "pine nuts, toasted and chopped",
+"q": 3,
+"u": "tbsp",
+"g": 25,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Roast the zucchini",
+"x": "Heat the oven to 400\u00b0F. Lay {0} cut side down on a baking sheet, brush with 1 tablespoon of {1} and season with salt and pepper. Roast until the skins start to wrinkle, about 7 minutes. Set aside and leave the oven on.",
+"s": 420
+},
+{
+"t": "Lamb",
+"x": "Warm 1 tablespoon of the oil in a medium saucepan over medium-high heat. Add {3}, season with salt and pepper and cook, breaking it up, until browned, about 5 minutes. Lift out with a slotted spoon.",
+"s": 300
+},
+{
+"t": "Shallots",
+"x": "Drain the fat, add the rest of the oil and {4} and cook, stirring occasionally, until translucent, about 3 minutes. Add {5} and {6} and cook, stirring constantly, 1 minute.",
+"s": 240
+},
+{
+"t": "Couscous",
+"x": "Add {7}, {8} and {9} and bring to a boil. Take off the heat, cover and let stand 5 minutes.",
+"s": 300
+},
+{
+"t": "Filling",
+"x": "Fluff with a fork, stir in {10}, {11} and the lamb, and season with salt and pepper.",
+"s": 0
+},
+{
+"t": "Stuff and bake",
+"x": "Turn the zucchini over and fill the cavities. Roast until warmed through, about 5 minutes. Let cool slightly before eating.",
+"s": 300
+}
+],
+"notes": "Ras el Hanout: p. 505. Homemade chicken stock: p. 482.",
+"nut": {
+"kcal": 430.805,
+"prot": 20.002,
+"fat": 21.537,
+"sfa": 4.474,
+"mufa": 11.088,
+"pufa": 4.128,
+"n3": 0.277,
+"n6": 3.775,
+"chol": 39.19,
+"carb": 43.021,
+"fib": 5.997,
+"sug": 17.883,
+"na": 448.35,
+"k": 1187.582,
+"ca": 83.44,
+"fe": 4.303,
+"mg": 96.04,
+"p": 324.575,
+"zn": 3.93,
+"vA": 84.733,
+"vC": 42.953,
+"vD": 0.057,
+"vE": 3.207,
+"vK": 54.459,
+"b1": 0.436,
+"b2": 0.469,
+"b3": 7.17,
+"b6": 0.664,
+"fol": 134.955,
+"b12": 1.449
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "focaccia-dough-24-hour",
+"title": "24-Hour Focaccia Dough",
+"cat": "entrees",
+"serves": 8,
+"yu": "servings",
+"active": 30,
+"total": 1440,
+"icon": "loaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 216,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "instant yeast (scant), or 1 tsp (scant) active dry yeast",
+"q": 0.75,
+"u": "tsp",
+"g": 2.4,
+"k": "instant_yeast",
+"f": []
+},
+{
+"n": "bread flour or \"00\" flour, plus more as needed",
+"q": 21.1,
+"u": "oz",
+"g": 598,
+"k": "bread_flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "water",
+"q": 13,
+"u": "oz",
+"g": 369,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "fine sea salt",
+"q": 2.5,
+"u": "tsp",
+"g": 15,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Proof (active dry only)",
+"x": "If using active dry yeast, warm 3\u00bd tablespoons of {2} to about 105\u00b0F, stir in the yeast and let sit until foamy. Instant yeast doesn't need proofing.",
+"s": 0
+},
+{
+"t": "Dough",
+"x": "Combine {1}, the yeast and the water in a large bowl and work until it just comes together. Knead on a flour-dusted surface until compact, smooth and elastic.",
+"s": 0
+},
+{
+"t": "Salt and oil",
+"x": "Add {3} and knead until developed, elastic and stretchy, about 5 minutes. Add {4} and knead until absorbed. Shape into a ball, put it in an airtight container at least three times its size, cover and refrigerate 24 hours.",
+"s": 300
+},
+{
+"t": "Warm up",
+"x": "Take the dough out and let it come to room temperature before making focaccia.",
+"s": 0
+}
+],
+"notes": "Makes dough for 1 large focaccia.",
+"nut": {
+"kcal": 302.9,
+"prot": 7.82,
+"fat": 4.145,
+"sfa": 0.588,
+"mufa": 2.544,
+"pufa": 0.653,
+"n3": 0.041,
+"n6": 0.63,
+"chol": 0.0,
+"carb": 57.158,
+"fib": 2.099,
+"sug": 0.202,
+"na": 728.428,
+"k": 83.031,
+"ca": 11.786,
+"fe": 3.47,
+"mg": 16.626,
+"p": 82.641,
+"zn": 0.549,
+"vA": 0.0,
+"vC": 0.001,
+"vD": 0.0,
+"vE": 0.531,
+"vK": 2.249,
+"b1": 0.623,
+"b2": 0.378,
+"b3": 4.531,
+"b6": 0.034,
+"fol": 143.812,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
 "id": "octopus-salad",
 "title": "Octopus Salad",
 "cat": "sides",
