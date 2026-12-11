@@ -41015,6 +41015,948 @@
 ]
 },
 {
+"id": "chocolate-glaze",
+"title": "Chocolate Glaze",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (2 tbsp)",
+"active": 10,
+"total": 25,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 492,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "unsweetened coconut milk, stirred well",
+"q": 6,
+"u": "tbsp",
+"g": 90,
+"k": "coconut_milk",
+"f": [
+"liq"
+]
+},
+{
+"n": "light corn syrup",
+"q": 2,
+"u": "tsp",
+"g": 14,
+"k": "corn_syrup",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "dark chocolate, finely chopped",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "dark_chocolate",
+"f": [
+"nut",
+"legume"
+]
+}
+],
+"steps": [
+{
+"t": "Simmer",
+"x": "Bring {0} and {1} to a simmer in a small saucepan over medium heat, stirring until combined.",
+"s": 0
+},
+{
+"t": "Melt",
+"x": "Take the pan off the heat and add {2}. Let stand 1 minute, then stir until the chocolate melts and the glaze is smooth.",
+"s": 60
+},
+{
+"t": "Thicken",
+"x": "Let stand, stirring occasionally, until slightly thickened but still pourable.",
+"s": 900
+}
+],
+"notes": "Makes about 1 cup.",
+"nut": {
+"kcal": 111.809,
+"prot": 3.366,
+"fat": 9.623,
+"sfa": 3.609,
+"mufa": 3.675,
+"pufa": 1.774,
+"n3": 0.011,
+"n6": 1.76,
+"chol": 0.0,
+"carb": 4.907,
+"fib": 0.71,
+"sug": 3.235,
+"na": 66.366,
+"k": 104.336,
+"ca": 9.051,
+"fe": 0.619,
+"mg": 28.94,
+"p": 58.189,
+"zn": 0.478,
+"vA": 0.0,
+"vC": 0.121,
+"vD": 0.0,
+"vE": 1.302,
+"vK": 0.054,
+"b1": 0.014,
+"b2": 0.016,
+"b3": 1.92,
+"b6": 0.066,
+"fol": 13.899,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "pisto",
+"title": "Pisto",
+"cat": "appendix",
+"serves": 12,
+"yu": "tsp",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 492,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "cinnamon",
+"q": 4,
+"u": "tsp",
+"g": 10,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "coriander",
+"q": 2,
+"u": "tsp",
+"g": 4,
+"k": "coriander",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 2,
+"u": "tsp",
+"g": 5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "freshly grated nutmeg",
+"q": 2,
+"u": "tsp",
+"g": 4.4,
+"k": "nutmeg",
+"f": []
+},
+{
+"n": "ground cloves",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "cloves",
+"f": []
+},
+{
+"n": "ground star anise",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "star_anise_ground",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Stir {0}, {1}, {2}, {3}, {4} and {5} together in a bowl. Use right away or store airtight.",
+"s": 0
+}
+],
+"notes": "Makes about \u00bc cup.",
+"nut": {
+"kcal": 6.685,
+"prot": 0.153,
+"fat": 0.239,
+"sfa": 0.114,
+"mufa": 0.065,
+"pufa": 0.018,
+"n3": 0.001,
+"n6": 0.017,
+"chol": 0.0,
+"carb": 1.479,
+"fib": 0.865,
+"sug": 0.038,
+"na": 0.812,
+"k": 16.695,
+"ca": 15.122,
+"fe": 0.202,
+"mg": 3.465,
+"p": 3.563,
+"zn": 0.049,
+"vA": 0.282,
+"vC": 0.116,
+"vD": 0.0,
+"vE": 0.04,
+"vK": 1.206,
+"b1": 0.003,
+"b2": 0.003,
+"b3": 0.031,
+"b6": 0.004,
+"fol": 0.446,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "pistachio-gremolata",
+"title": "Pistachio Gremolata",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (\u00bc cup)",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 493,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "fresh mint leaves",
+"q": 1.5,
+"u": "cup",
+"g": 36,
+"k": "mint",
+"f": []
+},
+{
+"n": "shelled, roasted and salted pistachios",
+"q": 0.5,
+"u": "cup",
+"g": 62,
+"k": "pistachios",
+"f": [
+"nut"
+]
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "lemon zest",
+"q": 2,
+"u": "tsp",
+"g": 4,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "kosher salt",
+"q": 0.25,
+"u": "tsp",
+"g": 0.8,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Pulse",
+"x": "Pulse {0}, {1}, {2}, {3}, {4} and {5} in a food processor until combined and coarsely chopped.",
+"s": 0
+},
+{
+"t": "Oil",
+"x": "Add {6} in a slow stream and pulse just until combined. Don't overprocess; it should keep some texture.",
+"s": 0
+}
+],
+"notes": "Makes about 2 cups.",
+"nut": {
+"kcal": 78.103,
+"prot": 1.849,
+"fat": 7.281,
+"sfa": 0.771,
+"mufa": 4.915,
+"pufa": 1.328,
+"n3": 0.041,
+"n6": 1.29,
+"chol": 0.0,
+"carb": 2.382,
+"fib": 1.311,
+"sug": 0.361,
+"na": 40.401,
+"k": 81.978,
+"ca": 31.58,
+"fe": 0.862,
+"mg": 24.107,
+"p": 41.284,
+"zn": 0.3,
+"vA": 9.16,
+"vC": 1.025,
+"vD": 0.0,
+"vE": 2.472,
+"vK": 2.161,
+"b1": 0.022,
+"b2": 0.098,
+"b3": 0.328,
+"b6": 0.028,
+"fol": 8.27,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "spicy-honey-mayonnaise",
+"title": "Spicy Honey Mayonnaise",
+"cat": "appendix",
+"serves": 4,
+"yu": "servings (2 tbsp)",
+"active": 5,
+"total": 15,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 493,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "mayonnaise",
+"q": 0.5,
+"u": "cup",
+"g": 110,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "honey",
+"q": 2,
+"u": "tbsp",
+"g": 42,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "sriracha",
+"q": 1,
+"u": "tbsp",
+"g": 17,
+"k": "sriracha",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Stir {0}, {1} and {2} together in a small bowl until fully combined.",
+"s": 0
+},
+{
+"t": "Chill",
+"x": "Refrigerate 10 minutes before serving.",
+"s": 600
+}
+],
+"notes": "Makes about \u00bd cup.",
+"nut": {
+"kcal": 220.153,
+"prot": 0.345,
+"fat": 20.642,
+"sfa": 3.221,
+"mufa": 5.144,
+"pufa": 11.476,
+"n3": 1.322,
+"n6": 10.182,
+"chol": 11.55,
+"carb": 9.093,
+"fib": 0.14,
+"sug": 8.96,
+"na": 175.172,
+"k": 21.5,
+"ca": 3.34,
+"fe": 0.11,
+"mg": 1.123,
+"p": 7.3,
+"zn": 0.062,
+"vA": 7.795,
+"vC": 5.11,
+"vD": 0.055,
+"vE": 1.06,
+"vK": 45.611,
+"b1": 0.004,
+"b2": 0.013,
+"b3": 0.068,
+"b6": 0.042,
+"fol": 2.732,
+"b12": 0.033
+},
+"photo": null,
+"cz": [
+"american"
+]
+},
+{
+"id": "tahini-mayonnaise",
+"title": "Tahini Mayonnaise",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (2 tbsp)",
+"active": 10,
+"total": 10,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 494,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "egg yolks",
+"q": 2,
+"u": "",
+"g": 34,
+"k": "egg_yolk",
+"f": [
+"egg"
+]
+},
+{
+"n": "tahini paste",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "tahini",
+"f": [
+"sesame"
+]
+},
+{
+"n": "fresh lemon juice",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "water",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Blend",
+"x": "Blend {0}, {1}, {2}, {3} and {4} in a food processor until combined.",
+"s": 0
+},
+{
+"t": "Emulsify",
+"x": "With the processor running, add {5} in a slow stream. Keep going until the mayonnaise is very thick and velvety; a tight emulsion is what makes the flavors come through.",
+"s": 0
+},
+{
+"t": "Store",
+"x": "Use right away or refrigerate; it keeps a few days.",
+"s": 0
+}
+],
+"notes": "Makes about 1 cup.",
+"nut": {
+"kcal": 178.887,
+"prot": 1.97,
+"fat": 18.675,
+"sfa": 2.836,
+"mufa": 11.875,
+"pufa": 3.367,
+"n3": 0.15,
+"n6": 3.213,
+"chol": 46.112,
+"carb": 2.131,
+"fib": 0.714,
+"sug": 0.204,
+"na": 156.334,
+"k": 41.641,
+"ca": 37.995,
+"fe": 0.867,
+"mg": 7.679,
+"p": 71.925,
+"zn": 0.446,
+"vA": 16.474,
+"vC": 2.177,
+"vD": 0.23,
+"vE": 2.082,
+"vK": 8.13,
+"b1": 0.1,
+"b2": 0.059,
+"b3": 0.415,
+"b6": 0.029,
+"fol": 14.68,
+"b12": 0.083
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "passion-fruit-emulsion",
+"title": "Passion Fruit Emulsion",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (2 tbsp)",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 494,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "shallot, chopped",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "passion fruit puree",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "passion_fruit",
+"f": []
+},
+{
+"n": "canola oil",
+"q": 1,
+"u": "cup",
+"g": 218,
+"k": "canola_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Puree",
+"x": "Blend {0} and {1} on medium until smooth.",
+"s": 0
+},
+{
+"t": "Emulsify",
+"x": "Turn the blender to low and slowly drizzle in {2} until emulsified. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about 1 cup.",
+"nut": {
+"kcal": 258.59,
+"prot": 0.407,
+"fat": 27.291,
+"sfa": 3.168,
+"mufa": 19.245,
+"pufa": 3.69,
+"n3": 0.276,
+"n6": 3.414,
+"chol": 0.0,
+"carb": 4.38,
+"fib": 0.88,
+"sug": 3.215,
+"na": 0.6,
+"k": 71.0,
+"ca": 13.85,
+"fe": 0.09,
+"mg": 4.05,
+"p": 7.2,
+"zn": 0.041,
+"vA": 6.3,
+"vC": 16.36,
+"vD": 0.0,
+"vE": 3.871,
+"vK": 0.04,
+"b1": 0.03,
+"b2": 0.013,
+"b3": 0.094,
+"b6": 0.036,
+"fol": 10.7,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"french"
+]
+},
+{
+"id": "meyer-lemon-marmalade",
+"title": "Meyer Lemon Marmalade",
+"cat": "appendix",
+"serves": 16,
+"yu": "servings (2 tbsp)",
+"active": 45,
+"total": 120,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 495,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "Meyer lemons",
+"q": 5,
+"u": "",
+"g": 500,
+"k": "meyer_lemon",
+"f": []
+},
+{
+"n": "Fresno chile peppers, stems and seeds removed, diced",
+"q": 2,
+"u": "",
+"g": 30,
+"k": "fresno_chile",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "water",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "white vinegar",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "white_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "sugar",
+"q": 2,
+"u": "cup",
+"g": 400,
+"k": "sugar",
+"f": [
+"sugar"
+]
+}
+],
+"steps": [
+{
+"t": "Chop",
+"x": "Cut {0}, rind and all, into \u00bd-inch chunks.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Put the lemons, {1}, {2}, {3}, {4}, {5}, {6} and {7} in a saucepan and bring to a boil over high heat. Lower to medium-high and simmer, stirring occasionally, until everything has softened, about 45 minutes.",
+"s": 2700
+},
+{
+"t": "Boil",
+"x": "Raise the heat back to high and cook until it reaches 220\u00b0F.",
+"s": 0
+},
+{
+"t": "Cool",
+"x": "Take off the heat and let cool completely. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about 2 cups.",
+"nut": {
+"kcal": 116.16,
+"prot": 0.374,
+"fat": 0.053,
+"sfa": 0.011,
+"mufa": 0.008,
+"pufa": 0.016,
+"n3": 0.004,
+"n6": 0.012,
+"chol": 0.0,
+"carb": 29.155,
+"fib": 0.855,
+"sug": 28.029,
+"na": 218.776,
+"k": 66.975,
+"ca": 16.004,
+"fe": 0.081,
+"mg": 3.995,
+"p": 6.837,
+"zn": 0.037,
+"vA": 4.489,
+"vC": 19.089,
+"vD": 0.0,
+"vE": 0.126,
+"vK": 0.595,
+"b1": 0.031,
+"b2": 0.02,
+"b3": 0.119,
+"b6": 0.036,
+"fol": 9.928,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"american"
+]
+},
+{
+"id": "tahini-yogurt-sauce",
+"title": "Tahini & Yogurt Sauce",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings (2 tbsp)",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "The Encyclopedia of Mediterranean",
+"page": 495,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "full-fat Greek yogurt",
+"q": 0.75,
+"u": "cup",
+"g": 180,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "tahini paste",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "tahini",
+"f": [
+"sesame"
+]
+},
+{
+"n": "juice of 1 lemon",
+"q": 1,
+"u": "",
+"g": 45,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+},
+{
+"n": "black sesame seeds",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "black_sesame",
+"f": [
+"sesame"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Whisk",
+"x": "Whisk {0}, {1}, {2}, {3} and {4} in a small bowl.",
+"s": 0
+},
+{
+"t": "Finish",
+"x": "Season with salt and pepper, add {6} and {7}, and whisk until combined. Use right away or refrigerate.",
+"s": 0
+}
+],
+"notes": "Makes about 1 cup.",
+"nut": {
+"kcal": 68.319,
+"prot": 2.928,
+"fat": 5.495,
+"sfa": 1.146,
+"mufa": 2.493,
+"pufa": 1.343,
+"n3": 0.038,
+"n6": 1.311,
+"chol": 2.925,
+"carb": 2.525,
+"fib": 0.519,
+"sug": 1.069,
+"na": 61.124,
+"k": 62.075,
+"ca": 51.671,
+"fe": 0.604,
+"mg": 10.876,
+"p": 66.549,
+"zn": 0.386,
+"vA": 6.099,
+"vC": 2.303,
+"vD": 0.0,
+"vE": 0.277,
+"vK": 1.063,
+"b1": 0.062,
+"b2": 0.085,
+"b3": 0.313,
+"b6": 0.036,
+"fol": 7.04,
+"b12": 0.169
+},
+"photo": null,
+"cz": [
+"middle-eastern"
+]
+},
+{
 "id": "chermoula-sea-bass",
 "title": "Chermoula Sea Bass",
 "cat": "entrees",

@@ -656,6 +656,13 @@
 "g": 340,
 "usd": 1.08
 },
+"corn_syrup": {
+"n": "light corn syrup",
+"a": "Baking",
+"p": "16 oz",
+"g": 473,
+"usd": 3.48
+},
 "cornbread_stuffing": {
 "n": "cornbread stuffing mix",
 "a": "Bakery",
@@ -755,6 +762,13 @@
 "p": "1.75 oz",
 "g": 50,
 "usd": 1.98
+},
+"dark_chocolate": {
+"n": "dark chocolate bar",
+"a": "Baking",
+"p": "4 oz",
+"g": 113,
+"usd": 2.98
 },
 "dates": {
 "n": "pitted dates",
@@ -890,6 +904,13 @@
 "g": 718.5,
 "usd": 5.92,
 "fixed": 1
+},
+"fresno_chile": {
+"n": "Fresno chiles",
+"a": "Produce",
+"p": "each",
+"g": 15,
+"usd": 0.25
 },
 "gaeta_olives": {
 "n": "Gaeta olives",
@@ -1273,6 +1294,13 @@
 "g": 737,
 "usd": 6.98
 },
+"meyer_lemon": {
+"n": "Meyer lemons",
+"a": "Produce",
+"p": "each",
+"g": 100,
+"usd": 0.98
+},
 "milk": {
 "n": "milk",
 "a": "Dairy & eggs",
@@ -1461,6 +1489,13 @@
 "p": "24 oz jar",
 "g": 680,
 "usd": 2.98
+},
+"passion_fruit": {
+"n": "passion fruit puree (frozen)",
+"a": "Frozen",
+"p": "14 oz",
+"g": 400,
+"usd": 4.98
 },
 "pasta_short": {
 "n": "short pasta (penne, ditalini, etc.)",
@@ -2061,12 +2096,26 @@
 "g": 454,
 "usd": 6.98
 },
+"sriracha": {
+"n": "sriracha",
+"a": "Oils, vinegar & sauces",
+"p": "17 oz",
+"g": 482,
+"usd": 3.98
+},
 "star_anise": {
 "n": "star anise",
 "a": "Spices",
 "p": "0.5 oz",
 "g": 14,
 "usd": 3.98
+},
+"star_anise_ground": {
+"n": "ground star anise",
+"a": "Spices",
+"p": "1 oz",
+"g": 28,
+"usd": 4.98
 },
 "stirfry_veg": {
 "n": "frozen stir-fry vegetables",
