@@ -196,6 +196,7 @@ PRICES = {
  "short_ribs":    ("bone-in beef short ribs","Meat & seafood","1 lb",454,8.98),
  "prunes":        ("prunes","Nuts, seeds & dried fruit","8 oz",227,3.48),
  "prune_juice":   ("prune juice","Drinks & juice","32 fl oz",946,3.98),
+ "manchego":      ("Manchego cheese","Dairy & eggs","6 oz",170,6.98),
  "turkey":        ("ground turkey","Meat & seafood","1 lb",454,4.50),
  "bacon":         ("bacon","Meat & seafood","16 oz pack",454,5.48),
  "egg":           ("eggs","Dairy & eggs","dozen",600,2.60),

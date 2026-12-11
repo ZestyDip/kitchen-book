@@ -1401,6 +1401,13 @@
 "usd": 3.29,
 "fixed": 1
 },
+"manchego": {
+"n": "Manchego cheese",
+"a": "Dairy & eggs",
+"p": "6 oz",
+"g": 170,
+"usd": 6.98
+},
 "maple_syrup": {
 "n": "pure maple syrup",
 "a": "Canned & jarred",
