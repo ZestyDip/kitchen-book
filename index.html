@@ -232,7 +232,7 @@ body.dragging,body.dragging *{-webkit-user-select:none;user-select:none}.dragtip
  <div class="search"><input id="q" type="search" placeholder="Search dishes, ingredients or sources" autocomplete="off" aria-label="Search recipes"></div>
  <nav class="tabs" id="tabs" aria-label="Sections"></nav>
 </header>
-<main><div class="pickbar" id="srcbar" hidden><span id="srct"></span><button data-act="srcclear">Show all</button></div><div class="pickbar" id="pickbar" hidden><span id="pickt"></span><button data-act="pickcancel">Cancel</button></div><p class="hint" id="hint">Loading your recipes…</p><div class="grid" id="list"></div></main>
+<main><div class="pickbar" id="srcbar" hidden><span id="srct"></span><button data-act="srcclear">Show all</button></div><div class="pickbar" id="ingbar" hidden><span id="ingt"></span><button data-act="ingclear">Show all</button></div><div class="pickbar" id="pickbar" hidden><span id="pickt"></span><button data-act="pickcancel">Cancel</button></div><p class="hint" id="hint">Loading your recipes…</p><div class="grid" id="list"></div></main>
 
 <section class="sheet" id="plan" aria-label="Meal plan"></section>
 <section class="sheet" id="groc" aria-label="Grocery list"></section>
@@ -297,7 +297,7 @@ const czLabel=r=>(r.cz||[]).map(c=>CZ_NAME[c]).filter(Boolean).join(', ');
 const RANGES=[['cal','Calories','max',100,1200,50,' cal','kcal'],['pro','Protein','min',0,60,5,'g','prot'],['carb','Carbs','max',0,120,5,'g','carb'],['fat','Fat','max',0,60,5,'g','fat'],['fib','Fiber','min',0,20,1,'g','fib'],['cost','Price','max',1,10,0.25,'','cost']];
 
 let recipes=[],settings={avoid:{},custom:[],units:'us',plan:[],groc:[],prices:{}},PR={items:{},aisles:[]};
-let openEntry=null,cat='all',query='',fCz='',fSrc='',fDiets=new Set(),fR={},openId=null,serv=2,checked=new Set(),cookI=0,timers={},wake=null,actx=null;
+let openEntry=null,cat='all',query='',fCz='',fSrc='',fIng=[],fDiets=new Set(),fR={},openId=null,serv=2,checked=new Set(),cookI=0,timers={},wake=null,actx=null;
 RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);
 try{const s=JSON.parse(localStorage.getItem('kb-settings')||'null');if(s)settings=Object.assign(settings,s)}catch(e){}
 ['plan','groc','pantry'].forEach(k=>{if(!Array.isArray(settings[k]))settings[k]=[]});if(!settings.prices||typeof settings.prices!=='object')settings.prices={};
@@ -393,7 +393,7 @@ const cur=()=>view(recipes.find(x=>x.id===openId),openVar);
 const tkey=ix=>openId+':'+(openVar||'o')+':'+ix;
 
 /* list */
-function passes(v,terms){if(!czMatch(v,fCz))return null;if(fSrc&&(v.src||'Claude')!==fSrc)return null;const sn=srcName(v.src).toLowerCase();const h=hits(v);if(h.some(x=>x.a.mode==='hide'))return null;
+function passes(v,terms){if(!czMatch(v,fCz))return null;if(fSrc&&(v.src||'Claude')!==fSrc)return null;if(fIng.length&&!fIng.every(k=>v.ing.some(i=>!i.o&&(i.k===k||i.k===k+'_home'))))return null;const sn=srcName(v.src).toLowerCase();const h=hits(v);if(h.some(x=>x.a.mode==='hide'))return null;
  let sc=0;for(const t of terms){if(v.title.toLowerCase().includes(t)||sn.includes(t)||v.ing.some(i=>i.n.toLowerCase().includes(t)))sc++}
  if(terms.length&&!sc)return null;
  const ds=diets(v);if([...fDiets].some(d=>!ds.includes(d)))return null;
@@ -414,7 +414,7 @@ function renderList(){const {out,terms}=visible();
   <span class="meta">${src}${esc(mins(r.total||0))} · ${Math.round(n.kcal||0)} cal · ${Math.round(n.prot||0)}g protein${cost(r)!=null?' · '+money(cost(r)):''}</span>
   <span class="badges">${vl}${rare?`<span class="b warn">Rarely: ${esc(h.map(x=>x.a.name).join(', '))}</span>`:''}${show.map(d=>`<span class="b">${dName(d)}</span>`).join('')}</span></span></button>`}).join('')
  :`<div class="empty"><div class="ill">${ico('bowl')}</div>Nothing matches. Loosen a filter or the search.</div>`;
- const fc=(fCz?1:0)+(fSrc?1:0)+fDiets.size+RANGES.filter(r=>fR[r[0]]!==(r[2]==='max'?r[4]:r[3])).length;$('#fn').hidden=!fc;$('#fn').textContent=fc;
+ const fc=(fCz?1:0)+(fSrc?1:0)+fIng.length+fDiets.size+RANGES.filter(r=>fR[r[0]]!==(r[2]==='max'?r[4]:r[3])).length;$('#fn').hidden=!fc;$('#fn').textContent=fc;
  const ac=avoidItems().filter(a=>a.mode!=='off').length;$('#an').hidden=!ac;$('#an').textContent=ac}
 function renderTabs(){$('#tabs').innerHTML=CATS.map(([id,nm,ic])=>`<button class="tab" data-cat="${id}" aria-pressed="${cat===id}"><i style="background:var(--c-${id})">${ico(ic)}</i>${nm}</button>`).join('')}
 
@@ -474,9 +474,18 @@ function renderCook(){const r=cur();if(!r)return;const s=r.steps[cookI],m=serv/r
 
 /* filters + avoid */
 function renderFilters(){$('#fsheet').innerHTML=`<div class="bar"><button class="ib" data-act="sx" aria-label="Close">←</button><span class="t">Filters</span><button class="pill" data-act="freset">Reset</button></div>
- <div class="wrap">${czSection()}<div class="fs"><h3>Source</h3><div class="chips"><button class="chip" data-fsrc="" aria-pressed="${!fSrc}">All</button>${[...new Set(recipes.map(r=>r.src||'Claude'))].sort().map(x=>`<button class="chip" data-fsrc="${esc(x)}" aria-pressed="${fSrc===x}">${esc(srcName(x))}</button>`).join('')}</div></div><div class="fs"><h3>Diets</h3><div class="chips">${DIETS.map(([k,n])=>`<button class="chip" data-diet="${k}" aria-pressed="${fDiets.has(k)}">${n}</button>`).join('')}</div></div>
+ <div class="wrap"><div class="fs"><h3>Ingredients <span class="cnt">pick up to 2</span></h3><div id="ingsel"></div><div class="search" style="margin:10px 0"><input id="fq" type="search" placeholder="Search ingredients" autocomplete="off" aria-label="Search ingredients"></div><div id="inglist"></div></div>${czSection()}<div class="fs"><h3>Source</h3><div class="chips"><button class="chip" data-fsrc="" aria-pressed="${!fSrc}">All</button>${[...new Set(recipes.map(r=>r.src||'Claude'))].sort().map(x=>`<button class="chip" data-fsrc="${esc(x)}" aria-pressed="${fSrc===x}">${esc(srcName(x))}</button>`).join('')}</div></div><div class="fs"><h3>Diets</h3><div class="chips">${DIETS.map(([k,n])=>`<button class="chip" data-diet="${k}" aria-pressed="${fDiets.has(k)}">${n}</button>`).join('')}</div></div>
  <div class="fs"><h3>Per serving</h3>${RANGES.map(([k,n,mm,lo,hi,st,u])=>`<div class="rg"><label for="r-${k}">${mm==='max'?'Max':'Min'} ${n.toLowerCase()}</label><output id="o-${k}">${rLabel(k)}</output><input id="r-${k}" type="range" min="${lo}" max="${hi}" step="${st}" value="${fR[k]}" data-r="${k}"></div>`).join('')}</div>
- <button class="btn" data-act="sx" style="width:100%">Show recipes</button></div>`}
+ <button class="btn" data-act="sx" style="width:100%">Show recipes</button></div>`;renderIngPick();addClears()}
+const ING_MAX=2;
+function ingUniverse(){const c={};for(const r of recipes){const ks=new Set();const add=l=>(l||[]).forEach(i=>{if(i&&i.k&&!i.o)ks.add(i.k.replace(/_home$/,''))});add(r.ing);(r.vars||[]).forEach(v=>v&&add(v.ing));ks.forEach(k=>c[k]=(c[k]||0)+1)}
+ return Object.entries(c).filter(([k])=>PR.items[k]&&k!=='water').map(([k,n])=>({k,n,name:PR.items[k].n.replace(/\s*\(.*\)$/,'')})).sort((a,b)=>b.n-a.n||a.name.localeCompare(b.name))}
+function ingName(k){const it=PR.items[k]||PR.items[k+'_home'];return it?it.n.replace(/\s*\(.*\)$/,''):k}
+function renderIngPick(){const sel=$('#ingsel'),lst=$('#inglist');if(!sel||!lst)return;const q=(($('#fq')||{}).value||'').trim().toLowerCase();
+ sel.innerHTML=fIng.length?`<div class="chips">${fIng.map(k=>`<button class="chip" data-fingx="${esc(k)}" aria-pressed="true" aria-label="Remove ${esc(ingName(k))}">${esc(ingName(k))} ✕</button>`).join('')}</div>`:'';
+ const full=fIng.length>=ING_MAX;let u=ingUniverse().filter(x=>!fIng.includes(x.k));u=q?u.filter(x=>x.name.toLowerCase().includes(q)):u.slice(0,16);
+ lst.innerHTML=full?'<p class="meta">Two picked. Remove one to choose a different ingredient.</p>':u.length?`<div class="chips">${u.slice(0,60).map(x=>`<button class="chip" data-fing="${esc(x.k)}" aria-pressed="false">${esc(x.name)} <span class="cnt">${x.n}</span></button>`).join('')}</div>`:'<p class="meta">No ingredient matches that.</p>'}
+function renderIngbar(){const b=$('#ingbar');if(!b)return;b.hidden=!fIng.length;if(fIng.length)$('#ingt').textContent='With: '+fIng.map(ingName).join(' + ')}
 function czCount(f){return recipes.filter(r=>czMatch(r,f)).length}
 function czSection(){const reg=fCz?CZ_REGION[fCz]:'';const R=CUISINES.find(x=>x[0]===reg);
  const chip=(k,label,on)=>{const n=k?czCount(k):recipes.length;return `<button class="chip" data-cz="${k}" aria-pressed="${on}">${label}${n?` <span class="cnt">${n}</span>`:''}</button>`};
@@ -619,6 +628,8 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
  if(t.dataset.ing!==undefined){const i=+t.dataset.ing;checked.has(i)?checked.delete(i):checked.add(i);t.classList.toggle('done');return}
  if(t.dataset.tm!==undefined){toggleTimer(+t.dataset.tm);return}
  if(t.dataset.u){settings.units=t.dataset.u;saveSettings();renderRecipe();return}
+ if(t.dataset.fing){if(fIng.length<ING_MAX&&!fIng.includes(t.dataset.fing))fIng.push(t.dataset.fing);const q=$('#fq');if(q){q.value='';q.closest('.search').classList.remove('has')}renderIngPick();renderIngbar();renderList();return}
+ if(t.dataset.fingx){fIng=fIng.filter(k=>k!==t.dataset.fingx);renderIngPick();renderIngbar();renderList();return}
  if(t.dataset.fsrc!==undefined){fSrc=t.dataset.fsrc;renderFilters();renderList();renderSrcbar();return}
  if(t.dataset.srcgo!==undefined){fSrc=t.dataset.srcgo;query='';const si=$('#q');if(si)si.value='';cat='all';closeRecipe();setView('recipes');renderTabs();renderList();renderSrcbar();window.scrollTo(0,0);return}
  if(t.dataset.cz!==undefined){fCz=t.dataset.cz;renderFilters();renderList();return}
@@ -650,7 +661,8 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
  else if(a==='photo')$('#file').click();
  else if(a==='print'){try{window.print()}catch(e){toast('Printing is not available here')}}
  else if(a==='sx'){$('#fsheet').classList.remove('on');$('#asheet').classList.remove('on')}
- else if(a==='freset'){fDiets.clear();fCz='';fSrc='';renderSrcbar();RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);renderFilters();renderList()}
+ else if(a==='ingclear'){fIng=[];renderIngbar();renderList()}
+ else if(a==='freset'){fIng=[];renderIngbar();fDiets.clear();fCz='';fSrc='';renderSrcbar();RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);renderFilters();renderList()}
 });
 $('#bFilt').onclick=()=>{renderFilters();$('#fsheet').classList.add('on');$('#fsheet').scrollTop=0};
 $('#bAvoid').onclick=()=>{renderAvoid();$('#asheet').classList.add('on');$('#asheet').scrollTop=0};
@@ -665,6 +677,7 @@ document.addEventListener('submit',e=>{if(e.target.id==='panaddf'){e.preventDefa
  if(e.target.id==='gaddf'){e.preventDefault();const v=$('#gaddi').value.trim();if(!v)return;settings.groc.push({id:uid(),k:null,n:v,q:null,u:'',g:0,f:[],src:null});saveSettings();renderGroc();$('#gaddi').focus();return}
  if(e.target.id!=='addf')return;e.preventDefault();const v=$('#addi').value.trim();if(!v)return;
  if(!settings.custom.some(c=>c.name.toLowerCase()===v.toLowerCase()))settings.custom.push({id:'c'+Date.now().toString(36),name:v,mode:'hide'});saveSettings();renderAvoid();renderList()});
+document.addEventListener('input',e=>{if(e.target.id==='fq')renderIngPick()});
 let qt=null;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{query=e.target.value;renderList()},120)});
 function idb(){return new Promise((ok,no)=>{const r=indexedDB.open('kb',1);r.onupgradeneeded=()=>r.result.createObjectStore('photos');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
 async function idbAll(){const d=await idb();return new Promise(ok=>{const out={};const c=d.transaction('photos').objectStore('photos').openCursor();c.onsuccess=()=>{const cur=c.result;if(cur){out[cur.key]=cur.value;cur.continue()}else ok(out)};c.onerror=()=>ok(out)})}
