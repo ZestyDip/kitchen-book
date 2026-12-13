@@ -54217,5 +54217,186 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "krumkake",
+"title": "Krumkake (Traditional Norwegian Waffle Cookies)",
+"cat": "desserts",
+"serves": 30,
+"yu": "cookies",
+"active": 45,
+"total": 75,
+"icon": "bake",
+"src": "True North Kitchen",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "unsalted butter, melted and cooled",
+"q": 0.5,
+"u": "cup",
+"g": 113,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "granulated sugar",
+"q": 0.75,
+"u": "cup",
+"g": 150,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "large eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "vanilla extract",
+"q": 1,
+"u": "tsp",
+"g": 4.2,
+"k": "vanilla",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole milk",
+"q": 1,
+"u": "cup",
+"g": 244,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "water",
+"q": 3,
+"u": "tbsp",
+"g": 44,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "cornstarch",
+"q": 2,
+"u": "tbsp",
+"g": 16,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "all-purpose flour",
+"q": 1.5,
+"u": "cup",
+"g": 190,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Mix the dry ingredients",
+"x": "Whisk {6}, {7} and {8} together in a medium bowl and set aside.",
+"s": 0
+},
+{
+"t": "Beat the sugar and eggs",
+"x": "In a large bowl, whisk {1} and {2} until fully combined with no sugar lumps. Slowly whisk in {0} and {3}, and keep whisking until the mixture is smooth and cohesive.",
+"s": 0
+},
+{
+"t": "Make the batter",
+"x": "Whisk in {4} and {5}. Add the dry mixture and whisk until smooth with no lumps. Rest the batter for 30\u201345 minutes at room temperature.",
+"s": 2400
+},
+{
+"t": "Bake the cookies",
+"x": "Working with 1 tablespoon of batter at a time, bake each cookie in a krumkake iron, following the iron's instructions. Bake until nicely browned. Darker cookies are crisper and taste better. It can take a few tries to learn your iron.",
+"s": 0
+},
+{
+"t": "Roll",
+"x": "Lift the hot cookie onto a clean kitchen towel. While it is still hot, roll it around the cone form, using the towel to start the roll if it is too hot for your fingers. Set it seam side down on the towel while the next cookie bakes.",
+"s": 0
+},
+{
+"t": "Cool",
+"x": "Slide the cone form out and move the krumkake to a wire rack. Cool completely, then repeat with the remaining batter.",
+"s": 0
+},
+{
+"t": "Store",
+"x": "Store the cooled cookies in a cookie tin or sealed glass container lined with paper towels. If filling them, fill just before serving.",
+"s": 0
+}
+],
+"notes": "Equipment: krumkake iron and cone form.",
+"nut": {
+"kcal": 81.574,
+"prot": 1.362,
+"fat": 3.699,
+"sfa": 2.202,
+"mufa": 0.986,
+"pufa": 0.218,
+"n3": 0.022,
+"n6": 0.19,
+"chol": 21.312,
+"carb": 10.753,
+"fib": 0.176,
+"sug": 5.461,
+"na": 28.261,
+"k": 23.344,
+"ca": 12.999,
+"fe": 0.358,
+"mg": 2.715,
+"p": 21.254,
+"zn": 0.122,
+"vA": 34.839,
+"vC": 0.0,
+"vD": 0.172,
+"vE": 0.131,
+"vK": 0.317,
+"b1": 0.056,
+"b2": 0.062,
+"b3": 0.386,
+"b6": 0.011,
+"fol": 13.676,
+"b12": 0.073
+},
+"photo": null,
+"url": "https://true-north-kitchen.com/krumkake/",
+"default": 4,
+"cz": [
+"scandinavian"
+]
 }
 ]
