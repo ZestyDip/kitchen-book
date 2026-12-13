@@ -54567,5 +54567,587 @@
 "total": 85
 }
 ]
+},
+{
+"id": "ginger-soy-chicken-kale-rice",
+"title": "Ginger-Soy Chicken & Kale Rice Bowls",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 40,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "rice, uncooked",
+"q": 0.75,
+"u": "cup",
+"g": 140,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "boneless skinless chicken breast, thinly sliced",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "chicken_breast",
+"f": [
+"poultry"
+]
+},
+{
+"n": "fresh kale, stems removed, chopped",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "kale",
+"f": []
+},
+{
+"n": "avocado oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh ginger, grated",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "soy sauce",
+"q": 2,
+"u": "tbsp",
+"g": 36,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "honey",
+"q": 2,
+"u": "tsp",
+"g": 14,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "cornstarch",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "water, for the sauce",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "sesame seeds",
+"q": 2,
+"u": "tsp",
+"g": 6,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the rice",
+"x": "Cook {0} with 1\u00bd cups water according to the package, about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Make the sauce",
+"x": "Whisk {6}, {7}, {8}, {9}, {5} and half the {10} in a small bowl.",
+"s": 0
+},
+{
+"t": "Cook the chicken",
+"x": "Heat {3} in a large skillet over medium heat. Cook {1} with {4} for 5 to 6 minutes, until no longer pink.",
+"s": 360
+},
+{
+"t": "Add the kale",
+"x": "Add {2} and 2 tablespoons water. Cover and cook for 3 minutes, until the kale is bright and tender.",
+"s": 180
+},
+{
+"t": "Add the sauce",
+"x": "Pour in the sauce and simmer for 1 to 2 minutes, until it thickens and coats the chicken.",
+"s": 120
+},
+{
+"t": "Serve",
+"x": "Divide the rice between 2 bowls and top with the chicken and kale. Drizzle with the remaining sesame oil and sprinkle with {11}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 641.305,
+"prot": 49.135,
+"fat": 16.284,
+"sfa": 2.623,
+"mufa": 6.93,
+"pufa": 4.469,
+"n3": 0.302,
+"n6": 4.128,
+"chol": 124.1,
+"carb": 73.726,
+"fib": 4.619,
+"sug": 7.948,
+"na": 1102.685,
+"k": 1186.155,
+"ca": 197.15,
+"fe": 5.769,
+"mg": 131.125,
+"p": 568.255,
+"zn": 2.837,
+"vA": 440.3,
+"vC": 103.115,
+"vD": 0.17,
+"vE": 2.403,
+"vK": 600.326,
+"b1": 0.694,
+"b2": 0.391,
+"b3": 21.008,
+"b6": 1.805,
+"fol": 295.06,
+"b12": 0.34
+},
+"photo": null,
+"cz": [
+"chinese"
+]
+},
+{
+"id": "warm-lentils-spinach-feta",
+"title": "Warm Green Lentils with Spinach & Feta",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 40,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "green lentils, rinsed",
+"q": 0.75,
+"u": "cup",
+"g": 144,
+"k": "lentils",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "vegetable broth",
+"q": 2.5,
+"u": "cup",
+"g": 600,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "dried oregano",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "oregano",
+"f": []
+},
+{
+"n": "fresh baby spinach",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "spinach",
+"f": []
+},
+{
+"n": "Castelvetrano or other green olives, pitted and halved",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "olives",
+"f": []
+},
+{
+"n": "feta, crumbled",
+"q": 0.33,
+"u": "cup",
+"g": 50,
+"k": "feta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "red wine vinegar",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "vinegar",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "fresh parsley, chopped",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Simmer the lentils",
+"x": "Bring {0} and {1} to a boil. Reduce to a simmer, cover and cook for 22 to 25 minutes, until tender. Drain any extra liquid.",
+"s": 1440
+},
+{
+"t": "Cook the garlic",
+"x": "Heat {2} in a large skillet over medium-low heat. Cook {3}, {4} and {5} for 1 minute.",
+"s": 60
+},
+{
+"t": "Wilt the spinach",
+"x": "Add {6} to the skillet and stir for 2 minutes, until wilted.",
+"s": 120
+},
+{
+"t": "Combine",
+"x": "Fold in the lentils and {7}. Stir in {9} and {11}.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Divide between 2 bowls. Top with {8} and {10}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 476.105,
+"prot": 24.642,
+"fat": 19.564,
+"sfa": 5.72,
+"mufa": 10.747,
+"pufa": 2.028,
+"n3": 0.342,
+"n6": 1.683,
+"chol": 22.25,
+"carb": 54.834,
+"fib": 10.292,
+"sug": 4.141,
+"na": 1491.868,
+"k": 1022.188,
+"ca": 260.36,
+"fe": 7.976,
+"mg": 108.662,
+"p": 343.525,
+"zn": 3.592,
+"vA": 476.62,
+"vC": 29.879,
+"vD": 0.1,
+"vE": 4.021,
+"vK": 420.893,
+"b1": 0.741,
+"b2": 0.54,
+"b3": 3.096,
+"b6": 0.736,
+"fol": 501.045,
+"b12": 0.422
+},
+"photo": null,
+"cz": [
+"greek"
+]
+},
+{
+"id": "dijon-panko-cod-potatoes",
+"title": "Dijon Panko Baked Cod with Roasted Potatoes & Olive Avocado",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 40,
+"icon": "fish",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "Yukon Gold potatoes, cut into 1-inch pieces",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "potato",
+"f": []
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "cod fillets",
+"q": 10,
+"u": "oz",
+"g": 283,
+"k": "cod",
+"f": [
+"fish"
+]
+},
+{
+"n": "panko bread crumbs",
+"q": 0.33,
+"u": "cup",
+"g": 20,
+"k": "panko",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "butter, melted",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "Dijon mustard",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "dijon",
+"f": []
+},
+{
+"n": "fresh parsley, chopped, divided",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "dried oregano",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "oregano",
+"f": []
+},
+{
+"n": "ripe avocado",
+"q": 1,
+"u": "",
+"g": 170,
+"k": "avocado",
+"f": []
+},
+{
+"n": "Castelvetrano or other green olives, pitted and chopped",
+"q": 3,
+"u": "tbsp",
+"g": 25,
+"k": "olives",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Roast the potatoes",
+"x": "Heat the oven to 425\u00b0F. Toss {0} with {1} and a pinch of {10}. Spread on a sheet pan and roast for 15 minutes.",
+"s": 900
+},
+{
+"t": "Make the topping",
+"x": "Mix {3}, {4}, 1 tablespoon of the parsley and {7} in a small bowl.",
+"s": 0
+},
+{
+"t": "Prepare the cod",
+"x": "Pat {2} dry and season with the remaining {10} and {11}. Brush the tops with {5} and press on the panko mix.",
+"s": 0
+},
+{
+"t": "Bake the cod",
+"x": "Push the potatoes aside and add the cod to the pan. Bake for 12 to 15 minutes, until the topping is golden and the fish flakes.",
+"s": 840
+},
+{
+"t": "Make the avocado",
+"x": "Mash {8} with {9} and a pinch of salt.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Plate the cod and potatoes with the avocado. Sprinkle with the remaining parsley.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 594.56,
+"prot": 32.72,
+"fat": 29.776,
+"sfa": 6.902,
+"mufa": 18.108,
+"pufa": 2.973,
+"n3": 0.538,
+"n6": 2.401,
+"chol": 75.895,
+"carb": 51.819,
+"fib": 9.036,
+"sug": 3.126,
+"na": 2056.773,
+"k": 1650.635,
+"ca": 138.178,
+"fe": 3.84,
+"mg": 119.515,
+"p": 450.8,
+"zn": 1.611,
+"vA": 101.705,
+"vC": 51.46,
+"vD": 1.274,
+"vE": 5.892,
+"vK": 78.856,
+"b1": 0.407,
+"b2": 0.222,
+"b3": 6.356,
+"b6": 1.085,
+"fol": 65.43,
+"b12": 1.3
+},
+"photo": null,
+"cz": [
+"french"
+]
 }
 ]
