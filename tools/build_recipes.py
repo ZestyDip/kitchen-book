@@ -4524,7 +4524,7 @@ add("krumkake","Krumkake (Traditional Norwegian Waffle Cookies)","desserts",30,4
  I("vanilla extract",1,"tsp",4.2,"vanilla"),
  I("whole milk",1,"cup",244,"milk"),
  I("water",3,"tbsp",44,"water"),
- I("salt",0.25,"tsp",1.5,"salt"),
+ I("salt",0.75,"tsp",4.5,"salt"),
  I("cornstarch",2,"tbsp",16,"cornstarch"),
  I("all-purpose flour",1.5,"cup",190,"flour")],[
  ("Mix the dry ingredients","Whisk {6}, {7} and {8} together in a medium bowl and set aside.",0),
