@@ -53358,5 +53358,543 @@
 "title": "Sheet-Pan Greek Chickpeas & Lemon Potatoes"
 }
 ]
+},
+{
+"id": "southern-sheet-pan-chicken",
+"title": "Southern Sheet Pan Chicken with Sweet Potatoes & Green Beans",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 50,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "boneless skinless chicken breasts",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "chicken_breast",
+"f": [
+"poultry"
+]
+},
+{
+"n": "medium sweet potatoes",
+"q": 2,
+"u": "",
+"g": 454,
+"k": "sweet_potato",
+"f": []
+},
+{
+"n": "green beans, trimmed",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "green_beans",
+"f": []
+},
+{
+"n": "olive oil, for the potatoes",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil, for the chicken",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "smoked paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "smoked_paprika",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dried thyme",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "thyme_dried",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Prep",
+"x": "Heat the oven to 425\u00b0F. Cut the sweet potatoes into \u00be-inch cubes. Mix {5}, {6}, {7}, {8} and {9} in a small bowl.",
+"s": 0
+},
+{
+"t": "Roast the potatoes",
+"x": "Toss the sweet potatoes with {3} and half the spice mix. Spread on a sheet pan and roast for 15 minutes.",
+"s": 900
+},
+{
+"t": "Add the chicken and beans",
+"x": "Rub {0} with {4} and the remaining spice mix. Push the potatoes aside and add the chicken and {2} to the pan.",
+"s": 0
+},
+{
+"t": "Finish roasting",
+"x": "Roast for 20\u201322 minutes, until the chicken reaches 165\u00b0F.",
+"s": 1260
+},
+{
+"t": "Rest",
+"x": "Rest the chicken for 5 minutes, then slice.",
+"s": 300
+}
+],
+"notes": "",
+"nut": {
+"kcal": 563.961,
+"prot": 44.408,
+"fat": 18.465,
+"sfa": 3.03,
+"mufa": 11.082,
+"pufa": 2.346,
+"n3": 0.206,
+"n6": 2.099,
+"chol": 124.1,
+"carb": 55.763,
+"fib": 10.659,
+"sug": 13.444,
+"na": 791.807,
+"k": 1624.038,
+"ca": 133.466,
+"fe": 4.263,
+"mg": 137.469,
+"p": 523.141,
+"zn": 2.273,
+"vA": 1693.797,
+"vC": 19.573,
+"vD": 0.17,
+"vE": 3.724,
+"vK": 71.245,
+"b1": 0.438,
+"b2": 0.472,
+"b3": 18.575,
+"b6": 2.048,
+"fol": 71.906,
+"b12": 0.34
+},
+"photo": null,
+"cz": [
+"american"
+]
+},
+{
+"id": "new-england-cod-chowder",
+"title": "New England Cod & Potato Chowder",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 35,
+"icon": "pot",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "cod fillet, cut into 1-inch pieces",
+"q": 10,
+"u": "oz",
+"g": 283,
+"k": "cod",
+"f": [
+"fish"
+]
+},
+{
+"n": "small Yukon Gold potatoes, \u00bd-inch dice",
+"q": 2,
+"u": "",
+"g": 280,
+"k": "potato",
+"f": []
+},
+{
+"n": "celery stalk, diced",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "celery",
+"f": []
+},
+{
+"n": "carrot, diced",
+"q": 1,
+"u": "",
+"g": 60,
+"k": "carrot",
+"f": []
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "chicken or vegetable stock",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "unsweetened plant milk",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "plant_milk",
+"f": []
+},
+{
+"n": "frozen corn",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "corn_frozen",
+"f": []
+},
+{
+"n": "bay leaf",
+"q": 1,
+"u": "",
+"g": 0.2,
+"k": "bay_leaf",
+"f": []
+},
+{
+"n": "dried thyme",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "thyme_dried",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "fresh parsley, chopped",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the vegetables",
+"x": "Cook {2} and {3} in {4} over medium heat for 5 minutes.",
+"s": 300
+},
+{
+"t": "Simmer the potatoes",
+"x": "Add {1}, {5}, {8} and {9}. Simmer for 12 minutes, until the potatoes are tender.",
+"s": 720
+},
+{
+"t": "Thicken",
+"x": "Mash a few potato pieces against the side of the pot.",
+"s": 0
+},
+{
+"t": "Add the milk and corn",
+"x": "Stir in {6} and {7}. Heat gently without boiling.",
+"s": 0
+},
+{
+"t": "Cook the cod",
+"x": "Add {0} and simmer for 5 minutes, until it flakes.",
+"s": 300
+},
+{
+"t": "Finish",
+"x": "Remove the bay leaf. Season with {10} and {11} and top with {12}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 388.151,
+"prot": 35.443,
+"fat": 10.675,
+"sfa": 1.619,
+"mufa": 5.816,
+"pufa": 2.588,
+"n3": 0.473,
+"n6": 2.092,
+"chol": 63.245,
+"carb": 38.986,
+"fib": 5.408,
+"sug": 5.014,
+"na": 1142.696,
+"k": 1774.099,
+"ca": 221.844,
+"fe": 3.227,
+"mg": 115.892,
+"p": 532.516,
+"zn": 1.77,
+"vA": 356.652,
+"vC": 35.442,
+"vD": 2.594,
+"vE": 2.801,
+"vK": 56.814,
+"b1": 0.324,
+"b2": 0.508,
+"b3": 7.082,
+"b6": 0.966,
+"fol": 70.803,
+"b12": 2.728
+},
+"photo": null,
+"cz": [
+"american"
+]
+},
+{
+"id": "pnw-maple-salmon-wild-rice",
+"title": "Pacific Northwest Maple Salmon with Wild Rice & Asparagus",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 55,
+"icon": "fish",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "salmon fillets (about 5 oz each)",
+"q": 10,
+"u": "oz",
+"g": 284,
+"k": "salmon",
+"f": [
+"fish"
+]
+},
+{
+"n": "wild rice blend (dry)",
+"q": 0.75,
+"u": "cup",
+"g": 135,
+"k": "wild_rice",
+"f": []
+},
+{
+"n": "water, for the rice",
+"q": 2.25,
+"u": "cup",
+"g": 534,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, for the rice",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "asparagus, ends trimmed",
+"q": 10,
+"u": "oz",
+"g": 284,
+"k": "asparagus",
+"f": []
+},
+{
+"n": "pure maple syrup",
+"q": 2,
+"u": "tbsp",
+"g": 40,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "low-sodium soy sauce",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "fresh ginger, grated",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "olive oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the rice",
+"x": "Simmer {1} with {2} and {3}, covered, for 40\u201345 minutes, until tender. Drain any extra water.",
+"s": 2580
+},
+{
+"t": "Make the glaze",
+"x": "Heat the oven to 400\u00b0F. Stir {5}, {6}, {7} and {8} together.",
+"s": 0
+},
+{
+"t": "Prep the pan",
+"x": "Put {0} on a lined sheet pan and brush with the glaze. Toss {4} with {9} and set it on the pan beside the salmon.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake for 12\u201314 minutes, until the salmon flakes and the asparagus is tender.",
+"s": 780
+},
+{
+"t": "Serve",
+"x": "Serve the salmon and asparagus over the rice.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 663.79,
+"prot": 42.785,
+"fat": 24.516,
+"sfa": 5.226,
+"mufa": 9.775,
+"pufa": 8.336,
+"n3": 3.919,
+"n6": 3.812,
+"chol": 78.1,
+"carb": 70.56,
+"fib": 7.282,
+"sug": 14.862,
+"na": 822.995,
+"k": 1269.795,
+"ca": 104.725,
+"fe": 6.767,
+"mg": 202.127,
+"p": 736.15,
+"zn": 3.775,
+"vA": 136.995,
+"vC": 8.467,
+"vD": 15.62,
+"vE": 8.988,
+"vK": 61.941,
+"b1": 0.762,
+"b2": 0.91,
+"b3": 15.108,
+"b6": 1.404,
+"fol": 236.555,
+"b12": 4.544
+},
+"photo": null,
+"cz": [
+"american"
+]
 }
 ]

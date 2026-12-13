@@ -2679,6 +2679,13 @@
 "g": 200,
 "usd": 3.98
 },
+"wild_rice": {
+"n": "wild rice blend",
+"a": "Grains, beans & pasta",
+"p": "8 oz box",
+"g": 227,
+"usd": 3.98
+},
 "wood_chips": {
 "n": "wood chips (for smoking)",
 "a": "Other",

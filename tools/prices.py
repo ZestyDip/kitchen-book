@@ -242,6 +242,7 @@ PRICES = {
  "chili_garlic":  ("chili garlic sauce","Canned & jarred","8 oz jar",227,3.48),
  "red_lentils":   ("red lentils","Grains, beans & pasta","1 lb bag",454,2.98),
  "lentils":       ("green or brown lentils","Grains, beans & pasta","1 lb bag",454,1.48),
+ "wild_rice":     ("wild rice blend","Grains, beans & pasta","8 oz box",227,3.98),
  "quinoa":        ("quinoa","Grains, beans & pasta","16 oz bag",454,3.44),
  "spaghetti":     ("spaghetti","Grains, beans & pasta","16 oz box",454,1.18),
  "angel_hair":    ("angel hair pasta","Grains, beans & pasta","16 oz box",454,1.18),
