@@ -54397,6 +54397,175 @@
 "default": 4,
 "cz": [
 "scandinavian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "unsalted butter, melted and cooled",
+"q": 0.5,
+"u": "cup",
+"g": 113,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "granulated sugar",
+"q": 0.75,
+"u": "cup",
+"g": 150,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "large eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "vanilla extract",
+"q": 1,
+"u": "tsp",
+"g": 4.2,
+"k": "vanilla",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole milk",
+"q": 1,
+"u": "cup",
+"g": 244,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "water",
+"q": 3,
+"u": "tbsp",
+"g": 44,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt",
+"q": 0.75,
+"u": "tsp",
+"g": 4.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "cornstarch",
+"q": 2,
+"u": "tbsp",
+"g": 16,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "all-purpose flour",
+"q": 1.5,
+"u": "cup",
+"g": 190,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Mix the dry ingredients",
+"x": "Whisk {6}, {7} and {8} together in a medium bowl and set aside.",
+"s": 0
+},
+{
+"t": "Beat the sugar and eggs",
+"x": "In a large bowl, whisk {1} and {2} until fully combined with no sugar lumps. Slowly whisk in {0} and {3}, and keep whisking until the mixture is smooth and cohesive.",
+"s": 0
+},
+{
+"t": "Make the batter",
+"x": "Whisk in {4} and {5}. Add the dry mixture and whisk until smooth with no lumps. Rest the batter for 30\u201345 minutes at room temperature.",
+"s": 2400
+},
+{
+"t": "Cook in a skillet",
+"x": "Heat a nonstick skillet over medium-low heat. Pour in 1 tablespoon of batter and tilt the pan to spread it into a thin circle about 4 inches wide. Cook for 1\u20132 minutes, until set and golden underneath. Flip and cook for 30\u201360 seconds more, until lightly browned. If it sticks, wipe the pan lightly with butter. Darker cookies are crisper.",
+"s": 0
+},
+{
+"t": "Roll",
+"x": "Lift the hot cookie onto a clean kitchen towel. While it is still hot, roll it into a cone by hand, using the towel to protect your fingers, and hold the seam closed for a few seconds. Or roll it around a thin wooden spoon handle for a tube shape. Set it seam side down while the next cookie cooks.",
+"s": 0
+},
+{
+"t": "Cool",
+"x": "If you used a spoon handle, slide it out. Move the cookies to a wire rack, cool completely, then repeat with the remaining batter.",
+"s": 0
+},
+{
+"t": "Store",
+"x": "Store the cooled cookies in a cookie tin or sealed glass container lined with paper towels. If filling them, fill just before serving.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 81.574,
+"prot": 1.362,
+"fat": 3.699,
+"sfa": 2.202,
+"mufa": 0.986,
+"pufa": 0.218,
+"n3": 0.022,
+"n6": 0.19,
+"chol": 21.312,
+"carb": 10.753,
+"fib": 0.176,
+"sug": 5.461,
+"na": 67.019,
+"k": 23.352,
+"ca": 13.023,
+"fe": 0.359,
+"mg": 2.716,
+"p": 21.254,
+"zn": 0.122,
+"vA": 34.839,
+"vC": 0.0,
+"vD": 0.172,
+"vE": 0.131,
+"vK": 0.317,
+"b1": 0.056,
+"b2": 0.062,
+"b3": 0.386,
+"b6": 0.011,
+"fol": 13.676,
+"b12": 0.073
+},
+"notes": "Skillet method, not from the original recipe. No krumkake iron or cone form needed. The cookies come out thinner and softer than iron-baked krumkake.",
+"active": 55,
+"total": 85
+}
 ]
 }
 ]

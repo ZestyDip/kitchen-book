@@ -4537,6 +4537,12 @@ add("krumkake","Krumkake (Traditional Norwegian Waffle Cookies)","desserts",30,4
  notes="Equipment: krumkake iron and cone form.",yu="cookies",src="True North Kitchen",url="https://true-north-kitchen.com/krumkake/",med=False,default=4)
 
 VARS={
+"krumkake":[
+ dict(k="easy",label="Easy",active=55,total=85,repl={},steps={
+  3:("Cook in a skillet","Heat a nonstick skillet over medium-low heat. Pour in 1 tablespoon of batter and tilt the pan to spread it into a thin circle about 4 inches wide. Cook for 1–2 minutes, until set and golden underneath. Flip and cook for 30–60 seconds more, until lightly browned. If it sticks, wipe the pan lightly with butter. Darker cookies are crisper.",0),
+  4:("Roll","Lift the hot cookie onto a clean kitchen towel. While it is still hot, roll it into a cone by hand, using the towel to protect your fingers, and hold the seam closed for a few seconds. Or roll it around a thin wooden spoon handle for a tube shape. Set it seam side down while the next cookie cooks.",0),
+  5:("Cool","If you used a spoon handle, slide it out. Move the cookies to a wire rack, cool completely, then repeat with the remaining batter.",0)},
+  notes="Skillet method, not from the original recipe. No krumkake iron or cone form needed. The cookies come out thinner and softer than iron-baked krumkake.")],
 "sumac-lime-mahimahi":[
  dict(k="easy",label="Easy",repl={5:I("cod fillets (6 oz each)",2,"",340,"cod")},steps={},notes="Cod in place of mahimahi.")],
 "braised-halibut-polenta":[
