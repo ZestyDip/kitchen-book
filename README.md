@@ -46,3 +46,6 @@ codes are set per recipe in the `CZ` map in `tools/build_recipes.py`. Filtering 
 ## Prices, meal plan, groceries
 - `tools/prices.py` holds store-brand package prices per ingredient key (`k`). The build writes `prices.json`; cost per serving counts only the grams each recipe uses (optional ingredients and water excluded). Price edits made in the app are stored on the device.
 - Meal plan entries, the grocery list and the pantry live in localStorage (`kb-settings` → `plan`, `groc`, `pantry`). Pantry items are hidden from the grocery list; marking one as run out adds it back. Adding a recipe to the plan copies its scaled ingredients to the list; checking an item removes it (with Undo).
+
+## Weekly dinner suggestions
+`.github/workflows/weekly-dinners.yml` runs every Sunday (and on demand from the Actions tab). It runs `tools/weekly_dinners.py`, which asks Claude for 3 dinners, saves them to `tools/weekly.json`, rebuilds the recipe data and commits. The app shows them as Yes/No cards in the Meal plan tab. Needs the repository secret `ANTHROPIC_API_KEY`. Preferences and avoid rules are at the top of `tools/weekly_dinners.py`.

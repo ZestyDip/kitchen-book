@@ -178,6 +178,7 @@ main{padding-bottom:110px}
 .day h3{font-size:17px;display:flex;align-items:baseline;gap:8px;margin-bottom:8px}
 .day h3 small{font-family:"Nunito Sans",sans-serif;color:var(--mut);font-size:13px;font-weight:700}
 .day.today h3{color:var(--acc)}
+.sug{background:var(--soft);border-radius:16px;padding:12px;margin:10px 0}.sug h3{margin:0 0 2px;font-size:17px}.sc{display:flex;align-items:center;gap:8px;margin-top:10px}.sc .go{display:flex;align-items:center;gap:10px;flex:1;min-width:0;text-align:left}.sc .go>span{display:flex;flex-direction:column;gap:2px;min-width:0}.sc .sb{display:flex;gap:6px;flex:none}.sc .yes{background:var(--ink);color:var(--bg)}
 .pe{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;margin-bottom:8px}
 .gi .buy{display:block;font-style:normal;font-weight:800;font-size:14px;color:var(--acc);margin-top:2px}
 .pe .ck{flex:none;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);color:var(--mut);font-weight:900;font-size:16px;display:grid;place-items:center}
@@ -296,10 +297,11 @@ const czMatch=(r,f)=>!f||(r.cz||[]).some(c=>c===f||CZ_REGION[c]===f&&f!==c&&CUIS
 const czLabel=r=>(r.cz||[]).map(c=>CZ_NAME[c]).filter(Boolean).join(', ');
 const RANGES=[['cal','Calories','max',100,1200,50,' cal','kcal'],['pro','Protein','min',0,60,5,'g','prot'],['carb','Carbs','max',0,120,5,'g','carb'],['fat','Fat','max',0,60,5,'g','fat'],['fib','Fiber','min',0,20,1,'g','fib'],['cost','Price','max',1,10,0.25,'','cost']];
 
-let recipes=[],settings={avoid:{},custom:[],units:'us',plan:[],groc:[],prices:{}},PR={items:{},aisles:[]};
+let recipes=[],settings={avoid:{},custom:[],units:'us',plan:[],groc:[],prices:{},sug:{ok:[],no:[]}},PR={items:{},aisles:[]};
 let openEntry=null,cat='all',query='',fCz='',fSrc='',fIng=[],fDiets=new Set(),fR={},openId=null,serv=2,checked=new Set(),cookI=0,timers={},wake=null,actx=null;
 RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);
 try{const s=JSON.parse(localStorage.getItem('kb-settings')||'null');if(s)settings=Object.assign(settings,s)}catch(e){}
+settings.sug=Object.assign({ok:[],no:[]},settings.sug);
 ['plan','groc','pantry'].forEach(k=>{if(!Array.isArray(settings[k]))settings[k]=[]});if(!settings.prices||typeof settings.prices!=='object')settings.prices={};
 let tabView='recipes',planWeek=null,pickWeek=null,pendingDate=null,pendingMeal='dinner',pickMeal='dinner',pickGroc=true,clearArm=false;
 
@@ -400,7 +402,7 @@ function passes(v,terms){if(!czMatch(v,fCz))return null;if(fSrc&&(v.src||'Claude
  const n=Object.assign({cost:cost(v)||0},v.nut||{});for(const [k,,mm,lo,hi,,,key] of RANGES){const x=fR[k];if(mm==='max'&&x<hi&&(n[key]||0)>x)return null;if(mm==='min'&&x>lo&&(n[key]||0)<x)return null}
  return{sc,rare:h.length>0,ds,h}}
 function visible(){const terms=query.split(',').map(t=>t.trim().toLowerCase()).filter(Boolean);const out=[];
- for(const r of recipes){if(cat!=='all'&&r.cat!==cat)continue;
+ for(const r of recipes){if(unlisted(r)||cat!=='all'&&r.cat!==cat)continue;
   for(const {k,label} of versions(r)){const v=view(r,k);const p=passes(v,terms);if(p){out.push(Object.assign({r:v,k,label,others:versions(r).length-1},p));break}}}
  out.sort((a,b)=>(b.sc-a.sc)||(a.rare-b.rare)||a.r.title.localeCompare(b.r.title));return{out,terms}}
 function renderList(){const {out,terms}=visible();
@@ -477,8 +479,9 @@ function renderFilters(){$('#fsheet').innerHTML=`<div class="bar"><button class=
  <div class="wrap"><div class="fs"><h3>Ingredients <span class="cnt">pick up to 2</span></h3><div id="ingsel"></div><div class="search" style="margin:10px 0"><input id="fq" type="search" placeholder="Search ingredients" autocomplete="off" aria-label="Search ingredients"></div><div id="inglist"></div></div>${czSection()}<div class="fs"><h3>Source</h3><div class="chips"><button class="chip" data-fsrc="" aria-pressed="${!fSrc}">All</button>${[...new Set(recipes.map(r=>r.src||'Claude'))].sort().map(x=>`<button class="chip" data-fsrc="${esc(x)}" aria-pressed="${fSrc===x}">${esc(srcName(x))}</button>`).join('')}</div></div><div class="fs"><h3>Diets</h3><div class="chips">${DIETS.map(([k,n])=>`<button class="chip" data-diet="${k}" aria-pressed="${fDiets.has(k)}">${n}</button>`).join('')}</div></div>
  <div class="fs"><h3>Per serving</h3>${RANGES.map(([k,n,mm,lo,hi,st,u])=>`<div class="rg"><label for="r-${k}">${mm==='max'?'Max':'Min'} ${n.toLowerCase()}</label><output id="o-${k}">${rLabel(k)}</output><input id="r-${k}" type="range" min="${lo}" max="${hi}" step="${st}" value="${fR[k]}" data-r="${k}"></div>`).join('')}</div>
  <button class="btn" data-act="sx" style="width:100%">Show recipes</button></div>`;renderIngPick();addClears()}
+const unlisted=r=>!!r.sug&&!settings.sug.ok.includes(r.id);
 const ING_MAX=2;
-function ingUniverse(){const c={};for(const r of recipes){const ks=new Set();const add=l=>(l||[]).forEach(i=>{if(i&&i.k&&!i.o)ks.add(i.k.replace(/_home$/,''))});add(r.ing);(r.vars||[]).forEach(v=>v&&add(v.ing));ks.forEach(k=>c[k]=(c[k]||0)+1)}
+function ingUniverse(){const c={};for(const r of recipes){if(unlisted(r))continue;const ks=new Set();const add=l=>(l||[]).forEach(i=>{if(i&&i.k&&!i.o)ks.add(i.k.replace(/_home$/,''))});add(r.ing);(r.vars||[]).forEach(v=>v&&add(v.ing));ks.forEach(k=>c[k]=(c[k]||0)+1)}
  return Object.entries(c).filter(([k])=>PR.items[k]&&k!=='water').map(([k,n])=>({k,n,name:PR.items[k].n.replace(/\s*\(.*\)$/,'')})).sort((a,b)=>b.n-a.n||a.name.localeCompare(b.name))}
 function ingName(k){const it=PR.items[k]||PR.items[k+'_home'];return it?it.n.replace(/\s*\(.*\)$/,''):k}
 function renderIngPick(){const sel=$('#ingsel'),lst=$('#inglist');if(!sel||!lst)return;const q=(($('#fq')||{}).value||'').trim().toLowerCase();
@@ -486,7 +489,7 @@ function renderIngPick(){const sel=$('#ingsel'),lst=$('#inglist');if(!sel||!lst)
  const full=fIng.length>=ING_MAX;let u=ingUniverse().filter(x=>!fIng.includes(x.k));u=q?u.filter(x=>x.name.toLowerCase().includes(q)):u.slice(0,16);
  lst.innerHTML=full?'<p class="meta">Two picked. Remove one to choose a different ingredient.</p>':u.length?`<div class="chips">${u.slice(0,60).map(x=>`<button class="chip" data-fing="${esc(x.k)}" aria-pressed="false">${esc(x.name)} <span class="cnt">${x.n}</span></button>`).join('')}</div>`:'<p class="meta">No ingredient matches that.</p>'}
 function renderIngbar(){const b=$('#ingbar');if(!b)return;b.hidden=!fIng.length;if(fIng.length)$('#ingt').textContent='With: '+fIng.map(ingName).join(' + ')}
-function czCount(f){return recipes.filter(r=>czMatch(r,f)).length}
+function czCount(f){return recipes.filter(r=>!unlisted(r)&&czMatch(r,f)).length}
 function czSection(){const reg=fCz?CZ_REGION[fCz]:'';const R=CUISINES.find(x=>x[0]===reg);
  const chip=(k,label,on)=>{const n=k?czCount(k):recipes.length;return `<button class="chip" data-cz="${k}" aria-pressed="${on}">${label}${n?` <span class="cnt">${n}</span>`:''}</button>`};
  return `<div class="fs"><h3>Cuisine</h3><div class="chips">${chip('','Any',!fCz)}${CUISINES.map(([k,n])=>chip(k,n,reg===k)).join('')}</div>
@@ -516,12 +519,18 @@ new MutationObserver(()=>document.body.classList.toggle('over',OVER.some(s=>$(s)
 
 /* meal plan */
 function entryView(e){const r=recipes.find(x=>x.id===e.r);return r?view(r,e.k):null}
+const SUGD=[['Mon','Tue',0],['Wed','Thu',2],['Fri','Sat',4]];
+function sugBlock(){const sw=ymd(planWeek);const wks=[...new Set(recipes.filter(r=>r.sug).map(r=>r.sug))].filter(w=>ymd(addDays(pd(w),-1))===sw);let h='';
+ for(const w of wks){const all=recipes.filter(r=>r.sug===w);const pend=all.filter(r=>!settings.sug.ok.includes(r.id)&&!settings.sug.no.includes(r.id));if(!pend.length)continue;
+  h+=`<div class="sug"><h3>Recommended dinners</h3><p class="meta">2 servings each. Cook it, then eat the leftovers the next day.</p>${pend.map(r=>{const d=SUGD[all.indexOf(r)]||SUGD[0];const n=r.nut||{};const c=cost(r);
+   return `<div class="sc"><button class="go" data-sview="${esc(r.id)}">${thumb(r,'thumb')}<span><b>${esc(r.title)}</b><span class="meta">${d[0]} · leftovers ${d[1]} · ${Math.round(n.kcal||0)} cal${c!=null?' · '+money(c)+' per serving':''}</span></span></button><span class="sb"><button class="pill yes" data-syes="${esc(r.id)}">Yes</button><button class="pill" data-sno="${esc(r.id)}">No</button></span></div>`}).join('')}</div>`}
+ return h}
 function renderPlan(){if(!planWeek)planWeek=weekStart(new Date());const days=[...Array(7)].map((_,i)=>ymd(addDays(planWeek,i)));const td=today();
  const inWeek=settings.plan.filter(e=>days.includes(e.date));let tot=0;inWeek.forEach(e=>{const v=entryView(e);const c=v&&cost(v);if(c)tot+=c*e.s});
  const cw=ymd(weekStart(new Date()))===ymd(planWeek);
  $('#plan').innerHTML=`<div class="bar"><span class="t" style="padding-left:6px">Meal plan</span>${cw?'':'<button class="pill" data-act="plan-now">This week</button>'}</div>
  <div class="wrap"><div class="wk"><button class="ib" data-act="plan-prev" aria-label="Previous week">‹</button><h2>${esc(weekLabel(planWeek))}</h2><button class="ib" data-act="plan-next" aria-label="Next week">›</button></div>
- <div class="tot">${inWeek.length?`${inWeek.length} meal${inWeek.length===1?'':'s'} · about ${money(tot)}`:'Nothing planned this week'}</div>${inWeek.length?'<p class="meta dragtip">Hold a meal and drag it to move it to another day.</p>':''}
+ ${sugBlock()}<div class="tot">${inWeek.length?`${inWeek.length} meal${inWeek.length===1?'':'s'} · about ${money(tot)}`:'Nothing planned this week'}</div>${inWeek.length?'<p class="meta dragtip">Hold a meal and drag it to move it to another day.</p>':''}
  ${days.map(d=>{const es=settings.plan.filter(e=>e.date===d);const dt=pd(d);
   return `<div class="day${d===td?' today':''}"><h3>${DOW[dt.getDay()]} <small>${MON[dt.getMonth()]} ${dt.getDate()}${d===td?' · today':''}</small></h3>
   ${MEALS.map(([m,mn])=>`<div class="meal" data-dday="${d}" data-dmeal="${m}"><h4>${mn}</h4>${es.filter(e=>(e.m||'dinner')===m).map(e=>{const v=entryView(e);if(!v)return '';const c=cost(v);return `<div class="pe${e.done?' done':''}" data-eid="${esc(e.id)}"><button class="go" data-popen="${esc(e.id)}">${thumb(v,'thumb')}<span><b>${esc(v.title)}</b><span class="meta">${e.done?'Cooked · ':''}${e.s} ${e.s===1?yuS(v):yuP(v)}${c!=null?' · '+money(c*e.s):''}</span></span></button><button class="ck" data-pck="${esc(e.id)}" aria-pressed="${!!e.done}" aria-label="${e.done?'Mark not cooked':'Mark cooked'}: ${esc(v.title)}">✓</button><button class="x" data-prm="${esc(e.id)}" aria-label="Remove ${esc(v.title)}">✕</button></div>`}).join('')}
@@ -628,6 +637,10 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
  if(t.dataset.ing!==undefined){const i=+t.dataset.ing;checked.has(i)?checked.delete(i):checked.add(i);t.classList.toggle('done');return}
  if(t.dataset.tm!==undefined){toggleTimer(+t.dataset.tm);return}
  if(t.dataset.u){settings.units=t.dataset.u;saveSettings();renderRecipe();return}
+ if(t.dataset.sview){openRecipe(t.dataset.sview);return}
+ if(t.dataset.sno){settings.sug.no.push(t.dataset.sno);saveSettings();renderPlan();return}
+ if(t.dataset.syes){const id=t.dataset.syes;const r=recipes.find(x=>x.id===id);if(!r)return;const all=recipes.filter(x=>x.sug===r.sug);const d=SUGD[all.indexOf(r)]||SUGD[0];const date=ymd(addDays(pd(r.sug),d[2]));
+  const en={id:uid(),date,m:'dinner',r:id,k:'',s:2};settings.plan.push(en);addGroc(en);settings.sug.ok.push(id);saveSettings();renderNav();renderPlan();renderList();toast('Added '+r.title+' on '+d[0]);return}
  if(t.dataset.fing){if(fIng.length<ING_MAX&&!fIng.includes(t.dataset.fing))fIng.push(t.dataset.fing);const q=$('#fq');if(q){q.value='';q.closest('.search').classList.remove('has')}renderIngPick();renderIngbar();renderList();return}
  if(t.dataset.fingx){fIng=fIng.filter(k=>k!==t.dataset.fingx);renderIngPick();renderIngbar();renderList();return}
  if(t.dataset.fsrc!==undefined){fSrc=t.dataset.fsrc;renderFilters();renderList();renderSrcbar();return}

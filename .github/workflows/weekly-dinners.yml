@@ -1,0 +1,58 @@
+name: Weekly dinner suggestions
+
+on:
+  schedule:
+    - cron: "0 13 * * 0"   # Sundays 13:00 UTC, which is 7 am Central (8 am in summer)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Replace this week's suggestions if they already exist"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-dinners
+  cancel-in-progress: false
+
+jobs:
+  suggest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ask Claude for this week's dinners
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCE: ${{ inputs.force && '1' || '' }}
+        run: python3 tools/weekly_dinners.py
+
+      - name: Rebuild the recipe data
+        run: python3 tools/build_recipes.py
+
+      - name: Bump the app cache version
+        run: |
+          if [ -z "$(git status --porcelain recipes.json tools/weekly.json)" ]; then exit 0; fi
+          python3 - <<'PY'
+          import re
+          s = open("sw.js").read()
+          m = re.search(r"const C='kb-v(\d+)'", s)
+          if m:
+              s = s.replace(m.group(0), "const C='kb-v%d'" % (int(m.group(1)) + 1), 1)
+              open("sw.js", "w").write(s)
+          PY
+
+      - name: Save to the repo
+        run: |
+          git config user.name "Kitchen Book bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+          else
+            git commit -m "Weekly dinner suggestions"
+            git pull --rebase
+            git push
+          fi
