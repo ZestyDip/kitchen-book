@@ -191,7 +191,7 @@ main{padding-bottom:110px}
 .meal{margin:4px 0 10px}.meal h4{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);font-weight:800;margin:6px 0 6px;font-family:"Nunito Sans",sans-serif}
 .mmenu{position:fixed;z-index:80;width:200px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:4px}
 .mmenu[hidden]{display:none}.mmenu button{min-height:48px;padding:0 14px;border-radius:10px;text-align:left;font-weight:800}.mmenu button:active,.mmenu button:hover{background:var(--soft)}
-.mseg{display:flex;gap:6px;margin:12px 0 4px}.mseg button{flex:1;min-height:44px;border-radius:999px;background:var(--soft);font-weight:800;color:var(--mut)}.mseg button[aria-pressed=true]{background:var(--acc);color:var(--bg,#fff)}
+.mseg{display:flex;gap:6px;margin:12px 0 4px}.mseg button{flex:1;min-width:0;padding:0 4px;font-size:14px;min-height:44px;border-radius:999px;background:var(--soft);font-weight:800;color:var(--mut)}.mseg button[aria-pressed=true]{background:var(--acc);color:var(--bg,#fff)}
 #plan .wrap{-webkit-user-select:none;user-select:none}
 .pe{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}.pe.lifted{opacity:.3}
 .ghost{position:fixed;z-index:90;pointer-events:none;margin:0;box-shadow:0 14px 34px rgba(0,0,0,.5);transform:scale(1.03);opacity:.96}
@@ -247,7 +247,7 @@ body.dragging,body.dragging *{-webkit-user-select:none;user-select:none}.dragtip
 <nav class="bnav" id="bnav" aria-label="Main"></nav>
 <input type="file" id="file" accept="image/*" hidden>
 <div class="toast" id="toast" role="status"></div>
-<div class="mmenu" id="mmenu" hidden role="menu"><button data-mpick="breakfast" role="menuitem">Add to breakfast</button><button data-mpick="lunch" role="menuitem">Add to lunch</button><button data-mpick="dinner" role="menuitem">Add to dinner</button></div>
+<div class="mmenu" id="mmenu" hidden role="menu"><button data-mpick="breakfast" role="menuitem">Add to breakfast</button><button data-mpick="lunch" role="menuitem">Add to lunch</button><button data-mpick="dinner" role="menuitem">Add to dinner</button><button data-mpick="dessert" role="menuitem">Add to dessert</button></div>
 
 <script>
 {
@@ -537,7 +537,7 @@ function renderPlan(){if(!planWeek)planWeek=weekStart(new Date());const days=[..
   <button class="addday" data-addday="${d}" data-meal="${m}">+ Add ${m}</button></div>`).join('')}</div>`}).join('')}</div>`}
 function addGroc(e){const v=entryView(e);if(!v)return;const m=e.s/v.serves;
  for(const i of v.ing){if(i.o||i.k==='water')continue;settings.groc.push({id:uid(),k:i.k||null,n:i.n,q:i.q==null?null:i.q*m,u:i.u||'',g:(i.g||0)*m,f:i.f||[],src:e.id})}}
-const MEALS=[['breakfast','Breakfast'],['lunch','Lunch'],['dinner','Dinner']];
+const MEALS=[['breakfast','Breakfast'],['lunch','Lunch'],['dinner','Dinner'],['dessert','Dessert']];
 function markCooked(){let e=openEntry&&settings.plan.find(x=>x.id===openEntry);
  if(!e){const td=ymd(new Date());const c=settings.plan.filter(x=>x.r===openId&&!x.done);const past=c.filter(x=>x.date<=td).sort((a,b)=>b.date.localeCompare(a.date));const fut=c.filter(x=>x.date>td).sort((a,b)=>a.date.localeCompare(b.date));e=past[0]||fut[0]}
  if(!e||e.done)return;e.done=true;saveSettings();renderPlan();if(openId)renderRecipe();const v=entryView(e);
@@ -651,7 +651,7 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
  if(t.dataset.del){settings.custom=settings.custom.filter(x=>x.id!==t.dataset.del);saveSettings();renderAvoid();renderList();return}
  const a=t.dataset.act;const r=cur();
  if(a==='undo'){const f=undoFn;undoFn=null;$('#toast').style.display='none';if(f)f();return}
- if(a==='plan-add'&&r){if(pendingDate){const d=pendingDate;pendingDate=null;addToPlan(d,true,pendingMeal);closeRecipe();renderPickbar();setView('plan')}else{const b=t.getBoundingClientRect(),h=172;mm.style.left=Math.max(12,Math.min(b.left,innerWidth-212))+'px';mm.style.top=(b.bottom+h+8>innerHeight?b.top-h-6:b.bottom+6)+'px';mm.hidden=false}return}
+ if(a==='plan-add'&&r){if(pendingDate){const d=pendingDate;pendingDate=null;addToPlan(d,true,pendingMeal);closeRecipe();renderPickbar();setView('plan')}else{const b=t.getBoundingClientRect(),h=228;mm.style.left=Math.max(12,Math.min(b.left,innerWidth-212))+'px';mm.style.top=(b.bottom+h+8>innerHeight?b.top-h-6:b.bottom+6)+'px';mm.hidden=false}return}
  if(a==='pickx'){$('#pick').classList.remove('on');return}
  if(a==='pick-prev'||a==='pick-next'){pickGroc=$('#pgroc').checked;pickWeek=addDays(pickWeek,a==='pick-prev'?-7:7);renderPick();return}
  if(a==='plan-prev'||a==='plan-next'){planWeek=addDays(planWeek,a==='plan-prev'?-7:7);renderPlan();return}
