@@ -1047,6 +1047,13 @@
 "g": 113,
 "usd": 2.98
 },
+"granola": {
+"n": "granola (homemade or store-bought)",
+"a": "Grains, beans & pasta",
+"p": "12 oz bag",
+"g": 340,
+"usd": 3.98
+},
 "grapes": {
 "n": "grapes",
 "a": "Produce",

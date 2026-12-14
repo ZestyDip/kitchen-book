@@ -360,6 +360,7 @@ PRICES = {
  "cucumber":      ("cucumber","Produce","1 cucumber",300,0.68),
  "pear":          ("pears","Produce","1 lb",454,1.48),
  "apple":         ("apples","Produce","3 lb bag",1360,3.97),
+ "granola":       ("granola (homemade or store-bought)","Grains, beans & pasta","12 oz bag",340,3.98),
  "banana":        ("bananas","Produce","1 lb (about 3)",454,0.58),
  "orange":        ("oranges","Produce","1 orange",150,0.88),
  "white_wine":    ("dry white wine","Drinks & juice","750 ml bottle",750,4.97),
