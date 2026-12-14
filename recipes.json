@@ -55149,5 +55149,495 @@
 "cz": [
 "french"
 ]
+},
+{
+"id": "sesame-tofu-broccoli-rice-bowls",
+"title": "Sesame Tofu & Broccoli Rice Bowls",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 40,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "rice, uncooked",
+"q": 0.75,
+"u": "cup",
+"g": 140,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "extra-firm tofu, pressed and cubed",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "frozen broccoli florets",
+"q": 12,
+"u": "oz",
+"g": 340,
+"k": "broccoli_frozen",
+"f": []
+},
+{
+"n": "cornstarch",
+"q": 1,
+"u": "tbsp",
+"g": 8,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "avocado oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "soy sauce",
+"q": 2,
+"u": "tbsp",
+"g": 36,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tbsp",
+"g": 21,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh ginger, grated",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "sesame seeds",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the rice",
+"x": "Heat the oven to 425\u00b0F. Cook {0} with 1\u00bd cups water according to the package, about 20 minutes.",
+"s": 1200
+},
+{
+"t": "Bake the tofu",
+"x": "Toss {1} with {3} and {4}. Spread on a sheet pan and bake for 10 minutes.",
+"s": 600
+},
+{
+"t": "Add the broccoli",
+"x": "Add {2} to the pan. Bake for 15 minutes more.",
+"s": 900
+},
+{
+"t": "Make the sauce",
+"x": "Whisk {5}, {6}, {7}, {8} and {9} in a small bowl.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Toss the tofu and broccoli with the sauce.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve over the rice and sprinkle with {10}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 757.855,
+"prot": 46.953,
+"fat": 29.625,
+"sfa": 4.21,
+"mufa": 9.786,
+"pufa": 13.631,
+"n3": 1.426,
+"n6": 12.144,
+"chol": 0.0,
+"carb": 86.501,
+"fib": 11.431,
+"sug": 12.612,
+"na": 1063.005,
+"k": 1040.765,
+"ca": 1487.89,
+"fe": 10.439,
+"mg": 193.015,
+"p": 600.005,
+"zn": 4.95,
+"vA": 68.0,
+"vC": 69.53,
+"vD": 0.0,
+"vE": 2.171,
+"vK": 155.1,
+"b1": 0.879,
+"b2": 0.416,
+"b3": 5.429,
+"b6": 0.627,
+"fol": 322.7,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"chinese"
+]
+},
+{
+"id": "sardine-pasta-garlic-peas-olives",
+"title": "Sardine Pasta with Garlic, Peas & Olives",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 25,
+"icon": "fish",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "spaghetti or short pasta",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "sardines in olive oil, with their oil",
+"q": 2,
+"u": "cans (3.75 oz)",
+"g": 212,
+"k": "sardines_canned",
+"f": [
+"fish"
+]
+},
+{
+"n": "frozen peas",
+"q": 1,
+"u": "cup",
+"g": 140,
+"k": "peas_frozen",
+"f": [
+"legume"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "green olives, chopped",
+"q": 2,
+"u": "tbsp",
+"g": 18,
+"k": "olives",
+"f": []
+},
+{
+"n": "butter",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Boil the pasta",
+"x": "Boil {0} according to the package. Add {2} for the last 2 minutes. Save \u00bd cup of the pasta water, then drain.",
+"s": 600
+},
+{
+"t": "Cook the garlic",
+"x": "Melt {5} in a large skillet over medium-low heat with the oil from the sardine cans. Cook {3} for 1 minute.",
+"s": 60
+},
+{
+"t": "Add the sardines",
+"x": "Add {1} and break them up with a spoon.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Add the pasta and peas, {4}, {6} and a splash of the pasta water. Toss until coated.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 660.303,
+"prot": 41.23,
+"fat": 20.83,
+"sfa": 5.663,
+"mufa": 6.796,
+"pufa": 6.356,
+"n3": 1.658,
+"n6": 4.59,
+"chol": 165.57,
+"carb": 75.261,
+"fib": 6.325,
+"sug": 6.031,
+"na": 547.745,
+"k": 744.297,
+"ca": 453.783,
+"fe": 7.076,
+"mg": 104.472,
+"p": 743.27,
+"zn": 3.123,
+"vA": 157.167,
+"vC": 13.995,
+"vD": 5.088,
+"vE": 2.744,
+"vK": 21.303,
+"b1": 1.028,
+"b2": 0.662,
+"b3": 13.161,
+"b6": 0.435,
+"fol": 254.007,
+"b12": 9.446
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "beef-potato-green-bean-skillet",
+"title": "Beef, Potato & Green Bean Skillet",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 35,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "lean ground beef (90 to 93% lean)",
+"q": 12,
+"u": "oz",
+"g": 340,
+"k": "lean_ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "Yukon Gold potatoes, cut into \u00bd-inch cubes",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "potato",
+"f": []
+},
+{
+"n": "frozen cut green beans",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "green_beans",
+"f": []
+},
+{
+"n": "beef or chicken broth",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "smoked paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "smoked_paprika",
+"f": []
+},
+{
+"n": "dried thyme",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "thyme_dried",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "shredded cheddar",
+"q": 0.25,
+"u": "cup",
+"g": 28,
+"k": "cheddar",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Brown the beef",
+"x": "Brown {0} in a large skillet for 6 to 7 minutes, breaking it up. Drain off any extra fat.",
+"s": 420
+},
+{
+"t": "Add the potatoes",
+"x": "Stir in {4}, {5}, {6} and {7}, then {1} and {3}. Cover and simmer for 8 minutes.",
+"s": 480
+},
+{
+"t": "Add the green beans",
+"x": "Add {2}, cover and cook for 5 to 6 minutes more, until the potatoes are tender.",
+"s": 360
+},
+{
+"t": "Top",
+"x": "Sprinkle with {8}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 578.198,
+"prot": 44.826,
+"fat": 22.418,
+"sfa": 9.494,
+"mufa": 9.058,
+"pufa": 1.192,
+"n3": 0.216,
+"n6": 0.949,
+"chol": 146.46,
+"carb": 49.935,
+"fib": 8.388,
+"sug": 5.784,
+"na": 1016.849,
+"k": 1831.88,
+"ca": 215.384,
+"fe": 7.643,
+"mg": 121.227,
+"p": 580.324,
+"zn": 10.059,
+"vA": 114.724,
+"vC": 59.631,
+"vD": 0.254,
+"vE": 1.282,
+"vK": 62.173,
+"b1": 0.356,
+"b2": 0.612,
+"b3": 12.23,
+"b6": 1.52,
+"fol": 89.724,
+"b12": 4.294
+},
+"photo": null,
+"cz": [
+"american"
+]
 }
 ]

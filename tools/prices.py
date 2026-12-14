@@ -28,6 +28,7 @@ PRICES = {
  "asparagus":     ("asparagus","Produce","1 lb bunch",454,3.48),
  "roasted_red_peppers":("roasted red peppers (jar)","Canned & jarred","12 oz jar",340,3.28),
  "beef_chuck":    ("beef chuck roast / stew beef","Meat & seafood","1 lb",454,7.48),
+ "lean_ground_beef":("lean ground beef (90/10)","Meat & seafood","1 lb",454,5.98),
  "ground_beef":   ("ground beef (80/20)","Meat & seafood","1 lb",454,5.48),
  "pork_ribs":     ("pork spareribs","Meat & seafood","1 lb",454,3.98),
  "ricotta":       ("ricotta cheese","Dairy & eggs","15 oz tub",425,3.48),

@@ -1301,6 +1301,13 @@
 "g": 454,
 "usd": 1.98
 },
+"lean_ground_beef": {
+"n": "lean ground beef (90/10)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 5.98
+},
 "leek": {
 "n": "leeks",
 "a": "Produce",
