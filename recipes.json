@@ -55639,5 +55639,307 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "sardine-pasta-spinach-panko",
+"title": "Garlic Sardine Pasta with Spinach & Panko",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 25,
+"icon": "fish",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "spaghetti or short pasta",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "sardines in olive oil, with their oil",
+"q": 2,
+"u": "cans (3.75 oz)",
+"g": 212,
+"k": "sardines_canned",
+"f": [
+"fish"
+]
+},
+{
+"n": "fresh baby spinach",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "spinach",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "green olives, chopped",
+"q": 2,
+"u": "tbsp",
+"g": 18,
+"k": "olives",
+"f": []
+},
+{
+"n": "panko bread crumbs",
+"q": 3,
+"u": "tbsp",
+"g": 12,
+"k": "panko",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Boil the pasta",
+"x": "Boil {0} according to the package. Save \u00bd cup of the pasta water, then drain.",
+"s": 600
+},
+{
+"t": "Toast the panko",
+"x": "Toast {5} in a dry skillet for 2 minutes. Set aside.",
+"s": 120
+},
+{
+"t": "Cook the garlic",
+"x": "Pour the oil from the sardine cans into the skillet over medium-low heat. Cook {3} for 1 minute.",
+"s": 60
+},
+{
+"t": "Add the sardines and spinach",
+"x": "Add {1} and break them up. Add {2} and stir until wilted.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Add the pasta, {4}, {6} and a splash of the pasta water. Toss, then top with the panko.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 592.908,
+"prot": 39.973,
+"fat": 15.417,
+"sfa": 2.121,
+"mufa": 5.363,
+"pufa": 6.235,
+"n3": 1.701,
+"n6": 4.426,
+"chol": 150.52,
+"carb": 72.091,
+"fib": 4.688,
+"sug": 2.985,
+"na": 559.93,
+"k": 962.547,
+"ca": 503.618,
+"fe": 7.838,
+"mg": 136.148,
+"p": 725.275,
+"zn": 2.999,
+"vA": 300.773,
+"vC": 17.215,
+"vD": 5.088,
+"vE": 3.698,
+"vK": 276.709,
+"b1": 0.946,
+"b2": 0.717,
+"b3": 12.491,
+"b6": 0.477,
+"fol": 328.767,
+"b12": 9.434
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "beef-sweet-potato-spinach-skillet",
+"title": "Beef & Sweet Potato Skillet with Spinach",
+"cat": "lunches",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 35,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "lean ground beef (90 to 93% lean)",
+"q": 12,
+"u": "oz",
+"g": 340,
+"k": "lean_ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "medium sweet potatoes, cut into \u00bd-inch cubes",
+"q": 2,
+"u": "",
+"g": 454,
+"k": "sweet_potato",
+"f": []
+},
+{
+"n": "fresh baby spinach",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "spinach",
+"f": []
+},
+{
+"n": "beef or chicken broth",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "smoked paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "smoked_paprika",
+"f": []
+},
+{
+"n": "dried thyme",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "thyme_dried",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "shredded cheddar",
+"q": 0.25,
+"u": "cup",
+"g": 28,
+"k": "cheddar",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Brown the beef",
+"x": "Brown {0} in a large skillet for 6 to 7 minutes, breaking it up. Drain off any extra fat.",
+"s": 420
+},
+{
+"t": "Add the sweet potatoes",
+"x": "Stir in {4}, {5}, {6} and {7}, then {1} and {3}. Cover and simmer for 10 to 12 minutes, until the potatoes are tender.",
+"s": 720
+},
+{
+"t": "Add the spinach",
+"x": "Stir in {2} until wilted.",
+"s": 0
+},
+{
+"t": "Top",
+"x": "Sprinkle with {8}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 576.438,
+"prot": 43.513,
+"fat": 22.303,
+"sfa": 9.449,
+"mufa": 9.053,
+"pufa": 1.095,
+"n3": 0.227,
+"n6": 0.853,
+"chol": 146.46,
+"carb": 49.926,
+"fib": 8.61,
+"sug": 9.983,
+"na": 1165.905,
+"k": 1707.905,
+"ca": 270.183,
+"fe": 7.546,
+"mg": 142.027,
+"p": 542.178,
+"zn": 10.069,
+"vA": 1949.414,
+"vC": 22.333,
+"vD": 0.254,
+"vE": 2.514,
+"vK": 285.809,
+"b1": 0.31,
+"b2": 0.674,
+"b3": 10.696,
+"b6": 1.27,
+"fol": 152.798,
+"b12": 4.294
+},
+"photo": null,
+"cz": [
+"american"
+]
 }
 ]
