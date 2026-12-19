@@ -4577,10 +4577,10 @@ add("warm-lentils-spinach-feta","Warm Green Lentils with Spinach & Feta","entree
  ("Combine","Fold in the lentils and {7}. Stir in {9} and {11}.",0),
  ("Serve","Divide between 2 bowls. Top with {8} and {10}.",0)])
 
-add("dijon-panko-cod-potatoes","Dijon Panko Baked Cod with Roasted Potatoes & Olive Avocado","entrees",2,15,40,"fish",[
- I("Yukon Gold potatoes, cut into 1-inch pieces",1,"lb",454,"potato"),
+add("dijon-panko-cod-potatoes","Dijon Panko Baked Cod with Roasted Zucchini & Olive Avocado","entrees",2,15,35,"fish",[
+ I("zucchini, cut into ½-inch rounds",2,"medium",400,"zucchini"),
  I("olive oil",1,"tbsp",13.5,"olive_oil"),
- I("cod fillets",10,"oz",283,"cod"),
+ I("frozen cod fillets (cook straight from frozen)",10,"oz",283,"cod"),
  I("panko bread crumbs",0.33,"cup",20,"panko"),
  I("butter, melted",1,"tbsp",14,"butter"),
  I("Dijon mustard",1,"tbsp",15,"dijon"),
@@ -4590,12 +4590,13 @@ add("dijon-panko-cod-potatoes","Dijon Panko Baked Cod with Roasted Potatoes & Ol
  I("Castelvetrano or other green olives, pitted and chopped",3,"tbsp",25,"olives"),
  I("salt",0.25,"tsp",1.5,"salt"),
  I("black pepper",0.25,"tsp",0.5,"black_pepper")],[
- ("Roast the potatoes","Heat the oven to 425°F. Toss {0} with {1} and a pinch of {10}. Spread on a sheet pan and roast for 15 minutes.",900),
- ("Make the topping","Mix {3}, {4}, 1 tablespoon of the parsley and {7} in a small bowl.",0),
- ("Prepare the cod","Pat {2} dry and season with the remaining {10} and {11}. Brush the tops with {5} and press on the panko mix.",0),
- ("Bake the cod","Push the potatoes aside and add the cod to the pan. Bake for 12 to 15 minutes, until the topping is golden and the fish flakes.",840),
+ ("Prep the cod","Heat the oven to 425°F. Rinse the ice glaze off {2} under cold water and pat completely dry. Season with {10} and {11} and put on a sheet pan.",0),
+ ("Bake the cod","Bake the cod plain for 10 minutes.",600),
+ ("Make the topping","Mix {3}, {4}, 1 tablespoon of the parsley and {7} in a small bowl. Toss {0} with {1} and a pinch of salt.",0),
+ ("Add the topping","Brush the tops of the cod with {5} and press on the panko mix. Add the zucchini to the pan.",0),
+ ("Finish baking","Bake for 15 to 18 minutes more, until the topping is golden, the fish flakes and the center is hot (145°F).",1020),
  ("Make the avocado","Mash {8} with {9} and a pinch of salt.",0),
- ("Serve","Plate the cod and potatoes with the avocado. Sprinkle with the remaining parsley.",0)])
+ ("Serve","Plate the cod and zucchini with the avocado. Sprinkle with the remaining parsley.",0)])
 
 add("sesame-tofu-broccoli-rice-bowls","Sesame Tofu & Broccoli Rice Bowls","lunches",2,15,40,"bowl",[
  I("rice, uncooked",0.75,"cup",140,"rice_dry"),
