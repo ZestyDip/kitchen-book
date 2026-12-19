@@ -713,7 +713,7 @@ renderNav();
   for(const [key,name,a] of add)if(!settings.pantry.some(p=>p.key===key))settings.pantry.push({key,name:PR.items[key.slice(2)]&&key.startsWith('k:')?PR.items[key.slice(2)].n:name,a});
   settings.pantrySeed=SEED;saveSettings()}
  if(!settings.pantrySeed2){for(const k of ['oregano','cumin','garlic_powder','cinnamon']){const key='k:'+k;if(!settings.pantry.some(p=>p.key===key)&&PR.items[k])settings.pantry.push({key,name:PR.items[k].n,a:PR.items[k].a})}settings.pantrySeed2='2026-12-06b';saveSettings()}
- try{const res=await fetch('recipes.json',{cache:'no-cache'});if(!res.ok)throw 0;const data=await res.json();
+ try{let data;for(let t=0;t<3;t++){try{const res=await fetch('recipes.json',{cache:'no-cache'});if(!res.ok)throw 0;data=await res.json();break}catch(e){if(t===2)throw e;await new Promise(r=>setTimeout(r,1200))}}
   recipes=(Array.isArray(data)?data:[]).filter(r=>r&&r.id&&r.title&&Array.isArray(r.ing)&&Array.isArray(r.steps));
   if(!recipes.length)$('#hint').textContent='No recipes yet.';
  if(!settings.grocSeed1){for(const id of ['salmon-dill-yogurt-sweet-potatoes','greek-pork-rice-bowls','spinach-feta-orzo-chickpeas']){const r=recipes.find(x=>x.id===id);if(!r)continue;const m=2/r.serves;
