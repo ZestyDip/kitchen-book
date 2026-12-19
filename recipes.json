@@ -56084,5 +56084,175 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "oven-crisp-panko-squash-chicken-rice",
+"title": "Oven-Crisp Panko Squash Rounds with Garlic Chicken & Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 40,
+"icon": "bake",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "rice, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 90,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "yellow squash, cut into \u00bc-inch rounds",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "summer_squash",
+"f": []
+},
+{
+"n": "egg, beaten",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "panko bread crumbs",
+"q": 0.75,
+"u": "cup",
+"g": 45,
+"k": "panko",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, divided",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "olive oil, divided",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "boneless skinless chicken breast, sliced into 2 or 3 thin cutlets",
+"q": 10,
+"u": "oz",
+"g": 283,
+"k": "chicken_breast",
+"f": [
+"poultry"
+]
+},
+{
+"n": "smoked paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "smoked_paprika",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Prep",
+"x": "Heat the oven to 425\u00b0F. Cook {0} with 1 cup water, about 20 minutes. Line a sheet pan with parchment.",
+"s": 1200
+},
+{
+"t": "Make the coating",
+"x": "Mix {3}, {4} and \u00bc tsp of the salt in a shallow bowl.",
+"s": 0
+},
+{
+"t": "Coat the squash",
+"x": "Dip each round of {1} in {2}, then press into the panko. Lay on the pan and drizzle with 2 tsp of the oil.",
+"s": 0
+},
+{
+"t": "Season the chicken",
+"x": "Rub {7} with the remaining oil, {8} and the remaining salt. Put on a second pan.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake both pans for 20 to 22 minutes. Flip the squash halfway, and bake until golden and crisp. The chicken is done at 165\u00b0F.",
+"s": 1260
+},
+{
+"t": "Serve",
+"x": "Serve the chicken and squash over the rice.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 562.661,
+"prot": 44.208,
+"fat": 15.128,
+"sfa": 3.114,
+"mufa": 7.206,
+"pufa": 2.689,
+"n3": 0.274,
+"n6": 2.341,
+"chol": 196.295,
+"carb": 60.578,
+"fib": 4.336,
+"sug": 7.36,
+"na": 867.022,
+"k": 1230.785,
+"ca": 114.823,
+"fe": 5.186,
+"mg": 107.044,
+"p": 532.746,
+"zn": 2.948,
+"vA": 103.76,
+"vC": 40.652,
+"vD": 0.641,
+"vE": 2.202,
+"vK": 16.49,
+"b1": 0.699,
+"b2": 0.601,
+"b3": 18.123,
+"b6": 1.669,
+"fol": 201.731,
+"b12": 0.506
+},
+"photo": null,
+"cz": [
+"southern"
+]
 }
 ]
