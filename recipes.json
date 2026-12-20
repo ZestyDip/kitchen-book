@@ -54221,7 +54221,7 @@
 {
 "id": "krumkake",
 "title": "Krumkake (Traditional Norwegian Waffle Cookies)",
-"cat": "desserts",
+"cat": "holidays",
 "serves": 30,
 "yu": "cookies",
 "active": 45,
@@ -56425,6 +56425,173 @@
 },
 "photo": null,
 "url": "https://cookieandkate.com/healthy-granola-recipe/",
+"cz": [
+"american"
+]
+},
+{
+"id": "holiday-turkey",
+"title": "Holiday Turkey (Herb Butter Roast Turkey Breast)",
+"cat": "holidays",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 100,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "boneless turkey breast roast",
+"q": 2.5,
+"u": "lb",
+"g": 1134,
+"k": "turkey_breast",
+"f": [
+"poultry"
+]
+},
+{
+"n": "butter, softened",
+"q": 4,
+"u": "tbsp",
+"g": 57,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dried thyme",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "thyme_dried",
+"f": []
+},
+{
+"n": "dried rosemary",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "rosemary_dried",
+"f": []
+},
+{
+"n": "dried sage",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "sage_dried",
+"f": []
+},
+{
+"n": "salt",
+"q": 1.5,
+"u": "tsp",
+"g": 9,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "chicken broth",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Preheat the oven to 375\u00b0F. Pat {0} dry with paper towels. Leave any netting on.",
+"s": 0
+},
+{
+"t": "Make herb butter",
+"x": "Mix {1}, {2}, {3}, {4}, {5}, {6} and {7} in a bowl.",
+"s": 0
+},
+{
+"t": "Coat the turkey",
+"x": "Rub the herb butter all over the turkey. If it has skin, push some under the skin too. Set it in a baking dish and pour {8} into the bottom of the dish.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Roast for about 1 hour 15 minutes, basting with the pan juices halfway, until a meat thermometer in the thickest part reads 165\u00b0F.",
+"s": 4500
+},
+{
+"t": "Rest",
+"x": "Cover loosely with foil and rest for 15 minutes before slicing.",
+"s": 900
+},
+{
+"t": "Slice and serve",
+"x": "Remove any netting, slice, and spoon the pan juices over the top.",
+"s": 0
+}
+],
+"notes": "Needs a meat thermometer. A bigger roast (3+ lb) takes longer; go by the 165\u00b0F reading, not the clock.",
+"nut": {
+"kcal": 435.709,
+"prot": 68.158,
+"fat": 15.991,
+"sfa": 8.516,
+"mufa": 4.181,
+"pufa": 1.601,
+"n3": 0.129,
+"n6": 1.271,
+"chol": 201.337,
+"carb": 1.67,
+"fib": 0.269,
+"sug": 0.166,
+"na": 1112.179,
+"k": 739.239,
+"ca": 48.574,
+"fe": 2.883,
+"mg": 77.234,
+"p": 594.126,
+"zn": 4.076,
+"vA": 98.584,
+"vC": 1.172,
+"vD": 0.284,
+"vE": 0.643,
+"vK": 7.685,
+"b1": 0.186,
+"b2": 0.368,
+"b3": 28.759,
+"b6": 1.753,
+"fol": 20.049,
+"b12": 1.472
+},
+"photo": null,
+"default": 4,
 "cz": [
 "american"
 ]
