@@ -56595,5 +56595,601 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "tuscan-white-bean-kale-orzo",
+"title": "Tuscan White Bean & Kale Orzo",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh rosemary, finely chopped",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "rosemary",
+"f": []
+},
+{
+"n": "fresh sage, chopped",
+"q": 1,
+"u": "tbsp",
+"g": 3,
+"k": "sage",
+"f": []
+},
+{
+"n": "kale, stems removed, chopped",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "kale",
+"f": []
+},
+{
+"n": "canned cannellini beans, drained and rinsed",
+"q": 15,
+"u": "oz",
+"g": 250,
+"k": "white_beans",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "low-sodium chicken broth",
+"q": 3,
+"u": "cup",
+"g": 720,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "orzo",
+"q": 0.75,
+"u": "cup",
+"g": 140,
+"k": "orzo",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "black pepper",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "grated Parmesan",
+"q": 0.5,
+"u": "cup",
+"g": 50,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Soften the garlic and herbs",
+"x": "Warm {0} in a large, deep skillet or pot over medium heat. Add {1}, {2} and {3} and cook, stirring, for 1 minute, until fragrant.",
+"s": 60
+},
+{
+"t": "Wilt the kale",
+"x": "Add {4} and cook, stirring, until it wilts, 3 to 4 minutes.",
+"s": 240
+},
+{
+"t": "Add and mash the beans",
+"x": "Add {5}. Mash about a third of the beans with the back of a spoon so the broth turns creamy.",
+"s": 0
+},
+{
+"t": "Cook the orzo",
+"x": "Add {6} and {7} and bring to a boil. Reduce to a simmer and cook uncovered, stirring often, for 9 to 10 minutes, until the orzo is tender and the sauce is loose and creamy.",
+"s": 600
+},
+{
+"t": "Finish",
+"x": "Turn off the heat. Stir in {8} and {9}, then {10} until melted.",
+"s": 0
+}
+],
+"notes": "Reheats well. Add a splash of broth or water when reheating, since the orzo keeps absorbing liquid.",
+"nut": {
+"kcal": 641.95,
+"prot": 34.983,
+"fat": 16.491,
+"sfa": 5.698,
+"mufa": 7.49,
+"pufa": 2.2,
+"n3": 0.385,
+"n6": 1.786,
+"chol": 20.6,
+"carb": 91.494,
+"fib": 11.903,
+"sug": 5.203,
+"na": 1599.59,
+"k": 1516.6,
+"ca": 566.42,
+"fe": 8.358,
+"mg": 184.672,
+"p": 645.47,
+"zn": 3.72,
+"vA": 481.925,
+"vC": 106.478,
+"vD": 0.125,
+"vE": 3.175,
+"vK": 607.867,
+"b1": 0.901,
+"b2": 0.647,
+"b3": 8.351,
+"b6": 0.631,
+"fol": 397.98,
+"b12": 0.48
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "chicken-saltimbocca-polenta",
+"title": "Baked Chicken Saltimbocca with Parmesan Polenta",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 25,
+"total": 45,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "boneless skinless chicken breast",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "chicken_breast",
+"f": [
+"poultry"
+]
+},
+{
+"n": "fresh sage leaves, divided",
+"q": 12,
+"u": "",
+"g": 7,
+"k": "sage",
+"f": []
+},
+{
+"n": "prosciutto slices",
+"q": 4,
+"u": "",
+"g": 57,
+"k": "prosciutto",
+"f": [
+"meat"
+]
+},
+{
+"n": "black pepper, divided",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "olive oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "butter, divided",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "low-sodium chicken broth, divided",
+"q": 1.5,
+"u": "cup",
+"g": 360,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "quick-cook polenta",
+"q": 0.5,
+"u": "cup",
+"g": 80,
+"k": "polenta",
+"f": []
+},
+{
+"n": "water",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "grated Parmesan",
+"q": 0.33,
+"u": "cup",
+"g": 35,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Preheat and prep",
+"x": "Preheat the oven to 425\u00b0F. Slice {0} horizontally into 4 thin cutlets, about \u00bd inch thick. Pat dry and season with half of the {3}.",
+"s": 0
+},
+{
+"t": "Wrap the chicken",
+"x": "Lay 2 sage leaves on each cutlet (8 leaves total) and wrap each with a slice of {2}, pressing so it sticks. Set them on a baking sheet and drizzle with {4}.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake for 15 to 18 minutes, until the chicken reaches 165\u00b0F and the prosciutto is crisp at the edges.",
+"s": 960
+},
+{
+"t": "Make the polenta",
+"x": "While the chicken bakes, bring 1 cup of the {7} and {9} to a boil in a medium saucepan. Whisk in {8} in a steady stream. Cook, whisking, for about 5 minutes, until thick. Follow the package if your brand's timing differs. Stir in 1 tablespoon of the {5}, {10}, {11} and the remaining pepper.",
+"s": 300
+},
+{
+"t": "Make the sauce",
+"x": "Chop the 4 remaining sage leaves. In a small skillet over medium heat, simmer the remaining \u00bd cup broth with {6} and the chopped sage for 4 to 5 minutes, until reduced by about half. Whisk in the remaining 1 tablespoon butter.",
+"s": 300
+},
+{
+"t": "Serve",
+"x": "Spoon the polenta onto plates, top with the chicken and spoon the sauce over.",
+"s": 0
+}
+],
+"notes": "Classic saltimbocca uses white wine in the pan sauce; this uses chicken broth instead.",
+"nut": {
+"kcal": 653.87,
+"prot": 57.096,
+"fat": 30.491,
+"sfa": 13.432,
+"mufa": 11.204,
+"pufa": 2.815,
+"n3": 0.239,
+"n6": 2.464,
+"chol": 192.41,
+"carb": 35.521,
+"fib": 2.24,
+"sug": 0.782,
+"na": 1612.115,
+"k": 954.005,
+"ca": 253.155,
+"fe": 3.791,
+"mg": 84.892,
+"p": 646.6,
+"zn": 2.831,
+"vA": 160.15,
+"vC": 6.53,
+"vD": 0.428,
+"vE": 1.453,
+"vK": 5.189,
+"b1": 0.636,
+"b2": 0.55,
+"b3": 21.252,
+"b6": 1.649,
+"fol": 105.565,
+"b12": 0.892
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "zucchini-mushroom-frittata-garlic-bread",
+"title": "Zucchini, Mushroom & Basil Frittata with Garlic Bread",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 35,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "sliced mushrooms",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "mushroom_white",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "medium zucchini, halved lengthwise and thinly sliced",
+"q": 1,
+"u": "",
+"g": 200,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh basil, torn",
+"q": 0.5,
+"u": "cup",
+"g": 10,
+"k": "basil",
+"f": []
+},
+{
+"n": "large eggs",
+"q": 6,
+"u": "",
+"g": 300,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "grated Parmesan, divided",
+"q": 0.5,
+"u": "cup",
+"g": 45,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "dried oregano",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "oregano",
+"f": []
+},
+{
+"n": "Italian bread or baguette, cut into 4 slices",
+"q": 3,
+"u": "oz",
+"g": 85,
+"k": "bread",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "butter, softened",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "garlic clove, minced",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh parsley, chopped",
+"q": 1,
+"u": "tbsp",
+"g": 4,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Preheat the oven to 400\u00b0F.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Heat {0} in a 10-inch oven-safe nonstick skillet over medium heat. Add {1} and cook for 7 to 8 minutes, until browned and the liquid has cooked off. Add {2} and cook for 3 minutes. Add {3} and cook for 1 minute.",
+"s": 720
+},
+{
+"t": "Mix the eggs",
+"x": "Whisk {5}, \u00bc cup of the {6}, {7}, {8} and {9} in a bowl.",
+"s": 0
+},
+{
+"t": "Prepare the garlic bread",
+"x": "Mix {11}, {12} and {13}. Spread it over {10} and set the slices on a baking sheet.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Stir {4} into the vegetables and pour the eggs over. Cook undisturbed for 2 minutes, until the edges start to set. Sprinkle with the remaining \u00bc cup Parmesan and transfer to the oven. Bake for 12 to 14 minutes, until set in the center. Put the bread in the oven for the last 8 minutes, until golden.",
+"s": 840
+},
+{
+"t": "Rest and serve",
+"x": "Rest the frittata for 5 minutes, then cut into wedges and serve with the garlic bread.",
+"s": 0
+}
+],
+"notes": "Needs an oven-safe skillet. If yours is not oven-safe, cook the vegetables in any skillet and move them to a greased 8-inch baking dish before adding the eggs.",
+"nut": {
+"kcal": 631.97,
+"prot": 36.089,
+"fat": 40.67,
+"sfa": 16.995,
+"mufa": 15.609,
+"pufa": 5.198,
+"n3": 0.447,
+"n6": 4.433,
+"chol": 603.4,
+"carb": 31.952,
+"fib": 3.693,
+"sug": 7.476,
+"na": 1404.148,
+"k": 950.278,
+"ca": 431.6,
+"fe": 5.503,
+"mg": 74.312,
+"p": 647.505,
+"zn": 3.999,
+"vA": 414.235,
+"vC": 25.244,
+"vD": 3.339,
+"vE": 3.32,
+"vK": 66.074,
+"b1": 0.424,
+"b2": 1.448,
+"b3": 6.709,
+"b6": 0.639,
+"fol": 165.5,
+"b12": 1.674
+},
+"photo": null,
+"cz": [
+"italian"
+]
 }
 ]

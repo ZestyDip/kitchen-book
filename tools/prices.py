@@ -178,6 +178,8 @@ PRICES = {
  "nigella":       ("nigella seeds","Spices","2 oz",57,4.98),
  "chicken_fat":   ("rendered chicken fat (schmaltz)","Meat & seafood","7 oz",200,6.98),
  "mushrooms":     ("sliced mushrooms","Produce","8 oz",227,2.28),
+ "mushroom_white":("sliced mushrooms","Produce","8 oz",227,2.28),
+ "polenta":       ("quick-cook polenta","Grains, beans & pasta","24 oz",680,2.98),
  "heavy_cream":   ("heavy cream","Dairy & eggs","1 pint",473,3.98),
  "creme_fraiche": ("crème fraîche","Dairy & eggs","8 oz",227,4.98),
  "lasagna_sheets":("lasagna noodles","Grains, beans & pasta","16 oz box",454,1.98),
