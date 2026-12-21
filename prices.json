@@ -298,6 +298,13 @@
 "g": 454,
 "usd": 3.48
 },
+"bok_choy": {
+"n": "baby bok choy",
+"a": "Produce",
+"p": "about 10 oz",
+"g": 283,
+"usd": 2.98
+},
 "bomba": {
 "n": "bomba rice (paella rice)",
 "a": "Grains, beans & pasta",
@@ -932,6 +939,13 @@
 "g": 230,
 "usd": 2.48
 },
+"fennel_seed": {
+"n": "fennel seed",
+"a": "Spices",
+"p": "1.5 oz",
+"g": 42,
+"usd": 2.98
+},
 "feta": {
 "n": "feta cheese",
 "a": "Dairy & eggs",
@@ -1099,6 +1113,13 @@
 },
 "ground_beef": {
 "n": "ground beef (80/20)",
+"a": "Meat & seafood",
+"p": "1 lb",
+"g": 454,
+"usd": 5.48
+},
+"ground_chicken": {
+"n": "lean ground chicken",
 "a": "Meat & seafood",
 "p": "1 lb",
 "g": 454,

@@ -57191,5 +57191,660 @@
 "cz": [
 "italian"
 ]
+},
+{
+"id": "italian-sausage-chicken-kale-orzo",
+"title": "Italian Sausage-Style Chicken & Kale Orzo",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 35,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lean ground chicken",
+"q": 12,
+"u": "oz",
+"g": 340,
+"k": "ground_chicken",
+"f": [
+"poultry"
+]
+},
+{
+"n": "olive oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fennel seeds, lightly crushed",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "fennel_seed",
+"f": []
+},
+{
+"n": "fresh sage, chopped",
+"q": 1,
+"u": "tbsp",
+"g": 3,
+"k": "sage",
+"f": []
+},
+{
+"n": "fresh rosemary, chopped",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "rosemary",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "kale, stems removed, chopped",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "kale",
+"f": []
+},
+{
+"n": "orzo",
+"q": 0.75,
+"u": "cup",
+"g": 140,
+"k": "orzo",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "low-sodium chicken broth",
+"q": 2.5,
+"u": "cup",
+"g": 600,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "grated Parmesan, optional",
+"q": 2,
+"u": "tbsp",
+"g": 10,
+"k": "parmesan",
+"f": [
+"dairy"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Brown the chicken",
+"x": "Heat {1} in a large, deep skillet over medium-high heat. Add {0}, {3}, {6} and {7}. Cook, breaking it up, for 6 to 7 minutes, until browned and cooked through to 165\u00b0F.",
+"s": 420
+},
+{
+"t": "Add the aromatics",
+"x": "Stir in {2}, {4} and {5} and cook for 1 minute.",
+"s": 60
+},
+{
+"t": "Cook the orzo and kale",
+"x": "Add {8}, {9} and {10}. Bring to a boil, then reduce to a simmer. Cook uncovered, stirring often, for 9 to 10 minutes, until the orzo is tender, the kale is soft and the sauce is loose.",
+"s": 600
+},
+{
+"t": "Serve",
+"x": "Spoon into bowls and top with {11}, if using.",
+"s": 0
+}
+],
+"notes": "Reheats well. Add a splash of broth or water when reheating, since the orzo keeps absorbing liquid.",
+"nut": {
+"kcal": 621.7,
+"prot": 46.046,
+"fat": 20.965,
+"sfa": 5.044,
+"mufa": 9.243,
+"pufa": 4.566,
+"n3": 0.374,
+"n6": 4.187,
+"chol": 149.2,
+"carb": 64.668,
+"fib": 6.302,
+"sug": 4.508,
+"na": 1202.355,
+"k": 1281.375,
+"ca": 199.085,
+"fe": 6.109,
+"mg": 124.88,
+"p": 620.19,
+"zn": 3.83,
+"vA": 430.245,
+"vC": 106.688,
+"vD": 0.0,
+"vE": 2.35,
+"vK": 602.942,
+"b1": 0.866,
+"b2": 0.789,
+"b3": 19.395,
+"b6": 1.152,
+"fol": 303.98,
+"b12": 0.83
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "herb-crusted-baked-salmon-spinach-rice",
+"title": "Herb-Crusted Baked Salmon with Garlic Spinach & Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 45,
+"icon": "fish",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "frozen salmon fillets (about 6 oz each)",
+"q": 2,
+"u": "",
+"g": 340,
+"k": "salmon",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt, divided",
+"q": 0.75,
+"u": "tsp",
+"g": 4.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, divided",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "panko",
+"q": 0.33,
+"u": "cup",
+"g": 20,
+"k": "panko",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "butter, melted",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "garlic cloves, minced (crust)",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh parsley, chopped, divided",
+"q": 3,
+"u": "tbsp",
+"g": 12,
+"k": "parsley",
+"f": []
+},
+{
+"n": "fresh basil, chopped",
+"q": 2,
+"u": "tbsp",
+"g": 5,
+"k": "basil",
+"f": []
+},
+{
+"n": "dried oregano",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "oregano",
+"f": []
+},
+{
+"n": "rice, uncooked",
+"q": 0.75,
+"u": "cup",
+"g": 140,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water",
+"q": 1.5,
+"u": "cup",
+"g": 360,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "butter (for the rice)",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced (spinach)",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh spinach",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "spinach",
+"f": []
+},
+{
+"n": "ground nutmeg",
+"q": 0.125,
+"u": "tsp",
+"g": 0.3,
+"k": "nutmeg",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Preheat and cook the rice",
+"x": "Preheat the oven to 425\u00b0F. Cook {9} in {10} with \u00bc teaspoon of the {1}, following the package directions. White rice usually takes 15 to 18 minutes. Keep it covered until serving.",
+"s": 1000
+},
+{
+"t": "Bake the salmon",
+"x": "Rinse the ice glaze off {0} under cold running water and pat dry. Set the fillets skin-side down on a parchment-lined baking sheet. Season with \u00bc teaspoon of the {1} and \u00bc teaspoon of the {2}. Bake straight from frozen for 10 minutes.",
+"s": 600
+},
+{
+"t": "Make the crust",
+"x": "Mix {3}, {4}, {5}, 2 tablespoons of the {6}, {7}, {8} and the remaining \u00bc teaspoon pepper until it looks like damp sand.",
+"s": 0
+},
+{
+"t": "Crust and finish baking",
+"x": "Press the crust onto the tops of the fillets. Bake for 12 to 15 minutes more, until the crust is golden and the salmon reaches 145\u00b0F.",
+"s": 780
+},
+{
+"t": "Cook the spinach",
+"x": "While the salmon finishes, heat {12} in a large skillet over medium heat. Add {13} and cook for 30 seconds. Add {14} in batches and cook until wilted, 2 to 3 minutes. Season with {15} and the remaining \u00bc teaspoon salt.",
+"s": 180
+},
+{
+"t": "Finish the rice",
+"x": "Fluff the rice with a fork and stir in {11} and the remaining 1 tablespoon {6}.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Divide the rice and spinach between plates and top with the salmon.",
+"s": 0
+}
+],
+"notes": "The salmon bakes from frozen. Thickness varies, so go by the 145\u00b0F reading, not the clock.",
+"nut": {
+"kcal": 851.345,
+"prot": 45.128,
+"fat": 42.755,
+"sfa": 13.81,
+"mufa": 14.799,
+"pufa": 8.355,
+"n3": 4.717,
+"n6": 2.962,
+"chol": 123.6,
+"carb": 70.286,
+"fib": 4.485,
+"sug": 1.306,
+"na": 1145.066,
+"k": 1429.135,
+"ca": 199.584,
+"fe": 7.813,
+"mg": 165.572,
+"p": 579.514,
+"zn": 2.352,
+"vA": 758.89,
+"vC": 42.08,
+"vD": 18.7,
+"vE": 9.928,
+"vK": 665.477,
+"b1": 0.955,
+"b2": 0.577,
+"b3": 19.374,
+"b6": 1.525,
+"fol": 449.401,
+"b12": 5.464
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "korean-mushroom-bulgogi-rice-bowls",
+"title": "Korean-Style Mushroom Bulgogi Rice Bowls with Bok Choy & Soft-Boiled Egg",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 25,
+"total": 50,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "cremini or shiitake mushrooms, sliced \u00bd inch thick",
+"q": 16,
+"u": "oz",
+"g": 454,
+"k": "mushroom_white",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "soy sauce, divided",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "brown sugar",
+"q": 1,
+"u": "tbsp",
+"g": 13,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "garlic cloves, minced (marinade)",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh ginger, grated",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "pear, peeled and grated",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "pear",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "rice, uncooked",
+"q": 0.75,
+"u": "cup",
+"g": 140,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water",
+"q": 1.5,
+"u": "cup",
+"g": 360,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "baby bok choy, halved lengthwise",
+"q": 10,
+"u": "oz",
+"g": 283,
+"k": "bok_choy",
+"f": []
+},
+{
+"n": "avocado oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove, minced (bok choy)",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "large eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "toasted sesame seeds",
+"q": 2,
+"u": "tsp",
+"g": 6,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+}
+],
+"steps": [
+{
+"t": "Marinate the mushrooms",
+"x": "Preheat the oven to 450\u00b0F. Whisk 2\u00bd tablespoons of the {1}, {2}, {3}, {4}, {5}, {6} and {7} in a large bowl. Add {0} and toss. Let sit for 15 minutes.",
+"s": 900
+},
+{
+"t": "Cook the rice",
+"x": "Cook {8} in {9} following the package directions.",
+"s": 0
+},
+{
+"t": "Roast the mushrooms",
+"x": "Spread the mushrooms and marinade in a single layer on a parchment-lined baking sheet. Use two sheets if they are crowded. Roast for 18 to 22 minutes, stirring once, until browned and caramelized at the edges.",
+"s": 1200
+},
+{
+"t": "Soft-boil the eggs",
+"x": "Bring a pot of water to a boil. Gently lower in {13} and cook for 7 minutes. Cool in cold water for 2 minutes, then peel.",
+"s": 420
+},
+{
+"t": "Cook the bok choy",
+"x": "Heat {11} in a large skillet over medium-high heat. Add {10} cut-side down and cook for 3 minutes, until browned. Flip, add {12}, the remaining \u00bd tablespoon soy sauce and 2 tablespoons water. Cover and cook for 2 minutes, until tender-crisp.",
+"s": 300
+},
+{
+"t": "Assemble",
+"x": "Divide the rice between bowls. Top with the mushrooms and pan juices, bok choy and halved eggs. Sprinkle with {14}.",
+"s": 0
+}
+],
+"notes": "Store the eggs separately from the rest when saving leftovers.",
+"nut": {
+"kcal": 581.139,
+"prot": 23.58,
+"fat": 19.312,
+"sfa": 3.569,
+"mufa": 8.507,
+"pufa": 5.72,
+"n3": 0.201,
+"n6": 5.394,
+"chol": 186.0,
+"carb": 82.938,
+"fib": 6.352,
+"sug": 16.0,
+"na": 1500.31,
+"k": 1435.672,
+"ca": 263.413,
+"fe": 7.208,
+"mg": 105.383,
+"p": 492.695,
+"zn": 3.331,
+"vA": 395.913,
+"vC": 72.207,
+"vD": 1.454,
+"vE": 1.537,
+"vK": 67.388,
+"b1": 0.722,
+"b2": 1.334,
+"b3": 13.073,
+"b6": 0.875,
+"fol": 327.173,
+"b12": 0.536
+},
+"photo": null,
+"cz": [
+"korean"
+]
 }
 ]
