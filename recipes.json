@@ -57846,5 +57846,345 @@
 "cz": [
 "korean"
 ]
+},
+{
+"id": "pecan-pie",
+"title": "Pecan Pie",
+"cat": "desserts",
+"serves": 12,
+"yu": "slices",
+"active": 15,
+"total": 65,
+"icon": "bake",
+"src": "Tastes Better From Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "unbaked homemade pie crust (see Easy Pie Crust)",
+"q": 1,
+"u": "",
+"g": 333,
+"k": "pie_crust_home",
+"f": [
+"dairy",
+"fodmap",
+"gluten",
+"grain",
+"liq"
+]
+},
+{
+"n": "granulated sugar",
+"q": 1,
+"u": "cup",
+"g": 200,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "light brown sugar",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "light corn syrup",
+"q": 1,
+"u": "cup",
+"g": 328,
+"k": "corn_syrup",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "vanilla extract",
+"q": 0.75,
+"u": "tsp",
+"g": 3.2,
+"k": "vanilla",
+"f": [
+"liq"
+]
+},
+{
+"n": "salted butter, softened or melted",
+"q": 0.333,
+"u": "cup",
+"g": 76,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "large eggs",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "pecan halves (chopped or whole)",
+"q": 1.5,
+"u": "cup",
+"g": 150,
+"k": "pecans",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Chill the crust",
+"x": "Fit {0} into a 9-inch deep dish pie plate and refrigerate it while you make the filling.",
+"s": 0
+},
+{
+"t": "Mix the filling base",
+"x": "In a large bowl, beat together {1}, {2}, {3}, {4} and {6} until combined.",
+"s": 0
+},
+{
+"t": "Add the eggs",
+"x": "Mix in {7} and {5} until smooth.",
+"s": 0
+},
+{
+"t": "Add the pecans",
+"x": "Set a small handful of {8} aside, then stir the rest into the filling.",
+"s": 0
+},
+{
+"t": "Fill the crust",
+"x": "Pour the filling into the chilled crust. Lay the reserved pecans over any bare spots and spoon a little filling over them to coat.",
+"s": 0
+},
+{
+"t": "Bake hot",
+"x": "Bake at 425\u00b0F for 10 minutes.",
+"s": 600
+},
+{
+"t": "Bake low",
+"x": "Lower the oven to 350\u00b0F and bake for about 50 minutes more. Halfway through, tent a piece of greased foil loosely over the pie, held high enough that it does not touch the filling.",
+"s": 3000
+},
+{
+"t": "Check it",
+"x": "The pie is done when it only jiggles slightly when you gently shake it. If it still jiggles a lot, bake 5 to 10 minutes more.",
+"s": 0
+},
+{
+"t": "Cool",
+"x": "Cool completely for several hours before cutting, or refrigerate for 1 to 3 days before serving.",
+"s": 0
+}
+],
+"notes": "Written for a 9-inch deep dish pie plate. For a larger dish, use 1.5 times the recipe. If the top browns too fast, tent with foil sooner. Make ahead: refrigerate the cooled pie for 1 to 3 days. Freeze: wrap the completely cooled baked pie and freeze up to 3 months, then thaw in the refrigerator.",
+"nut": {
+"kcal": 433.398,
+"prot": 4.982,
+"fat": 23.663,
+"sfa": 7.805,
+"mufa": 6.193,
+"pufa": 8.211,
+"n3": 1.299,
+"n6": 6.883,
+"chol": 67.809,
+"carb": 54.203,
+"fib": 1.243,
+"sug": 42.791,
+"na": 166.837,
+"k": 108.048,
+"ca": 28.268,
+"fe": 1.329,
+"mg": 25.186,
+"p": 85.64,
+"zn": 0.712,
+"vA": 87.918,
+"vC": 0.299,
+"vD": 0.25,
+"vE": 0.454,
+"vK": 1.108,
+"b1": 0.151,
+"b2": 0.157,
+"b3": 0.954,
+"b6": 0.101,
+"fol": 42.757,
+"b12": 0.128
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/pecan-pie/",
+"default": 12,
+"cz": [
+"american"
+]
+},
+{
+"id": "easy-pie-crust",
+"title": "Easy Pie Crust (Makes 2 Crusts)",
+"cat": "desserts",
+"serves": 2,
+"yu": "crusts",
+"active": 20,
+"total": 140,
+"icon": "bake",
+"src": "Tastes Better From Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "all-purpose flour",
+"q": 2.5,
+"u": "cup",
+"g": 313,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "kosher salt",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "cold unsalted butter",
+"q": 6,
+"u": "tbsp",
+"g": 85,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "vegetable shortening, chilled",
+"q": 0.75,
+"u": "cup",
+"g": 148,
+"k": "shortening",
+"f": []
+},
+{
+"n": "ice water",
+"q": 0.5,
+"u": "cup",
+"g": 118,
+"k": "water",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Mix the dry ingredients",
+"x": "Whisk {0} and {1} together in a large bowl. Put ice cubes in a measuring cup with cold water so {4} stays cold, and set it aside.",
+"s": 0
+},
+{
+"t": "Cut in the fats",
+"x": "Grate {2} into the flour while it is very cold, or cut it into very small pieces. Add {3}, then work both fats in with a pastry blender or fork until the mixture looks like coarse crumbs.",
+"s": 0
+},
+{
+"t": "Add the water",
+"x": "Add the ice water a spoonful at a time, mixing until the dough starts to come together into a ball. Do not overmix, and you may not need all of the water.",
+"s": 0
+},
+{
+"t": "Chill the dough",
+"x": "Divide the dough in half and press each half into a flat disk. Wrap the disks and refrigerate for 2 hours, or freeze for 30 minutes. This chill is needed so the fats stay cold.",
+"s": 7200
+},
+{
+"t": "Roll it out",
+"x": "Roll one disk on a lightly floured sheet of parchment, starting at the center and working outward, to about 1 inch wider than your pie dish. A damp towel under the parchment keeps it from sliding.",
+"s": 0
+},
+{
+"t": "Fit the pan",
+"x": "Lay the dough into the pan without stretching it, then trim and crimp the edge. Chill it again if the dough has softened.",
+"s": 0
+},
+{
+"t": "Use it unbaked",
+"x": "For an unbaked crust, add your filling and follow the baking instructions in your pie recipe.",
+"s": 0
+},
+{
+"t": "Or blind bake it",
+"x": "Line the crust with parchment and fill with pie weights, or 1 to 2 cups of dry beans or rice. Bake at 375\u00b0F for 15 to 20 minutes. Lift out the parchment and weights, prick the bottom with a fork, and bake 10 to 15 minutes more, until lightly golden. Cool before filling.",
+"s": 2100
+}
+],
+"notes": "Makes two crusts: use one and freeze the other disk. Freeze: wrap dough disks and freeze up to 3 months, then thaw completely in the refrigerator before rolling. Blind-baked crusts also freeze up to 3 months once cooled; thaw at room temperature before filling.",
+"nut": {
+"kcal": 1528.545,
+"prot": 16.481,
+"fat": 110.032,
+"sfa": 40.595,
+"mufa": 39.406,
+"pufa": 22.621,
+"n3": 1.565,
+"n6": 21.014,
+"chol": 91.375,
+"carb": 119.435,
+"fib": 4.226,
+"sug": 0.448,
+"na": 589.175,
+"k": 177.775,
+"ca": 34.035,
+"fe": 7.212,
+"mg": 35.295,
+"p": 179.22,
+"zn": 1.135,
+"vA": 290.7,
+"vC": 0.0,
+"vD": 0.0,
+"vE": 1.071,
+"vK": 3.445,
+"b1": 1.241,
+"b2": 0.78,
+"b3": 9.25,
+"b6": 0.063,
+"fol": 287.67,
+"b12": 0.072
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/perfect-pie-crust/",
+"default": 2,
+"cz": [
+"american"
+]
 }
 ]

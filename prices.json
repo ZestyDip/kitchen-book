@@ -1830,6 +1830,14 @@
 "g": 400,
 "usd": 3.28
 },
+"pie_crust_home": {
+"n": "Easy Pie Crust (one crust)",
+"a": "Make ahead",
+"p": "334 g batch",
+"g": 333.5,
+"usd": 1.19,
+"fixed": 1
+},
 "pine_nuts": {
 "n": "pine nuts",
 "a": "Nuts, seeds & dried fruit",
@@ -2309,6 +2317,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 8.98
+},
+"shortening": {
+"n": "vegetable shortening",
+"a": "Baking",
+"p": "24 oz",
+"g": 680,
+"usd": 5.98
 },
 "shrimp": {
 "n": "large shrimp, peeled and deveined (frozen)",
