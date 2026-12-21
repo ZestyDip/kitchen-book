@@ -4867,7 +4867,7 @@ add("korean-mushroom-bulgogi-rice-bowls","Korean-Style Mushroom Bulgogi Rice Bow
  I("black pepper",0.25,"tsp",0.5,"black_pepper"),
  I("rice, uncooked",0.75,"cup",140,"rice_dry"),
  I("water",1.5,"cup",360,"water"),
- I("baby bok choy, halved lengthwise",10,"oz",283,"bok_choy"),
+ I("bok choy, stems sliced ½ inch thick, leaves cut into wide strips",10,"oz",283,"bok_choy"),
  I("avocado oil",2,"tsp",9,"avocado_oil"),
  I("garlic clove, minced (bok choy)",1,"",3,"garlic"),
  I("large eggs",2,"",100,"egg"),
@@ -4876,7 +4876,7 @@ add("korean-mushroom-bulgogi-rice-bowls","Korean-Style Mushroom Bulgogi Rice Bow
  ("Cook the rice","Cook {8} in {9} following the package directions.",0),
  ("Roast the mushrooms","Spread the mushrooms and marinade in a single layer on a parchment-lined baking sheet. Use two sheets if they are crowded. Roast for 18 to 22 minutes, stirring once, until browned and caramelized at the edges.",1200),
  ("Soft-boil the eggs","Bring a pot of water to a boil. Gently lower in {13} and cook for 7 minutes. Cool in cold water for 2 minutes, then peel.",420),
- ("Cook the bok choy","Heat {11} in a large skillet over medium-high heat. Add {10} cut-side down and cook for 3 minutes, until browned. Flip, add {12}, the remaining ½ tablespoon soy sauce and 2 tablespoons water. Cover and cook for 2 minutes, until tender-crisp.",300),
+ ("Cook the bok choy","Heat {11} in a large skillet over medium-high heat. Add the bok choy stems from {10} and cook for 3 to 4 minutes, until browned at the edges. Add {12}, the leaves, the remaining ½ tablespoon soy sauce and 2 tablespoons water. Cover and cook for 2 minutes, until the leaves are wilted and the stems are tender-crisp.",360),
  ("Assemble","Divide the rice between bowls. Top with the mushrooms and pan juices, bok choy and halved eggs. Sprinkle with {14}.",0)],
  notes="Store the eggs separately from the rest when saving leftovers.",med=False)
 

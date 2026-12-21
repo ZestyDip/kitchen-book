@@ -181,7 +181,7 @@ PRICES = {
  "mushroom_white":("sliced mushrooms","Produce","8 oz",227,2.28),
  "ground_chicken":("lean ground chicken","Meat & seafood","1 lb",454,5.48),
  "fennel_seed":   ("fennel seed","Spices","1.5 oz",42,2.98),
- "bok_choy":      ("baby bok choy","Produce","about 10 oz",283,2.98),
+ "bok_choy":      ("bok choy","Produce","1 head",450,3.57),
  "polenta":       ("quick-cook polenta","Grains, beans & pasta","24 oz",680,2.98),
  "heavy_cream":   ("heavy cream","Dairy & eggs","1 pint",473,3.98),
  "creme_fraiche": ("crème fraîche","Dairy & eggs","8 oz",227,4.98),

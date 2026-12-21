@@ -57729,7 +57729,7 @@
 ]
 },
 {
-"n": "baby bok choy, halved lengthwise",
+"n": "bok choy, stems sliced \u00bd inch thick, leaves cut into wide strips",
 "q": 10,
 "u": "oz",
 "g": 283,
@@ -57800,8 +57800,8 @@
 },
 {
 "t": "Cook the bok choy",
-"x": "Heat {11} in a large skillet over medium-high heat. Add {10} cut-side down and cook for 3 minutes, until browned. Flip, add {12}, the remaining \u00bd tablespoon soy sauce and 2 tablespoons water. Cover and cook for 2 minutes, until tender-crisp.",
-"s": 300
+"x": "Heat {11} in a large skillet over medium-high heat. Add the bok choy stems from {10} and cook for 3 to 4 minutes, until browned at the edges. Add {12}, the leaves, the remaining \u00bd tablespoon soy sauce and 2 tablespoons water. Cover and cook for 2 minutes, until the leaves are wilted and the stems are tender-crisp.",
+"s": 360
 },
 {
 "t": "Assemble",
