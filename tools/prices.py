@@ -6,6 +6,7 @@ PRICES = {
  "chicken_thigh": ("boneless skinless chicken thighs","Meat & seafood","1 lb",454,3.40),
  "chicken_skin_on":("bone-in chicken thighs or drumsticks","Meat & seafood","1 lb",454,1.79),
  "chicken_breast":("boneless skinless chicken breasts","Meat & seafood","1 lb",454,2.80),
+ "turkey_tenderloin":("turkey tenderloins","Meat & seafood","1.5 lb pack",680,8.50),
  "turkey_breast":("boneless turkey breast roast","Meat & seafood","2.5 lb roast",1134,13.50),
  "salmon":        ("salmon fillets","Meat & seafood","1 lb",454,9.50),
  "squid":         ("squid / calamari, cleaned","Meat & seafood","1 lb",454,6.98),
