@@ -249,6 +249,13 @@
 "g": 454,
 "usd": 2.82
 },
+"beef_round": {
+"n": "thin-sliced beef top round",
+"a": "Meat & seafood",
+"p": "1.5 lb",
+"g": 680,
+"usd": 10.48
+},
 "bell_pepper": {
 "n": "bell peppers",
 "a": "Produce",
@@ -1541,6 +1548,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 14.99
+},
+"mortadella": {
+"n": "mortadella",
+"a": "Deli",
+"p": "8 oz",
+"g": 227,
+"usd": 5.48
 },
 "mozzarella": {
 "n": "fresh mozzarella",

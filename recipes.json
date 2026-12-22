@@ -58342,5 +58342,1369 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "falsomagro",
+"title": "Falsomagro",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 40,
+"total": 120,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 218,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lean beef, in 1 large and thin slice",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "beef_round",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground beef",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 2,
+"u": "tbsp",
+"g": 12,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 0.25,
+"u": "cup",
+"g": 27,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "guanciale, cut into strips",
+"q": 1,
+"u": "oz",
+"g": 28,
+"k": "guanciale",
+"f": [
+"meat"
+]
+},
+{
+"n": "caciocavallo cheese, cut into strips",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "caciocavallo",
+"f": [
+"dairy"
+]
+},
+{
+"n": "mortadella, cut into strips",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "mortadella",
+"f": [
+"meat"
+]
+},
+{
+"n": "hard-boiled eggs, chopped",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "carrot, peeled and finely chopped",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+},
+{
+"n": "celery stalk, finely diced",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "celery",
+"f": []
+},
+{
+"n": "onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "beef stock",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "tomato_paste",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Pound the beef",
+"x": "Beat the slice of beef with a meat tenderizer until it is an even thickness.",
+"s": 0
+},
+{
+"t": "Add the stuffing",
+"x": "Mix {1}, {2} and {3} in a large bowl and season with salt and pepper. Spread the mixture over the beef, leaving a small border around the edge.",
+"s": 0
+},
+{
+"t": "Layer the fillings",
+"x": "Lay {5}, {6} and {7} over the stuffing, then place {8} down the center.",
+"s": 0
+},
+{
+"t": "Roll and tie",
+"x": "Roll up the beef starting from a short side and tie it closed with kitchen twine.",
+"s": 0
+},
+{
+"t": "Sear the beef",
+"x": "Pour \u00bc cup of the olive oil into a large skillet and warm it over medium heat. Add the beef roll and sear until browned all over, turning as needed. Take the pan off the heat and set the beef aside.",
+"s": 0
+},
+{
+"t": "Soften the vegetables",
+"x": "Warm the rest of the olive oil in a Dutch oven over medium heat. Add {10}, {11} and {12} and cook, stirring now and then, until softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Return the beef",
+"x": "Add the seared beef to the pot and cook for about 5 minutes.",
+"s": 300
+},
+{
+"t": "Add the stock",
+"x": "Add {13} and cook until almost evaporated, scraping up any browned bits from the bottom of the pot.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Stir in {14} and {15}, season with salt and pepper and lower the heat. Cover and cook, stirring occasionally, until the beef is tender, about 1 hour.",
+"s": 3600
+},
+{
+"t": "Rest and serve",
+"x": "Cut off the twine and let the beef rest for 5 minutes before slicing and serving.",
+"s": 300
+}
+],
+"notes": "Made without wine: the book uses red wine in step 8. Needs kitchen twine.",
+"nut": {
+"kcal": 636.54,
+"prot": 38.444,
+"fat": 46.928,
+"sfa": 13.982,
+"mufa": 25.489,
+"pufa": 4.021,
+"n3": 0.299,
+"n6": 3.622,
+"chol": 218.777,
+"carb": 15.479,
+"fib": 3.168,
+"sug": 7.117,
+"na": 992.365,
+"k": 969.723,
+"ca": 192.25,
+"fe": 5.718,
+"mg": 64.368,
+"p": 452.243,
+"zn": 8.158,
+"vA": 191.833,
+"vC": 13.176,
+"vD": 0.803,
+"vE": 4.817,
+"vK": 20.981,
+"b1": 0.289,
+"b2": 0.543,
+"b3": 9.387,
+"b6": 0.801,
+"fol": 50.93,
+"b12": 3.772
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "lean beef, in 1 large and thin slice",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "beef_round",
+"f": [
+"meat"
+]
+},
+{
+"n": "ground beef",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "ground_beef",
+"f": [
+"meat"
+]
+},
+{
+"n": "grated pecorino cheese",
+"q": 2,
+"u": "tbsp",
+"g": 12,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "bread crumbs",
+"q": 0.25,
+"u": "cup",
+"g": 27,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "bacon, cut into strips",
+"q": 1,
+"u": "oz",
+"g": 28,
+"k": "bacon",
+"f": [
+"meat"
+]
+},
+{
+"n": "provolone cheese, cut into strips",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "provolone",
+"f": [
+"dairy"
+]
+},
+{
+"n": "deli ham, cut into strips",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "ham",
+"f": [
+"poultry"
+]
+},
+{
+"n": "hard-boiled eggs, chopped",
+"q": 3,
+"u": "",
+"g": 150,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.5,
+"u": "cup",
+"g": 108,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "carrot, peeled and finely chopped",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+},
+{
+"n": "celery stalk, finely diced",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "celery",
+"f": []
+},
+{
+"n": "onion, finely diced",
+"q": 1,
+"u": "",
+"g": 110,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "beef stock",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "tomato_paste",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Pound the beef",
+"x": "Beat the slice of beef with a meat tenderizer until it is an even thickness.",
+"s": 0
+},
+{
+"t": "Add the stuffing",
+"x": "Mix {1}, {2} and {3} in a large bowl and season with salt and pepper. Spread the mixture over the beef, leaving a small border around the edge.",
+"s": 0
+},
+{
+"t": "Layer the fillings",
+"x": "Lay {5}, {6} and {7} over the stuffing, then place {8} down the center.",
+"s": 0
+},
+{
+"t": "Roll and tie",
+"x": "Roll up the beef starting from a short side and tie it closed with kitchen twine.",
+"s": 0
+},
+{
+"t": "Sear the beef",
+"x": "Pour \u00bc cup of the olive oil into a large skillet and warm it over medium heat. Add the beef roll and sear until browned all over, turning as needed. Take the pan off the heat and set the beef aside.",
+"s": 0
+},
+{
+"t": "Soften the vegetables",
+"x": "Warm the rest of the olive oil in a Dutch oven over medium heat. Add {10}, {11} and {12} and cook, stirring now and then, until softened, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Return the beef",
+"x": "Add the seared beef to the pot and cook for about 5 minutes.",
+"s": 300
+},
+{
+"t": "Add the stock",
+"x": "Add {13} and cook until almost evaporated, scraping up any browned bits from the bottom of the pot.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Stir in {14} and {15}, season with salt and pepper and lower the heat. Cover and cook, stirring occasionally, until the beef is tender, about 1 hour.",
+"s": 3600
+},
+{
+"t": "Rest and serve",
+"x": "Cut off the twine and let the beef rest for 5 minutes before slicing and serving.",
+"s": 300
+}
+],
+"nut": {
+"kcal": 605.095,
+"prot": 39.549,
+"fat": 42.941,
+"sfa": 12.443,
+"mufa": 23.388,
+"pufa": 3.677,
+"n3": 0.29,
+"n6": 3.307,
+"chol": 219.002,
+"carb": 15.43,
+"fib": 3.168,
+"sug": 7.099,
+"na": 843.497,
+"k": 978.07,
+"ca": 193.385,
+"fe": 5.712,
+"mg": 65.533,
+"p": 469.402,
+"zn": 8.199,
+"vA": 193.487,
+"vC": 13.176,
+"vD": 0.742,
+"vE": 4.798,
+"vK": 20.819,
+"b1": 0.238,
+"b2": 0.538,
+"b3": 9.708,
+"b6": 0.798,
+"fol": 51.452,
+"b12": 3.79
+},
+"notes": "Bacon in place of guanciale, provolone in place of caciocavallo and deli ham in place of mortadella. Made without wine: the book uses red wine in step 8. Needs kitchen twine."
+}
+]
+},
+{
+"id": "braciole-napoletane",
+"title": "Braciole Napoletane",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 40,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 219,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "thin slices of lean beef (each about 3 oz.)",
+"q": 8,
+"u": "",
+"g": 680,
+"k": "beef_round",
+"f": [
+"meat"
+]
+},
+{
+"n": "kosher salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "kosher_salt",
+"f": []
+},
+{
+"n": "garlic cloves, 2 minced, 2 halved",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "raisins, chopped",
+"q": 4,
+"u": "tbsp",
+"g": 36,
+"k": "raisins",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "pine nuts, chopped",
+"q": 0.25,
+"u": "cup",
+"g": 34,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "chopped fresh parsley",
+"q": 2,
+"u": "tbsp",
+"g": 8,
+"k": "parsley",
+"f": []
+},
+{
+"n": "grated pecorino cheese",
+"q": 1,
+"u": "cup",
+"g": 100,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "extra-virgin olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "beef stock",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "tomato sauce (see page 504)",
+"q": null,
+"u": "",
+"g": 500,
+"k": "tomato_sauce_home",
+"f": [
+"fodmap",
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Pound the beef",
+"x": "Beat the slices of beef with a meat tenderizer until they are an even thickness. Season with salt and pepper and set aside.",
+"s": 0
+},
+{
+"t": "Make the filling",
+"x": "Mix the 2 minced garlic cloves with {3}, {4} and {5} in a bowl. Spread the mixture evenly over the beef, then sprinkle the {6} on top.",
+"s": 0
+},
+{
+"t": "Roll",
+"x": "Starting from a short side, roll up each slice of beef and secure it with a skewer or large toothpick.",
+"s": 0
+},
+{
+"t": "Flavour the oil",
+"x": "Warm {7} in a large skillet over medium heat. Add the 2 halved garlic cloves and cook for 1 minute.",
+"s": 60
+},
+{
+"t": "Sear",
+"x": "Add the stuffed beef rolls and sear until browned all over, turning as needed.",
+"s": 0
+},
+{
+"t": "Add the stock",
+"x": "Take the garlic out of the pan. Add {8} and cook until nearly evaporated, about 5 minutes.",
+"s": 300
+},
+{
+"t": "Simmer",
+"x": "Add {9}, stir to combine and cover the pan. Lower the heat and cook until the beef rolls are just cooked through, 10 to 15 minutes. Serve right away.",
+"s": 900
+}
+],
+"notes": "Made without wine: the book uses 1 cup red wine in step 6. Tomato Sauce: p. 504.",
+"nut": {
+"kcal": 654.647,
+"prot": 46.305,
+"fat": 44.178,
+"sfa": 13.294,
+"mufa": 21.392,
+"pufa": 5.476,
+"n3": 0.287,
+"n6": 5.116,
+"chol": 158.6,
+"carb": 19.696,
+"fib": 3.311,
+"sug": 11.12,
+"na": 1341.816,
+"k": 1096.704,
+"ca": 361.807,
+"fe": 6.801,
+"mg": 94.635,
+"p": 629.432,
+"zn": 10.151,
+"vA": 79.081,
+"vC": 15.076,
+"vD": 0.295,
+"vE": 4.717,
+"vK": 50.967,
+"b1": 0.223,
+"b2": 0.541,
+"b3": 10.817,
+"b6": 0.881,
+"fol": 36.869,
+"b12": 4.415
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "pollo-alla-pizzaiola",
+"title": "Pollo alla Pizzaiola",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 60,
+"icon": "pot",
+"src": "The Encyclopedia of Mediterranean",
+"page": 220,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "bone-in, skin-on chicken thighs",
+"q": 4,
+"u": "lb",
+"g": 1814,
+"k": "chicken_skin_on",
+"f": [
+"poultry"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra-virgin olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chicken stock",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "whole peeled tomatoes, crushed",
+"q": 1.5,
+"u": "lb",
+"g": 680,
+"k": "whole_tomatoes",
+"f": []
+},
+{
+"n": "pitted black olives, sliced",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "black_olives",
+"f": []
+},
+{
+"n": "capers, rinsed if packed in salt or drained if packed in brine",
+"q": 2,
+"u": "tbsp",
+"g": 17,
+"k": "capers",
+"f": []
+},
+{
+"n": "fresh mozzarella cheese, drained and sliced",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "mozzarella",
+"f": [
+"dairy"
+]
+},
+{
+"n": "dried oregano, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "oregano",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Prep the chicken",
+"x": "Trim the fattiest parts from the chicken, season it with salt and pepper and set it aside.",
+"s": 0
+},
+{
+"t": "Brown the garlic",
+"x": "Warm {2} in a large skillet over medium heat. Add {3} and cook until it starts to brown, about 2 minutes.",
+"s": 120
+},
+{
+"t": "Sear the chicken",
+"x": "Add the chicken skin side down, raise the heat to medium-high and sear until browned all over, turning as needed.",
+"s": 0
+},
+{
+"t": "Add the stock",
+"x": "Add {4} and cook until nearly evaporated.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {5}, lower the heat and cover the pan. Cook until the chicken is tender, about 30 minutes.",
+"s": 1800
+},
+{
+"t": "Add the olives and capers",
+"x": "Add {6} and {7}, season with salt and pepper and cook uncovered until the sauce has thickened, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Melt the mozzarella",
+"x": "Add {8}, season with {9} and cover the pan. Cook until the mozzarella has melted, about 5 minutes, and serve right away.",
+"s": 300
+}
+],
+"notes": "Made without wine: the book uses \u00bd cup white wine in step 4.",
+"nut": {
+"kcal": 987.09,
+"prot": 62.265,
+"fat": 75.954,
+"sfa": 22.239,
+"mufa": 35.179,
+"pufa": 13.004,
+"n3": 0.617,
+"n6": 11.626,
+"chol": 327.875,
+"carb": 15.036,
+"fib": 4.081,
+"sug": 8.095,
+"na": 1451.257,
+"k": 1168.33,
+"ca": 318.507,
+"fe": 5.183,
+"mg": 104.487,
+"p": 706.64,
+"zn": 6.251,
+"vA": 212.885,
+"vC": 16.293,
+"vD": 0.47,
+"vE": 5.65,
+"vK": 21.209,
+"b1": 0.4,
+"b2": 0.734,
+"b3": 16.154,
+"b6": 1.175,
+"fol": 45.815,
+"b12": 2.192
+},
+"photo": null,
+"cz": [
+"italian"
+]
+},
+{
+"id": "orecchiette",
+"title": "Orecchiette",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 60,
+"total": 90,
+"icon": "bowl",
+"src": "The Encyclopedia of Mediterranean",
+"page": 221,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "finely ground durum wheat flour, plus more as needed",
+"q": 18,
+"u": "oz",
+"g": 510,
+"k": "semolina",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "water, at room temperature",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "pinches of fine sea salt, plus more as needed",
+"q": 3,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix and knead",
+"x": "Put {0}, {1} and {2} in a large bowl and work the mixture until it starts to come together as a dough. Move it to a flour-dusted surface and knead hard until smooth and even, about 10 minutes.",
+"s": 600
+},
+{
+"t": "Rest",
+"x": "Cover the dough with plastic wrap and let it rest at room temperature for 30 minutes.",
+"s": 1800
+},
+{
+"t": "Divide",
+"x": "Cut the dough into 3 pieces. Cover 2 of them with plastic wrap and set the third on a flour-dusted surface.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Roll the dough into a log about \u215c inch thick and cut it into \u00bd-inch pieces. Drag a smooth-bladed knife across the top of each piece toward you so it curls, then turn it over your thumb to make the orecchiette. Move them to flour-dusted baking sheets and repeat with the rest of the dough.",
+"s": 0
+},
+{
+"t": "Cook",
+"x": "Bring water to a boil in a large saucepan. Salt it, return to a full boil and add the orecchiette. Cook until al dente, about 5 minutes.",
+"s": 300
+}
+],
+"notes": "Makes about 1\u00bd lb. Used in Orecchiette con Cime di Rapa (p. 149).",
+"nut": {
+"kcal": 459.0,
+"prot": 16.192,
+"fat": 1.339,
+"sfa": 0.191,
+"mufa": 0.153,
+"pufa": 0.548,
+"n3": 0.026,
+"n6": 0.523,
+"chol": 0.0,
+"carb": 92.82,
+"fib": 4.973,
+"sug": 0.0,
+"na": 388.855,
+"k": 237.23,
+"ca": 21.915,
+"fe": 5.613,
+"mg": 59.935,
+"p": 173.4,
+"zn": 1.34,
+"vA": 0.0,
+"vC": 0.0,
+"vD": 0.0,
+"vE": 0.331,
+"vK": 0.0,
+"b1": 1.033,
+"b2": 0.727,
+"b3": 7.65,
+"b6": 0.128,
+"fol": 233.325,
+"b12": 0.0
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "dried orecchiette",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "orecchiette",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "pinches of fine sea salt, plus more as needed",
+"q": 3,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the pasta",
+"x": "Bring a large saucepan of water to a boil. Add {1}, return to a full boil and add {0}. Cook according to the package directions until al dente.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 421.085,
+"prot": 14.755,
+"fat": 1.702,
+"sfa": 0.318,
+"mufa": 0.193,
+"pufa": 0.636,
+"n3": 0.023,
+"n6": 0.613,
+"chol": 0.0,
+"carb": 85.125,
+"fib": 3.632,
+"sug": 3.065,
+"na": 394.39,
+"k": 253.185,
+"ca": 24.075,
+"fe": 3.749,
+"mg": 60.165,
+"p": 214.515,
+"zn": 1.59,
+"vA": 0.0,
+"vC": 0.0,
+"vD": 0.0,
+"vE": 0.125,
+"vK": 0.114,
+"b1": 1.01,
+"b2": 0.454,
+"b3": 8.172,
+"b6": 0.159,
+"fol": 268.995,
+"b12": 0.0
+},
+"notes": "Dried orecchiette instead of shaping it by hand.",
+"active": 10,
+"total": 20
+}
+]
+},
+{
+"id": "rianata",
+"title": "Rianata",
+"cat": "entrees",
+"serves": 8,
+"yu": "servings",
+"active": 40,
+"total": 285,
+"icon": "loaf",
+"src": "The Encyclopedia of Mediterranean",
+"page": 222,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "active dry yeast, or 2 tsp instant yeast",
+"q": 2.25,
+"u": "tsp",
+"g": 7,
+"k": "yeast",
+"f": []
+},
+{
+"n": "water",
+"q": 14.8,
+"u": "oz",
+"g": 420,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "bread flour, plus more as needed",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "bread_flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "fine semolina flour",
+"q": 8.8,
+"u": "oz",
+"g": 250,
+"k": "semolina",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 4,
+"u": "tsp",
+"g": 18,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "fine sea salt, plus more to taste",
+"q": 1,
+"u": "tbsp",
+"g": 18,
+"k": "salt",
+"f": []
+},
+{
+"n": "anchovies in olive oil, drained",
+"q": 8,
+"u": "",
+"g": 32,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "cherry tomatoes, halved",
+"q": 30,
+"u": "",
+"g": 510,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "pecorino cheese, grated",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "dried oregano, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "oregano",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Proof the yeast",
+"x": "If using active dry yeast, warm 3\u00bd tablespoons of {1} to about 105\u00b0F, stir in the yeast and let it sit until foamy. Instant yeast doesn't need proofing.",
+"s": 0
+},
+{
+"t": "Make the dough",
+"x": "Combine {2}, {3}, {4}, the yeast and the rest of the water in a large bowl until it comes together as a dough. Move it to a flour-dusted surface and knead until compact, smooth and elastic.",
+"s": 0
+},
+{
+"t": "Knead and rise",
+"x": "Add {5} and knead until the dough is developed, elastic and stretchy, about 5 minutes. Shape it into a ball and put it in an airtight container coated with olive oil. Let it rest at room temperature until doubled, about 2 hours.",
+"s": 7200
+},
+{
+"t": "Rest in the pan",
+"x": "Coat an 18 x 13-inch baking sheet with olive oil, set the dough on it and brush the top with more oil. Cover with a linen towel and let it rest for 30 minutes.",
+"s": 1800
+},
+{
+"t": "Stretch",
+"x": "Gently stretch the dough to cover the whole pan and let it rest for another hour.",
+"s": 3600
+},
+{
+"t": "Top",
+"x": "Preheat the oven to 430\u00b0F. Press {6} and {7} into the dough, sprinkle {8} over the top, season with salt and {9} and drizzle olive oil over everything.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake for 20 to 30 minutes, until golden brown and crisp on the edges and bottom.",
+"s": 1500
+},
+{
+"t": "Cool",
+"x": "Take the focaccia out of the oven and let it cool slightly before serving.",
+"s": 0
+}
+],
+"notes": "Makes 1 large focaccia.",
+"nut": {
+"kcal": 471.821,
+"prot": 20.932,
+"fat": 11.366,
+"sfa": 5.418,
+"mufa": 4.04,
+"pufa": 0.925,
+"n3": 0.205,
+"n6": 0.729,
+"chol": 32.91,
+"carb": 70.005,
+"fib": 3.805,
+"sug": 2.043,
+"na": 1364.432,
+"k": 326.231,
+"ca": 334.211,
+"fe": 4.654,
+"mg": 49.411,
+"p": 350.579,
+"zn": 1.771,
+"vA": 61.411,
+"vC": 8.739,
+"vD": 0.21,
+"vE": 0.995,
+"vK": 8.386,
+"b1": 0.838,
+"b2": 0.624,
+"b3": 6.782,
+"b6": 0.153,
+"fol": 193.88,
+"b12": 0.348
+},
+"photo": null,
+"cz": [
+"italian"
+],
+"vars": [
+{
+"k": "easy",
+"label": "Easy",
+"ing": [
+{
+"n": "refrigerated pizza dough",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "pizza_dough",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "extra-virgin olive oil, plus more as needed",
+"q": 4,
+"u": "tsp",
+"g": 18,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "anchovies in olive oil, drained",
+"q": 8,
+"u": "",
+"g": 32,
+"k": "anchovies",
+"f": [
+"fish"
+]
+},
+{
+"n": "cherry tomatoes, halved",
+"q": 30,
+"u": "",
+"g": 510,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "pecorino cheese, grated",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "pecorino",
+"f": [
+"dairy"
+]
+},
+{
+"n": "dried oregano, to taste",
+"q": null,
+"u": "",
+"g": 1,
+"k": "oregano",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Warm up the dough",
+"x": "Take {0} out of the fridge and let it sit at room temperature for 30 minutes.",
+"s": 1800
+},
+{
+"t": "Shape the dough",
+"x": "Coat an 18 x 13-inch baking sheet with {1}, set the dough on it and gently stretch it to cover the pan. If it springs back, let it rest for 10 minutes and stretch again.",
+"s": 0
+},
+{
+"t": "Top",
+"x": "Preheat the oven to 430\u00b0F. Press {2} and {3} into the dough, sprinkle {4} over the top, season with salt and {5} and drizzle olive oil over everything.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake for 20 to 30 minutes, until golden brown and crisp on the edges and bottom.",
+"s": 1500
+},
+{
+"t": "Cool",
+"x": "Take the focaccia out of the oven and let it cool slightly before serving.",
+"s": 0
+}
+],
+"nut": {
+"kcal": 291.782,
+"prot": 15.588,
+"fat": 12.39,
+"sfa": 5.555,
+"mufa": 5.276,
+"pufa": 0.847,
+"n3": 0.204,
+"n6": 0.629,
+"chol": 32.91,
+"carb": 29.699,
+"fib": 1.953,
+"sug": 3.025,
+"na": 774.234,
+"k": 261.272,
+"ca": 328.096,
+"fe": 2.231,
+"mg": 33.094,
+"p": 292.29,
+"zn": 1.371,
+"vA": 61.411,
+"vC": 8.737,
+"vD": 0.21,
+"vE": 1.05,
+"vK": 8.499,
+"b1": 0.324,
+"b2": 0.303,
+"b3": 3.761,
+"b6": 0.114,
+"fol": 74.79,
+"b12": 0.348
+},
+"notes": "Refrigerated pizza dough in place of the homemade dough.",
+"active": 25,
+"total": 80
+}
+]
 }
 ]
