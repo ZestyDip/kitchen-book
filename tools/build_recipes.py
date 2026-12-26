@@ -5462,6 +5462,24 @@ used={i["k"] for r in out for v in [r]+r.get("vars",[]) for i in v["ing"]}-{"wat
 missing=used-set(PT)
 assert not missing, missing
 json.dump(dict(updated="December 2026",aisles=AISLES,items={k:PT[k] for k in sorted(PT)}),open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","prices.json"),"w"),indent=0)
+# foods.json: per-100 g nutrients and household units for the app's food log (quick add and photo logging)
+import statistics
+_UP=["each","tbsp","cup","tsp","clove","slice","stalk","can"]
+_UM={"":"each","tbsp":"tbsp","tsp":"tsp","cup":"cup","clove":"clove","slice":"slice","stalk":"stalk","can (15 oz)":"can"}
+_ug={}
+for _r in out:
+    for _v in [_r]+_r.get("vars",[]):
+        for _i in _v["ing"]:
+            _lab=_UM.get(_i.get("u") or "")
+            if _lab is None or not _i.get("q") or not _i.get("g") or not _i.get("k"): continue
+            _ug.setdefault((_i["k"],_lab),[]).append(_i["g"]/_i["q"])
+_fd=[]
+for _k in sorted(used):
+    if _k not in T or _k not in PT: continue
+    _n=re.sub(r"\s*\(.*\)$","",PT[_k]["n"]).strip()
+    _us=[[_l,round(statistics.median(_ug[(_k,_l)]),1)] for _l in _UP if (_k,_l) in _ug]
+    _fd.append(dict(k=_k,n=_n,nut=[round(x,3) for x in T[_k]],u=_us[:4]))
+json.dump(_fd,open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","foods.json"),"w"),separators=(",",":"))
 def cost(ing,serves): return sum(PT[i["k"]]["usd"]*i["g"]/PT[i["k"]]["g"] for i in ing if i["k"] in PT and not i.get("o"))/serves
 for r in out: print(f'${cost(r["ing"],r["serves"]):.2f}/serving  {r["title"]}')
 for o in out:

@@ -218,8 +218,22 @@ body.dragging,body.dragging *{-webkit-user-select:none;user-select:none}.dragtip
 .pr.chg input{border-color:var(--acc)}
 .pr .lnk{grid-column:1;justify-self:start;min-height:28px;font-size:13px}
 .toast{display:none;align-items:center;gap:12px}
-.toast button{color:var(--bg);font-weight:800;text-decoration:underline;min-height:32px}
+.toast button{color:var(--bg);font-weight:800;text-decoration:underline;min-height:32px}.toast{width:max-content;max-width:min(90vw,420px)}.toast button{flex:none}
 @media(max-width:600px){.nut{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.nut b{font-size:16px}.nut span{font-size:11px}.thumb{width:80px;height:80px;padding:14px}.brand h1{font-size:21px}.brand{gap:8px}.brand .mark{width:34px;height:34px}.pill{padding:0 12px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px;align-items:center}
+.chip{min-height:40px;min-width:40px;padding:0 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:14.5px}
+.chip[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.nin{height:46px;border-radius:14px;border:1px solid var(--line);background:var(--card);padding:0 12px;font-size:16px;width:100%}
+.chipdate{width:auto;height:40px;padding:0 10px;font-size:14.5px}
+.ne{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:8px;min-height:56px}
+.ne b{display:block;font-weight:800;line-height:1.25}.ne .v{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}.ne .v small{font-weight:600;color:var(--mut)}
+.npg{margin:10px 0}.npg .pl{display:flex;justify-content:space-between;font-weight:700;font-size:14.5px;margin-bottom:4px}
+.pbar{display:block;height:9px;border-radius:9px;background:var(--soft);overflow:hidden}.pbar i{display:block;height:100%;background:var(--acc);border-radius:9px}
+.wd{display:grid;grid-template-columns:66px minmax(0,1fr) 74px;gap:10px;align-items:center;width:100%;text-align:left;padding:12px 4px;border-top:1px solid var(--line);font-weight:700}
+.wd small{color:var(--mut);font-weight:700}.wd.today{color:var(--acc)}.wd .v{text-align:right;font-variant-numeric:tabular-nums}
+.goals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}.goals label{display:grid;gap:4px;font-size:13px;font-weight:700;color:var(--mut)}
+.nthumb{display:block;width:100%;max-height:150px;object-fit:cover;border-radius:16px;margin-top:14px}
+.pi{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 10px;margin:8px 0}.pi.off{opacity:.5}.pi .pn{flex:1}.pi .pn b{display:block;line-height:1.25}.pi .pg{width:84px;height:42px;padding:0 8px;text-align:right}
 @media print{body{background:#fff;color:#000}.top,main,.bar,.acts,.hero,#cook,#fsheet,#asheet,#plan,#groc,#pantry,#psheet,#pick,.bnav,.pickbar,.price .lnk,details.full,.tm,.toast,.row .seg,.step button{display:none!important}#rs{position:static;display:block!important;overflow:visible;background:#fff}.wrap{padding:0}.ings li{padding:4px 0}.nut div{border-color:#ccc}.rt{margin-top:0}}
 @media(prefers-reduced-motion:no-preference){.sheet.on{animation:up .22s ease-out}@keyframes up{from{transform:translateY(16px);opacity:.4}}}
 </style>
@@ -239,14 +253,17 @@ body.dragging,body.dragging *{-webkit-user-select:none;user-select:none}.dragtip
 <section class="sheet" id="plan" aria-label="Meal plan"></section>
 <section class="sheet" id="groc" aria-label="Grocery list"></section>
 <section class="sheet" id="pantry" aria-label="Pantry"></section>
+<section class="sheet" id="nutri" aria-label="Nutrition"></section>
 <section class="sheet" id="rs" aria-label="Recipe"></section>
 <section class="sheet" id="fsheet" aria-label="Filters"></section>
 <section class="sheet" id="asheet" aria-label="Avoid list"></section>
 <section class="sheet" id="cook" aria-label="Cook mode"></section>
 <section class="sheet" id="pick" aria-label="Add to meal plan"></section>
 <section class="sheet" id="psheet" aria-label="Ingredient prices"></section>
+<section class="sheet" id="nsheet" aria-label="Log food"></section>
 <nav class="bnav" id="bnav" aria-label="Main"></nav>
 <input type="file" id="file" accept="image/*" hidden>
+<input type="file" id="nfile" accept="image/*" capture="environment" hidden><input type="file" id="nfile2" accept="image/*" hidden><input type="file" id="nimp" accept="application/json,.json" hidden>
 <div class="toast" id="toast" role="status"></div>
 <div class="mmenu" id="mmenu" hidden role="menu"><button data-mpick="breakfast" role="menuitem">Add to breakfast</button><button data-mpick="lunch" role="menuitem">Add to lunch</button><button data-mpick="dinner" role="menuitem">Add to dinner</button><button data-mpick="dessert" role="menuitem">Add to dessert</button></div>
 
@@ -272,6 +289,7 @@ const ICONS={
  glass:'<path d="M14 14h20l-3 27a2 2 0 0 1-2 2H19a2 2 0 0 1-2-2z"/><path d="M15 22h18"/><path d="M27 14l5-9h4"/><circle cx="21" cy="30" r="1.5"/><circle cx="26" cy="35" r="1.5"/>',
  cal:'<rect x="8" y="11" width="32" height="29" rx="5"/><path d="M8 19h32M16 7v8M32 7v8"/><path d="M15 26h4M22 26h4M29 26h4M15 33h4M22 33h4"/>',
  list:'<path d="M20 14h20M20 24h20M20 34h20"/><path d="M8 14l2.5 2.5L15 12M8 24l2.5 2.5L15 22"/><circle cx="11" cy="34" r="2.5"/>',
+ chart:'<path d="M8 8v32h32"/><rect x="14" y="24" width="6" height="12" rx="1.5"/><rect x="24" y="16" width="6" height="20" rx="1.5"/><rect x="34" y="28" width="4" height="8" rx="1.5"/>',
  heart:'<path d="M24 41S7 30 7 18a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 12-17 23-17 23z"/>',
  gift:'<rect x="8" y="21" width="32" height="19" rx="3"/><path d="M6 15h36v6H6zM24 15v25"/><path d="M24 15c-3-6-11-6-9-1 1 3 6 2 9 1zM24 15c3-6 11-6 9-1-1 3-6 2-9 1z"/>',
  book:'<path d="M8 10h14a4 4 0 0 1 4 4v26a3 3 0 0 0-3-3H8zM40 10H28a4 4 0 0 0-4 4v26a3 3 0 0 1 3-3h13z"/>'
@@ -305,7 +323,7 @@ let openEntry=null,cat='all',query='',fCz='',fSrc='',fIng=[],fDiets=new Set(),fR
 RANGES.forEach(r=>fR[r[0]]=r[2]==='max'?r[4]:r[3]);
 try{const s=JSON.parse(localStorage.getItem('kb-settings')||'null');if(s)settings=Object.assign(settings,s)}catch(e){}
 settings.sug=Object.assign({ok:[],no:[]},settings.sug);
-['plan','groc','pantry'].forEach(k=>{if(!Array.isArray(settings[k]))settings[k]=[]});if(!settings.prices||typeof settings.prices!=='object')settings.prices={};
+['plan','groc','pantry','nlog'].forEach(k=>{if(!Array.isArray(settings[k]))settings[k]=[]});if(!settings.ngoal||typeof settings.ngoal!=='object')settings.ngoal={};if(!settings.prices||typeof settings.prices!=='object')settings.prices={};
 let tabView='recipes',planWeek=null,pickWeek=null,pendingDate=null,pendingMeal='dinner',pickMeal='dinner',pickGroc=true,clearArm=false;
 
 /* prices */
@@ -443,7 +461,7 @@ function renderRecipe(){const r=cur();const el=$('#rs');if(!r){el.classList.remo
  <h1 class="rt">${esc(r.title)}</h1>
  <div class="meta">${catName(r.cat)}${czLabel(r)?' · '+esc(czLabel(r)):''} · ${esc(mins(r.active||0))} active · ${esc(mins(r.total||0))} total · ${src}</div>
  <button class="lnk" data-srcgo="${esc(r.src||'Claude')}">More from ${esc(srcName(r.src))}</button>
- <div class="row"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate))+' '+pendingMeal:'Add to meal plan'}</button></div>
+ <div class="row"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate))+' '+pendingMeal:'Add to meal plan'}</button><button class="btn alt" data-n="rate">I ate this</button></div>
  ${vs.length>1?`<div class="row"><span class="seg" role="group" aria-label="Version">${vs.map(v=>`<button data-v="${esc(v.k)}" aria-pressed="${(openVar||'')===v.k}">${esc(v.label)}</button>`).join('')}</span></div>`:''}
  ${h.length?`<div class="row"><span class="b warn">Contains ${esc(h.map(x=>x.a.name).join(', '))}</span></div>`:''}
  <div class="row"><span class="lbl">${cap(yuP(r))}</span><span class="step"><button data-act="minus" aria-label="Fewer">−</button><output>${serv}</output><button data-act="plus" aria-label="More">+</button></span>
@@ -457,7 +475,7 @@ function renderRecipe(){const r=cur();const el=$('#rs');if(!r){el.classList.remo
  <h2 class="sec">Steps</h2><ol class="steps">${r.steps.map((s,ix)=>`<li><div class="h"><b>${esc(s.t)}</b>${s.s?`<button class="tm" data-tm="${ix}">${tmLabel(ix,s.s)}</button>`:''}</div><div>${xref(stepText(s.x,m,r),r)}</div></li>`).join('')}</ol>
  ${(r.alts||[]).length?`<h2 class="sec">Alternatives</h2><div class="notes alts">${r.alts.map(a=>`<p><b>Instead of ${esc(a.f)}:</b></p><ul>${a.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ul>${a.n?`<p>${esc(a.n)}</p>`:''}`).join('')}</div>`:''}
  ${r.notes?`<div class="notes">${xref(esc(r.notes),r)}</div>`:''}
- <div class="acts"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate))+' '+pendingMeal:'Add to meal plan'}</button><button class="btn alt" data-act="cook">Start cook mode</button>${(()=>{const e=openEntry&&settings.plan.find(x=>x.id===openEntry);return e?`<button class="btn alt" data-act="cooked-toggle">${e.done?'✓ Cooked':'Mark as cooked'}</button>`:''})()}<button class="btn alt" data-act="print">Print</button></div></div>`;
+ <div class="acts"><button class="btn" data-act="plan-add">${pendingDate?'Add to '+esc(dayLabel(pendingDate))+' '+pendingMeal:'Add to meal plan'}</button><button class="btn alt" data-act="cook">Start cook mode</button><button class="btn alt" data-n="rate">I ate this</button>${(()=>{const e=openEntry&&settings.plan.find(x=>x.id===openEntry);return e?`<button class="btn alt" data-act="cooked-toggle">${e.done?'✓ Cooked':'Mark as cooked'}</button>`:''})()}<button class="btn alt" data-act="print">Print</button></div></div>`;
  el.classList.add('on')}
 function openRecipe(id,push=true,k=''){const r=recipes.find(x=>x.id===id);if(!r)return;openId=id;openEntry=null;openVar=versions(r).some(v=>v.k===k)?k:'';serv=defServ(r);checked=new Set();renderRecipe();$('#rs').scrollTop=0;if(push)try{location.hash=id}catch(e){}}
 function closeRecipe(){backStack=[];openId=null;$('#rs').classList.remove('on');closeCook();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}}
@@ -516,12 +534,12 @@ let undoFn=null;
 function toast(t,undo){const el=$('#toast');undoFn=undo||null;el.innerHTML=esc(t)+(undo?'<button data-act="undo">Undo</button>':'');el.style.display='flex';clearTimeout(el._t);el._t=setTimeout(()=>{el.style.display='none';undoFn=null},undo?6000:3500)}
 
 /* nav + views */
-function renderNav(){const g=gGroups().filter(x=>!inPantry(x.key)).length;$('#bnav').innerHTML=[['recipes','Recipes','book'],['plan','Meal plan','cal'],['groc','Groceries','list'],['pantry','Pantry','jar']].map(([k,n,ic])=>`<button data-nav="${k}" aria-current="${tabView===k}">${ico(ic)}${n}${k==='groc'?`<span class="n"${g?'':' hidden'}>${g}</span>`:''}</button>`).join('')}
-function setView(v){tabView=v;$('#plan').classList.toggle('on',v==='plan');$('#groc').classList.toggle('on',v==='groc');$('#pantry').classList.toggle('on',v==='pantry');if(v==='pantry'){renderPantry();$('#pantry').scrollTop=0}
+function renderNav(){const g=gGroups().filter(x=>!inPantry(x.key)).length;$('#bnav').innerHTML=[['recipes','Recipes','book'],['plan','Meal plan','cal'],['groc','Groceries','list'],['nutri','Nutrition','chart'],['pantry','Pantry','jar']].map(([k,n,ic])=>`<button data-nav="${k}" aria-current="${tabView===k}">${ico(ic)}${n}${k==='groc'?`<span class="n"${g?'':' hidden'}>${g}</span>`:''}</button>`).join('')}
+function setView(v){tabView=v;$('#plan').classList.toggle('on',v==='plan');$('#groc').classList.toggle('on',v==='groc');$('#pantry').classList.toggle('on',v==='pantry');$('#nutri').classList.toggle('on',v==='nutri');if(v==='nutri'){nDate=today();renderNutri();$('#nutri').scrollTop=0}if(v==='pantry'){renderPantry();$('#pantry').scrollTop=0}
  if(v==='plan'){renderPlan();$('#plan').scrollTop=0}if(v==='groc'){clearArm=false;renderGroc();$('#groc').scrollTop=0}if(v==='recipes')renderPickbar();renderNav()}
 function renderSrcbar(){const b=$('#srcbar');b.hidden=!fSrc;if(fSrc)$('#srct').textContent='From: '+srcName(fSrc)}
 function renderPickbar(){const b=$('#pickbar');b.hidden=!pendingDate;if(pendingDate)$('#pickt').textContent='Choose '+pendingMeal+' for '+dayLabel(pendingDate)}
-const OVER=['#rs','#cook','#fsheet','#asheet','#psheet','#pick'];
+const OVER=['#rs','#cook','#fsheet','#asheet','#psheet','#pick','#nsheet'];
 new MutationObserver(()=>document.body.classList.toggle('over',OVER.some(s=>$(s).classList.contains('on')))).observe(document.body,{subtree:true,attributes:true,attributeFilter:['class']});
 
 /* meal plan */
@@ -547,8 +565,10 @@ function addGroc(e){const v=entryView(e);if(!v)return;const m=e.s/v.serves;
 const MEALS=[['breakfast','Breakfast'],['lunch','Lunch'],['dinner','Dinner'],['dessert','Dessert']];
 function markCooked(){let e=openEntry&&settings.plan.find(x=>x.id===openEntry);
  if(!e){const td=ymd(new Date());const c=settings.plan.filter(x=>x.r===openId&&!x.done);const past=c.filter(x=>x.date<=td).sort((a,b)=>b.date.localeCompare(a.date));const fut=c.filter(x=>x.date>td).sort((a,b)=>a.date.localeCompare(b.date));e=past[0]||fut[0]}
- if(!e||e.done)return;e.done=true;saveSettings();renderPlan();if(openId)renderRecipe();const v=entryView(e);
- toast(`Marked ${v?v.title:'meal'} as cooked`,()=>{e.done=false;saveSettings();renderPlan();if(openId)renderRecipe()})}
+ if(e&&e.done)return;
+ if(!e){const v=cur();if(!v)return;const en=cookLog(null,v);toast(`Logged 1 ${yuS(v)} of ${v.title}: ${Math.round(en.tot.kcal||0)} cal`,()=>{settings.nlog=settings.nlog.filter(x=>x.id!==en.id);saveSettings();nRefresh()});return}
+ e.done=true;saveSettings();renderPlan();if(openId)renderRecipe();const v=entryView(e);const en=cookLog(e,v);
+ toast(`Marked ${v?v.title:'meal'} as cooked${en?' and logged 1 '+yuS(v)+': '+Math.round(en.tot.kcal||0)+' cal':''}`,()=>{e.done=false;cookUnlog(e);saveSettings();renderPlan();if(openId)renderRecipe();nRefresh()})}
 function addToPlan(date,groc,meal){const r=cur();if(!r)return;const e={id:uid(),date,m:meal||'dinner',r:openId,k:openVar||'',s:serv};settings.plan.push(e);if(groc)addGroc(e);saveSettings();renderNav();
  toast(`Added to ${dayLabel(date)} ${meal||'dinner'}${groc?' · ingredients on your grocery list':''}`)}
 function renderPick(){if(!pickWeek)pickWeek=weekStart(new Date());const r=cur();if(!r)return;const td=today();
@@ -616,17 +636,233 @@ function renderPrices(){const q=($('#pq')&&$('#pq').value||'').toLowerCase();con
 function openPrices(){$('#psheet').innerHTML=`<div class="bar"><button class="ib" data-act="px" aria-label="Back">←</button><span class="t">Ingredient prices</span></div>
  <div class="wrap"><p class="meta" style="margin-top:14px">Typical store-brand prices${PR.updated?' ('+esc(PR.updated)+')':''}. Change any to match your store. Recipes count only the amount they use.</p>
  <div class="search" style="margin:10px 0"><input id="pq" type="search" placeholder="Find an ingredient" autocomplete="off" aria-label="Find an ingredient"></div><div id="plist">${renderPrices()}</div></div>`;$('#psheet').classList.add('on');$('#psheet').scrollTop=0}
-function refreshAll(){renderList();if(openId)renderRecipe();if(tabView==='plan')renderPlan();if(tabView==='groc')renderGroc();if(tabView==='pantry')renderPantry()}
+function refreshAll(){renderList();if(openId)renderRecipe();if(tabView==='plan')renderPlan();if(tabView==='groc')renderGroc();if(tabView==='pantry')renderPantry();if(tabView==='nutri')renderNutri()}
+
+
+/* nutrition log */
+const NK="kcal prot fat sfa mufa pufa n3 n6 chol carb fib sug na k ca fe mg p zn vA vC vD vE vK b1 b2 b3 b6 fol b12".split(' ');
+const NMEALS=[['breakfast','Breakfast'],['lunch','Lunch'],['dinner','Dinner'],['snack','Snack']];
+let FOODS=null,nView='day',nDate=null,nWeek=null,NS=null,nSetup=false;
+const nR=x=>Math.round(x*100)/100;
+const nClean=o=>{const r={};for(const k of NK){const v=+o[k];if(v)r[k]=nR(v)}return r};
+const nScale=(n,f)=>{const o={};for(const k of NK)if(n[k])o[k]=n[k]*f;return o};
+const nSum=list=>{const o={};for(const e of list)for(const k of NK)if(e.tot&&e.tot[k])o[k]=(o[k]||0)+e.tot[k];return o};
+const nKey=()=>{try{return localStorage.getItem('kb-key')||''}catch(e){return ''}};
+const nGoal=k=>{const g=+((settings.ngoal||{})[k]);return g>0?g:null};
+const nMealNow=()=>{const h=new Date().getHours();return h<11?'breakfast':h<16?'lunch':'dinner'};
+const nMealName=m=>(NMEALS.find(x=>x[0]===m)||[,'Meal'])[1];
+const nFmt=x=>{x=x||0;return x>0&&x<1?Math.round(x*100)/100:x<10?Math.round(x*10)/10:Math.round(x)};
+const nQ=e=>{const u=e.u||['serving','servings'];return nFmt(e.q)+' '+(e.q===1?u[0]:u[1])};
+const nId=()=>settings.nlog.map(e=>e.id);
+async function loadFoods(){if(FOODS)return FOODS;
+ try{const r=await fetch('foods.json');if(!r.ok)throw 0;FOODS=(await r.json()).map(f=>{const o={};NK.forEach((k,i)=>o[k]=f.nut[i]||0);return{k:f.k,n:f.n,nut:o,u:f.u||[]}})}catch(e){FOODS=[]}
+ return FOODS}
+function logAdd(en){en.id=en.id||uid();en.t=en.t||Date.now();en.tot=nClean(en.tot||{});settings.nlog.push(en);saveSettings();return en}
+function logUndo(ids){return()=>{settings.nlog=settings.nlog.filter(e=>!ids.includes(e.id));saveSettings();nRefresh()}}
+function nRefresh(){if(tabView==='nutri')renderNutri();if(NS)renderNS()}
+
+/* logging a cooked recipe */
+const nMealOfPlan=m=>m==='dessert'?'snack':(m||nMealNow());
+function cookLog(e,v){if(!v)return null;
+ const u=[yuS(v),yuP(v)];const en=logAdd({date:today(),m:e?nMealOfPlan(e.m):nMealNow(),n:v.title,q:1,u,tot:nScale(v.nut||{},1),src:'recipe',rid:v.id,k:v._k||'',pe:e?e.id:null,auto:1});
+ return en}
+function cookUnlog(e){const ids=settings.nlog.filter(x=>x.pe===e.id&&x.auto).map(x=>x.id);if(ids.length){settings.nlog=settings.nlog.filter(x=>!ids.includes(x.id));saveSettings()}}
+function cookToggle(e){const v=entryView(e);
+ if(e.done){const en=cookLog(e,v);if(en)toast(`Logged 1 ${yuS(v)}: ${Math.round((en.tot.kcal||0))} cal`,()=>{e.done=false;cookUnlog(e);saveSettings();renderPlan();if(openId)renderRecipe();nRefresh()})}
+ else cookUnlog(e)}
+
+/* day and week views */
+function nDayHtml(){const d=nDate,es=settings.nlog.filter(e=>e.date===d).sort((a,b)=>a.t-b.t),tot=nSum(es),td=today();
+ const gk=nGoal('kcal'),gp=nGoal('prot')||DV.prot,gf=nGoal('fol')||DV.fol,pc=(x,g)=>Math.min(100,Math.round((x||0)/g*100));
+ let h=`<div class="wk"><button class="ib" data-n="prev" aria-label="Previous day">‹</button><h2>${d===td?'Today':esc(dayLabel(d))}</h2><button class="ib" data-n="next" aria-label="Next day">›</button></div>
+ ${d===td?'':'<div class="row" style="justify-content:center;margin-top:0"><button class="pill" data-n="today">Back to today</button></div>'}
+ <div class="nut"><div><b>${Math.round(tot.kcal||0)}</b><span>Calories</span></div><div><b>${Math.round(tot.prot||0)}g</b><span>Protein</span></div><div><b>${Math.round(tot.carb||0)}g</b><span>Carbs</span></div><div><b>${Math.round(tot.fat||0)}g</b><span>Fat</span></div><div><b>${Math.round(tot.fib||0)}g</b><span>Fiber</span></div></div>
+ ${gk?`<div class="npg"><div class="pl"><span>Calories</span><span>${Math.round(tot.kcal||0)} / ${gk}</span></div><div class="pbar"><i style="width:${pc(tot.kcal,gk)}%"></i></div></div>`:''}
+ <div class="npg"><div class="pl"><span>Protein</span><span>${Math.round(tot.prot||0)} / ${gp} g</span></div><div class="pbar"><i style="width:${pc(tot.prot,gp)}%"></i></div></div>
+ <div class="npg"><div class="pl"><span>Folate</span><span>${Math.round(tot.fol||0)} / ${gf} µg</span></div><div class="pbar"><i style="width:${pc(tot.fol,gf)}%"></i></div></div>
+ <div class="row"><button class="btn" data-n="add">Add food</button><button class="btn alt" data-n="photo">Photo</button></div>`;
+ if(!es.length)h+='<p class="meta" style="text-align:center;margin:18px 0">Nothing logged for this day.</p>';
+ else{for(const [m,mn] of NMEALS){const l=es.filter(e=>(e.m||'dinner')===m);if(!l.length)continue;
+  h+=`<div class="meal"><h4>${mn}</h4>${l.map(e=>`<button class="ne" data-n="edit" data-a="${esc(e.id)}"><span><b>${esc(e.n)}</b><span class="meta">${esc(nQ(e))} · ${nFmt(e.tot.prot||0)} g protein</span></span><span class="v">${Math.round(e.tot.kcal||0)}<small> cal</small></span></button>`).join('')}</div>`}
+  h+=`<details class="full"><summary>Full nutrition for the day</summary>${nutRows(tot)}<div class="src">Estimated. % is of daily value.</div></details>`}
+ return h}
+function nWeekHtml(){const days=[...Array(7)].map((_,i)=>ymd(addDays(nWeek,i)));const rows=days.map(d=>{const es=settings.nlog.filter(e=>e.date===d);return{d,n:es.length,t:nSum(es)}});
+ const logged=rows.filter(r=>r.n),all=nSum(settings.nlog.filter(e=>days.includes(e.date))),nd=logged.length,avg=nd?nScale(all,1/nd):{};
+ const gk=nGoal('kcal'),mx=Math.max(gk||0,...rows.map(r=>r.t.kcal||0),1),cw=ymd(weekStart(new Date()))===ymd(nWeek),td=today();
+ return `<div class="wk"><button class="ib" data-n="prev" aria-label="Previous week">‹</button><h2>${esc(weekLabel(nWeek))}</h2><button class="ib" data-n="next" aria-label="Next week">›</button></div>
+ ${cw?'':'<div class="row" style="justify-content:center;margin-top:0"><button class="pill" data-n="today">This week</button></div>'}
+ <div class="lbl">Week total</div>
+ <div class="nut"><div><b>${Math.round(all.kcal||0)}</b><span>Calories</span></div><div><b>${Math.round(all.prot||0)}g</b><span>Protein</span></div><div><b>${Math.round(all.carb||0)}g</b><span>Carbs</span></div><div><b>${Math.round(all.fat||0)}g</b><span>Fat</span></div><div><b>${Math.round(all.fib||0)}g</b><span>Fiber</span></div></div>
+ <p class="meta" style="margin:8px 0 14px">${nd?`Average per logged day (${nd} of 7): <b>${Math.round(avg.kcal||0)}</b> cal · <b>${Math.round(avg.prot||0)}</b> g protein · <b>${Math.round(avg.fol||0)}</b> µg folate`:'Nothing logged this week.'}</p>
+ ${rows.map(r=>{const dt=pd(r.d);return `<button class="wd${r.d===td?' today':''}" data-n="goday" data-a="${r.d}"><span>${DOW[dt.getDay()].slice(0,3)} <small>${dt.getDate()}</small></span><span class="pbar"><i style="width:${Math.round((r.t.kcal||0)/mx*100)}%"></i></span><span class="v">${r.n?Math.round(r.t.kcal||0)+' cal':'-'}</span></button>`}).join('')}
+ ${nd?`<details class="full"><summary>Daily average, full nutrition</summary>${nutRows(avg)}<div class="src">Average over the days with something logged.</div></details>`:''}`}
+function nSetupHtml(){const g=settings.ngoal||{},has=!!nKey(),mdl=settings.nmodel||'claude-sonnet-5-5';
+ return `<h2 class="sec" id="nsetup">Goals and setup</h2>
+ <div class="lbl">Daily goals (leave empty to use standard daily values)</div>
+ <div class="goals"><label>Calories<input class="nin" inputmode="numeric" data-ng="kcal" value="${g.kcal||''}" placeholder="no goal"></label><label>Protein (g)<input class="nin" inputmode="numeric" data-ng="prot" value="${g.prot||''}" placeholder="${DV.prot}"></label><label>Folate (µg)<input class="nin" inputmode="numeric" data-ng="fol" value="${g.fol||''}" placeholder="${DV.fol}"></label></div>
+ <div class="lbl" style="margin-top:18px">Photo logging</div>
+ <p class="meta">A photo is sent to Claude using your own API key, billed to your API account. The key is saved on this phone only.</p>
+ ${has?`<div class="row"><span class="b">Key saved on this phone</span><button class="pill" data-n="keyrm">Remove key</button></div>
+ <div class="row"><span class="lbl">Model</span><select class="nin" id="nmodel" style="max-width:260px"><option value="claude-sonnet-5-5"${mdl==='claude-sonnet-5-5'?' selected':''}>Sonnet 5.5 (better at foods)</option><option value="claude-haiku-5-5"${mdl==='claude-haiku-5-5'?' selected':''}>Haiku 5.5 (cheaper)</option></select></div>`
+ :`<div class="row"><input class="nin" id="nkeyi" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste your API key" style="flex:1"><button class="btn" data-n="keysave">Save</button></div>`}
+ <div class="lbl" style="margin-top:18px">Backup</div>
+ <p class="meta">The log lives on this phone. Clearing this app's site data would erase it, so export a copy now and then.</p>
+ <div class="row"><button class="btn alt" data-n="export">Export log</button><button class="btn alt" data-n="import">Import log</button></div>`}
+function renderNutri(){const el=$('#nutri');if(!nDate)nDate=today();if(!nWeek)nWeek=weekStart(new Date());
+ el.innerHTML=`<div class="bar"><span class="t" style="padding-left:6px">Nutrition</span></div><div class="wrap">
+ <div class="row" style="justify-content:center;margin-bottom:0"><span class="seg" role="group" aria-label="View"><button data-n="vday" aria-pressed="${nView==='day'}">Day</button><button data-n="vweek" aria-pressed="${nView==='week'}">Week</button></span></div>
+ ${nView==='day'?nDayHtml():nWeekHtml()}${nSetupHtml()}</div>`}
+
+/* log sheet */
+const nDateY=()=>ymd(addDays(new Date(),-1));
+function nFoot(label,extra){return `<div class="lbl" style="margin-top:14px">Meal</div><div class="chips">${NMEALS.map(([m,n])=>`<button class="chip" data-n="meal" data-a="${m}" aria-pressed="${NS.m===m}">${n}</button>`).join('')}</div>
+ <div class="lbl">Day</div><div class="chips"><button class="chip" data-n="day" data-a="t" aria-pressed="${NS.date===today()}">Today</button><button class="chip" data-n="day" data-a="y" aria-pressed="${NS.date===nDateY()}">Yesterday</button><input type="date" class="nin chipdate" id="ndate" value="${esc(NS.date)}"></div>
+ <div class="row"><button class="btn" style="flex:1" data-n="log">${label}</button>${extra||''}</div>`}
+function nUnits(f){return [['g',1],['oz',28.35],...f.u.map(([l,g])=>[l,g])]}
+function nTotFood(){const f=NS.food,u=nUnits(f)[NS.ui]||['g',1];return nScale(f.nut,(+NS.qty||0)*u[1]/100)}
+function nTotPhoto(){return NS.items?NS.items.filter(i=>i.on).map(i=>nScale(i.nut,(+i.g||0)/100)):[]}
+function nCurTot(){
+ if(NS.mode==='recipe')return nScale(NS.per,NS.q);
+ if(NS.mode==='food')return nTotFood();
+ if(NS.mode==='edit'){const e=settings.nlog.find(x=>x.id===NS.id);return e&&e.q?nScale(e.tot,(+NS.qty||0)/e.q):{}}
+ if(NS.mode==='custom'){const c=NS.c;return{kcal:+c.kcal||0,prot:+c.prot||0,carb:+c.carb||0,fat:+c.fat||0,fib:+c.fib||0,fol:+c.fol||0}}
+ if(NS.mode==='photo')return nSum(nTotPhoto().map(t=>({tot:t})));
+ return {}}
+function updPreview(){const el=$('#npv');if(!el)return;const t=nCurTot();
+ el.innerHTML=`<div class="nut"><div><b>${Math.round(t.kcal||0)}</b><span>Calories</span></div><div><b>${Math.round(t.prot||0)}g</b><span>Protein</span></div><div><b>${Math.round(t.carb||0)}g</b><span>Carbs</span></div><div><b>${Math.round(t.fat||0)}g</b><span>Fat</span></div><div><b>${Math.round(t.fib||0)}g</b><span>Fiber</span></div></div><p class="meta">Folate ${Math.round(t.fol||0)} µg</p>`;
+ if(NS.mode==='photo'&&NS.items)NS.items.forEach((i,ix)=>{const s=$('#pk'+ix);if(s)s.textContent=Math.round((i.nut.kcal||0)*(+i.g||0)/100)+' cal'})}
+function nSearchList(q){const rec=[];const seen=new Set();for(const e of settings.nlog.slice().sort((a,b)=>b.t-a.t)){if(seen.has(e.n))continue;seen.add(e.n);rec.push(e);if(rec.length>=10)break}
+ q=(q||'').trim().toLowerCase();let h='';
+ if(!q){if(rec.length)h+=`<div class="lbl">Recent (tap to log again)</div>`+rec.map(e=>`<button class="ne" data-n="again" data-a="${esc(e.id)}"><span><b>${esc(e.n)}</b><span class="meta">${esc(nQ(e))}</span></span><span class="v">${Math.round(e.tot.kcal||0)}<small> cal</small></span></button>`).join('');
+  h+='<p class="meta" style="margin:14px 0">Type a food to search.</p>';return h}
+ const terms=q.split(/\s+/);const res=(FOODS||[]).filter(f=>terms.every(t=>f.n.toLowerCase().includes(t))).sort((a,b)=>a.n.length-b.n.length).slice(0,40);
+ h+=res.map(f=>`<button class="ne" data-n="food" data-a="${esc(f.k)}"><span><b>${esc(f.n)}</b><span class="meta">${Math.round(f.nut.kcal)} cal per 100 g</span></span><span class="v">+</span></button>`).join('');
+ if(!res.length)h+='<p class="meta" style="margin:14px 0">No match in the food list. A custom entry or a photo can cover it.</p>';return h}
+function renderNS(){const el=$('#nsheet');if(!NS){el.classList.remove('on');return}
+ let title='',body='';
+ if(NS.mode==='add'){title='Add food';body=`<div class="search" style="margin-top:12px"><input id="nfq" type="search" placeholder="Search foods" autocomplete="off" value="${esc(NS.q||'')}" aria-label="Search foods"></div>
+  <div class="row"><button class="pill" data-n="custom">Custom entry</button><button class="pill" data-n="photo">Photo</button></div><div id="nflist">${nSearchList(NS.q)}</div>`}
+ else if(NS.mode==='recipe'){title='I ate this';body=`<h2 class="rt" style="margin-top:14px">${esc(NS.name)}</h2><p class="meta">Nutrition is per ${esc(NS.u[0])}.</p>
+  <div class="row"><span class="lbl">Amount eaten</span><span class="step"><button data-n="q-" aria-label="Less">−</button><output>${nFmt(NS.q)}</output><button data-n="q+" aria-label="More">+</button></span><span class="meta">${NS.q===1?esc(NS.u[0]):esc(NS.u[1])}</span></div><div id="npv"></div>${nFoot('Log it')}`}
+ else if(NS.mode==='food'){title=NS.food.n;const us=nUnits(NS.food);body=`<div class="row" style="margin-top:16px"><input id="nqty" class="nin" type="number" inputmode="decimal" step="any" min="0" value="${esc(NS.qty)}" style="max-width:110px" aria-label="Amount"><select id="nunit" class="nin" style="max-width:200px" aria-label="Unit">${us.map((u,i)=>`<option value="${i}"${i===NS.ui?' selected':''}>${esc(u[0])}${i>1?' ('+Math.round(u[1])+' g)':''}</option>`).join('')}</select></div><div id="npv"></div>${nFoot('Log it')}`}
+ else if(NS.mode==='custom'){title='Custom entry';const c=NS.c;const f=(k,l,p)=>`<label>${l}<input class="nin" data-nc="${k}" inputmode="decimal" value="${esc(c[k]||'')}" placeholder="${p||''}"></label>`;
+  body=`<div class="goals" style="grid-template-columns:1fr;margin-top:16px"><label>Name<input class="nin" data-nc="name" value="${esc(c.name||'')}" placeholder="What was it?"></label></div>
+  <div class="goals" style="margin-top:8px">${f('kcal','Calories','required')}${f('prot','Protein (g)')}${f('carb','Carbs (g)')}${f('fat','Fat (g)')}${f('fib','Fiber (g)')}${f('fol','Folate (µg)')}</div><div id="npv"></div>${nFoot('Log it')}`}
+ else if(NS.mode==='edit'){const e=settings.nlog.find(x=>x.id===NS.id);if(!e){NS=null;return renderNS()}title='Edit entry';
+  body=`<h2 class="rt" style="margin-top:14px">${esc(e.n)}</h2><div class="row"><span class="lbl">Amount</span><input id="nqty" class="nin" type="number" inputmode="decimal" step="any" min="0" value="${esc(NS.qty)}" style="max-width:110px"><span class="meta">${esc((e.u||['serving','servings'])[1])}</span></div><div id="npv"></div>${nFoot('Save changes','<button class="btn alt" data-n="del">Delete</button>')}`}
+ else if(NS.mode==='photo'){title='Photo';
+  if(NS.err==='nokey')body=`<p style="margin-top:18px">Photo logging needs your Anthropic API key, which you add yourself in the Nutrition tab under Goals and setup.</p><div class="row"><button class="btn" data-n="gosetup">Go to setup</button></div>`;
+  else{body=`${NS.img?`<img class="nthumb" src="${NS.img}" alt="Your photo">`:''}`;
+   if(NS.busy)body+='<p class="meta" style="margin:16px 0">Looking at your photo.</p>';
+   else if(NS.err)body+=`<p style="margin:16px 0">${esc(NS.err)}</p><div class="row"><button class="btn" data-n="retry">Try again</button><button class="btn alt" data-n="add">Search instead</button></div>`;
+   else if(NS.items){body+=NS.items.length?`<div class="lbl" style="margin-top:12px">What Claude sees. Fix any amount before logging.</div>`+NS.items.map((i,ix)=>`<div class="pi${i.on?'':' off'}"><button class="chip" data-n="pk" data-a="${ix}" aria-pressed="${i.on}" aria-label="Include ${esc(i.n)}">${i.on?'✓':''}</button><span class="pn"><b>${esc(i.n)}</b><span class="meta" id="pk${ix}"></span>${i.est?'<span class="b">estimated</span>':''}</span><input class="nin pg" data-pg="${ix}" type="number" inputmode="decimal" step="any" min="0" value="${esc(Math.round(i.g))}" aria-label="Grams of ${esc(i.n)}"><span class="meta">g</span></div>`).join('')+`<div id="npv"></div><p class="meta">Portion sizes from a photo are a guess. Foods that match your food list use its exact values.</p>${nFoot('Log '+NS.items.filter(i=>i.on).length+' item'+(NS.items.filter(i=>i.on).length===1?'':'s'))}
+    <div class="lbl" style="margin-top:16px">Not right? Add a hint and look again</div><div class="row"><input class="nin" id="nnote" placeholder="For example: 2 slices of pizza" value="${esc(NS.note||'')}" style="flex:1"><button class="btn alt" data-n="retry">Look again</button></div>`:'<p style="margin:16px 0">I could not pick out any food in that photo.</p><div class="row"><button class="btn alt" data-n="add">Search instead</button></div>';
+    body+=`<div class="row"><button class="pill" data-n="retake">Retake</button><button class="pill" data-n="lib">Choose from photos</button></div>`}}}
+ el.innerHTML=`<div class="bar"><button class="ib" data-n="close" aria-label="Close">←</button><span class="t">${esc(title)}</span></div><div class="wrap">${body}</div>`;el.classList.add('on');updPreview();
+ if(NS.mode==='add'&&NS.focus){NS.focus=false;const i=$('#nfq');if(i&&!FOODS)loadFoods().then(()=>{const l=$('#nflist');if(l&&NS&&NS.mode==='add')l.innerHTML=nSearchList(NS.q)})}}
+function nOpen(o){NS=Object.assign({m:nMealNow(),date:today()},o);renderNS();$('#nsheet').scrollTop=0}
+function nClose(){NS=null;renderNS()}
+function openLogRecipe(){const v=cur();if(!v)return;nOpen({mode:'recipe',name:v.title,per:v.nut||{},q:1,u:[yuS(v),yuP(v)],rid:v.id,k:v._k||''})}
+async function nAddFood(){await loadFoods();nOpen({mode:'add',q:'',focus:true});}
+
+/* photo */
+async function nPhotoStart(file){
+ if(!file)return;await loadFoods();
+ NS={mode:'photo',busy:true,items:null,err:null,note:'',m:nMealNow(),date:today(),img:null};renderNS();
+ try{NS.img=await shrink(file)}catch(e){NS.busy=false;NS.err='I could not read that picture.';renderNS();return}
+ renderNS();nAnalyze()}
+async function nAnalyze(){const key=nKey();if(!key){NS={mode:'photo',err:'nokey',m:NS.m,date:NS.date};renderNS();return}
+ NS.busy=true;NS.err=null;renderNS();
+ const list=FOODS.map(f=>f.k+'='+f.n).join('; ');
+ const sys='You identify the foods in a photo of a meal for a nutrition log. List each distinct food or drink you can see, with your best estimate of its weight in grams as served. Ignore plates, bowls and utensils, and do not guess hidden ingredients. Known foods are listed as key=name. Use a key only when the food in the photo is the same food in the same form as the listed one. Cooked meat, rice, pasta, grains, beans and cooked vegetables are not the same form as their raw listings, so for those set key to null. When key is null, give per100: calories, protein, fat, carbs and fiber in grams and folate in micrograms for 100 g of the food as it appears. If the photo has no food, return an empty items list.';
+ const n=(d)=>({type:'number',description:d});
+ const body={model:settings.nmodel||'claude-sonnet-5-5',max_tokens:1500,system:sys,
+  tools:[{name:'log_meal',description:'Record the foods seen in the photo.',input_schema:{type:'object',properties:{items:{type:'array',items:{type:'object',properties:{name:{type:'string'},grams:n('estimated grams as served'),key:{type:['string','null'],description:'a known food key, or null'},per100:{type:'object',properties:{kcal:n('calories'),prot:n('protein g'),fat:n('fat g'),carb:n('carbs g'),fib:n('fiber g'),fol:n('folate mcg')}}},required:['name','grams']}}},required:['items']}}],
+  tool_choice:{type:'tool',name:'log_meal'},
+  messages:[{role:'user',content:[{type:'image',source:{type:'base64',media_type:'image/jpeg',data:NS.img.split(',')[1]}},{type:'text',text:'Known foods: '+list+(NS.note?'\n\nHint from me: '+NS.note:'')}]}]};
+ try{const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify(body)});
+  if(!r.ok){let m='';try{m=(await r.json()).error.message||''}catch(e){}
+   NS.err=r.status===401||r.status===403?'Claude rejected the API key. Check it in Goals and setup.':r.status===429||r.status===529?'Claude is busy or the key hit a limit. Try again in a moment.':'Something went wrong asking Claude'+(m?': '+m:'.');NS.busy=false;renderNS();return}
+  const d=await r.json();const tu=(d.content||[]).find(c=>c.type==='tool_use');const its=tu&&tu.input&&Array.isArray(tu.input.items)?tu.input.items:[];
+  NS.items=its.map(i=>{const f=i.key?FOODS.find(x=>x.k===i.key):null;const p=i.per100||{};
+   const nut=f?f.nut:{kcal:+p.kcal||0,prot:+p.prot||0,fat:+p.fat||0,carb:+p.carb||0,fib:+p.fib||0,fol:+p.fol||0};
+   return{n:String(i.name||'Food'),g:Math.max(1,Math.min(2000,+i.grams||100)),nut,est:!f,key:f?f.k:null,on:true}});
+  NS.busy=false;renderNS()}
+ catch(e){NS.busy=false;NS.err='I could not reach Claude. Check your connection and try again.';renderNS()}}
+
+/* commit */
+function nCommit(){if(!NS)return;let made=[],msg='';
+ if(NS.mode==='recipe'){const en=logAdd({date:NS.date,m:NS.m,n:NS.name,q:NS.q,u:NS.u,tot:nScale(NS.per,NS.q),src:'recipe',rid:NS.rid,k:NS.k});made=[en]}
+ else if(NS.mode==='food'){const u=nUnits(NS.food)[NS.ui];if(!(+NS.qty>0)){toast('Enter an amount');return}made=[logAdd({date:NS.date,m:NS.m,n:NS.food.n,q:+NS.qty,u:[u[0],u[0]],tot:nTotFood(),src:'food',fk:NS.food.k})]}
+ else if(NS.mode==='custom'){const c=NS.c;if(!(+c.kcal>=0)||c.kcal===''||c.kcal==null){toast('Enter the calories');return}made=[logAdd({date:NS.date,m:NS.m,n:(c.name||'').trim()||'Custom food',q:1,u:['entry','entries'],tot:nCurTot(),src:'custom'})]}
+ else if(NS.mode==='photo'){const on=NS.items.filter(i=>i.on);if(!on.length){toast('Nothing selected');return}made=on.map(i=>logAdd({date:NS.date,m:NS.m,n:i.n,q:Math.round(+i.g||0),u:['g','g'],tot:nScale(i.nut,(+i.g||0)/100),src:'photo'}))}
+ else if(NS.mode==='edit'){const e=settings.nlog.find(x=>x.id===NS.id);if(!e)return;const q=+NS.qty;if(!(q>0)){toast('Enter an amount');return}
+  e.tot=nClean(nScale(e.tot,q/e.q));e.q=q;e.m=NS.m;e.date=NS.date;saveSettings();NS=null;renderNS();nRefresh();toast('Saved');return}
+ const kc=made.reduce((a,e)=>a+(e.tot.kcal||0),0);msg=made.length===1?`Logged ${made[0].n}: ${Math.round(kc)} cal`:`Logged ${made.length} items: ${Math.round(kc)} cal`;
+ const d=NS.date;NS=null;renderNS();if(tabView==='nutri'){nDate=d;nView='day'}nRefresh();toast(msg,logUndo(made.map(e=>e.id)))}
+
+/* clicks */
+function nutriClick(t,e){const n=t.dataset.n;if(!n)return false;const a=t.dataset.a;
+ switch(n){
+ case 'rate':openLogRecipe();break;
+ case 'close':nClose();break;
+ case 'vday':nView='day';renderNutri();break;
+ case 'vweek':nView='week';renderNutri();break;
+ case 'prev':case 'next':{const s=n==='prev'?-1:1;if(nView==='day')nDate=ymd(addDays(pd(nDate),s));else nWeek=addDays(nWeek,7*s);renderNutri();break}
+ case 'today':nDate=today();nWeek=weekStart(new Date());renderNutri();break;
+ case 'goday':nDate=a;nView='day';renderNutri();window.scrollTo(0,0);$('#nutri').scrollTop=0;break;
+ case 'add':nAddFood();break;
+ case 'custom':nOpen({mode:'custom',c:{}});break;
+ case 'food':{const f=FOODS.find(x=>x.k===a);if(!f)break;const ui=f.u.length?2:0;nOpen({mode:'food',food:f,ui,qty:f.u.length?1:100});break}
+ case 'again':{const s=settings.nlog.find(x=>x.id===a);if(!s)break;const en=logAdd(Object.assign({},s,{id:uid(),t:Date.now(),date:today(),m:nMealNow(),pe:null,auto:0}));nClose();nRefresh();toast(`Logged ${en.n}: ${Math.round(en.tot.kcal||0)} cal`,logUndo([en.id]));break}
+ case 'edit':{const s=settings.nlog.find(x=>x.id===a);if(!s)break;nOpen({mode:'edit',id:s.id,qty:nFmt(s.q),m:s.m||'dinner',date:s.date});break}
+ case 'del':{const s=settings.nlog.find(x=>x.id===NS.id);if(!s)break;settings.nlog=settings.nlog.filter(x=>x.id!==s.id);saveSettings();NS=null;renderNS();nRefresh();toast('Deleted '+s.n,()=>{settings.nlog.push(s);saveSettings();nRefresh()});break}
+ case 'q+':NS.q=Math.min(20,NS.q+0.5);renderNS();break;
+ case 'q-':NS.q=Math.max(0.5,NS.q-0.5);renderNS();break;
+ case 'meal':NS.m=a;renderNS();break;
+ case 'day':NS.date=a==='t'?today():nDateY();renderNS();break;
+ case 'log':nCommit();break;
+ case 'pk':{const i=NS.items[+a];i.on=!i.on;renderNS();break}
+ case 'photo':if(!nKey()){nOpen({mode:'photo',err:'nokey'})}else $('#nfile').click();break;
+ case 'retake':$('#nfile').click();break;
+ case 'lib':$('#nfile2').click();break;
+ case 'retry':if(NS&&NS.img){const i=$('#nnote');if(i)NS.note=i.value.trim();nAnalyze()}else $('#nfile').click();break;
+ case 'gosetup':nClose();if(tabView!=='nutri'){closeRecipe();setView('nutri')}nSetup=true;setTimeout(()=>{const s=$('#nsetup');if(s)s.scrollIntoView()},50);break;
+ case 'keysave':{const v=($('#nkeyi')||{}).value;if(v&&v.trim()){try{localStorage.setItem('kb-key',v.trim())}catch(x){toast('Could not save the key');break}renderNutri();toast('Key saved on this phone')}break}
+ case 'keyrm':try{localStorage.removeItem('kb-key')}catch(x){}renderNutri();toast('Key removed');break;
+ case 'export':nExport();break;
+ case 'import':$('#nimp').click();break;
+ }
+ return true}
+async function nExport(){const data=JSON.stringify({kb:'nutrition-log',v:1,nlog:settings.nlog,ngoal:settings.ngoal||{}});const name='kitchen-book-nutrition-'+today()+'.json';
+ try{const f=new File([data],name,{type:'application/json'});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:name});return}}catch(e){if(e&&e.name==='AbortError')return}
+ try{const u=URL.createObjectURL(new Blob([data],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}catch(e){toast('Could not export')}}
+async function nImport(f){try{const d=JSON.parse(await f.text());if(!d||d.kb!=='nutrition-log'||!Array.isArray(d.nlog))throw 0;const have=new Set(nId());let c=0;for(const e of d.nlog){if(e&&e.id&&e.date&&e.tot&&!have.has(e.id)){settings.nlog.push(e);c++}}
+  if(d.ngoal&&!Object.keys(settings.ngoal||{}).length)settings.ngoal=d.ngoal;saveSettings();nRefresh();toast(`Imported ${c} entr${c===1?'y':'ies'}`)}catch(e){toast('That file is not a Kitchen Book log')}}
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id==='nfq'&&NS){NS.q=t.value;const l=$('#nflist');if(l)l.innerHTML=nSearchList(NS.q);return}
+ if(t.id==='nqty'&&NS){NS.qty=t.value;updPreview();return}
+ if(t.dataset&&t.dataset.nc!==undefined&&NS){NS.c[t.dataset.nc]=t.value;updPreview();return}
+ if(t.dataset&&t.dataset.pg!==undefined&&NS&&NS.items){NS.items[+t.dataset.pg].g=t.value;updPreview();return}
+ if(t.id==='nnote'&&NS){NS.note=t.value}});
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.id==='nunit'&&NS){NS.ui=+t.value;updPreview();return}
+ if(t.id==='ndate'&&NS&&t.value){NS.date=t.value;renderNS();return}
+ if(t.dataset&&t.dataset.ng){settings.ngoal=settings.ngoal||{};const v=parseFloat(t.value);if(v>0)settings.ngoal[t.dataset.ng]=v;else delete settings.ngoal[t.dataset.ng];saveSettings();if(tabView==='nutri'&&nView==='day'){const sc=$('#nutri').scrollTop;renderNutri();$('#nutri').scrollTop=sc}return}
+ if(t.id==='nmodel'){settings.nmodel=t.value;saveSettings();return}
+ if(t.id==='nfile'||t.id==='nfile2'){const f=t.files&&t.files[0];t.value='';nPhotoStart(f);return}
+ if(t.id==='nimp'){const f=t.files&&t.files[0];t.value='';if(f)nImport(f)}});
 
 /* events */
 document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.target.closest('#mmenu'))mm.hidden=true;const t=e.target.closest('button,[data-ing]');if(!t)return;
+ if(nutriClick(t,e))return;
  if(t.dataset.nav){if(t.dataset.nav!=='recipes')pendingDate=null;setView(t.dataset.nav);renderPickbar();return}
  if(t.dataset.addday){pendingDate=t.dataset.addday;pendingMeal=t.dataset.meal||'dinner';setView('recipes');window.scrollTo(0,0);return}
  if(t.dataset.pmeal){pickGroc=$('#pgroc').checked;pickMeal=t.dataset.pmeal;renderPick();return}
  if(t.dataset.mpick){mm.hidden=true;pickMeal=t.dataset.mpick;pickWeek=weekStart(new Date());renderPick();$('#pick').classList.add('on');$('#pick').scrollTop=0;return}
  if(t.dataset.pday){addToPlan(t.dataset.pday,$('#pgroc').checked,pickMeal);$('#pick').classList.remove('on');return}
  if(t.dataset.popen){const e=settings.plan.find(x=>x.id===t.dataset.popen);if(e){openRecipe(e.r,true,e.k);openEntry=e.id;serv=e.s;renderRecipe()}return}
- if(t.dataset.pck){const e=settings.plan.find(x=>x.id===t.dataset.pck);if(e){e.done=!e.done;saveSettings();renderPlan()}return}
+ if(t.dataset.pck){const e=settings.plan.find(x=>x.id===t.dataset.pck);if(e){e.done=!e.done;saveSettings();renderPlan();cookToggle(e)}return}
  if(t.dataset.prm){const before={plan:settings.plan.slice(),groc:settings.groc.slice()};const e=settings.plan.find(x=>x.id===t.dataset.prm);
   settings.plan=settings.plan.filter(x=>x.id!==t.dataset.prm);settings.groc=settings.groc.filter(x=>x.src!==t.dataset.prm);saveSettings();renderPlan();renderNav();
   toast('Removed from '+(e?dayLabel(e.date):'plan'),()=>{settings.plan=before.plan;settings.groc=before.groc;saveSettings();refreshAll();renderNav()});return}
@@ -677,7 +913,7 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
  else if(a==='cook')openCook();
  else if(a==='cookx')closeCook();
  else if(a==='cookdone'){closeCook();markCooked()}
- else if(a==='cooked-toggle'){const e=settings.plan.find(x=>x.id===openEntry);if(e){e.done=!e.done;saveSettings();renderRecipe();renderPlan()}}
+ else if(a==='cooked-toggle'){const e=settings.plan.find(x=>x.id===openEntry);if(e){e.done=!e.done;saveSettings();renderRecipe();renderPlan();cookToggle(e)}}
  else if(a==='next'&&r){cookI=Math.min(r.steps.length-1,cookI+1);renderCook()}
  else if(a==='prev'){cookI=Math.max(0,cookI-1);renderCook()}
  else if(a==='photo')$('#file').click();

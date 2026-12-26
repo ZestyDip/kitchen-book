@@ -43,6 +43,13 @@ by step index (None removes one); placeholders are renumbered automatically.
 Recipes carry `"cz": ["greek"]` (a sub-cuisine code) or a region code (`"middle-eastern"`). The region/sub list is `CUISINES` in index.html;
 codes are set per recipe in the `CZ` map in `tools/build_recipes.py`. Filtering by a region includes all its sub-cuisines.
 
+## Nutrition log
+
+- The Nutrition tab logs food by day and week. Entries live in localStorage (`kb-settings` → `nlog`, goals in `ngoal`); the Export log button saves a JSON backup and Import log merges one back.
+- "I ate this" on a recipe logs per-serving numbers. Marking a meal cooked (plan check mark or cook mode Finish) logs 1 serving automatically, with Undo.
+- Quick add searches `foods.json`, which `tools/build_recipes.py` writes from the same per-100 g table the recipes use (household units come from the recipe ingredient amounts).
+- Photo logging calls the Claude API straight from the phone with a key typed into Nutrition > Goals and setup. The key is stored only in localStorage (`kb-key`), never in the repo. A photo costs well under a cent.
+
 ## Prices, meal plan, groceries
 - `tools/prices.py` holds store-brand package prices per ingredient key (`k`). The build writes `prices.json`; cost per serving counts only the grams each recipe uses (optional ingredients and water excluded). Price edits made in the app are stored on the device.
 - Meal plan entries, the grocery list and the pantry live in localStorage (`kb-settings` → `plan`, `groc`, `pantry`). Pantry items are hidden from the grocery list; marking one as run out adds it back. Adding a recipe to the plan copies its scaled ingredients to the list; checking an item removes it (with Undo).
