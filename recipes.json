@@ -62064,5 +62064,251 @@
 "cz": [
 "mexican"
 ]
+},
+{
+"id": "warming-chickpea-curry",
+"title": "Warming 1-Pot Chickpea Curry (Vindaloo-Inspired)",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 25,
+"total": 55,
+"icon": "pot",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "coconut or avocado oil, 1 to 2 tbsp (use water if oil-free)",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "diced white or yellow onion",
+"q": 1,
+"u": "cup",
+"g": 160,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "large red bell pepper, diced",
+"q": 1,
+"u": "",
+"g": 200,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "minced fresh ginger",
+"q": 2,
+"u": "tsp",
+"g": 4,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "whole cumin seeds (or half as much ground)",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "chopped fresh tomatoes (2 to 3 Roma)",
+"q": 1.5,
+"u": "cup",
+"g": 270,
+"k": "tomato",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "red pepper flakes",
+"q": 1,
+"u": "tsp",
+"g": 1.8,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "ground coriander",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "coriander",
+"f": []
+},
+{
+"n": "ground cinnamon",
+"q": 0.5,
+"u": "tsp",
+"g": 1.3,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "ground cloves, a tiny pinch",
+"q": null,
+"u": "",
+"g": 0.1,
+"k": "cloves",
+"f": []
+},
+{
+"n": "chickpeas, drained (2 cans, 15 oz each, or about 3 cups home-cooked)",
+"q": 2,
+"u": "can (15 oz)",
+"g": 480,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "vegetable broth",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "sea salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "apple cider vinegar",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "coconut sugar (or maple syrup)",
+"q": 2,
+"u": "tsp",
+"g": 8,
+"k": "coconut_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "baby spinach (optional)",
+"q": 2.5,
+"u": "cup",
+"g": 75,
+"k": "spinach",
+"f": [],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Soften the vegetables",
+"x": "Heat {0} in a large pot over medium heat. Cook {1} for 2 to 3 minutes, then add {2} and cook 3 to 4 minutes until tender.",
+"s": 420
+},
+{
+"t": "Add the aromatics",
+"x": "Add {3}, {4} and {5}, with a little more oil if needed. Cook 1 minute until fragrant.",
+"s": 60
+},
+{
+"t": "Cook the tomatoes",
+"x": "Add {6} and cook 5 to 7 minutes until they break down. Stir in {7}, {8}, {9}, {10} and {11} and cook 1 minute.",
+"s": 420
+},
+{
+"t": "Simmer",
+"x": "Add {12}, {13}, {14}, {15} and {16}. Bring to a simmer over medium-high heat, then cover, turn to low and cook 20 to 25 minutes.",
+"s": 1500
+},
+{
+"t": "Thicken",
+"x": "Uncover, raise the heat and cook 5 to 10 minutes until thick. Taste and adjust the vinegar, sweetener and salt. Stir in {17} until wilted if using.",
+"s": 600
+},
+{
+"t": "Serve",
+"x": "Serve hot. Reheat leftovers with a splash of water if needed.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: jeera rice or another grain, vegan or gluten-free naan, coconut yogurt, and fresh cilantro. If serving with rice or naan, start it first. Leftovers keep 3 to 4 days in the fridge or 1 month in the freezer. Canned tomatoes made the flavor too strong for the author, so fresh is recommended. Broth was preferred over water. Loosely adapted from a chicken vindaloo recipe by Swasthi. Readers report success adding a serrano, using garam masala in place of the coriander, and using kidney or butter beans. Instant Pot (untested by the author): about 4 to 5 minutes on high pressure with extra liquid, per a commenter.",
+"nut": {
+"kcal": 280.094,
+"prot": 10.707,
+"fat": 9.02,
+"sfa": 1.04,
+"mufa": 4.412,
+"pufa": 2.302,
+"n3": 0.118,
+"n6": 2.108,
+"chol": 0.0,
+"carb": 41.964,
+"fib": 12.519,
+"sug": 8.736,
+"na": 679.319,
+"k": 654.916,
+"ca": 90.153,
+"fe": 2.821,
+"mg": 65.775,
+"p": 189.517,
+"zn": 1.521,
+"vA": 132.881,
+"vC": 79.297,
+"vD": 0.0,
+"vE": 2.732,
+"vK": 13.619,
+"b1": 0.123,
+"b2": 0.119,
+"b3": 1.501,
+"b6": 1.031,
+"fol": 112.318,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/warming-1-pot-chickpea-curry/",
+"cz": [
+"indian"
+]
 }
 ]
