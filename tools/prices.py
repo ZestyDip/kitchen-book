@@ -282,6 +282,8 @@ PRICES = {
  "broccoli":      ("broccoli crowns","Produce","1 lb",454,2.18),
  "cream_mushroom_soup":("cream of mushroom soup","Canned & jarred","10.5 oz can",298,1.28),
  "onion_dried":   ("dried minced onion","Spices","2.62 oz",74,1.48),
+ "andouille":     ("andouille sausage","Meat & seafood","12 oz pack",340,5.48),
+ "cajun_seasoning":("Cajun seasoning","Spices","8 oz",227,3.18),
  "cracker_snack": ("Ritz crackers","Grains, beans & pasta","13.7 oz box",388,3.48),
  "breadcrumbs":   ("bread crumbs","Baking","15 oz",425,1.98),
  "powdered_sugar":("powdered sugar","Baking","2 lb bag",907,2.48),

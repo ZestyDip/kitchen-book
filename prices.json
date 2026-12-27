@@ -66,6 +66,13 @@
 "g": 100,
 "usd": 6.99
 },
+"andouille": {
+"n": "andouille sausage",
+"a": "Meat & seafood",
+"p": "12 oz pack",
+"g": 340,
+"usd": 5.48
+},
 "anelletti": {
 "n": "anelletti (or other short pasta)",
 "a": "Grains, beans & pasta",
@@ -437,6 +444,13 @@
 "p": "8 oz",
 "g": 227,
 "usd": 8.99
+},
+"cajun_seasoning": {
+"n": "Cajun seasoning",
+"a": "Spices",
+"p": "8 oz",
+"g": 227,
+"usd": 3.18
 },
 "canola_oil": {
 "n": "canola oil",

@@ -60875,5 +60875,241 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "new-orleans-gumbo",
+"title": "Authentic New Orleans Gumbo",
+"cat": "entrees",
+"serves": 10,
+"yu": "servings",
+"active": 80,
+"total": 80,
+"icon": "pot",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "all-purpose flour (a little more may be needed)",
+"q": 1,
+"u": "cup",
+"g": 125,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "vegetable or canola oil",
+"q": 0.667,
+"u": "cup",
+"g": 145,
+"k": "veg_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "celery, diced, leaves included (1 bunch)",
+"q": 1,
+"u": "",
+"g": 400,
+"k": "celery",
+"f": []
+},
+{
+"n": "green bell pepper, diced",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "large yellow onion, diced",
+"q": 1,
+"u": "",
+"g": 200,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "green onions, finely chopped (1 bunch)",
+"q": 1,
+"u": "",
+"g": 100,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh parsley, finely chopped (1 bunch)",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "parsley",
+"f": []
+},
+{
+"n": "garlic cloves (2 to 3)",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Cajun seasoning (1 to 2 tbsp)",
+"q": 1.5,
+"u": "tbsp",
+"g": 11,
+"k": "cajun_seasoning",
+"f": []
+},
+{
+"n": "chicken broth (8 to 10 cups)",
+"q": 9,
+"u": "cup",
+"g": 2160,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "andouille sausage, sliced into coins",
+"q": 12,
+"u": "oz",
+"g": 340,
+"k": "andouille",
+"f": [
+"meat"
+]
+},
+{
+"n": "meat from 1 rotisserie chicken (about 3 cups)",
+"q": 1,
+"u": "",
+"g": 420,
+"k": "rotisserie",
+"f": [
+"poultry"
+]
+},
+{
+"n": "shrimp, raw or pre-cooked",
+"q": 2,
+"u": "cup",
+"g": 340,
+"k": "shrimp",
+"f": [
+"shellfish"
+]
+},
+{
+"n": "okra, about 1 cup (optional)",
+"q": 1,
+"u": "cup",
+"g": 100,
+"k": "okra",
+"f": [],
+"o": 1
+},
+{
+"n": "hot cooked rice, for serving",
+"q": 5,
+"u": "cup",
+"g": 790,
+"k": "rice_cooked",
+"f": [
+"grain"
+]
+}
+],
+"steps": [
+{
+"t": "Make the roux",
+"x": "Whisk {0} and {1} together in a large heavy pot over medium-low heat. Cook, stirring constantly, for 30 to 45 minutes, until the roux is a deep dark brown. Add a little more flour if it looks too loose.",
+"s": 2400
+},
+{
+"t": "Brown the sausage",
+"x": "In a skillet, brown {10} on both sides, then move it to a plate.",
+"s": 0
+},
+{
+"t": "Deglaze",
+"x": "Pour 1/2 cup of the {9} into the skillet, scrape up the browned bits and pour it into the pot.",
+"s": 0
+},
+{
+"t": "Simmer the base",
+"x": "Add the rest of the broth, {2}, {3}, {4}, {5}, {6}, {7}, the okra if using, and the roux. Bring to a boil, then simmer for 5 to 7 minutes.",
+"s": 420
+},
+{
+"t": "Season",
+"x": "Stir in {8}. If using raw shrimp, add {12} now and cook for 2 minutes.",
+"s": 120
+},
+{
+"t": "Finish",
+"x": "Add {11}, the browned sausage, and the shrimp if it was pre-cooked. Taste and adjust the seasoning.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Ladle the gumbo over {14}.",
+"s": 0
+}
+],
+"notes": "Serve over hot cooked rice. The page also suggests potato salad as a side. A little chicken bouillon paste in the broth is optional, and about 1 cup of okra can be added with the vegetables. The page names Slap Ya Mama and Joe's Stuff as Cajun seasoning brands, or you can use a homemade blend. Nutrition does not include the rice.",
+"nut": {
+"kcal": 419.761,
+"prot": 27.82,
+"fat": 26.908,
+"sfa": 5.04,
+"mufa": 14.396,
+"pufa": 6.019,
+"n3": 1.474,
+"n6": 4.432,
+"chol": 118.5,
+"carb": 17.079,
+"fib": 2.23,
+"sug": 3.15,
+"na": 1041.143,
+"k": 714.714,
+"ca": 80.824,
+"fe": 2.371,
+"mg": 44.325,
+"p": 320.377,
+"zn": 2.464,
+"vA": 72.28,
+"vC": 28.399,
+"vD": 0.22,
+"vE": 3.752,
+"vK": 94.786,
+"b1": 0.328,
+"b2": 0.334,
+"b3": 7.231,
+"b6": 0.479,
+"fol": 68.502,
+"b12": 0.948
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/authentic-new-orleans-style-gumbo/",
+"default": 10,
+"cz": [
+"southern"
+]
 }
 ]
