@@ -298,6 +298,7 @@ PRICES = {
  "coconut_milk_light":("light coconut milk","Canned & jarred","13.5 oz can",400,1.78),
  "black_eyed_peas":("dried black-eyed peas","Grains, beans & pasta","1 lb bag",454,1.98),
  "tandoori_spice":("tandoori spice mix","Spices","2 oz",57,3.98),
+ "basil_dried":("dried basil","Spices","0.62 oz",18,1.24),
  "sweet_chili_sauce":("sweet chili sauce","Oils, vinegar & sauces","12 oz",340,2.48),
  "cabbage_green":("green cabbage","Produce","head (about 2 lb)",900,2.48),
  "lettuce":       ("Boston or romaine lettuce","Produce","1 head",200,2.48),
