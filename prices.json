@@ -776,6 +776,13 @@
 "g": 35,
 "usd": 2.98
 },
+"corn_ear": {
+"n": "corn on the cob",
+"a": "Produce",
+"p": "1 ear",
+"g": 250,
+"usd": 0.75
+},
 "corn_frozen": {
 "n": "frozen corn",
 "a": "Frozen",

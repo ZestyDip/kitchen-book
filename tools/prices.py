@@ -292,6 +292,7 @@ PRICES = {
  "black_beans":("black beans","Canned & jarred","15 oz can",425,0.98),
  "salsa":("salsa","Canned & jarred","16 oz jar",454,2.28),
  "taco_seasoning":("taco seasoning","Spices","1 oz packet",28,0.98),
+ "corn_ear":("corn on the cob","Produce","1 ear",250,0.75),
  "sweet_chili_sauce":("sweet chili sauce","Oils, vinegar & sauces","12 oz",340,2.48),
  "cabbage_green":("green cabbage","Produce","head (about 2 lb)",900,2.48),
  "lettuce":       ("Boston or romaine lettuce","Produce","1 head",200,2.48),

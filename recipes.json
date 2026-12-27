@@ -62505,5 +62505,350 @@
 "cz": [
 "mediterranean"
 ]
+},
+{
+"id": "chicken-kofta-kebabs",
+"title": "Chicken Kofta Kebabs (Middle Eastern-Inspired)",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 25,
+"icon": "skillet",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lean ground chicken (93% lean)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ground_chicken",
+"f": [
+"poultry"
+]
+},
+{
+"n": "finely chopped onion",
+"q": 0.25,
+"u": "cup",
+"g": 40,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chopped fresh parsley (or up to half mint)",
+"q": 0.25,
+"u": "cup",
+"g": 15,
+"k": "parsley",
+"f": []
+},
+{
+"n": "garlic cloves, minced or pressed",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "breadcrumbs (gluten-free or almond flour also work)",
+"q": 0.25,
+"u": "cup",
+"g": 28,
+"k": "breadcrumbs",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "ground coriander",
+"q": 0.75,
+"u": "tsp",
+"g": 1.5,
+"k": "coriander",
+"f": []
+},
+{
+"n": "ground cinnamon",
+"q": 0.75,
+"u": "tsp",
+"g": 2,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "sea salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper (optional)",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": [],
+"o": 1
+},
+{
+"n": "cayenne (optional)",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "cayenne",
+"f": [],
+"o": 1
+},
+{
+"n": "avocado oil or spray, for greasing the grill",
+"q": null,
+"u": "",
+"g": 2.5,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the skewers",
+"x": "If using bamboo skewers, soak them in water for at least 30 minutes so they do not burn. Metal skewers are preferred.",
+"s": 0
+},
+{
+"t": "Mix",
+"x": "Mix {0}, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9} and {10} by hand until the spices are evenly distributed. Wash your hands after handling the raw chicken.",
+"s": 0
+},
+{
+"t": "Heat the grill",
+"x": "Preheat a grill pan or outdoor grill to medium-high and lightly oil the grates or pan with {11}.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Shape about 1/4 cup of the mixture around a skewer into a log roughly 5 inches long and 1 inch thick. Repeat; the recipe makes about 8 skewers.",
+"s": 0
+},
+{
+"t": "Grill",
+"x": "Grill without crowding for 3 to 4 minutes per side, until a thermometer in the center reads 165\u00b0F (74\u00b0C). The kebabs should have grill marks, shrink slightly and show no pink. If they are thick and the sides are not cooked through, stand each on a thin side for 1 to 2 minutes.",
+"s": 480
+},
+{
+"t": "Serve",
+"x": "Serve hot.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: lemon rice, hummus, tahini sauce, tabbouleh, grilled vegetables or pita. No grill: shape the mixture into patties and pan-fry in an oiled skillet over medium heat, 4 to 5 minutes per side, until 165\u00b0F (74\u00b0C) in the center. Uncooked patties can be frozen and cooked from frozen in a skillet over medium heat, about 5 to 6 minutes per side. Cooked kebabs keep 2 to 3 days in the fridge; reheat in a skillet over low-medium heat. Readers report baking them on a sheet pan without skewers, air-frying about 10 minutes, shaping them into meatballs, and using rolled oats instead of breadcrumbs. Two kebabs make a serving.",
+"nut": {
+"kcal": 207.386,
+"prot": 21.165,
+"fat": 10.427,
+"sfa": 2.791,
+"mufa": 4.281,
+"pufa": 2.309,
+"n3": 0.128,
+"n6": 2.179,
+"chol": 97.61,
+"carb": 7.543,
+"fib": 1.118,
+"sug": 0.926,
+"na": 413.843,
+"k": 331.378,
+"ca": 42.546,
+"fe": 2.089,
+"mg": 31.292,
+"p": 225.424,
+"zn": 1.594,
+"vA": 16.198,
+"vC": 6.331,
+"vD": 0.0,
+"vE": 0.382,
+"vK": 62.17,
+"b1": 0.14,
+"b2": 0.227,
+"b3": 8.29,
+"b6": 0.498,
+"fol": 22.308,
+"b12": 0.454
+},
+"photo": null,
+"url": "https://minimalistbaker.com/chicken-kofta-kebabs/",
+"cz": [
+"middle-eastern"
+]
+},
+{
+"id": "grilled-veggie-skewers",
+"title": "Grilled Veggie Skewers with Magic Green Sauce",
+"cat": "sides",
+"serves": 6,
+"yu": "skewers",
+"active": 10,
+"total": 30,
+"icon": "skillet",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "large sweet potato, cut into large pieces",
+"q": 1,
+"u": "",
+"g": 300,
+"k": "sweet_potato",
+"f": []
+},
+{
+"n": "baby red potatoes, quartered",
+"q": 5,
+"u": "",
+"g": 340,
+"k": "potato",
+"f": []
+},
+{
+"n": "medium bell peppers (1 red, 1 yellow), seeded and cut into large pieces",
+"q": 2,
+"u": "",
+"g": 240,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "medium red onion, peeled and cut into large pieces",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "large portobello mushrooms, cleaned and cut into large pieces",
+"q": 2,
+"u": "",
+"g": 190,
+"k": "portobello",
+"f": []
+},
+{
+"n": "ears of corn, grilled off the skewer (optional)",
+"q": 3,
+"u": "",
+"g": 750,
+"k": "corn_ear",
+"f": [],
+"o": 1
+},
+{
+"n": "neutral high-heat oil such as avocado or coconut oil (or water), 1 to 2 tbsp",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"k": "avocado_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "sea salt and black pepper, a small pinch of each",
+"q": null,
+"u": "",
+"g": 0.5,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Heat the grill",
+"x": "Heat the grill, or preheat the oven to a medium-high broil.",
+"s": 0
+},
+{
+"t": "Parboil the potatoes",
+"x": "Boil {0} and {1} in water for about 10 minutes, until nearly tender. Drain and let cool slightly.",
+"s": 600
+},
+{
+"t": "Skewer",
+"x": "Thread {0}, {1}, {2}, {3} and {4} onto skewers in layers, leaving space at both ends. Brush all sides with {6} and season well with {7}.",
+"s": 0
+},
+{
+"t": "Grill",
+"x": "Grill or broil for 10 to 15 minutes, turning once halfway, until grill-marked and cooked through. If they brown too fast, move to a cooler part of the grill or lower the oven rack. Cook {5} directly on the grill without the husk, or broil it on the pan with the vegetables.",
+"s": 750
+},
+{
+"t": "Serve",
+"x": "Serve as is, or with the chimichurri-style green sauce or BBQ sauce.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: serve with the site's Magic Green Sauce (a separate chimichurri-style recipe on Minimalist Baker, not included here) or BBQ sauce; add seasoned tofu or marinated tempeh for more protein, or serve over quinoa or couscous. Readers also served them over couscous and quinoa and added pineapple, broccoli or tomato. The skewers can be assembled 1 to 2 days ahead; grill just before serving. For the stovetop, use a grill pan. Leftovers keep a few days covered in the fridge; reheat in a cast-iron or metal skillet or in a 350\u00b0F (176\u00b0C) oven. Not freezer friendly. Serves 6 skewers.",
+"nut": {
+"kcal": 143.883,
+"prot": 2.988,
+"fat": 3.655,
+"sfa": 0.461,
+"mufa": 2.359,
+"pufa": 0.552,
+"n3": 0.067,
+"n6": 0.482,
+"chol": 0.0,
+"carb": 25.673,
+"fib": 4.272,
+"sug": 6.075,
+"na": 68.332,
+"k": 612.89,
+"ca": 35.437,
+"fe": 1.093,
+"mg": 38.534,
+"p": 85.483,
+"zn": 0.564,
+"vA": 420.467,
+"vC": 71.082,
+"vD": 0.0,
+"vE": 1.277,
+"vK": 5.455,
+"b1": 0.134,
+"b2": 0.119,
+"b3": 1.448,
+"b6": 0.472,
+"fol": 44.75,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/grilled-veggie-skewers-chimichurri-sauce/",
+"cz": [
+"american"
+]
 }
 ]
