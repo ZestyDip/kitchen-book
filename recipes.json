@@ -60554,5 +60554,174 @@
 "cz": [
 "thai"
 ]
+},
+{
+"id": "tuna-pasta-salad",
+"title": "Tuna Pasta Salad",
+"cat": "lunches",
+"serves": 5,
+"yu": "servings",
+"active": 20,
+"total": 50,
+"icon": "bowl",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "small shell pasta, or another bite-size pasta",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "small_pasta",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "canned albacore white tuna in water (7 oz), drained",
+"q": 7,
+"u": "oz",
+"g": 160,
+"k": "tuna_water",
+"f": [
+"fish"
+]
+},
+{
+"n": "ribs celery, chopped",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "celery",
+"f": []
+},
+{
+"n": "red onion, chopped",
+"q": 0.25,
+"u": "cup",
+"g": 40,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "frozen peas",
+"q": 1,
+"u": "cup",
+"g": 145,
+"k": "peas_frozen",
+"f": [
+"legume"
+]
+},
+{
+"n": "mayonnaise",
+"q": 0.5,
+"u": "cup",
+"g": 110,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "dried dill weed, to taste (optional)",
+"q": null,
+"u": "",
+"g": 1,
+"k": "dill_dried",
+"f": [],
+"o": 1
+},
+{
+"n": "salt and black pepper, to taste",
+"q": null,
+"u": "",
+"g": 3,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the pasta",
+"x": "Cook {0} until al dente, then drain.",
+"s": 600
+},
+{
+"t": "Combine",
+"x": "In a large bowl, combine {3}, {2}, {4}, the cooked pasta and {1}.",
+"s": 0
+},
+{
+"t": "Mix the sauce",
+"x": "In a separate bowl, stir {5} and {6} together.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Stir about half of the sauce into the pasta mixture to coat it. Season with {8} and {7}.",
+"s": 0
+},
+{
+"t": "Chill",
+"x": "Refrigerate the pasta and the remaining sauce separately for about 30 minutes. Then stir in the rest of the sauce and serve.",
+"s": 1800
+}
+],
+"notes": "Served cold. Add the remaining sauce just before serving, because the pasta soaks it up if it sits. Whole wheat pasta works too. The page lists this as a lunch that also works as a dinner or a side.",
+"nut": {
+"kcal": 410.044,
+"prot": 17.542,
+"fat": 19.492,
+"sfa": 3.563,
+"mufa": 4.704,
+"pufa": 9.842,
+"n3": 1.303,
+"n6": 8.533,
+"chol": 25.8,
+"carb": 40.31,
+"fib": 3.15,
+"sug": 4.37,
+"na": 548.452,
+"k": 313.02,
+"ca": 54.538,
+"fe": 2.338,
+"mg": 46.428,
+"p": 220.756,
+"zn": 1.174,
+"vA": 46.53,
+"vC": 6.308,
+"vD": 1.132,
+"vE": 0.989,
+"vK": 47.817,
+"b1": 0.494,
+"b2": 0.32,
+"b3": 5.907,
+"b6": 0.244,
+"fol": 135.568,
+"b12": 0.91
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/tuna-pasta-salad/",
+"default": 5,
+"cz": [
+"american"
+]
 }
 ]

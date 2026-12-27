@@ -890,6 +890,13 @@
 "g": 21,
 "usd": 1.98
 },
+"dill_dried": {
+"n": "dried dill weed",
+"a": "Spices",
+"p": "0.75 oz",
+"g": 21,
+"usd": 1.98
+},
 "dogfish": {
 "n": "dogfish fillet",
 "a": "Meat & seafood",
@@ -2388,6 +2395,13 @@
 "g": 907,
 "usd": 13.97
 },
+"small_pasta": {
+"n": "small shell pasta",
+"a": "Grains, beans & pasta",
+"p": "16 oz box",
+"g": 454,
+"usd": 1.18
+},
 "smoked_aioli_home": {
 "n": "Smoked Egg Aioli (p. 516)",
 "a": "Make ahead",
@@ -2671,6 +2685,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 12.98
+},
+"tuna_water": {
+"n": "canned albacore tuna in water",
+"a": "Canned & jarred",
+"p": "7 oz can",
+"g": 198,
+"usd": 2.48
 },
 "turbot": {
 "n": "turbot fillets (seafood counter)",
