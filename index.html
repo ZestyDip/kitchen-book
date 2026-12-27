@@ -682,7 +682,7 @@ function nDayHtml(){const d=nDate,es=settings.nlog.filter(e=>e.date===d).sort((a
  ${gk?`<div class="npg"><div class="pl"><span>Calories</span><span>${Math.round(tot.kcal||0)} / ${gk}</span></div><div class="pbar"><i style="width:${pc(tot.kcal,gk)}%"></i></div></div>`:''}
  <div class="npg"><div class="pl"><span>Protein</span><span>${Math.round(tot.prot||0)} / ${gp} g</span></div><div class="pbar"><i style="width:${pc(tot.prot,gp)}%"></i></div></div>
  <div class="npg"><div class="pl"><span>Folate</span><span>${Math.round(tot.fol||0)} / ${gf} µg</span></div><div class="pbar"><i style="width:${pc(tot.fol,gf)}%"></i></div></div>
- <div class="row"><button class="btn" data-n="add">Add food</button><button class="btn alt" data-n="photo">Photo</button></div>`;
+ <div class="row"><button class="btn" data-n="add">Add food</button><button class="btn alt" data-n="photo">Photo</button><button class="btn alt" data-n="lib">From photos</button></div>`;
  if(!es.length)h+='<p class="meta" style="text-align:center;margin:18px 0">Nothing logged for this day.</p>';
  else{for(const [m,mn] of NMEALS){const l=es.filter(e=>(e.m||'dinner')===m);if(!l.length)continue;
   h+=`<div class="meal"><h4>${mn}</h4>${l.map(e=>`<button class="ne" data-n="edit" data-a="${esc(e.id)}"><span><b>${esc(e.n)}</b><span class="meta">${esc(nQ(e))} · ${nFmt(e.tot.prot||0)} g protein</span></span><span class="v">${Math.round(e.tot.kcal||0)}<small> cal</small></span></button>`).join('')}</div>`}
@@ -743,7 +743,7 @@ function nSearchList(q){const rec=[];const seen=new Set();for(const e of setting
 function renderNS(){const el=$('#nsheet');if(!NS){el.classList.remove('on');return}
  let title='',body='';
  if(NS.mode==='add'){title='Add food';body=`<div class="search" style="margin-top:12px"><input id="nfq" type="search" placeholder="Search foods" autocomplete="off" value="${esc(NS.q||'')}" aria-label="Search foods"></div>
-  <div class="row"><button class="pill" data-n="custom">Custom entry</button><button class="pill" data-n="photo">Photo</button></div><div id="nflist">${nSearchList(NS.q)}</div>`}
+  <div class="row"><button class="pill" data-n="custom">Custom entry</button><button class="pill" data-n="photo">Photo</button><button class="pill" data-n="lib">From photos</button></div><div id="nflist">${nSearchList(NS.q)}</div>`}
  else if(NS.mode==='recipe'){title='I ate this';body=`<h2 class="rt" style="margin-top:14px">${esc(NS.name)}</h2><p class="meta">Nutrition is per ${esc(NS.u[0])}.</p>
   <div class="row"><span class="lbl">Amount eaten</span><span class="step"><button data-n="q-" aria-label="Less">−</button><output>${nFmt(NS.q)}</output><button data-n="q+" aria-label="More">+</button></span><span class="meta">${NS.q===1?esc(NS.u[0]):esc(NS.u[1])}</span></div><div id="npv"></div>${nFoot('Log it')}`}
  else if(NS.mode==='food'){title=NS.food.n;const us=nUnits(NS.food);body=`<div class="row" style="margin-top:16px"><input id="nqty" class="nin" type="number" inputmode="decimal" step="any" min="0" value="${esc(NS.qty)}" style="max-width:110px" aria-label="Amount"><select id="nunit" class="nin" style="max-width:200px" aria-label="Unit">${us.map((u,i)=>`<option value="${i}"${i===NS.ui?' selected':''}>${esc(u[0])}${i>1?' ('+Math.round(u[1])+' g)':''}</option>`).join('')}</select></div><div id="npv"></div>${nFoot('Log it')}`}
@@ -827,7 +827,7 @@ function nutriClick(t,e){const n=t.dataset.n;if(!n)return false;const a=t.datase
  case 'pk':{const i=NS.items[+a];i.on=!i.on;renderNS();break}
  case 'photo':if(!nKey()){nOpen({mode:'photo',err:'nokey'})}else $('#nfile').click();break;
  case 'retake':$('#nfile').click();break;
- case 'lib':$('#nfile2').click();break;
+ case 'lib':if(!nKey()){nOpen({mode:'photo',err:'nokey'})}else $('#nfile2').click();break;
  case 'retry':if(NS&&NS.img){const i=$('#nnote');if(i)NS.note=i.value.trim();nAnalyze()}else $('#nfile').click();break;
  case 'gosetup':nClose();if(tabView!=='nutri'){closeRecipe();setView('nutri')}nSetup=true;setTimeout(()=>{const s=$('#nsetup');if(s)s.scrollIntoView()},50);break;
  case 'keysave':{const v=($('#nkeyi')||{}).value;if(v&&v.trim()){try{localStorage.setItem('kb-key',v.trim())}catch(x){toast('Could not save the key');break}renderNutri();toast('Key saved on this phone')}break}
