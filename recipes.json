@@ -64025,5 +64025,204 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "sheet-pan-paprika-chicken-vegetables",
+"title": "Sheet Pan Paprika Chicken and Vegetables",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 15,
+"total": 50,
+"icon": "bake",
+"src": "The Mediterranean Dish",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "chicken thighs, bone-in, skin-on",
+"q": 6,
+"u": "",
+"g": 900,
+"k": "chicken_thigh_bone",
+"f": [
+"poultry"
+]
+},
+{
+"n": "salt, for the chicken and the vegetables",
+"q": null,
+"u": "",
+"g": 6,
+"k": "salt",
+"f": []
+},
+{
+"n": "Brussels sprouts, trimmed and halved",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "brussels_sprouts",
+"f": []
+},
+{
+"n": "sweet potatoes, peeled and cubed",
+"q": 2,
+"u": "",
+"g": 500,
+"k": "sweet_potato",
+"f": []
+},
+{
+"n": "shallots, peeled and quartered",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, crushed into a paste",
+"q": 10,
+"u": "",
+"g": 30,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra virgin olive oil, a generous drizzle for the vegetables",
+"q": null,
+"u": "",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra virgin olive oil, for the paste",
+"q": 3,
+"u": "tbsp",
+"g": 40,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh lemon juice",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "sweet Spanish paprika, divided",
+"q": 2,
+"u": "tbsp",
+"g": 14,
+"k": "paprika",
+"f": []
+},
+{
+"n": "ground coriander, divided",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "coriander",
+"f": []
+},
+{
+"n": "allspice, divided",
+"q": 1,
+"u": "tsp",
+"g": 2,
+"k": "allspice",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Salt the chicken",
+"x": "Pat {0} dry and salt both sides generously. Let it rest at room temperature for a few minutes, ideally 30.",
+"s": 1800
+},
+{
+"t": "Preheat",
+"x": "Preheat the oven to 425\u00b0F.",
+"s": 0
+},
+{
+"t": "Prep the vegetables",
+"x": "Put {2}, {3} and {4} on a large sheet pan. Season with salt, drizzle with {6} and toss.",
+"s": 0
+},
+{
+"t": "Mix the spices",
+"x": "Combine {9}, {10} and {11} in a small bowl. Sprinkle 1 1/3 tbsp of the mixture over the vegetables.",
+"s": 0
+},
+{
+"t": "Make the paste",
+"x": "Add {5}, {8} and {7} to the remaining spice mixture and stir into a paste. Rub it over both sides of the chicken and under the skin.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Nestle the chicken among the vegetables. Roast about 35 minutes, until a thermometer in the chicken reads 170 to 175\u00b0F and the vegetables are just tender.",
+"s": 2100
+},
+{
+"t": "Serve",
+"x": "Serve straight from the pan.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: fattoush salad or a simple Mediterranean salad, warmed pita bread, quick plain couscous, or Lebanese rice with vermicelli. The sheet pan is good for serving straight from the pan. Skinless chicken can be used, per the site's team. The author recommends Spanish sweet paprika, allspice and coriander and Greek extra virgin olive oil.",
+"nut": {
+"kcal": 468.1,
+"prot": 24.565,
+"fat": 29.209,
+"sfa": 6.546,
+"mufa": 15.283,
+"pufa": 5.347,
+"n3": 0.391,
+"n6": 4.848,
+"chol": 103.133,
+"carb": 29.306,
+"fib": 6.941,
+"sug": 6.571,
+"na": 554.455,
+"k": 955.03,
+"ca": 92.508,
+"fe": 3.462,
+"mg": 70.817,
+"p": 305.56,
+"zn": 3.279,
+"vA": 730.505,
+"vC": 70.122,
+"vD": 0.113,
+"vE": 3.538,
+"vK": 147.022,
+"b1": 0.279,
+"b2": 0.349,
+"b3": 6.564,
+"b6": 0.841,
+"fol": 68.57,
+"b12": 0.793
+},
+"photo": null,
+"url": "https://www.themediterraneandish.com/paprika-chicken-sheet-pan/",
+"cz": [
+"greek"
+]
 }
 ]

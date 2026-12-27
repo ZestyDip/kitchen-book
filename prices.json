@@ -424,6 +424,13 @@
 "g": 907,
 "usd": 2.24
 },
+"brussels_sprouts": {
+"n": "Brussels sprouts",
+"a": "Produce",
+"p": "1 lb",
+"g": 454,
+"usd": 2.98
+},
 "bucatini": {
 "n": "bucatini",
 "a": "Grains, beans & pasta",
@@ -635,6 +642,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 3.4
+},
+"chicken_thigh_bone": {
+"n": "bone-in skin-on chicken thighs",
+"a": "Meat & seafood",
+"p": "6 thighs (about 2 lb)",
+"g": 900,
+"usd": 5.98
 },
 "chicken_wings": {
 "n": "chicken wings",
