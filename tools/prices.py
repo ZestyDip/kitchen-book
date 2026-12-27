@@ -274,6 +274,8 @@ PRICES = {
  "mango":         ("frozen mango chunks","Frozen","16 oz bag",454,3.48),
  "flaxseed":      ("ground flaxseed","Nuts, seeds & dried fruit","16 oz bag",454,3.98),
  "soy_milk":      ("unsweetened soy milk","Dairy & eggs","half gallon",1893,3.48),
+ "cabbage_red":   ("red cabbage","Produce","head (about 2 lb)",900,2.48),
+ "cashews":       ("cashew halves and pieces","Nuts, seeds & dried fruit","8 oz",227,4.98),
  "breadcrumbs":   ("bread crumbs","Baking","15 oz",425,1.98),
  "powdered_sugar":("powdered sugar","Baking","2 lb bag",907,2.48),
  "baking_powder": ("baking powder","Baking","8.1 oz",230,1.38),

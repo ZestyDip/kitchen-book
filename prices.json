@@ -417,6 +417,13 @@
 "g": 473,
 "usd": 1.98
 },
+"cabbage_red": {
+"n": "red cabbage",
+"a": "Produce",
+"p": "head (about 2 lb)",
+"g": 900,
+"usd": 2.48
+},
 "caciocavallo": {
 "n": "caciocavallo cheese",
 "a": "Dairy & eggs",
@@ -451,6 +458,13 @@
 "p": "2 lb bag",
 "g": 907,
 "usd": 1.48
+},
+"cashews": {
+"n": "cashew halves and pieces",
+"a": "Nuts, seeds & dried fruit",
+"p": "8 oz",
+"g": 227,
+"usd": 4.98
 },
 "cauliflower": {
 "n": "cauliflower",

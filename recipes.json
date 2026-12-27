@@ -60300,5 +60300,259 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "thai-quinoa-salad",
+"title": "Thai Quinoa Salad",
+"cat": "lunches",
+"serves": 6,
+"yu": "servings",
+"active": 25,
+"total": 35,
+"icon": "bowl",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "uncooked quinoa",
+"q": 0.75,
+"u": "cup",
+"g": 128,
+"k": "quinoa",
+"f": [
+"grain"
+]
+},
+{
+"n": "shredded red cabbage (heaping)",
+"q": 1,
+"u": "cup",
+"g": 80,
+"k": "cabbage_red",
+"f": []
+},
+{
+"n": "red bell pepper, diced",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "chopped red onion",
+"q": 0.25,
+"u": "cup",
+"g": 40,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "shredded carrots",
+"q": 1,
+"u": "cup",
+"g": 110,
+"k": "carrot",
+"f": []
+},
+{
+"n": "shelled edamame",
+"q": 1,
+"u": "cup",
+"g": 155,
+"k": "edamame",
+"f": [
+"legume"
+]
+},
+{
+"n": "chopped fresh cilantro",
+"q": 0.5,
+"u": "cup",
+"g": 8,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "green onions, chopped",
+"q": 2,
+"u": "",
+"g": 30,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cashew halves",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "cashews",
+"f": [
+"nut"
+]
+},
+{
+"n": "creamy peanut butter (crunchy or smooth)",
+"q": 0.25,
+"u": "cup",
+"g": 64,
+"k": "peanut_butter",
+"f": [
+"nut",
+"legume"
+]
+},
+{
+"n": "freshly grated ginger",
+"q": 2,
+"u": "tsp",
+"g": 4,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "low-sodium soy sauce",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "honey (or maple syrup)",
+"q": 1,
+"u": "tbsp",
+"g": 21,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "red wine vinegar",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "sesame oil",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "Sriracha",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "sriracha",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the quinoa",
+"x": "Cook {0} following the package directions, then let it cool. You should end up with a little over 2 cups cooked.",
+"s": 1200
+},
+{
+"t": "Make the dressing",
+"x": "Warm {9} and {12} together in a microwave-safe bowl until loose, then stir until smooth.",
+"s": 0
+},
+{
+"t": "Season the dressing",
+"x": "Stir in {10}, {11}, {13}, {14}, {15} and {16}. Thin with a little water or oil if it is too thick, and add more Sriracha if you want more heat.",
+"s": 0
+},
+{
+"t": "Dress the quinoa",
+"x": "Drizzle about half of the dressing over the cooled quinoa and toss to coat.",
+"s": 0
+},
+{
+"t": "Mix the vegetables",
+"x": "In a large bowl, combine {2}, {3}, {1}, {4}, {5} and {6}.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Fold the dressed quinoa into the vegetables, then add as much of the remaining dressing as you like.",
+"s": 0
+},
+{
+"t": "Top and serve",
+"x": "Just before serving, top with {8} and {7}.",
+"s": 0
+}
+],
+"notes": "The original suggests it for weekday meal-prep lunches. For a heartier meal, add chicken or air-fryer tofu; with 12 oz of cooked chicken breast the page lists about 349 calories and 27 g protein per serving. Make ahead: chop the vegetables and cook the quinoa a day early and store them separately in the fridge; the dressing keeps several days. Add the dressing gradually and only at serving time so the salad does not get soggy, and add the cashews last so they stay crunchy. For gluten-free, use gluten-free soy sauce.",
+"nut": {
+"kcal": 291.325,
+"prot": 12.05,
+"fat": 14.957,
+"sfa": 2.574,
+"mufa": 7.016,
+"pufa": 4.025,
+"n3": 0.187,
+"n6": 3.807,
+"chol": 0.0,
+"carb": 30.634,
+"fib": 5.462,
+"sug": 8.153,
+"na": 511.813,
+"k": 585.886,
+"ca": 58.886,
+"fe": 3.072,
+"mg": 126.395,
+"p": 278.192,
+"zn": 2.216,
+"vA": 209.782,
+"vC": 45.164,
+"vD": 0.0,
+"vE": 2.512,
+"vK": 34.863,
+"b1": 0.232,
+"b2": 0.194,
+"b3": 2.944,
+"b6": 0.387,
+"fol": 156.277,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/thai-quinoa-salad/",
+"default": 6,
+"cz": [
+"thai"
+]
 }
 ]
