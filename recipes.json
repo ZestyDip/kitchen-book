@@ -61664,5 +61664,256 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "pad-thai",
+"title": "Pad Thai",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 30,
+"icon": "bowl",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "flat rice noodles",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "rice_noodles",
+"f": [
+"grain"
+]
+},
+{
+"n": "oil, divided (1 1/2 tbsp for the protein, the rest for the eggs)",
+"q": 3,
+"u": "tbsp",
+"g": 42,
+"k": "canola_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "uncooked shrimp, chicken or extra-firm tofu, cut into small pieces",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "chicken_breast",
+"f": [
+"poultry"
+]
+},
+{
+"n": "eggs, beaten",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "fresh bean sprouts",
+"q": 1,
+"u": "cup",
+"g": 104,
+"k": "bean_sprouts",
+"f": []
+},
+{
+"n": "red bell pepper, thinly sliced",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "green onions, chopped",
+"q": 3,
+"u": "",
+"g": 45,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dry roasted peanuts",
+"q": 0.5,
+"u": "cup",
+"g": 73,
+"k": "peanuts_roasted",
+"f": [
+"nut"
+]
+},
+{
+"n": "limes, cut into wedges",
+"q": 2,
+"u": "",
+"g": 134,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh cilantro, chopped",
+"q": 0.5,
+"u": "cup",
+"g": 8,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "fish sauce",
+"q": 3,
+"u": "tbsp",
+"g": 54,
+"k": "fish_sauce",
+"f": [
+"fish"
+]
+},
+{
+"n": "low-sodium soy sauce",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "light brown sugar",
+"q": 5,
+"u": "tbsp",
+"g": 68,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "rice vinegar, or 2 tbsp tamarind paste",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "Sriracha, or more to taste",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "sriracha",
+"f": []
+},
+{
+"n": "creamy peanut butter (optional)",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "peanut_butter",
+"f": [
+"nut",
+"legume"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Cook the noodles",
+"x": "Cook {0} following the package directions until just tender, then rinse under cold water.",
+"s": 0
+},
+{
+"t": "Make the sauce",
+"x": "Stir {11}, {12}, {13}, {14}, {15} and {16} together in a bowl and set aside.",
+"s": 0
+},
+{
+"t": "Cook the protein",
+"x": "Heat half of {1} in a wok or large saucepan over medium-high heat. Add {3}, {2} and {6}. Shrimp takes 1 to 2 minutes per side until pink; chicken takes 3 to 4 minutes, flipped once, until cooked through.",
+"s": 240
+},
+{
+"t": "Scramble the eggs",
+"x": "Push everything to one side, add a little more oil, pour in {4} and scramble into small pieces.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Add the noodles, the sauce, {5} and most of {8}, saving some peanuts for garnish. Toss to combine.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with {7}, the saved peanuts, {10} and {9}. Serve immediately.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: top with green onions, extra peanuts, cilantro and lime wedges, and serve right away. Leftovers keep in the fridge 2 to 3 days. Make ahead: cut the protein, chop the vegetables and stir the sauce together; keep the sauce refrigerated. Tamarind: 2 tbsp tamarind paste in place of the vinegar makes a more authentic sauce. Vegetarian: leave out the eggs, use tofu and replace the fish sauce with more soy sauce. Peanut butter is optional; smooth almond butter can replace it. Gluten-free: use gluten-free soy sauce. Beef: slice flank steak or sirloin thinly across the grain, sear it first, set it aside while scrambling the eggs, then toss it back in with the noodles and sauce. Readers say the sauce soaks in quickly, so some double it, and some halve the Sriracha for a milder dish.",
+"nut": {
+"kcal": 610.973,
+"prot": 24.752,
+"fat": 23.993,
+"sfa": 3.713,
+"mufa": 13.338,
+"pufa": 5.156,
+"n3": 0.175,
+"n6": 4.919,
+"chol": 134.428,
+"carb": 72.933,
+"fib": 4.039,
+"sug": 20.864,
+"na": 1366.892,
+"k": 678.565,
+"ca": 74.895,
+"fe": 2.017,
+"mg": 79.282,
+"p": 322.457,
+"zn": 2.085,
+"vA": 106.798,
+"vC": 52.684,
+"vD": 0.557,
+"vE": 3.933,
+"vK": 40.63,
+"b1": 0.226,
+"b2": 0.31,
+"b3": 9.992,
+"b6": 0.781,
+"fol": 84.39,
+"b12": 0.673
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/pad-thai/",
+"cz": [
+"thai"
+]
 }
 ]

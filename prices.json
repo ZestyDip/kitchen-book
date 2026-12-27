@@ -228,6 +228,13 @@
 "g": 3.4,
 "usd": 1.98
 },
+"bean_sprouts": {
+"n": "bean sprouts",
+"a": "Produce",
+"p": "12 oz",
+"g": 340,
+"usd": 1.98
+},
 "beef_bones": {
 "n": "beef soup bones",
 "a": "Meat & seafood",
@@ -1043,6 +1050,13 @@
 "p": "8 oz",
 "g": 227,
 "usd": 4.48
+},
+"fish_sauce": {
+"n": "fish sauce",
+"a": "Oils, vinegar & sauces",
+"p": "6.76 oz",
+"g": 200,
+"usd": 2.98
 },
 "fish_stock_home": {
 "n": "Fish Stock (p. 482)",
@@ -1871,6 +1885,13 @@
 "g": 454,
 "usd": 2.18
 },
+"peanuts_roasted": {
+"n": "dry roasted peanuts",
+"a": "Nuts, seeds & dried fruit",
+"p": "16 oz",
+"g": 454,
+"usd": 3.18
+},
 "pear": {
 "n": "pears",
 "a": "Produce",
@@ -2245,6 +2266,20 @@
 "p": "2 lb bag",
 "g": 907,
 "usd": 2.14
+},
+"rice_noodles": {
+"n": "flat rice noodles",
+"a": "Grains, beans & pasta",
+"p": "14 oz",
+"g": 397,
+"usd": 2.48
+},
+"rice_vinegar": {
+"n": "rice vinegar",
+"a": "Oils, vinegar & sauces",
+"p": "10 oz",
+"g": 296,
+"usd": 2.48
 },
 "ricotta": {
 "n": "ricotta cheese",
