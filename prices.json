@@ -431,6 +431,13 @@
 "g": 473,
 "usd": 1.98
 },
+"cabbage_green": {
+"n": "green cabbage",
+"a": "Produce",
+"p": "head (about 2 lb)",
+"g": 900,
+"usd": 2.48
+},
 "cabbage_red": {
 "n": "red cabbage",
 "a": "Produce",
@@ -1447,6 +1454,13 @@
 "p": "1 lb bag",
 "g": 454,
 "usd": 1.48
+},
+"lettuce": {
+"n": "Boston or romaine lettuce",
+"a": "Produce",
+"p": "1 head",
+"g": 200,
+"usd": 2.48
 },
 "lime_juice": {
 "n": "limes",
@@ -2611,6 +2625,13 @@
 "a": "Nuts, seeds & dried fruit",
 "p": "8 oz",
 "g": 227,
+"usd": 2.48
+},
+"sweet_chili_sauce": {
+"n": "sweet chili sauce",
+"a": "Oils, vinegar & sauces",
+"p": "12 oz",
+"g": 340,
 "usd": 2.48
 },
 "sweet_peppers": {

@@ -61278,5 +61278,230 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "thai-chicken-lettuce-wraps",
+"title": "Thai Chicken Lettuce Wraps",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 25,
+"total": 25,
+"icon": "leaf",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "ground chicken",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "ground_chicken",
+"f": [
+"poultry"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sweet onion, chopped",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "shredded carrot",
+"q": 1,
+"u": "cup",
+"g": 110,
+"k": "carrot",
+"f": []
+},
+{
+"n": "finely shredded cabbage",
+"q": 0.5,
+"u": "cup",
+"g": 35,
+"k": "cabbage_green",
+"f": []
+},
+{
+"n": "green onions, chopped",
+"q": 3,
+"u": "",
+"g": 45,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sweet chili sauce",
+"q": 0.333,
+"u": "cup",
+"g": 90,
+"k": "sweet_chili_sauce",
+"f": []
+},
+{
+"n": "peanut butter, chunky or smooth",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "peanut_butter",
+"f": [
+"nut",
+"legume"
+]
+},
+{
+"n": "grated fresh ginger",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "low-sodium soy sauce",
+"q": 2,
+"u": "tsp",
+"g": 12,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "crushed red pepper flakes, to taste",
+"q": null,
+"u": "",
+"g": 0.3,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "fresh cilantro, chopped",
+"q": 0.25,
+"u": "cup",
+"g": 4,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "Boston bibb or romaine lettuce leaves, for serving",
+"q": null,
+"u": "",
+"g": 100,
+"k": "lettuce",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the chicken",
+"x": "Heat {0} in a large skillet over medium heat. Add {1}, {2}, {3}, {4} and {5}. Cook, stirring now and then, until the chicken is cooked through.",
+"s": 0
+},
+{
+"t": "Add the vegetables",
+"x": "Add {6}, {7} and {8}. Cook another 4 to 5 minutes, until tender.",
+"s": 300
+},
+{
+"t": "Make the sauce",
+"x": "Stir together {9}, {10}, {11}, {12} and {13} until smooth.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Pour the sauce into the skillet, add {14} and stir to coat and heat through.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Spoon the filling into {15}.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: spoon the filling into lettuce leaves; cabbage leaves work in place of lettuce. Commenters also serve it with a squeeze of lime, topped with chopped peanuts, over a salad kit, or in small flour tortillas. Ground turkey or pork can replace the chicken; tofu or extra vegetables make it vegetarian. Make ahead: chop the vegetables ahead and make the sauce 2 to 3 days in advance. Leftovers keep for several days. For gluten-free, use gluten-free sweet chili sauce and soy sauce.",
+"nut": {
+"kcal": 305.155,
+"prot": 22.266,
+"fat": 15.024,
+"sfa": 3.556,
+"mufa": 7.22,
+"pufa": 3.02,
+"n3": 0.174,
+"n6": 2.846,
+"chol": 97.61,
+"carb": 21.488,
+"fib": 2.572,
+"sug": 14.253,
+"na": 789.426,
+"k": 554.708,
+"ca": 51.56,
+"fe": 1.912,
+"mg": 45.129,
+"p": 255.86,
+"zn": 1.771,
+"vA": 355.24,
+"vC": 12.826,
+"vD": 0.0,
+"vE": 1.436,
+"vK": 61.713,
+"b1": 0.138,
+"b2": 0.262,
+"b3": 8.89,
+"b6": 0.622,
+"fol": 63.667,
+"b12": 0.454
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/thai-chicken-lettuce-wraps/",
+"cz": [
+"thai"
+]
 }
 ]
