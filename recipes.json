@@ -63848,5 +63848,182 @@
 "cz": [
 "italian"
 ]
+},
+{
+"id": "garlic-herb-pork-sweet-potato-skillet",
+"title": "Garlic Herb Pork and Sweet Potato Skillet",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 25,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "ground pork",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "medium sweet potato (about 10 oz), cut into 1/2-inch cubes",
+"q": 1,
+"u": "",
+"g": 285,
+"k": "sweet_potato",
+"f": []
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "smoked paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "smoked_paprika",
+"f": []
+},
+{
+"n": "ground cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "dried thyme",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "thyme_dried",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "chicken broth",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "chopped kale, stems removed",
+"q": 3,
+"u": "cup",
+"g": 90,
+"k": "kale",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Brown the sweet potato",
+"x": "Heat {2} in a large skillet over medium-high heat. Add {1} and cook 8 minutes, stirring now and then, until the edges brown.",
+"s": 480
+},
+{
+"t": "Cook the pork",
+"x": "Push the sweet potato aside and add {0}. Break it up and cook 5 to 6 minutes, until browned and cooked through to 160\u00b0F. Spoon off extra fat if there is a lot.",
+"s": 360
+},
+{
+"t": "Add the seasonings",
+"x": "Stir in {3}, {4}, {5}, {6}, {7} and {8} and cook 1 minute.",
+"s": 60
+},
+{
+"t": "Steam the kale",
+"x": "Add {9} and {10}, cover, and cook 4 to 5 minutes, until the sweet potato is tender and the kale has wilted.",
+"s": 300
+},
+{
+"t": "Serve",
+"x": "Serve hot, over mashed potatoes or rice if you like.",
+"s": 0
+}
+],
+"notes": "Serving suggestion: over mashed potatoes or rice. Thaw frozen pork in the fridge first, or start it from frozen in the covered skillet and break it up as it softens. Ground pork is cooked to 160\u00b0F.",
+"nut": {
+"kcal": 520.226,
+"prot": 24.284,
+"fat": 31.907,
+"sfa": 10.07,
+"mufa": 15.919,
+"pufa": 3.288,
+"n3": 0.222,
+"n6": 2.921,
+"chol": 82.02,
+"carb": 35.399,
+"fib": 6.599,
+"sug": 7.261,
+"na": 791.119,
+"k": 1111.173,
+"ca": 149.036,
+"fe": 3.588,
+"mg": 84.934,
+"p": 329.888,
+"zn": 3.355,
+"vA": 1266.782,
+"vC": 59.783,
+"vD": 0.568,
+"vE": 2.657,
+"vK": 329.739,
+"b1": 1.013,
+"b2": 0.448,
+"b3": 6.494,
+"b6": 0.886,
+"fol": 86.876,
+"b12": 0.583
+},
+"photo": null,
+"cz": [
+"american"
+]
 }
 ]
