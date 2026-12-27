@@ -60723,5 +60723,157 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "broccoli-casserole",
+"title": "Broccoli Casserole",
+"cat": "sides",
+"serves": 10,
+"yu": "servings",
+"active": 15,
+"total": 50,
+"icon": "bake",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "fresh broccoli florets, about 2 bunches (frozen also works)",
+"q": 6,
+"u": "cup",
+"g": 550,
+"k": "broccoli",
+"f": []
+},
+{
+"n": "cream of mushroom soup (10.5 oz can), or homemade",
+"q": 10.5,
+"u": "oz",
+"g": 298,
+"k": "cream_mushroom_soup",
+"f": [
+"dairy",
+"grain",
+"gluten"
+]
+},
+{
+"n": "mayonnaise",
+"q": 1,
+"u": "cup",
+"g": 220,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "large eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "dried minced onion (or 1/4 cup diced onion)",
+"q": 2,
+"u": "tbsp",
+"g": 14,
+"k": "onion_dried",
+"f": []
+},
+{
+"n": "freshly grated sharp cheddar",
+"q": 1,
+"u": "cup",
+"g": 113,
+"k": "cheddar",
+"f": [
+"dairy"
+]
+},
+{
+"n": "cheese crackers, crushed (Ritz or Club crackers or breadcrumbs also work)",
+"q": 1,
+"u": "cup",
+"g": 80,
+"k": "cracker_snack",
+"f": [
+"grain",
+"gluten",
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Heat the oven to 400\u00b0F and grease a 2-quart casserole dish (about 8 inches).",
+"s": 0
+},
+{
+"t": "Blanch the broccoli",
+"x": "Boil {0} in a large pot of water for 2 minutes, then drain it well.",
+"s": 120
+},
+{
+"t": "Mix the sauce",
+"x": "In a large bowl, stir together {1}, {2}, {3}, {4} and {5}.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Toss the drained broccoli with the sauce, then pour it into the dish.",
+"s": 0
+},
+{
+"t": "Top and bake",
+"x": "Sprinkle {6} over the top and bake at 400\u00b0F for 40 to 45 minutes.",
+"s": 2700
+}
+],
+"notes": "The page calls this an easy side dish that is often served at Thanksgiving in place of green bean casserole. Make ahead: assemble without the cracker topping and refrigerate 1 to 2 days, let it sit at room temperature for 20 minutes, then add the crackers and bake. Leftovers keep up to 4 days in the fridge and can be reheated in the oven or microwave. Optional: stir in 1 to 2 cups of frozen mixed vegetables (corn, peas, green beans or carrots).",
+"nut": {
+"kcal": 297.759,
+"prot": 6.745,
+"fat": 24.913,
+"sfa": 5.934,
+"mufa": 6.8,
+"pufa": 10.563,
+"n3": 1.168,
+"n6": 9.332,
+"chol": 58.521,
+"carb": 12.606,
+"fib": 1.908,
+"sug": 2.794,
+"na": 527.445,
+"k": 253.988,
+"ca": 126.86,
+"fe": 1.168,
+"mg": 20.169,
+"p": 131.075,
+"zn": 0.911,
+"vA": 76.23,
+"vC": 49.228,
+"vD": 0.312,
+"vE": 1.608,
+"vK": 92.281,
+"b1": 0.098,
+"b2": 0.215,
+"b3": 0.985,
+"b6": 0.16,
+"fol": 58.391,
+"b12": 0.255
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/broccoli-casserole/",
+"default": 10,
+"cz": [
+"american"
+]
 }
 ]

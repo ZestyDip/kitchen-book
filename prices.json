@@ -368,6 +368,13 @@
 "g": 425,
 "usd": 1.98
 },
+"broccoli": {
+"n": "broccoli crowns",
+"a": "Produce",
+"p": "1 lb",
+"g": 454,
+"usd": 2.18
+},
 "broccoli_frozen": {
 "n": "frozen broccoli",
 "a": "Frozen",
@@ -791,12 +798,26 @@
 "g": 454,
 "usd": 24.98
 },
+"cracker_snack": {
+"n": "Ritz crackers",
+"a": "Grains, beans & pasta",
+"p": "13.7 oz box",
+"g": 388,
+"usd": 3.48
+},
 "cream_cheese": {
 "n": "cream cheese",
 "a": "Dairy & eggs",
 "p": "8 oz block",
 "g": 227,
 "usd": 1.98
+},
+"cream_mushroom_soup": {
+"n": "cream of mushroom soup",
+"a": "Canned & jarred",
+"p": "10.5 oz can",
+"g": 298,
+"usd": 1.28
 },
 "creme_fraiche": {
 "n": "cr\u00e8me fra\u00eeche",
@@ -1695,6 +1716,13 @@
 "p": "3 lb bag",
 "g": 1360,
 "usd": 2.97
+},
+"onion_dried": {
+"n": "dried minced onion",
+"a": "Spices",
+"p": "2.62 oz",
+"g": 74,
+"usd": 1.48
 },
 "onion_powder": {
 "n": "onion powder",
