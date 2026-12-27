@@ -291,6 +291,13 @@
 "g": 20,
 "usd": 1.98
 },
+"black_beans": {
+"n": "black beans",
+"a": "Canned & jarred",
+"p": "15 oz can",
+"g": 425,
+"usd": 0.98
+},
 "black_olives": {
 "n": "pitted black olives",
 "a": "Canned & jarred",
@@ -2372,6 +2379,13 @@
 "g": 454,
 "usd": 8.98
 },
+"salsa": {
+"n": "salsa",
+"a": "Canned & jarred",
+"p": "16 oz jar",
+"g": 454,
+"usd": 2.28
+},
 "salsa_verde_home": {
 "n": "Salsa Verde (p. 505)",
 "a": "Make ahead",
@@ -2689,6 +2703,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 1.08
+},
+"taco_seasoning": {
+"n": "taco seasoning",
+"a": "Spices",
+"p": "1 oz packet",
+"g": 28,
+"usd": 0.98
 },
 "tagliatelle": {
 "n": "tagliatelle or fettuccine",

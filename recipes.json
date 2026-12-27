@@ -61915,5 +61915,154 @@
 "cz": [
 "thai"
 ]
+},
+{
+"id": "instant-pot-chicken-taco-bowls",
+"title": "Instant Pot Chicken Taco Bowls",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 5,
+"total": 25,
+"icon": "pot",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "low-sodium chicken broth, divided",
+"q": 1.5,
+"u": "cup",
+"g": 355,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "boneless, skinless chicken breasts",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "chicken_breast",
+"f": [
+"poultry"
+]
+},
+{
+"n": "taco seasoning",
+"q": 1,
+"u": "packet",
+"g": 28,
+"k": "taco_seasoning",
+"f": []
+},
+{
+"n": "black beans, rinsed and drained",
+"q": 15,
+"u": "oz",
+"g": 425,
+"k": "black_beans",
+"f": []
+},
+{
+"n": "corn",
+"q": 1,
+"u": "cup",
+"g": 140,
+"k": "corn_frozen",
+"f": []
+},
+{
+"n": "salsa",
+"q": 1.5,
+"u": "cup",
+"g": 390,
+"k": "salsa",
+"f": []
+},
+{
+"n": "long-grain white rice, rinsed and drained",
+"q": 1.25,
+"u": "cup",
+"g": 231,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+}
+],
+"steps": [
+{
+"t": "Layer the pot",
+"x": "Spray the bottom of the Instant Pot with nonstick cooking spray. Add 1/2 cup of {0}, then {1}. Sprinkle the chicken with {2}. Add {3} and {4}, then {5}, then {6}. Pour in the remaining 1 cup of broth.",
+"s": 0
+},
+{
+"t": "Submerge the rice",
+"x": "Press the rice down into the liquid so it is fully covered. Do not stir.",
+"s": 0
+},
+{
+"t": "Pressure cook",
+"x": "Set the valve to sealing and cook on Manual (high pressure) for 8 minutes.",
+"s": 480
+},
+{
+"t": "Release",
+"x": "Let the pressure release naturally for 12 minutes, then quick release the rest.",
+"s": 720
+},
+{
+"t": "Rest",
+"x": "Remove the lid and gently fluff the rice with a fork without stirring. Put the lid back on with the power off and let the rice rest 5 minutes.",
+"s": 300
+},
+{
+"t": "Shred and serve",
+"x": "Slide the rice aside, find the chicken, remove it and shred it. Scoop rice into bowls and top with the shredded chicken and toppings. Serve with tortillas if you like.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: top with shredded cheese, chopped cilantro, sliced avocado, chopped green onion, and sour cream or plain Greek yogurt; serve with warm corn or flour tortillas or tortilla chips; add shredded lettuce or chopped spinach. Developed for a 6-quart Instant Pot; for a larger pot, add an extra 1/2 cup broth to the first layer. Fluff the rice gently because stirring hot rice makes it gluey. Frozen chicken breasts: same steps, but cook on high pressure for 10 minutes instead of 8, then natural release 12 minutes. Brown rice: add 1/4 cup more broth, use chicken thighs or cook the chicken separately, and cook 22 to 24 minutes with the same release. Quinoa: cook separately, about 1 minute at high pressure. Ground beef or turkey: brown the meat in the pot first. Vegetarian: leave out the chicken and stir in bell pepper, zucchini or spinach at the end. Any bean can replace the black beans. No rice: use only 1 cup broth, same cook time. Slow cooker: 1 cup broth with the chicken, seasoning, beans, corn and salsa, low 4 to 5 hours or high 2 to 3 hours, then stir in cooked rice. Do not double it in the pot; cook two batches because of the max fill line.",
+"nut": {
+"kcal": 327.467,
+"prot": 24.845,
+"fat": 3.056,
+"sfa": 0.673,
+"mufa": 0.783,
+"pufa": 0.731,
+"n3": 0.061,
+"n6": 0.657,
+"chol": 55.828,
+"carb": 49.023,
+"fib": 5.396,
+"sug": 3.865,
+"na": 939.208,
+"k": 774.66,
+"ca": 50.23,
+"fe": 3.432,
+"mg": 68.478,
+"p": 305.112,
+"zn": 1.586,
+"vA": 35.643,
+"vC": 4.857,
+"vD": 0.076,
+"vE": 0.843,
+"vK": 5.893,
+"b1": 0.38,
+"b2": 0.202,
+"b3": 10.559,
+"b6": 0.81,
+"fol": 128.928,
+"b12": 0.181
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/instant-pot-chicken-taco-bowls/",
+"cz": [
+"mexican"
+]
 }
 ]
