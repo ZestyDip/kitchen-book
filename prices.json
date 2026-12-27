@@ -2479,6 +2479,13 @@
 "g": 680,
 "usd": 4.98
 },
+"serrano": {
+"n": "serrano pepper",
+"a": "Produce",
+"p": "3 peppers",
+"g": 30,
+"usd": 0.48
+},
 "sesame_oil": {
 "n": "toasted sesame oil",
 "a": "Oils, vinegar & sauces",

@@ -62850,5 +62850,173 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "magic-green-sauce",
+"title": "Magic Green Sauce (10-Minute Chimichurri)",
+"cat": "appendix",
+"serves": 8,
+"yu": "servings",
+"active": 5,
+"total": 5,
+"icon": "jar",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "garlic cloves, peeled and crushed",
+"q": 5,
+"u": "",
+"g": 15,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "medium serrano pepper, seeds and stem removed (use less if you do not like spicy food)",
+"q": 1,
+"u": "",
+"g": 10,
+"k": "serrano",
+"f": []
+},
+{
+"n": "packed cilantro, thick bottom stems cut off",
+"q": 1,
+"u": "cup",
+"g": 30,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "packed flat-leaf parsley",
+"q": 1,
+"u": "cup",
+"g": 30,
+"k": "parsley",
+"f": []
+},
+{
+"n": "ripe avocado",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "avocado",
+"f": []
+},
+{
+"n": "salt, plus more to taste",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "lime juice",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "maple syrup (or another sweetener)",
+"q": 1,
+"u": "tbsp",
+"g": 20,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "avocado oil (optional; use more water instead)",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "avocado_oil",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "water, about 3 tbsp, to thin",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "water",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Blend",
+"x": "Put {0} and {1} in a food processor, then add {2}, {3}, {4}, {5}, {6}, {7} and {8}.",
+"s": 0
+},
+{
+"t": "Process",
+"x": "Process until smooth, scraping down the sides as needed. Add {9} until the sauce is semi-thick but still pourable.",
+"s": 0
+},
+{
+"t": "Adjust",
+"x": "Taste and adjust: more serrano for heat, garlic for zing, avocado for creaminess, salt, lime for acidity, or maple syrup for sweetness.",
+"s": 0
+},
+{
+"t": "Store",
+"x": "Serve right away, or put in a container, seal tightly and refrigerate up to 4 to 5 days. A tight seal helps keep the green color.",
+"s": 0
+}
+],
+"notes": "Serving size is 2 tablespoons; makes about 1 cup. Suggested uses from the original: tacos, grilled vegetables, veggie burgers, pizza, enchiladas and roasted vegetable salads. Without a food processor or blender, the author points to a different unblended chimichurri recipe on the site. Freeze in ice cube trays, then thaw in the fridge rather than heating; it keeps about 1 month in a freezer-safe container. Readers report swapping parsley alone for the cilantro, spinach or peas for the parsley, jalapeno for serrano, agave or honey for the maple syrup, and leaving out the avocado with less water.",
+"nut": {
+"kcal": 21.431,
+"prot": 0.402,
+"fat": 0.929,
+"sfa": 0.121,
+"mufa": 0.659,
+"pufa": 0.088,
+"n3": 0.007,
+"n6": 0.08,
+"chol": 0.0,
+"carb": 3.436,
+"fib": 0.511,
+"sug": 1.774,
+"na": 164.79,
+"k": 65.19,
+"ca": 17.539,
+"fe": 0.372,
+"mg": 5.102,
+"p": 8.231,
+"zn": 0.126,
+"vA": 30.338,
+"vC": 9.756,
+"vD": 0.0,
+"vE": 0.395,
+"vK": 73.501,
+"b1": 0.014,
+"b2": 0.046,
+"b3": 0.143,
+"b6": 0.041,
+"fol": 9.15,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/easy-chimichurri-sauce-10-minutes/",
+"cz": [
+"argentinian"
+]
 }
 ]
