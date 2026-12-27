@@ -60096,5 +60096,209 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "braised-short-ribs",
+"title": "Braised Short Ribs",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 30,
+"total": 180,
+"icon": "pot",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "olive oil, divided (1 tbsp for the vegetables, 2 tbsp for searing)",
+"q": 3,
+"u": "tbsp",
+"g": 41,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onion, diced",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "carrots, chopped",
+"q": 3,
+"u": "",
+"g": 180,
+"k": "carrot",
+"f": []
+},
+{
+"n": "bone-in beef short ribs",
+"q": 8,
+"u": "",
+"g": 1361,
+"k": "short_ribs",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt and pepper, to taste",
+"q": null,
+"u": "",
+"g": 4,
+"k": "salt",
+"f": []
+},
+{
+"n": "all-purpose flour, for dredging",
+"q": 0.25,
+"u": "cup",
+"g": 31,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "low-sodium beef broth (in place of the 1 cup dry red wine)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "low-sodium beef broth",
+"q": 2.5,
+"u": "cup",
+"g": 600,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "fresh thyme sprigs",
+"q": 2,
+"u": "",
+"g": 2,
+"k": "thyme",
+"f": []
+},
+{
+"n": "fresh rosemary sprigs",
+"q": 2,
+"u": "",
+"g": 4,
+"k": "rosemary",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Heat the oven to 350\u00b0F.",
+"s": 0
+},
+{
+"t": "Soften the vegetables",
+"x": "Heat 1 tablespoon of {0} in a Dutch oven over medium-high heat. Cook {1} and {2} for a few minutes until they start to soften, then move them to a plate.",
+"s": 0
+},
+{
+"t": "Sear the ribs",
+"x": "Season {3} with {4}, then coat them in {5}. Heat the remaining 2 tablespoons of oil in the same pot and brown the ribs on all sides, in batches if the pot is crowded. Move them to a plate.",
+"s": 0
+},
+{
+"t": "Deglaze",
+"x": "Pour {6} into the hot pot and scrape up the browned bits from the bottom. Let it boil for about 2 minutes.",
+"s": 120
+},
+{
+"t": "Build the sauce",
+"x": "Stir in {7}, a pinch of salt and pepper, and {8}. Taste and adjust the seasoning.",
+"s": 0
+},
+{
+"t": "Assemble",
+"x": "Return the ribs and vegetables to the pot and tuck {9} and {10} in around them.",
+"s": 0
+},
+{
+"t": "Braise",
+"x": "Cover the pot and bake at 350\u00b0F for 2 hours. Lower the oven to 325\u00b0F and bake 30 to 45 minutes more, until the meat is very tender.",
+"s": 9000
+},
+{
+"t": "Rest and skim",
+"x": "Leave the pot covered for 20 minutes, then skim the fat off the surface of the sauce.",
+"s": 1200
+},
+{
+"t": "Serve",
+"x": "Serve the ribs with spoonfuls of the sauce.",
+"s": 0
+}
+],
+"notes": "The original uses 1 cup dry red wine; beef broth replaces it here. Slow cooker: do the stovetop steps through deglazing, move everything to the slow cooker and cook on low 6 to 8 hours. Instant Pot: saut\u00e9 and brown as above, then pressure cook on high for 45 minutes with a 15 minute natural release. Make ahead: fully cooked ribs keep 3 to 4 days in the fridge, or freeze 3 to 4 months. Raw, they can be frozen up to the braise for 4 to 5 months; thaw in the fridge 24 hours.",
+"nut": {
+"kcal": 605.345,
+"prot": 41.531,
+"fat": 41.4,
+"sfa": 13.908,
+"mufa": 20.926,
+"pufa": 2.396,
+"n3": 0.181,
+"n6": 2.117,
+"chol": 140.0,
+"carb": 15.772,
+"fib": 2.646,
+"sug": 4.687,
+"na": 1292.515,
+"k": 1024.07,
+"ca": 61.555,
+"fe": 5.241,
+"mg": 56.135,
+"p": 414.325,
+"zn": 9.893,
+"vA": 384.49,
+"vC": 8.208,
+"vD": 0.2,
+"vE": 2.529,
+"vK": 15.975,
+"b1": 0.257,
+"b2": 0.454,
+"b3": 10.069,
+"b6": 0.776,
+"fol": 50.333,
+"b12": 5.01
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/braised-short-ribs/",
+"default": 4,
+"cz": [
+"american"
+]
 }
 ]
