@@ -571,12 +571,14 @@ function markCooked(){let e=openEntry&&settings.plan.find(x=>x.id===openEntry);
  toast(`Marked ${v?v.title:'meal'} as cooked${en?' and logged 1 '+yuS(v)+': '+Math.round(en.tot.kcal||0)+' cal':''}`,()=>{e.done=false;cookUnlog(e);saveSettings();renderPlan();if(openId)renderRecipe();nRefresh()})}
 function addToPlan(date,groc,meal){const r=cur();if(!r)return;const e={id:uid(),date,m:meal||'dinner',r:openId,k:openVar||'',s:serv};settings.plan.push(e);if(groc)addGroc(e);saveSettings();renderNav();
  toast(`Added to ${dayLabel(date)} ${meal||'dinner'}${groc?' · ingredients on your grocery list':''}`)}
+function pickAllDays(){const td=today();const out=[];for(let i=0;i<7;i++){const d=ymd(addDays(pickWeek,i));if(d<td)continue;if(settings.plan.some(x=>x.date===d&&(x.m||'dinner')===pickMeal&&x.r===openId&&(x.k||'')===(openVar||'')))continue;out.push(d)}return out}
 function renderPick(){if(!pickWeek)pickWeek=weekStart(new Date());const r=cur();if(!r)return;const td=today();
  $('#pick').innerHTML=`<div class="bar"><button class="ib" data-act="pickx" aria-label="Back">←</button><span class="t">Add to ${pickMeal}</span></div>
  <div class="wrap"><h2 class="sec" style="margin-top:18px">${esc(r.title)}</h2>
  <div class="mseg" role="group" aria-label="Meal">${MEALS.map(([m,mn])=>`<button data-pmeal="${m}" aria-pressed="${pickMeal===m}">${mn}</button>`).join('')}</div><div class="meta">${serv} ${serv===1?yuS(r):yuP(r)}${cost(r)!=null?' · about '+money(cost(r)*serv):''}</div>
  <label class="chk"><input type="checkbox" id="pgroc" ${pickGroc?'checked':''}> Add ingredients to grocery list</label>
  <div class="wk"><button class="ib" data-act="pick-prev" aria-label="Previous week">‹</button><h2>${esc(weekLabel(pickWeek))}</h2><button class="ib" data-act="pick-next" aria-label="Next week">›</button></div>
+ ${(()=>{const left=pickAllDays().length;return `<button class="btn alt" style="width:100%;margin:4px 0 12px" data-pall ${left?'':'disabled'}>${left===7?'Add to all 7 days':left?`Add to the remaining ${left} day${left>1?'s':''} of this week`:'Already planned for every day'}</button>`})()}
  <div class="days">${[...Array(7)].map((_,i)=>{const d=ymd(addDays(pickWeek,i));const n=settings.plan.filter(e=>e.date===d&&(e.m||'dinner')===pickMeal).length;const dt=pd(d);
   return `<button class="dbtn${d<td?' past':''}" data-pday="${d}"><span>${DOW[dt.getDay()]}, ${MON[dt.getMonth()]} ${dt.getDate()}${d===td?' · today':''}</span><small>${n?n+' '+pickMeal+' planned':''}</small></button>`}).join('')}</div></div>`}
 
@@ -860,6 +862,9 @@ document.addEventListener('click',e=>{const mm=$('#mmenu');if(!mm.hidden&&!e.tar
  if(t.dataset.addday){pendingDate=t.dataset.addday;pendingMeal=t.dataset.meal||'dinner';setView('recipes');window.scrollTo(0,0);return}
  if(t.dataset.pmeal){pickGroc=$('#pgroc').checked;pickMeal=t.dataset.pmeal;renderPick();return}
  if(t.dataset.mpick){mm.hidden=true;pickMeal=t.dataset.mpick;pickWeek=weekStart(new Date());renderPick();$('#pick').classList.add('on');$('#pick').scrollTop=0;return}
+ if(t.dataset.pall!==undefined){const r=cur();if(!r)return;const groc=$('#pgroc').checked,ids=[];for(const d of pickAllDays()){const e={id:uid(),date:d,m:pickMeal,r:openId,k:openVar||'',s:serv};settings.plan.push(e);if(groc)addGroc(e);ids.push(e.id)}
+  if(!ids.length)return;saveSettings();renderNav();$('#pick').classList.remove('on');const set=new Set(ids);
+  toast(`Added to ${ids.length} day${ids.length>1?'s':''} of ${pickMeal}${groc?' \u00b7 ingredients on your grocery list':''}`,()=>{settings.plan=settings.plan.filter(x=>!set.has(x.id));settings.groc=settings.groc.filter(x=>!set.has(x.src));saveSettings();renderPlan();renderNav()});return}
  if(t.dataset.pday){addToPlan(t.dataset.pday,$('#pgroc').checked,pickMeal);$('#pick').classList.remove('on');return}
  if(t.dataset.popen){const e=settings.plan.find(x=>x.id===t.dataset.popen);if(e){openRecipe(e.r,true,e.k);openEntry=e.id;serv=e.s;renderRecipe()}return}
  if(t.dataset.pck){const e=settings.plan.find(x=>x.id===t.dataset.pck);if(e){e.done=!e.done;saveSettings();renderPlan();cookToggle(e)}return}
