@@ -298,6 +298,13 @@
 "g": 425,
 "usd": 0.98
 },
+"black_eyed_peas": {
+"n": "dried black-eyed peas",
+"a": "Grains, beans & pasta",
+"p": "1 lb bag",
+"g": 454,
+"usd": 1.98
+},
 "black_olives": {
 "n": "pitted black olives",
 "a": "Canned & jarred",
@@ -734,12 +741,26 @@
 "g": 25,
 "usd": 4.48
 },
+"coconut_aminos": {
+"n": "coconut aminos",
+"a": "Oils, vinegar & sauces",
+"p": "8 oz",
+"g": 237,
+"usd": 5.98
+},
 "coconut_milk": {
 "n": "coconut milk, full fat",
 "a": "Canned & jarred",
 "p": "13.5 oz can",
 "g": 400,
 "usd": 1.98
+},
+"coconut_milk_light": {
+"n": "light coconut milk",
+"a": "Canned & jarred",
+"p": "13.5 oz can",
+"g": 400,
+"usd": 1.78
 },
 "coconut_oil": {
 "n": "coconut oil",
@@ -2754,6 +2775,13 @@
 "g": 272,
 "usd": 2.33,
 "fixed": 1
+},
+"tandoori_spice": {
+"n": "tandoori spice mix",
+"a": "Spices",
+"p": "2 oz",
+"g": 57,
+"usd": 3.98
 },
 "tarragon": {
 "n": "fresh tarragon",

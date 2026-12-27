@@ -62503,7 +62503,7 @@
 "photo": null,
 "url": "https://minimalistbaker.com/easy-baked-cod-with-spring-vegetables/",
 "cz": [
-"mediterranean"
+"american"
 ]
 },
 {
@@ -63017,6 +63017,614 @@
 "url": "https://minimalistbaker.com/easy-chimichurri-sauce-10-minutes/",
 "cz": [
 "argentinian"
+]
+},
+{
+"id": "tofu-cauliflower-korma",
+"title": "Creamy Vegan Tofu Cauliflower Curry (Korma-Inspired)",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 45,
+"icon": "pot",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "small head cauliflower, cut into bite-sized florets (about 340 g; half a large head also works)",
+"q": 1,
+"u": "",
+"g": 340,
+"k": "cauliflower",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra-firm tofu, torn into 1-inch pieces",
+"q": 14,
+"u": "oz",
+"g": 397,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "olive or coconut oil, for the tofu and cauliflower",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "curry powder, for the tofu and cauliflower",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "curry_powder",
+"f": []
+},
+{
+"n": "sea salt, for the tofu and cauliflower",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "olive or coconut oil, for the sauce",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "medium onion, diced",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh ginger, minced",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "curry powder, for the sauce",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "curry_powder",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "sea salt, for the sauce",
+"q": 0.75,
+"u": "tsp",
+"g": 4.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "water",
+"q": 1.5,
+"u": "cup",
+"g": 355,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "water, for deglazing",
+"q": 0.5,
+"u": "cup",
+"g": 118,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "raw cashews",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "cashews",
+"f": [
+"nut"
+]
+},
+{
+"n": "lemon juice (optional)",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "lemon_juice",
+"f": [
+"liq"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Roast the cauliflower and tofu",
+"x": "Heat the oven to 425\u00b0F (218\u00b0C) and line a baking sheet with parchment. Spread {0} and {1} on the sheet, drizzle with {2}, dust with {3} and {4} and toss. Roast 20 to 25 minutes, flipping halfway, until the cauliflower is tender and golden and the tofu is slightly crisp.",
+"s": 1500
+},
+{
+"t": "Soften the aromatics",
+"x": "While that roasts, heat {5} in a large skillet over medium heat. Cook {6}, {7} and {8} about 10 minutes, until soft and golden.",
+"s": 600
+},
+{
+"t": "Add the spices",
+"x": "Stir in {9}, {10} and {11} and cook 2 to 3 minutes until fragrant. Add {13} to deglaze and simmer about 3 minutes, until slightly reduced.",
+"s": 180
+},
+{
+"t": "Blend",
+"x": "Blend that mixture with {12} and {14} on high for about 2 minutes, until very smooth.",
+"s": 120
+},
+{
+"t": "Simmer the sauce",
+"x": "Return the sauce to the pan and bring to a simmer over medium heat. Lower the heat and simmer 10 to 15 minutes, until thickened.",
+"s": 900
+},
+{
+"t": "Combine",
+"x": "Add the roasted cauliflower and tofu and simmer about 5 minutes, to your preferred thickness. Adjust the salt and add {15} if you want more brightness.",
+"s": 300
+},
+{
+"t": "Serve",
+"x": "Serve over rice with coconut yogurt, quick pickled onions and fresh cilantro.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: rice (basmati suggested) or cauliflower rice, coconut yogurt, quick pickled onions and fresh cilantro. Keeps 4 to 5 days in the fridge or about 1 month in the freezer. The author likes the sauce close to a cheese sauce in thickness. Homemade curry powder is recommended; with store-bought, add some spices from the homemade blend, fresh spices, more salt or a longer simmer if it tastes bland. Cashew butter (2 to 3 tbsp, starting with less water) may replace the cashews. Coconut milk with less water makes a nut-free version, or use silken tofu, though the flavor changes. Nutritional yeast is not recommended. Frozen cauliflower or broccoli works in a pinch but will not caramelize and bakes faster. Shiitakes might work in place of cauliflower; other mushrooms may be too moist. For less heat, use less ginger and leave cayenne out of the homemade curry powder. Loosely inspired by Yotam Ottolenghi's tofu and cauliflower korma.",
+"nut": {
+"kcal": 336.867,
+"prot": 21.601,
+"fat": 23.476,
+"sfa": 3.549,
+"mufa": 11.653,
+"pufa": 6.742,
+"n3": 0.687,
+"n6": 6.035,
+"chol": 0.0,
+"carb": 16.912,
+"fib": 6.756,
+"sug": 4.929,
+"na": 773.487,
+"k": 696.04,
+"ca": 731.852,
+"fe": 4.512,
+"mg": 110.359,
+"p": 308.167,
+"zn": 2.596,
+"vA": 4.48,
+"vC": 45.723,
+"vD": 0.0,
+"vE": 2.478,
+"vK": 28.349,
+"b1": 0.271,
+"b2": 0.185,
+"b3": 1.195,
+"b6": 0.375,
+"fol": 88.96,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/creamy-vegan-tofu-cauliflower-korma-curry/",
+"cz": [
+"indian"
+]
+},
+{
+"id": "curried-black-eyed-pea-soup",
+"title": "Creamy Curried Black Eyed Pea Soup",
+"cat": "soups",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 60,
+"icon": "pot",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive, coconut or avocado oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "large white or yellow onion, diced (about 300 g)",
+"q": 1,
+"u": "",
+"g": 300,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "large white (Japanese) sweet potato, cut into 1-inch cubes (about 460 g)",
+"q": 1,
+"u": "",
+"g": 460,
+"k": "sweet_potato",
+"f": []
+},
+{
+"n": "large red bell pepper, diced into 1/4-inch pieces",
+"q": 1,
+"u": "",
+"g": 200,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "medium garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "freshly grated ginger",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "curry powder (homemade or store-bought)",
+"q": 2,
+"u": "tbsp",
+"g": 12,
+"k": "curry_powder",
+"f": []
+},
+{
+"n": "crushed red pepper flakes",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "sea salt, 1/2 to 3/4 tsp depending on broth saltiness",
+"q": 0.625,
+"u": "tsp",
+"g": 3.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "coconut aminos",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "coconut_aminos",
+"f": []
+},
+{
+"n": "vegetable broth",
+"q": 4,
+"u": "cup",
+"g": 946,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "light coconut milk",
+"q": 14,
+"u": "oz",
+"g": 400,
+"k": "coconut_milk_light",
+"f": [
+"liq"
+]
+},
+{
+"n": "dried black eyed peas (or two 15 oz cans, drained and rinsed)",
+"q": 1,
+"u": "cup",
+"g": 190,
+"k": "black_eyed_peas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "chopped kale, stems removed",
+"q": 3,
+"u": "cup",
+"g": 90,
+"k": "kale",
+"f": []
+},
+{
+"n": "fresh lime juice (about 1/2 lime), 1 to 2 tbsp",
+"q": 1.5,
+"u": "tbsp",
+"g": 22,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Saute",
+"x": "Heat {0} in a large pot over medium heat. Add {1}, {2} and {3} and saute 4 to 5 minutes, until slightly softened.",
+"s": 300
+},
+{
+"t": "Add the spices",
+"x": "Add {4}, {5}, {6}, {7} and {8}. Cook about 1 minute, stirring, until fragrant.",
+"s": 60
+},
+{
+"t": "Simmer",
+"x": "Stir in {9}, {10} and {11}, scraping up any browned bits from the bottom. Add {12} and bring to a boil over medium-high heat. Lower to a simmer and cook uncovered, stirring occasionally, 30 to 40 minutes, until the peas are tender.",
+"s": 2400
+},
+{
+"t": "Add the kale",
+"x": "Stir in {13} and cook 5 to 10 minutes, until wilted. Add {14}, then adjust with more coconut aminos, salt or red pepper flakes to taste.",
+"s": 450
+},
+{
+"t": "Serve",
+"x": "Serve on its own or with rice, cornbread or toast, and garnish with cilantro if you like.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: brown, white or cauliflower rice, quinoa, vegan or gluten-free cornbread, toasted crusty bread, and fresh cilantro. Keeps 3 to 4 days in the fridge or up to 1 month in the freezer; reheat in a saucepan over medium heat. Use freshly grated ginger; if minced, use at least double. For firmer sweet potato pieces, add them about 10 minutes into simmering. Chicken broth can replace the vegetable broth. Canned peas: use half the broth and simmer about 15 to 20 minutes after it reaches a simmer. Soaked peas: use 3/4 of the broth and simmer about 20 to 25 minutes. Collards were tested instead of kale but the author preferred kale. Instant Pot (untested): saute the first steps, then pressure cook about 15 to 17 minutes on high and release naturally. Slow cooker (untested): add the kale near the end.",
+"nut": {
+"kcal": 452.38,
+"prot": 17.17,
+"fat": 11.232,
+"sfa": 6.067,
+"mufa": 3.07,
+"pufa": 1.047,
+"n3": 0.151,
+"n6": 0.891,
+"chol": 0.0,
+"carb": 72.774,
+"fib": 13.393,
+"sug": 17.105,
+"na": 1204.376,
+"k": 1495.71,
+"ca": 181.24,
+"fe": 7.156,
+"mg": 164.904,
+"p": 360.72,
+"zn": 2.842,
+"vA": 1085.477,
+"vC": 102.89,
+"vD": 0.0,
+"vE": 2.793,
+"vK": 170.968,
+"b1": 0.617,
+"b2": 0.325,
+"b3": 3.156,
+"b6": 0.794,
+"fol": 390.415,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/curried-black-eyed-pea-soup/",
+"cz": [
+"caribbean",
+"west-african",
+"indian"
+]
+},
+{
+"id": "tandoori-tofu-sheet-pan",
+"title": "Tandoori Tofu Sheet Pan Dinner",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 50,
+"icon": "bake",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu, drained and pressed",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "small sweet potatoes (about 1/2 lb each), cut into 1-inch wedges",
+"q": 2,
+"u": "",
+"g": 454,
+"k": "sweet_potato",
+"f": []
+},
+{
+"n": "small cauliflower florets",
+"q": 2,
+"u": "cup",
+"g": 200,
+"k": "cauliflower",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "medium red onion, thinly sliced (about 1 cup)",
+"q": 0.5,
+"u": "",
+"g": 115,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "olive or avocado oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "tandoori spice mix (homemade or store-bought)",
+"q": 2,
+"u": "tbsp",
+"g": 12,
+"k": "tandoori_spice",
+"f": []
+},
+{
+"n": "sea salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Preheat the oven to 425\u00b0F (218\u00b0C) and line a large baking sheet with parchment. For a bigger batch, use several sheets so nothing is crowded.",
+"s": 0
+},
+{
+"t": "Press the tofu",
+"x": "Wrap {0} in an absorbent towel and weigh it down, for example with a cast iron skillet, for about 15 minutes to press out the moisture. A tofu press also works.",
+"s": 900
+},
+{
+"t": "Prep and arrange",
+"x": "Cut {1} into wedges, the cauliflower into small florets, and slice {3} thinly. Put the sweet potatoes in one section of the pan and the onion and {2} in another. Crumble the tofu into pieces under 1/2 inch and place them beside the vegetables.",
+"s": 0
+},
+{
+"t": "Season",
+"x": "Drizzle the vegetables and tofu with {4}, then sprinkle evenly with {5} and {6}. Toss each section by hand until coated, adding more oil or seasoning if needed.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake 20 minutes, toss, then bake 10 to 15 minutes more, until the sweet potatoes and cauliflower are golden and tender and the tofu is slightly crispy.",
+"s": 1500
+},
+{
+"t": "Serve",
+"x": "Serve warm, topped with chutney if you like.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: top with Easy Green Chutney or Easy Mint Chutney (or store-bought chutney), and pair with kitchari, naan or other Indian-inspired dishes. Leftovers keep 2 to 3 days in the fridge, with chutney stored separately; reheat in a skillet. Not freezer friendly. The sweet potatoes do not need peeling unless they are dirty or non-organic. The calories depend heavily on the weight of the sweet potatoes; the page calculated with 500 g. Readers report success with baby potatoes (halved), added chickpeas, peppers, eggplant or broccoli in place of some vegetables. Fava bean tofu is a soy-free option.",
+"nut": {
+"kcal": 522.52,
+"prot": 23.951,
+"fat": 23.184,
+"sfa": 3.399,
+"mufa": 11.922,
+"pufa": 6.623,
+"n3": 0.693,
+"n6": 5.906,
+"chol": 0.0,
+"carb": 61.867,
+"fib": 13.564,
+"sug": 14.623,
+"na": 761.65,
+"k": 1466.825,
+"ca": 809.99,
+"fe": 6.151,
+"mg": 143.935,
+"p": 367.465,
+"zn": 2.874,
+"vA": 1621.43,
+"vC": 58.501,
+"vD": 0.0,
+"vE": 2.936,
+"vK": 33.292,
+"b1": 0.431,
+"b2": 0.336,
+"b3": 2.456,
+"b6": 0.845,
+"fol": 124.005,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/tandoori-tofu-sheet-pan-dinner/",
+"cz": [
+"indian"
 ]
 }
 ]
