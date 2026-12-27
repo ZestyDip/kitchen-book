@@ -982,6 +982,13 @@
 "usd": 4.28,
 "fixed": 1
 },
+"flaxseed": {
+"n": "ground flaxseed",
+"a": "Nuts, seeds & dried fruit",
+"p": "16 oz bag",
+"g": 454,
+"usd": 3.98
+},
 "flour": {
 "n": "all-purpose flour",
 "a": "Baking",
@@ -1456,6 +1463,13 @@
 "p": "6 oz",
 "g": 170,
 "usd": 6.98
+},
+"mango": {
+"n": "frozen mango chunks",
+"a": "Frozen",
+"p": "16 oz bag",
+"g": 454,
+"usd": 3.48
 },
 "maple_syrup": {
 "n": "pure maple syrup",
@@ -2409,6 +2423,13 @@
 "p": "16 oz",
 "g": 454,
 "usd": 1.98
+},
+"soy_milk": {
+"n": "unsweetened soy milk",
+"a": "Dairy & eggs",
+"p": "half gallon",
+"g": 1893,
+"usd": 3.48
 },
 "soy_sauce": {
 "n": "soy sauce",

@@ -59918,5 +59918,183 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "green-smoothie",
+"title": "Green Smoothie",
+"cat": "drinks",
+"serves": 1,
+"yu": "servings",
+"active": 10,
+"total": 10,
+"icon": "glass",
+"src": "Made by Muse",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "frozen or fresh kale",
+"q": 1,
+"u": "cup",
+"g": 65,
+"k": "kale",
+"f": []
+},
+{
+"n": "raw spinach, small handful",
+"q": 1,
+"u": "cup",
+"g": 30,
+"k": "spinach",
+"f": []
+},
+{
+"n": "avocado, or about 3/4 cup frozen avocado chunks",
+"q": 1,
+"u": "",
+"g": 136,
+"k": "avocado",
+"f": []
+},
+{
+"n": "frozen mango",
+"q": 0.75,
+"u": "cup",
+"g": 124,
+"k": "mango",
+"f": []
+},
+{
+"n": "carrot, grated or softened",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+},
+{
+"n": "ground flaxseed",
+"q": 1,
+"u": "tbsp",
+"g": 7,
+"k": "flaxseed",
+"f": [
+"seed"
+]
+},
+{
+"n": "juice of half a lemon, or a splash of bottled",
+"q": 1.5,
+"u": "tbsp",
+"g": 23,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "small piece of fresh ginger, or 1/4 tsp ground ginger",
+"q": 1,
+"u": "",
+"g": 5,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "soy milk",
+"q": 1,
+"u": "cup",
+"g": 243,
+"k": "soy_milk",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "water, adding up to 1 cup total until drinkable",
+"q": 0.5,
+"u": "cup",
+"g": 118,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "turmeric (optional)",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "turmeric",
+"f": [],
+"o": 1
+},
+{
+"n": "black pepper (optional)",
+"q": 1,
+"u": "pinch",
+"g": 0.3,
+"k": "black_pepper",
+"f": [],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Blend the base",
+"x": "Blend {0}, {1}, {4}, {8} and {9} until completely smooth. Starting with the greens and liquid breaks them down fully, which matters most in a weaker blender.",
+"s": 0
+},
+{
+"t": "Add the rest",
+"x": "Add {2}, {3}, {5}, {6} and {7}, plus {10} and {11} if using, and blend until smooth.",
+"s": 0
+},
+{
+"t": "Adjust",
+"x": "Add more water a splash at a time, blending again, until it is drinkable.",
+"s": 0
+}
+],
+"notes": "Kale works the same in either form, so use the same amount whether it is frozen or fresh.",
+"nut": {
+"kcal": 461.99,
+"prot": 15.064,
+"fat": 28.966,
+"sfa": 3.703,
+"mufa": 17.016,
+"pufa": 6.775,
+"n3": 2.171,
+"n6": 4.59,
+"chol": 0.0,
+"carb": 45.303,
+"fib": 14.475,
+"sug": 23.646,
+"na": 2333.61,
+"k": 1342.62,
+"ca": 551.8,
+"fe": 4.399,
+"mg": 179.41,
+"p": 287.39,
+"zn": 1.68,
+"vA": 1173.58,
+"vC": 132.672,
+"vD": 2.673,
+"vE": 8.573,
+"vK": 624.422,
+"b1": 0.466,
+"b2": 0.502,
+"b3": 3.052,
+"b6": 0.635,
+"fol": 270.1,
+"b12": 1.215
+},
+"photo": null,
+"default": 1,
+"cz": [
+"american"
+]
 }
 ]
