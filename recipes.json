@@ -62310,5 +62310,200 @@
 "cz": [
 "indian"
 ]
+},
+{
+"id": "baked-cod-spring-vegetables",
+"title": "Easy Baked Cod with Spring Vegetables",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 30,
+"icon": "fish",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lemon zest (about one lemon)",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "lemon_zest",
+"f": []
+},
+{
+"n": "lemon, thinly sliced (half of the zested lemon)",
+"q": 0.5,
+"u": "",
+"g": 58,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "asparagus, cut into 1-inch pieces (halve thick stems lengthwise)",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "asparagus",
+"f": []
+},
+{
+"n": "cherry tomatoes",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "medium yellow or orange bell pepper, thinly sliced",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "red onion, halved and thinly sliced (about 1 cup)",
+"q": 0.5,
+"u": "",
+"g": 115,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "whole kalamata olives, 1/4 to 1/2 cup",
+"q": 0.375,
+"u": "cup",
+"g": 50,
+"k": "olives",
+"f": []
+},
+{
+"n": "olive oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "sea salt, plus a pinch per fillet",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, plus a pinch per fillet",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "large garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chopped fresh parsley, plus more to serve",
+"q": 2,
+"u": "tbsp",
+"g": 7,
+"k": "parsley",
+"f": []
+},
+{
+"n": "frozen cod fillets, 4 to 6 oz each (cook straight from frozen)",
+"q": 20,
+"u": "oz",
+"g": 567,
+"k": "cod",
+"f": [
+"fish"
+]
+}
+],
+"steps": [
+{
+"t": "Prep",
+"x": "Preheat the oven to 400\u00b0F (204\u00b0C) and set out a large baking sheet. Zest the lemon for {0}, slice half of it thinly for {1}, and save the other half for another use.",
+"s": 0
+},
+{
+"t": "Roast the vegetables",
+"x": "On the baking sheet, toss {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {0}, {1}, {10} and {11}. Spread in a single layer, leaving open space for the fish. Roast 10 minutes.",
+"s": 600
+},
+{
+"t": "Add the cod",
+"x": "Rinse the ice glaze off {12} under cold running water and pat dry. Set the fillets in the open space, season each with a pinch of salt and pepper, and spoon some of the vegetables over the fish.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake straight from frozen for 20 to 25 minutes, until the fish flakes easily and reaches 145\u00b0F (63\u00b0C) inside. Thickness varies, so go by the thermometer, not the clock.",
+"s": 1500
+},
+{
+"t": "Serve",
+"x": "Sprinkle with more parsley if you like and serve the fish with the vegetables.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: lemon risotto, polenta or roasted potatoes. For a saucy version, top with the site's Easy Green Goddess Dressing. The original was tested with thawed cod baked 15 to 18 minutes with everything raw on the pan; this version roasts the vegetables first and bakes the cod from frozen. Vegetables can be swapped. Salmon: add it around the 5-minute mark since it cooks faster; haddock or bass also work. Leftovers keep 1 to 2 days in the fridge; not freezer friendly. Loosely adapted from The Suburban Soapbox.",
+"nut": {
+"kcal": 251.224,
+"prot": 29.1,
+"fat": 9.989,
+"sfa": 1.452,
+"mufa": 6.489,
+"pufa": 1.324,
+"n3": 0.368,
+"n6": 0.927,
+"chol": 60.953,
+"carb": 12.517,
+"fib": 4.687,
+"sug": 5.865,
+"na": 570.002,
+"k": 1043.874,
+"ca": 79.764,
+"fe": 3.545,
+"mg": 75.521,
+"p": 378.692,
+"zn": 1.505,
+"vA": 132.974,
+"vC": 60.082,
+"vD": 1.276,
+"vE": 4.345,
+"vK": 85.086,
+"b1": 0.329,
+"b2": 0.31,
+"b3": 4.733,
+"b6": 0.655,
+"fol": 97.921,
+"b12": 1.29
+},
+"photo": null,
+"url": "https://minimalistbaker.com/easy-baked-cod-with-spring-vegetables/",
+"cz": [
+"mediterranean"
+]
 }
 ]
