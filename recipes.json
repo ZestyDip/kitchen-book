@@ -61503,5 +61503,166 @@
 "cz": [
 "thai"
 ]
+},
+{
+"id": "crispy-baked-chicken-wings",
+"title": "Crispy Baked Chicken Wings",
+"cat": "appetizers",
+"serves": 8,
+"yu": "servings",
+"active": 10,
+"total": 50,
+"icon": "drumstick",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "chicken wings, halved at the joints, wingtips discarded",
+"q": 4,
+"u": "lb",
+"g": 1814,
+"k": "chicken_wings",
+"f": [
+"poultry"
+]
+},
+{
+"n": "aluminum-free baking powder (not baking soda)",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "baking_powder",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.75,
+"u": "tsp",
+"g": 4.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "cracked black pepper",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "paprika",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Frank's Wings Hot Sauce",
+"q": 0.333,
+"u": "cup",
+"g": 80,
+"k": "hot_sauce",
+"f": []
+},
+{
+"n": "light brown sugar",
+"q": 1,
+"u": "cup",
+"g": 220,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "water",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "water",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Prepare the pan",
+"x": "Set the oven rack to the upper-middle position and preheat to 425\u00b0F. Line a baking sheet with foil, set a wire rack on top and spray the rack with nonstick spray.",
+"s": 0
+},
+{
+"t": "Coat the wings",
+"x": "Pat {0} very dry with paper towels and put them in a large bowl. Mix {1}, {2}, {3}, {4} and {5} in a small bowl, sprinkle over the wings and toss to coat. Arrange the wings skin side up in a single layer on the rack.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake on the upper-middle rack, turning every 20 minutes, until crispy and browned. This can take up to 1 hour depending on wing size. Let stand 5 minutes, then move to a bowl.",
+"s": 3600
+},
+{
+"t": "Make the sauce",
+"x": "In a medium saucepan over medium heat, stir {6}, {7} and {8} until the sugar dissolves. Take off the heat and cool to room temperature.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Add the cooled sauce to the wings and toss to coat.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: serve with fresh veggies and vegetable dip, plus celery. Other sauces: honey BBQ, ranch, honey garlic or BBQ sauce. Other game-day finger foods the page suggests: Southwest Egg Rolls, Slow Cooker Cranberry BBQ Meatballs, BBQ Pulled Pork Nachos, Baked Popcorn Chicken and Cheesy Bean Dip. Use aluminum-free baking powder, not baking soda (the author recommends Rumford). Dry the wings very well for crispier skin. The sauce can be made ahead and refrigerated.",
+"nut": {
+"kcal": 387.321,
+"prot": 23.074,
+"fat": 19.959,
+"sfa": 5.394,
+"mufa": 8.256,
+"pufa": 4.294,
+"n3": 0.164,
+"n6": 4.033,
+"chol": 96.25,
+"carb": 28.535,
+"fib": 0.203,
+"sug": 26.764,
+"na": 905.809,
+"k": 304.51,
+"ca": 247.378,
+"fe": 1.851,
+"mg": 27.74,
+"p": 448.753,
+"zn": 1.919,
+"vA": 70.615,
+"vC": 0.207,
+"vD": 0.125,
+"vE": 0.562,
+"vK": 2.812,
+"b1": 0.08,
+"b2": 0.147,
+"b3": 6.96,
+"b6": 0.534,
+"fol": 5.713,
+"b12": 0.375
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/crispy-baked-chicken-wings/",
+"cz": [
+"american"
+]
 }
 ]

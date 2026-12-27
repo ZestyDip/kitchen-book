@@ -608,6 +608,13 @@
 "g": 454,
 "usd": 3.4
 },
+"chicken_wings": {
+"n": "chicken wings",
+"a": "Meat & seafood",
+"p": "4 lb",
+"g": 1814,
+"usd": 9.98
+},
 "chickpea_flour": {
 "n": "chickpea flour",
 "a": "Baking",

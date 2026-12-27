@@ -283,6 +283,7 @@ PRICES = {
  "cream_mushroom_soup":("cream of mushroom soup","Canned & jarred","10.5 oz can",298,1.28),
  "onion_dried":   ("dried minced onion","Spices","2.62 oz",74,1.48),
  "andouille":     ("andouille sausage","Meat & seafood","12 oz pack",340,5.48),
+ "chicken_wings":("chicken wings","Meat & seafood","4 lb",1814,9.98),
  "sweet_chili_sauce":("sweet chili sauce","Oils, vinegar & sauces","12 oz",340,2.48),
  "cabbage_green":("green cabbage","Produce","head (about 2 lb)",900,2.48),
  "lettuce":       ("Boston or romaine lettuce","Produce","1 head",200,2.48),
