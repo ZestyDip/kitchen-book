@@ -61111,5 +61111,172 @@
 "cz": [
 "southern"
 ]
+},
+{
+"id": "classic-cheese-ball",
+"title": "Classic Cheese Ball",
+"cat": "appetizers",
+"serves": 24,
+"yu": "servings",
+"active": 15,
+"total": 75,
+"icon": "olive",
+"src": "Tastes Better from Scratch",
+"page": null,
+"med": false,
+"tags": [],
+"ing": [
+{
+"n": "cream cheese, softened",
+"q": 16,
+"u": "oz",
+"g": 454,
+"k": "cream_cheese",
+"f": [
+"dairy"
+]
+},
+{
+"n": "freshly grated sharp cheddar",
+"q": 2,
+"u": "cup",
+"g": 226,
+"k": "cheddar",
+"f": [
+"dairy"
+]
+},
+{
+"n": "green onions, chopped",
+"q": 2,
+"u": "",
+"g": 30,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Worcestershire sauce",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "worcestershire",
+"f": []
+},
+{
+"n": "hot pepper sauce",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "hot_sauce",
+"f": []
+},
+{
+"n": "dried parsley flakes",
+"q": 1,
+"u": "tsp",
+"g": 0.5,
+"k": "parsley_dried",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "dried oregano",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "oregano",
+"f": []
+},
+{
+"n": "freshly ground black pepper, a dash",
+"q": null,
+"u": "",
+"g": 0.3,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "pecans, finely chopped",
+"q": 0.667,
+"u": "cup",
+"g": 73,
+"k": "pecans",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Mix",
+"x": "Beat {0} until smooth, then mix in {1}, {2}, {3}, {4}, {5}, {6}, {7} and {8}.",
+"s": 0
+},
+{
+"t": "Shape",
+"x": "Gather the mixture together and shape it into a ball, greasing your hands if it sticks.",
+"s": 0
+},
+{
+"t": "Coat",
+"x": "Press {9} onto the outside, turning the ball so every side is covered.",
+"s": 0
+},
+{
+"t": "Chill",
+"x": "Wrap the ball and refrigerate for about 1 hour. Take it out about 20 minutes before serving.",
+"s": 3600
+}
+],
+"notes": "Serve with crackers, vegetables, mini bagels, pita bread or pretzels. The page recommends a cheese spreading knife, because pushing a cracker straight into the ball can break it. It also advises grating the cheddar yourself instead of using pre-shredded. Make ahead: the ball keeps up to a week in the fridge; add the pecans about an hour before serving.",
+"nut": {
+"kcal": 123.423,
+"prot": 3.773,
+"fat": 11.556,
+"sfa": 5.561,
+"mufa": 2.84,
+"pufa": 1.853,
+"n3": 0.353,
+"n6": 1.491,
+"chol": 30.131,
+"carb": 1.687,
+"fib": 0.255,
+"sug": 0.785,
+"na": 128.998,
+"k": 53.436,
+"ca": 89.987,
+"fe": 0.218,
+"mg": 9.491,
+"p": 74.453,
+"zn": 0.536,
+"vA": 90.228,
+"vC": 0.308,
+"vD": 0.17,
+"vE": 0.263,
+"vK": 3.795,
+"b1": 0.018,
+"b2": 0.071,
+"b3": 0.068,
+"b6": 0.037,
+"fol": 8.14,
+"b12": 0.141
+},
+"photo": null,
+"url": "https://tastesbetterfromscratch.com/classic-cheese-ball/",
+"default": 24,
+"cz": [
+"american"
+]
 }
 ]

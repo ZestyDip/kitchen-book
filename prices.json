@@ -1279,6 +1279,13 @@
 "g": 340,
 "usd": 3.48
 },
+"hot_sauce": {
+"n": "hot pepper sauce",
+"a": "Oils, vinegar & sauces",
+"p": "12 oz",
+"g": 340,
+"usd": 1.98
+},
 "hummus": {
 "n": "hummus",
 "a": "Deli",
@@ -1807,6 +1814,13 @@
 "p": "bunch",
 "g": 60,
 "usd": 0.98
+},
+"parsley_dried": {
+"n": "dried parsley flakes",
+"a": "Spices",
+"p": "0.5 oz",
+"g": 14,
+"usd": 1.38
 },
 "passata": {
 "n": "tomato passata (strained tomatoes)",
@@ -2917,6 +2931,13 @@
 "p": "2 lb bag",
 "g": 907,
 "usd": 6.98
+},
+"worcestershire": {
+"n": "Worcestershire sauce",
+"a": "Oils, vinegar & sauces",
+"p": "10 oz",
+"g": 283,
+"usd": 1.98
 },
 "yeast": {
 "n": "active dry yeast",
