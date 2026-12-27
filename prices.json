@@ -1464,6 +1464,13 @@
 "g": 490,
 "usd": 7.48
 },
+"maraschino_cherries": {
+"n": "maraschino cherries",
+"a": "Canned & jarred",
+"p": "10 oz jar",
+"g": 283,
+"usd": 2.28
+},
 "marinara": {
 "n": "jarred marinara sauce",
 "a": "Canned & jarred",
@@ -1858,6 +1865,13 @@
 "p": "2 oz",
 "g": 57,
 "usd": 5.48
+},
+"pineapple_canned": {
+"n": "canned pineapple slices in juice",
+"a": "Canned & jarred",
+"p": "20 oz can",
+"g": 567,
+"usd": 2.48
 },
 "pink_peppercorns": {
 "n": "pink peppercorns",

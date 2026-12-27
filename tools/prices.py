@@ -269,6 +269,8 @@ PRICES = {
  "shortening":    ("vegetable shortening","Baking","24 oz",680,5.98),
  "sugar":         ("sugar","Baking","4 lb bag",1814,3.32),
  "brown_sugar":   ("brown sugar","Baking","2 lb bag",907,2.24),
+ "pineapple_canned":("canned pineapple slices in juice","Canned & jarred","20 oz can",567,2.48),
+ "maraschino_cherries":("maraschino cherries","Canned & jarred","10 oz jar",283,2.28),
  "breadcrumbs":   ("bread crumbs","Baking","15 oz",425,1.98),
  "powdered_sugar":("powdered sugar","Baking","2 lb bag",907,2.48),
  "baking_powder": ("baking powder","Baking","8.1 oz",230,1.38),

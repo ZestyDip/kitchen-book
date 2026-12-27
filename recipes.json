@@ -59706,5 +59706,217 @@
 "total": 80
 }
 ]
+},
+{
+"id": "pineapple-upside-down-cake",
+"title": "Pineapple Upside-Down Cake",
+"cat": "desserts",
+"serves": 8,
+"yu": "slices",
+"active": 25,
+"total": 75,
+"icon": "bake",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "butter, melted (for the topping)",
+"q": 4,
+"u": "tbsp",
+"g": 57,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "packed brown sugar",
+"q": 0.667,
+"u": "cup",
+"g": 142,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "canned pineapple slices in juice (20 oz can), drained",
+"q": 7,
+"u": "",
+"g": 245,
+"k": "pineapple_canned",
+"f": []
+},
+{
+"n": "maraschino cherries",
+"q": 7,
+"u": "",
+"g": 35,
+"k": "maraschino_cherries",
+"f": [
+"sugar"
+]
+},
+{
+"n": "all-purpose flour",
+"q": 1.5,
+"u": "cup",
+"g": 188,
+"k": "flour",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "baking powder",
+"q": 1.5,
+"u": "tsp",
+"g": 6,
+"k": "baking_powder",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "butter, softened",
+"q": 0.5,
+"u": "cup",
+"g": 113,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "granulated sugar",
+"q": 0.75,
+"u": "cup",
+"g": 150,
+"k": "sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "large eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "milk",
+"q": 0.5,
+"u": "cup",
+"g": 122,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the pan",
+"x": "Heat the oven to 350\u00b0F. Grease the sides of a 9-inch round cake pan that is at least 2 inches deep.",
+"s": 0
+},
+{
+"t": "Make the topping",
+"x": "Pour {0} into the pan and tilt it to cover the bottom. Sprinkle {1} over the butter in an even layer.",
+"s": 0
+},
+{
+"t": "Arrange the fruit",
+"x": "Lay {2} over the sugar, 6 rings around the edge and 1 in the center. Press a cherry from {3} into the middle of each ring.",
+"s": 0
+},
+{
+"t": "Mix the dry ingredients",
+"x": "Whisk {4}, {5} and {6} together in a bowl.",
+"s": 0
+},
+{
+"t": "Cream the butter",
+"x": "Beat {7} and {8} until light and fluffy, about 3 minutes. Beat in {9} one at a time.",
+"s": 0
+},
+{
+"t": "Make the batter",
+"x": "Add the flour mixture in 2 parts, alternating with {10}, and mix only until smooth.",
+"s": 0
+},
+{
+"t": "Fill the pan",
+"x": "Spoon the batter gently over the fruit and spread it to the edge so the rings stay in place.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake for 40 to 45 minutes, until the top is golden and a toothpick in the center comes out clean.",
+"s": 2700
+},
+{
+"t": "Cool briefly",
+"x": "Cool in the pan on a rack for 10 minutes, then run a knife around the edge.",
+"s": 600
+},
+{
+"t": "Flip it",
+"x": "Set a serving plate upside down over the pan and flip both together in one motion. Lift the pan off. If any fruit sticks, set it back in place on the cake. Serve warm or at room temperature.",
+"s": 0
+}
+],
+"notes": "Flip the cake within 15 minutes of leaving the oven, or the topping sticks to the pan. Store covered at room temperature up to 2 days, or refrigerate up to 4 days.",
+"nut": {
+"kcal": 431.084,
+"prot": 4.841,
+"fat": 19.195,
+"sfa": 11.638,
+"mufa": 5.074,
+"pufa": 1.015,
+"n3": 0.097,
+"n6": 0.898,
+"chol": 93.713,
+"carb": 61.748,
+"fib": 1.174,
+"sug": 42.941,
+"na": 184.925,
+"k": 130.666,
+"ca": 99.155,
+"fe": 1.63,
+"mg": 15.191,
+"p": 130.275,
+"zn": 0.447,
+"vA": 173.284,
+"vC": 7.044,
+"vD": 0.448,
+"vE": 0.651,
+"vK": 1.672,
+"b1": 0.227,
+"b2": 0.218,
+"b3": 1.555,
+"b6": 0.074,
+"fol": 51.989,
+"b12": 0.216
+},
+"photo": null,
+"cz": [
+"american"
+]
 }
 ]
