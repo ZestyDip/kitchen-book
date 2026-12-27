@@ -5092,8 +5092,8 @@ add("braised-short-ribs","Braised Short Ribs","entrees",4,30,180,"pot",[
  ("Assemble","Return the ribs and vegetables to the pot and tuck {9} and {10} in around them.",0),
  ("Braise","Cover the pot and bake at 350°F for 2 hours. Lower the oven to 325°F and bake 30 to 45 minutes more, until the meat is very tender.",9000),
  ("Rest and skim","Leave the pot covered for 20 minutes, then skim the fat off the surface of the sauce.",1200),
- ("Serve","Serve the ribs with spoonfuls of the sauce.",0)],
- notes="The original uses 1 cup dry red wine; beef broth replaces it here. Slow cooker: do the stovetop steps through deglazing, move everything to the slow cooker and cook on low 6 to 8 hours. Instant Pot: sauté and brown as above, then pressure cook on high for 45 minutes with a 15 minute natural release. Make ahead: fully cooked ribs keep 3 to 4 days in the fridge, or freeze 3 to 4 months. Raw, they can be frozen up to the braise for 4 to 5 months; thaw in the fridge 24 hours.",
+ ("Serve","Serve the ribs with spoonfuls of the sauce, over mashed potatoes if you like.",0)],
+ notes="Serving suggestion from the original: serve the ribs over mashed potatoes with spoonfuls of the sauce. The original uses 1 cup dry red wine; beef broth replaces it here. Slow cooker: do the stovetop steps through deglazing, move everything to the slow cooker and cook on low 6 to 8 hours. Instant Pot: sauté and brown as above, then pressure cook on high for 45 minutes with a 15 minute natural release. Make ahead: fully cooked ribs keep 3 to 4 days in the fridge, or freeze 3 to 4 months. Raw, they can be frozen up to the braise for 4 to 5 months; thaw in the fridge 24 hours.",
  med=False,default=4,src="Tastes Better from Scratch",url="https://tastesbetterfromscratch.com/braised-short-ribs/")
 
 VARS={
