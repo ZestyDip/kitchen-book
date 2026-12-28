@@ -5581,7 +5581,7 @@ add("parmesan-grits-salmon-brussels-sprouts","Parmesan Grits with Salmon and Roa
 
 add("sesame-ginger-rotini-stir-fry","Sesame Ginger Rotini Stir-Fry with Mushrooms, Bok Choy and Edamame","entrees",4,20,30,"skillet",[
  I("rotini",8,"oz",227,"rotini"),
- I("vegetable oil",1,"tbsp",14,"veg_oil"),
+ I("avocado oil",1,"tbsp",14,"avocado_oil"),
  I("white mushrooms, sliced",8,"oz",227,"mushroom_white"),
  I("carrots, thinly sliced",2,"",130,"carrot"),
  I("garlic cloves, minced",3,"",9,"garlic"),
