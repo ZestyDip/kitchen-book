@@ -64426,5 +64426,209 @@
 "cz": [
 "southern"
 ]
+},
+{
+"id": "sesame-ginger-rotini-stir-fry",
+"title": "Sesame Ginger Rotini Stir-Fry with Mushrooms, Bok Choy and Edamame",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "rotini",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "rotini",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "vegetable oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "veg_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "white mushrooms, sliced",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "mushroom_white",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "carrots, thinly sliced",
+"q": 2,
+"u": "",
+"g": 130,
+"k": "carrot",
+"f": []
+},
+{
+"n": "garlic cloves, minced",
+"q": 3,
+"u": "",
+"g": 9,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh ginger, minced",
+"q": 1,
+"u": "tbsp",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "bok choy, stems sliced and leaves cut into wide strips",
+"q": 10,
+"u": "oz",
+"g": 283,
+"k": "bok_choy",
+"f": []
+},
+{
+"n": "frozen shelled edamame",
+"q": 1,
+"u": "cup",
+"g": 155,
+"k": "edamame",
+"f": [
+"legume"
+]
+},
+{
+"n": "eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "soy sauce",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "mixed nuts, chopped (optional)",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "mixed_nuts",
+"f": [
+"nut"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Cook the rotini",
+"x": "Cook {0} in salted boiling water according to the package. Save 1/2 cup of the pasta water, then drain.",
+"s": 660
+},
+{
+"t": "Brown the vegetables",
+"x": "Heat {1} in a large skillet or wok over medium-high heat. Cook {2} and {3} 6 to 7 minutes, until the mushrooms are browned and the carrots are tender-crisp.",
+"s": 420
+},
+{
+"t": "Add the aromatics and greens",
+"x": "Stir in {4} and {5} for 30 seconds. Add {6} and {7} and cook 3 to 4 minutes, until the bok choy is tender.",
+"s": 270
+},
+{
+"t": "Scramble the eggs",
+"x": "Push everything to one side, add {8} to the empty side, and scramble about 1 minute until set.",
+"s": 60
+},
+{
+"t": "Toss",
+"x": "Add the rotini, {9}, {10} and a splash of the pasta water. Toss 2 minutes until glossy.",
+"s": 120
+},
+{
+"t": "Serve",
+"x": "Top with {11} and serve hot.",
+"s": 0
+}
+],
+"notes": "Add more pasta water if it gets dry.",
+"nut": {
+"kcal": 400.096,
+"prot": 19.395,
+"fat": 12.648,
+"sfa": 1.984,
+"mufa": 5.115,
+"pufa": 4.327,
+"n3": 0.53,
+"n6": 3.714,
+"chol": 93.0,
+"carb": 54.333,
+"fib": 6.189,
+"sug": 6.092,
+"na": 772.217,
+"k": 860.205,
+"ca": 145.317,
+"fe": 4.37,
+"mg": 90.415,
+"p": 327.555,
+"zn": 2.249,
+"vA": 472.635,
+"vC": 38.083,
+"vD": 0.614,
+"vE": 1.546,
+"vK": 49.957,
+"b1": 0.701,
+"b2": 0.721,
+"b3": 7.671,
+"b6": 0.452,
+"fol": 331.67,
+"b12": 0.245
+},
+"photo": null,
+"cz": [
+"chinese"
+]
 }
 ]
