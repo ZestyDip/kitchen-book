@@ -64224,5 +64224,439 @@
 "cz": [
 "greek"
 ]
+},
+{
+"id": "parmesan-grits-salmon-brussels-sprouts",
+"title": "Parmesan Grits with Salmon and Roasted Brussels Sprouts",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 40,
+"icon": "fish",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "frozen salmon fillets (6 oz each)",
+"q": 2,
+"u": "",
+"g": 340,
+"k": "salmon",
+"f": [
+"fish"
+]
+},
+{
+"n": "frozen Brussels sprouts",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "brussels_sprouts",
+"f": []
+},
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "butter, melted, for the salmon",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "smoked paprika",
+"q": 0.5,
+"u": "tsp",
+"g": 1.2,
+"k": "smoked_paprika",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "old-fashioned grits",
+"q": 0.5,
+"u": "cup",
+"g": 90,
+"k": "grits",
+"f": []
+},
+{
+"n": "chicken broth",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "butter, for the grits",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "grated Parmesan",
+"q": 0.25,
+"u": "cup",
+"g": 25,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "frozen peas (optional)",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "peas_frozen",
+"f": [
+"legume"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Preheat the oven to 425\u00b0F.",
+"s": 0
+},
+{
+"t": "Roast the salmon and sprouts",
+"x": "Toss {1} with {2} and a pinch of the {6} and {7} on a sheet pan. Add {0} straight from frozen, brush with {3}, and sprinkle with {4}, {5} and the rest of the {6} and {7}. Roast 22 to 25 minutes, until the salmon reaches 145\u00b0F and the sprouts are browned.",
+"s": 1380
+},
+{
+"t": "Cook the grits",
+"x": "While the pan roasts, bring {9} to a boil in a saucepan. Slowly whisk in {8}, reduce the heat to low, cover, and cook about 20 minutes, stirring often, until thick and tender.",
+"s": 1200
+},
+{
+"t": "Finish the grits",
+"x": "Stir in {10}, {11} and {12} and cook 2 minutes more.",
+"s": 120
+},
+{
+"t": "Serve",
+"x": "Spoon the grits into bowls and top with the salmon and sprouts.",
+"s": 0
+}
+],
+"notes": "Salmon is cooked straight from frozen. Add a splash of broth or water to the grits if they get too thick.",
+"nut": {
+"kcal": 801.767,
+"prot": 48.963,
+"fat": 46.08,
+"sfa": 15.802,
+"mufa": 15.855,
+"pufa": 8.577,
+"n3": 4.684,
+"n6": 3.218,
+"chol": 134.5,
+"carb": 48.628,
+"fib": 6.408,
+"sug": 3.437,
+"na": 1290.908,
+"k": 1367.515,
+"ca": 229.684,
+"fe": 4.662,
+"mg": 99.073,
+"p": 698.359,
+"zn": 1.933,
+"vA": 283.16,
+"vC": 96.489,
+"vD": 18.762,
+"vE": 8.726,
+"vK": 207.352,
+"b1": 0.799,
+"b2": 0.671,
+"b3": 19.44,
+"b6": 1.504,
+"fol": 222.819,
+"b12": 5.734
+},
+"photo": null,
+"cz": [
+"southern"
+]
+},
+{
+"id": "creamy-lentil-rotini-skillet",
+"title": "Creamy Lentil Rotini Skillet",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 35,
+"icon": "skillet",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "smoked paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "smoked_paprika",
+"f": []
+},
+{
+"n": "dried thyme",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "thyme_dried",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "dried red lentils, rinsed",
+"q": 0.75,
+"u": "cup",
+"g": 144,
+"k": "red_lentils",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "beef broth",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "beef_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "water",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "rotini",
+"q": 1.5,
+"u": "cup",
+"g": 140,
+"k": "rotini",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "frozen peas",
+"q": 1,
+"u": "cup",
+"g": 140,
+"k": "peas_frozen",
+"f": [
+"legume"
+]
+},
+{
+"n": "frozen corn",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "corn_frozen",
+"f": []
+},
+{
+"n": "butter",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "grated Parmesan",
+"q": 0.33,
+"u": "cup",
+"g": 35,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "mixed nuts, chopped (optional)",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "mixed_nuts",
+"f": [
+"nut"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Toast the spices",
+"x": "Heat {0} in a large deep skillet or pot over medium heat. Add {1} and cook 1 minute, then stir in {2}, {3}, {4}, {5} and {6} for 30 seconds.",
+"s": 90
+},
+{
+"t": "Start the lentils",
+"x": "Add {7}, {8} and {9}. Bring to a boil, reduce to a simmer, and cook 8 minutes, stirring now and then.",
+"s": 480
+},
+{
+"t": "Add the pasta",
+"x": "Stir in {10} and simmer 10 to 12 minutes, stirring often, until the pasta is tender and the lentils have broken down into a creamy sauce. Add a splash of water if it gets too thick.",
+"s": 660
+},
+{
+"t": "Add the vegetables",
+"x": "Stir in {11} and {12} and cook 2 to 3 minutes, until heated through.",
+"s": 150
+},
+{
+"t": "Finish",
+"x": "Off the heat, stir in {13} and {14}. Top with {15}.",
+"s": 0
+}
+],
+"notes": "Chicken broth can be used in place of beef broth.",
+"nut": {
+"kcal": 408.534,
+"prot": 20.372,
+"fat": 10.653,
+"sfa": 4.145,
+"mufa": 4.397,
+"pufa": 1.298,
+"n3": 0.132,
+"n6": 1.16,
+"chol": 13.475,
+"carb": 59.443,
+"fib": 7.33,
+"sug": 4.041,
+"na": 744.057,
+"k": 498.616,
+"ca": 157.971,
+"fe": 5.453,
+"mg": 61.848,
+"p": 301.969,
+"zn": 2.474,
+"vA": 96.042,
+"vC": 8.563,
+"vD": 0.044,
+"vE": 1.041,
+"vK": 15.951,
+"b1": 0.6,
+"b2": 0.288,
+"b3": 4.931,
+"b6": 0.334,
+"fol": 187.071,
+"b12": 0.231
+},
+"photo": null,
+"cz": [
+"american"
+]
 }
 ]

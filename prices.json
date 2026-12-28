@@ -1265,6 +1265,13 @@
 "g": 454,
 "usd": 1.48
 },
+"grits": {
+"n": "old-fashioned grits",
+"a": "Grains, beans & pasta",
+"p": "24 oz",
+"g": 680,
+"usd": 2.78
+},
 "ground_beef": {
 "n": "ground beef (80/20)",
 "a": "Meat & seafood",
@@ -1709,6 +1716,13 @@
 "p": "16 oz bag",
 "g": 454,
 "usd": 3.48
+},
+"mixed_nuts": {
+"n": "mixed nuts",
+"a": "Nuts, seeds & dried fruit",
+"p": "15 oz",
+"g": 425,
+"usd": 6.48
 },
 "molasses": {
 "n": "molasses",
@@ -2378,6 +2392,13 @@
 "p": "0.75 oz",
 "g": 21,
 "usd": 1.48
+},
+"rotini": {
+"n": "rotini pasta",
+"a": "Grains, beans & pasta",
+"p": "16 oz box",
+"g": 454,
+"usd": 1.18
 },
 "rotisserie": {
 "n": "rotisserie chicken",
