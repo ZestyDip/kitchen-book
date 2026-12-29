@@ -1419,6 +1419,13 @@
 "g": 340,
 "usd": 3.98
 },
+"jerk_seasoning": {
+"n": "jerk seasoning",
+"a": "Spices",
+"p": "3 oz",
+"g": 85,
+"usd": 2.98
+},
 "juniper": {
 "n": "juniper berries",
 "a": "Spices",
@@ -2046,6 +2053,13 @@
 "g": 57,
 "usd": 3.48
 },
+"pesto_vegan": {
+"n": "basil pesto",
+"a": "Canned & jarred",
+"p": "8 oz",
+"g": 227,
+"usd": 3.98
+},
 "phyllo": {
 "n": "frozen phyllo dough",
 "a": "Frozen",
@@ -2139,6 +2153,13 @@
 "p": "64 fl oz",
 "g": 1890,
 "usd": 3.48
+},
+"plantain": {
+"n": "plantain",
+"a": "Produce",
+"p": "each",
+"g": 270,
+"usd": 0.68
 },
 "polenta": {
 "n": "quick-cook polenta",
@@ -2774,6 +2795,13 @@
 "g": 200,
 "usd": 0.98
 },
+"sundried_tomatoes": {
+"n": "sun-dried tomatoes",
+"a": "Canned & jarred",
+"p": "3 oz",
+"g": 85,
+"usd": 3.48
+},
 "sunflower_seeds": {
 "n": "sunflower seeds (shelled)",
 "a": "Nuts, seeds & dried fruit",
@@ -2838,6 +2866,13 @@
 "g": 272,
 "usd": 2.33,
 "fixed": 1
+},
+"tamari": {
+"n": "tamari or soy sauce",
+"a": "Oils, vinegar & sauces",
+"p": "10 fl oz",
+"g": 340,
+"usd": 3.98
 },
 "tandoori_spice": {
 "n": "tandoori spice mix",

@@ -66115,5 +66115,733 @@
 "cz": [
 "italian"
 ]
+},
+{
+"id": "lemony-quinoa-kale-salad-chickpeas",
+"title": "Lemony Quinoa Kale Salad with Crispy Chickpeas",
+"cat": "entrees",
+"serves": 3,
+"yu": "servings",
+"active": 10,
+"total": 30,
+"icon": "bowl",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "cooked quinoa (from 1/2 cup dry)",
+"q": 1.5,
+"u": "cup",
+"g": 85,
+"k": "quinoa",
+"f": [
+"grain"
+]
+},
+{
+"n": "sun-dried tomatoes, chopped (or kalamata olives)",
+"q": 0.25,
+"u": "cup",
+"g": 14,
+"k": "sundried_tomatoes",
+"f": []
+},
+{
+"n": "kale, chopped, loosely packed",
+"q": 4,
+"u": "cup",
+"g": 100,
+"k": "kale",
+"f": []
+},
+{
+"n": "sunflower seeds, roasted and unsalted",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "sunflower_seeds",
+"f": [
+"nut"
+]
+},
+{
+"n": "goat cheese crumbles, regular or dairy-free (optional)",
+"q": 0.25,
+"u": "cup",
+"g": 28,
+"k": "goat_cheese",
+"f": [
+"dairy"
+],
+"o": 1
+},
+{
+"n": "canned chickpeas, drained, rinsed and dried",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "olive or avocado oil, for the chickpeas",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "sea salt, for the chickpeas",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the chickpeas",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "day-old sturdy bread, torn into 1-inch pieces, for croutons (optional)",
+"q": 2,
+"u": "cup",
+"g": 80,
+"k": "bread",
+"f": [
+"grain",
+"gluten"
+],
+"o": 1
+},
+{
+"n": "avocado or olive oil, for the croutons (optional)",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "olive_oil",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "fresh lemon juice (2 to 3 tbsp)",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil, for the dressing",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "maple syrup (1 to 1 1/2 tbsp)",
+"q": 1,
+"u": "tbsp",
+"g": 20,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "Dijon mustard",
+"q": 0.5,
+"u": "tsp",
+"g": 2.5,
+"k": "dijon",
+"f": []
+},
+{
+"n": "sea salt and black pepper, for the dressing and croutons",
+"q": null,
+"u": "",
+"g": 1,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Preheat the oven to 425\u00b0F and line a baking sheet with parchment. If the {1} are hard, soak them in hot water 5 to 10 minutes, then drain.",
+"s": 0
+},
+{
+"t": "Cook the quinoa",
+"x": "If it isn't already cooked, simmer 1/2 cup dry quinoa in 1 cup water 15 to 18 minutes, then let it rest covered.",
+"s": 1000
+},
+{
+"t": "Crisp the chickpeas",
+"x": "On the baking sheet, toss {5} with {6}, {7} and {8}. Bake 15 to 20 minutes, until golden and slightly crisp.",
+"s": 1080
+},
+{
+"t": "Make the croutons (optional)",
+"x": "About 8 minutes into baking, toss {9} with {10} and a pinch of salt and pepper and add to the other side of the pan. Bake 7 to 10 minutes, until crusty. Let the chickpeas and croutons cool so they crisp up.",
+"s": 0
+},
+{
+"t": "Dress the kale",
+"x": "In a large bowl, whisk {11}, {12}, {13}, {14} and a pinch of salt and pepper. Taste and adjust. Add {2} and massage it with the dressing for a few minutes, until softened.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Add the quinoa, sun-dried tomatoes, {3} and {4} and toss. Fold in the chickpeas and croutons.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: a meal on its own or a side, or with marinated grilled chicken, tofu, tempeh, or white fish such as cod or halibut. Keeps about 2 days in the fridge. Store the chickpeas and croutons separately at room temperature so they stay crisp. Does not freeze well.",
+"nut": {
+"kcal": 471.327,
+"prot": 14.043,
+"fat": 25.994,
+"sfa": 3.272,
+"mufa": 13.571,
+"pufa": 7.634,
+"n3": 0.3,
+"n6": 7.275,
+"chol": 0.0,
+"carb": 49.869,
+"fib": 11.238,
+"sug": 7.137,
+"na": 544.823,
+"k": 747.915,
+"ca": 120.262,
+"fe": 3.846,
+"mg": 124.697,
+"p": 401.71,
+"zn": 2.621,
+"vA": 170.09,
+"vC": 45.943,
+"vD": 0.0,
+"vE": 6.742,
+"vK": 249.807,
+"b1": 0.207,
+"b2": 0.289,
+"b3": 2.14,
+"b6": 0.824,
+"fol": 178.443,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/lemony-quinoa-kale-salad-with-chickpeas/",
+"cz": [
+"californian"
+]
+},
+{
+"id": "zucchini-pesto-pasta",
+"title": "Zucchini Pesto Pasta with Roasted Tomatoes and Chickpeas",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 40,
+"icon": "bowl",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "zucchini, sliced into 1/4-inch half-rounds",
+"q": 5,
+"u": "cup",
+"g": 650,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "large red onion, diced",
+"q": 0.5,
+"u": "",
+"g": 150,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cherry tomatoes",
+"q": 1,
+"u": "pint",
+"g": 375,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "olive oil, divided",
+"q": 4,
+"u": "tbsp",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "sea salt, divided",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "red pepper flakes, divided",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "pasta, such as fusilli (gluten-free if needed)",
+"q": 12,
+"u": "oz",
+"g": 340,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "basil pesto (vegan if needed)",
+"q": 1,
+"u": "cup",
+"g": 227,
+"k": "pesto_vegan",
+"f": [
+"nut",
+"fodmap"
+]
+},
+{
+"n": "vegan Parmesan, for serving (optional)",
+"q": null,
+"u": "",
+"g": 20,
+"k": "vegan_parmesan",
+"f": [
+"nut"
+],
+"o": 1
+},
+{
+"n": "fresh basil leaves, for serving (optional)",
+"q": null,
+"u": "",
+"g": 8,
+"k": "basil",
+"f": [],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Set two racks in the oven and preheat to 425\u00b0F. Line two baking sheets with parchment.",
+"s": 0
+},
+{
+"t": "Season the vegetables",
+"x": "Put {0} on one sheet. Put {1}, {2} and {3} on the other, with the chickpeas to one side. Split {4}, {5} and {6} evenly between the two sheets, toss, and spread out so the zucchini overlaps as little as possible.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Roast 20 to 30 minutes, until the vegetables are very tender, the tomatoes have burst and the chickpeas are golden.",
+"s": 1500
+},
+{
+"t": "Cook the pasta",
+"x": "While the vegetables roast, cook {7} in salted boiling water according to the package.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Drain the pasta and return it to the pot. Stir in {8}, then the roasted vegetables. Add more pesto to taste.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with {9} and {10}.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: garlic bread or pesto breadsticks, or vegan or turkey meatballs for more protein. Keeps 2 to 3 days in the fridge. Reheat in the microwave or in a saucepan with a little water. Does not freeze well.",
+"nut": {
+"kcal": 765.581,
+"prot": 20.753,
+"fat": 35.366,
+"sfa": 5.015,
+"mufa": 19.494,
+"pufa": 8.601,
+"n3": 0.397,
+"n6": 8.173,
+"chol": 0.0,
+"carb": 93.531,
+"fib": 12.147,
+"sug": 11.244,
+"na": 856.56,
+"k": 1140.414,
+"ca": 122.348,
+"fe": 5.631,
+"mg": 134.049,
+"p": 373.509,
+"zn": 2.933,
+"vA": 117.657,
+"vC": 46.641,
+"vD": 0.0,
+"vE": 5.263,
+"vK": 93.109,
+"b1": 0.941,
+"b2": 0.564,
+"b3": 8.022,
+"b6": 0.921,
+"fol": 308.026,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/zucchini-pesto-pasta/",
+"cz": [
+"italian"
+]
+},
+{
+"id": "jerk-tofu-roasted-plantain-bowls",
+"title": "Jerk Tofu and Roasted Plantain Bowls",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 45,
+"icon": "bowl",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "jerk seasoning",
+"q": 0.25,
+"u": "cup",
+"g": 38,
+"k": "jerk_seasoning",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "olive oil, for the jerk sauce",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "tamari, for the jerk sauce",
+"q": 2,
+"u": "tbsp",
+"g": 36,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "maple syrup, for the jerk sauce",
+"q": 1,
+"u": "tbsp",
+"g": 20,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "super firm tofu (14 to 16 oz)",
+"q": 1,
+"u": "package",
+"g": 425,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "ripe plantains (about 2 cups sliced)",
+"q": 2,
+"u": "",
+"g": 370,
+"k": "plantain",
+"f": []
+},
+{
+"n": "chopped parsley or cilantro, for the tahini sauce",
+"q": 0.5,
+"u": "cup",
+"g": 30,
+"k": "parsley",
+"f": []
+},
+{
+"n": "tahini",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "tahini",
+"f": [
+"sesame"
+]
+},
+{
+"n": "lime juice, for the tahini sauce",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil, for the tahini sauce (optional)",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "tamari, for the tahini sauce (1/2 to 1 tsp)",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "maple syrup, for the tahini sauce",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "water, for the tahini sauce (1/4 to 1/3 cup)",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "ripe mango, cut into small cubes",
+"q": 2.5,
+"u": "cup",
+"g": 550,
+"k": "mango",
+"f": []
+},
+{
+"n": "cucumber, cut into small cubes",
+"q": 2,
+"u": "cup",
+"g": 250,
+"k": "cucumber",
+"f": []
+},
+{
+"n": "cherry tomatoes, quartered",
+"q": 1,
+"u": "cup",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "shallot or red onion, finely minced",
+"q": 2,
+"u": "tbsp",
+"g": 20,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cilantro or parsley, finely chopped, for the mango salad",
+"q": 2,
+"u": "tbsp",
+"g": 6,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "lime juice, for the mango salad",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "sea salt, for the mango salad",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "avocado or guacamole, for serving (optional)",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "avocado",
+"f": [],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Set two racks in the oven and preheat to 425\u00b0F. Line two baking sheets with parchment.",
+"s": 0
+},
+{
+"t": "Make the jerk sauce",
+"x": "Whisk {0}, {1}, {2} and {3}.",
+"s": 0
+},
+{
+"t": "Start the tofu",
+"x": "Crumble {4} into 1/2-inch pieces and coat with about half of the jerk sauce. Spread on one sheet and bake 10 minutes.",
+"s": 600
+},
+{
+"t": "Prep the plantains",
+"x": "Trim the ends off {5}, score the peel lengthwise and remove it. Slice at an angle into 1/4-inch pieces, toss with the rest of the jerk sauce and spread on the second sheet.",
+"s": 0
+},
+{
+"t": "Finish baking",
+"x": "Flip the tofu and put the plantains in on the second rack. Bake 16 to 20 minutes, flipping the plantains halfway, until the tofu is crisp and the plantains are caramelized.",
+"s": 1080
+},
+{
+"t": "Make the tahini sauce",
+"x": "Blend {6}, {7}, {8}, {9}, {10}, {11} and {12} until smooth. Taste and adjust.",
+"s": 0
+},
+{
+"t": "Make the mango salad",
+"x": "Toss {13}, {14}, {15}, {16} and {17}. Stir in {18} and {19}.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Divide the tofu and plantains among bowls. Top with the mango salad, {20} and the tahini sauce.",
+"s": 0
+}
+],
+"notes": "Store-bought mango salsa can replace the mango salad, which is Minimalist Baker's Easy Mango Cucumber Salad. If the mango isn't very sweet, add 1/2 tsp maple syrup to it. Homemade jerk seasoning (makes the 1/4 cup needed): mix 1 tbsp onion powder, 1 tbsp granulated garlic, 1 1/2 tsp allspice, 1 1/2 tsp brown sugar, 3/4 tsp salt, 3/4 tsp dried thyme, 3/4 tsp ground coriander, 3/4 tsp black pepper, 1/2 to 3/4 tsp cayenne and a heaping 1/4 tsp cinnamon. Extra-firm tofu also works: press it in a towel under a heavy pan for 10 to 15 minutes first. Serving suggestions from the original: a passion fruit mocktail to drink, and vegan flan or mango sorbet for dessert. Readers have served it over rice, with black beans or with arepas. Keeps 2 to 3 days in the fridge in separate containers. Does not freeze well.",
+"nut": {
+"kcal": 575.678,
+"prot": 26.315,
+"fat": 25.394,
+"sfa": 3.767,
+"mufa": 10.263,
+"pufa": 9.737,
+"n3": 0.829,
+"n6": 8.898,
+"chol": 0.0,
+"carb": 74.556,
+"fib": 10.956,
+"sug": 41.942,
+"na": 1301.83,
+"k": 1403.348,
+"ca": 871.375,
+"fe": 6.859,
+"mg": 155.765,
+"p": 428.455,
+"zn": 3.3,
+"vA": 170.405,
+"vC": 78.79,
+"vD": 0.0,
+"vE": 2.888,
+"vK": 158.087,
+"b1": 0.523,
+"b2": 0.433,
+"b3": 3.651,
+"b6": 0.718,
+"fol": 151.373,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/jerk-tofu-roasted-plantain-bowls/",
+"cz": [
+"caribbean"
+]
 }
 ]
