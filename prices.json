@@ -1398,6 +1398,13 @@
 "g": 454,
 "usd": 4.48
 },
+"italian_seasoning": {
+"n": "Italian seasoning",
+"a": "Spices",
+"p": "0.95 oz",
+"g": 27,
+"usd": 1.18
+},
 "jalapeno": {
 "n": "jalape\u00f1o",
 "a": "Produce",
@@ -1418,6 +1425,13 @@
 "p": "1 oz",
 "g": 28,
 "usd": 6.99
+},
+"kabocha": {
+"n": "kabocha squash",
+"a": "Produce",
+"p": "each",
+"g": 1100,
+"usd": 4.48
 },
 "kale": {
 "n": "kale",
@@ -1709,6 +1723,13 @@
 "p": "0.5 oz",
 "g": 14,
 "usd": 3.48
+},
+"miso_chickpea": {
+"n": "chickpea or white miso",
+"a": "Oils, vinegar & sauces",
+"p": "8 oz",
+"g": 227,
+"usd": 5.98
 },
 "mixed_berries": {
 "n": "frozen mixed berries",
@@ -2994,6 +3015,13 @@
 "p": "48 fl oz",
 "g": 1330,
 "usd": 3.98
+},
+"vegan_parmesan": {
+"n": "vegan Parmesan",
+"a": "Dairy & eggs",
+"p": "5 oz",
+"g": 142,
+"usd": 4.98
 },
 "ventricina": {
 "n": "ventricina (spicy Abruzzese salami)",

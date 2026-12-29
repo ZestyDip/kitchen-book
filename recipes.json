@@ -65491,5 +65491,629 @@
 "cz": [
 "greek"
 ]
+},
+{
+"id": "eggplant-bolognese",
+"title": "Easy Eggplant Bolognese (1 Pot)",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 15,
+"total": 45,
+"icon": "pot",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 0.25,
+"u": "cup",
+"g": 54,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "yellow onion, finely chopped",
+"q": 1,
+"u": "cup",
+"g": 160,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "carrots, finely diced",
+"q": 0.5,
+"u": "cup",
+"g": 64,
+"k": "carrot",
+"f": []
+},
+{
+"n": "eggplant, cut into 1/4-inch cubes (about 1 medium)",
+"q": 4,
+"u": "cup",
+"g": 345,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "garlic cloves, minced or pressed",
+"q": 4,
+"u": "",
+"g": 18,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red pepper flakes",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "tomato paste",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "tomato_paste",
+"f": []
+},
+{
+"n": "vegetable broth or water",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "crushed tomatoes (with basil, if you like)",
+"q": 1,
+"u": "can (28 oz)",
+"g": 794,
+"k": "crushed_tomatoes",
+"f": []
+},
+{
+"n": "dairy-free milk (cashew recommended; dairy also works)",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "plant_milk",
+"f": []
+},
+{
+"n": "dried Italian seasoning, or dried basil plus oregano (1 to 2 tsp)",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "italian_seasoning",
+"f": []
+},
+{
+"n": "sea salt, plus more to taste",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "maple syrup (1 to 2 tsp)",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "pasta, such as pappardelle or rigatoni, for serving (optional)",
+"q": null,
+"u": "",
+"g": 340,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+],
+"o": 1
+},
+{
+"n": "fresh basil, for serving (optional)",
+"q": null,
+"u": "",
+"g": 8,
+"k": "basil",
+"f": [],
+"o": 1
+},
+{
+"n": "vegan or regular Parmesan, for serving (optional)",
+"q": null,
+"u": "",
+"g": 20,
+"k": "vegan_parmesan",
+"f": [
+"nut"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Cook the onion and carrots",
+"x": "Heat {0} in a large pot over medium heat. Cook {1} about 5 minutes, until translucent. Add {2} and cook until the onion colors and the carrots soften.",
+"s": 300
+},
+{
+"t": "Cook the eggplant",
+"x": "Add {3} and cook about 10 minutes, stirring now and then. If it looks dry, lower the heat and cover so it steams a little.",
+"s": 600
+},
+{
+"t": "Add the garlic",
+"x": "Stir in {4} and {5} and cook 1 to 2 minutes, until fragrant.",
+"s": 90
+},
+{
+"t": "Cook the tomato paste",
+"x": "Add {6} and cook, stirring often, until it loses its raw taste.",
+"s": 0
+},
+{
+"t": "Deglaze",
+"x": "Pour in {7} and scrape up the browned bits. Cook until the liquid is gone.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add {8}, {9}, {10}, {11} and {12}. Lower the heat to medium-low, cover, and simmer 20 to 30 minutes, stirring now and then. Up to 1 hour on low gives more flavor.",
+"s": 1500
+},
+{
+"t": "Taste",
+"x": "Add more salt, more maple syrup if it is too acidic, or a splash of milk to make it richer.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve over {13}, topped with {14} and {15}.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: over pasta or polenta, with vegan or turkey meatballs, or with a chickpea Caesar salad. The original uses 1/2 cup dry red or white wine to deglaze and gives broth or water as the swap. More protein: use lentil pasta, stir in 1 to 2 cups cooked red lentils with the tomatoes, or brown 1 lb ground beef after the eggplant step in a wide pot. Store the sauce and pasta separately: 3 to 4 days in the fridge, or freeze the sauce up to 1 month. Reheat on the stove over low to medium heat.",
+"nut": {
+"kcal": 267.476,
+"prot": 7.087,
+"fat": 15.432,
+"sfa": 2.143,
+"mufa": 10.221,
+"pufa": 2.368,
+"n3": 0.196,
+"n6": 2.197,
+"chol": 0.0,
+"carb": 30.595,
+"fib": 8.257,
+"sug": 16.718,
+"na": 687.165,
+"k": 1077.469,
+"ca": 180.083,
+"fe": 3.683,
+"mg": 73.172,
+"p": 140.909,
+"zn": 1.039,
+"vA": 236.092,
+"vC": 27.396,
+"vD": 0.66,
+"vE": 5.558,
+"vK": 23.071,
+"b1": 0.259,
+"b2": 0.321,
+"b3": 3.609,
+"b6": 0.546,
+"fol": 60.646,
+"b12": 0.66
+},
+"photo": null,
+"url": "https://minimalistbaker.com/eggplant-bolognese/",
+"cz": [
+"italian"
+]
+},
+{
+"id": "kabocha-chickpea-miso-soup",
+"title": "1-Pot Kabocha Chickpea Miso Soup",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 30,
+"icon": "pot",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil (1 to 2 tbsp)",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "white or yellow onion, diced",
+"q": 1,
+"u": "cup",
+"g": 130,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "large garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 16,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "kabocha squash, peeled, seeded and cut into 1 1/2-inch pieces (or acorn squash)",
+"q": 4,
+"u": "cup",
+"g": 560,
+"k": "kabocha",
+"f": []
+},
+{
+"n": "canned chickpeas, drained",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "vegetable broth",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "water",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "chopped kale or other hearty greens",
+"q": 2,
+"u": "cup",
+"g": 60,
+"k": "kale",
+"f": []
+},
+{
+"n": "chickpea miso (or white miso)",
+"q": 2,
+"u": "tbsp",
+"g": 34,
+"k": "miso_chickpea",
+"f": [
+"legume"
+]
+},
+{
+"n": "sesame seeds, for serving (optional)",
+"q": null,
+"u": "",
+"g": 6,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Cook the onion",
+"x": "Heat {0} in a large pot over medium heat. Cook {1} 3 to 4 minutes, then add {2} and cook 1 minute.",
+"s": 240
+},
+{
+"t": "Simmer the squash",
+"x": "Add {3}, {4}, {5} and {6}. Bring to a boil, then simmer 5 to 7 minutes, until the squash is just tender.",
+"s": 360
+},
+{
+"t": "Add the greens",
+"x": "Add {7} and cook about 5 minutes more. Take the pot off the heat.",
+"s": 300
+},
+{
+"t": "Stir in the miso",
+"x": "Whisk {8} with 2 to 3 tablespoons of warm water until smooth, then stir it into the soup. Taste and adjust the seasoning.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Ladle into bowls and top with {9}.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: top with sesame seeds, or add a second can of chickpeas and serve with bread or rice for a bigger meal. If you use spinach, add it with the miso. Keeps 3 to 4 days in the fridge or 1 month in the freezer, but the squash is best fresh. Makes about 2 cups per serving.",
+"nut": {
+"kcal": 209.975,
+"prot": 8.117,
+"fat": 6.054,
+"sfa": 0.84,
+"mufa": 2.978,
+"pufa": 1.528,
+"n3": 0.153,
+"n6": 1.323,
+"chol": 0.0,
+"carb": 34.441,
+"fib": 8.296,
+"sug": 5.837,
+"na": 822.227,
+"k": 772.224,
+"ca": 110.694,
+"fe": 2.301,
+"mg": 57.18,
+"p": 144.66,
+"zn": 1.243,
+"vA": 207.14,
+"vC": 38.925,
+"vD": 0.0,
+"vE": 1.07,
+"vK": 114.103,
+"b1": 0.109,
+"b2": 0.161,
+"b3": 1.203,
+"b6": 0.742,
+"fol": 98.66,
+"b12": 0.007
+},
+"photo": null,
+"url": "https://minimalistbaker.com/kabocha-chickpea-miso-soup/",
+"cz": [
+"japanese"
+]
+},
+{
+"id": "cherry-tomato-white-bean-pasta",
+"title": "Garlicky Cherry Tomato Pasta with White Beans",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 10,
+"total": 25,
+"icon": "bowl",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, sliced",
+"q": 5,
+"u": "",
+"g": 15,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "small shallot, minced (optional)",
+"q": 1,
+"u": "",
+"g": 25,
+"k": "shallot",
+"f": [
+"fodmap"
+],
+"o": 1
+},
+{
+"n": "cherry tomatoes",
+"q": 4,
+"u": "cup",
+"g": 600,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "water",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "red pepper flakes",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "sea salt (1/2 to 3/4 tsp)",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "pasta (gluten-free if needed)",
+"q": 12,
+"u": "oz",
+"g": 340,
+"k": "pasta_short",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "kale, stems removed, chopped (about 1/2 bunch)",
+"q": 3,
+"u": "cup",
+"g": 75,
+"k": "kale",
+"f": []
+},
+{
+"n": "canned white beans, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 250,
+"k": "white_beans",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "kalamata olives, chopped",
+"q": 0.5,
+"u": "cup",
+"g": 70,
+"k": "olives",
+"f": []
+},
+{
+"n": "vegan Parmesan, for serving (optional)",
+"q": null,
+"u": "",
+"g": 20,
+"k": "vegan_parmesan",
+"f": [
+"nut"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Boil the water",
+"x": "Bring a large pot of salted water to a boil for the pasta.",
+"s": 0
+},
+{
+"t": "Burst the tomatoes",
+"x": "Heat {0} in a large skillet and cook {1} and {2} until soft. Add {3}, {4}, {5} and {6}. Cover and cook about 5 minutes, until the tomatoes start to burst.",
+"s": 300
+},
+{
+"t": "Cook the pasta",
+"x": "Cook {7} according to the package. Save about 3/4 cup of the pasta water, then drain.",
+"s": 0
+},
+{
+"t": "Add the kale and beans",
+"x": "Add {8}, {9} and {10} to the skillet and cook about 5 minutes, until most of the liquid is gone. Add about 1/2 cup of the pasta water and let it reduce briefly.",
+"s": 300
+},
+{
+"t": "Toss",
+"x": "Toss in the pasta, adding more pasta water if it needs it. Taste and adjust the salt and pepper flakes.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve warm, topped with {11}.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: garlicky sauteed greens, vegan garlic bread, or roasted or grilled vegetables, with vegan tiramisu pudding cups for dessert. Keeps 4 to 5 days in the fridge. Reheat in the microwave or a saucepan. Does not freeze well.",
+"nut": {
+"kcal": 543.971,
+"prot": 18.211,
+"fat": 14.791,
+"sfa": 2.104,
+"mufa": 9.593,
+"pufa": 2.093,
+"n3": 0.177,
+"n6": 1.92,
+"chol": 0.0,
+"carb": 86.405,
+"fib": 8.912,
+"sug": 6.962,
+"na": 739.868,
+"k": 947.943,
+"ca": 123.102,
+"fe": 5.563,
+"mg": 115.449,
+"p": 291.622,
+"zn": 2.239,
+"vA": 164.932,
+"vC": 44.384,
+"vD": 0.0,
+"vE": 3.753,
+"vK": 152.186,
+"b1": 0.911,
+"b2": 0.427,
+"b3": 7.37,
+"b6": 0.409,
+"fol": 301.888,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/cherry-tomato-white-bean-pasta/",
+"cz": [
+"italian"
+]
 }
 ]
