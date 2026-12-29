@@ -64828,5 +64828,228 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "whole-wheat-banana-nut-muffins",
+"title": "Whole Wheat Banana Nut Muffins",
+"cat": "baking",
+"serves": 12,
+"yu": "muffins",
+"active": 15,
+"total": 40,
+"icon": "muffin",
+"src": "Sally's Baking Addiction",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "whole wheat flour, spooned and leveled",
+"q": 2,
+"u": "cup",
+"g": 260,
+"k": "whole_wheat_flour",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "old-fashioned whole rolled oats",
+"q": 0.5,
+"u": "cup",
+"g": 43,
+"k": "oats",
+"f": [
+"grain"
+]
+},
+{
+"n": "ground cinnamon",
+"q": 1,
+"u": "tsp",
+"g": 2.6,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "baking soda",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "baking_soda",
+"f": []
+},
+{
+"n": "baking powder",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "baking_powder",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "mashed ripe banana (about 3 medium or 2 large)",
+"q": 1.333,
+"u": "cup",
+"g": 306,
+"k": "banana",
+"f": []
+},
+{
+"n": "large eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "coconut oil, melted (or vegetable oil or melted butter)",
+"q": 0.333,
+"u": "cup",
+"g": 70,
+"k": "coconut_oil",
+"f": []
+},
+{
+"n": "pure maple syrup",
+"q": 0.333,
+"u": "cup",
+"g": 107,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "milk, any kind",
+"q": 0.333,
+"u": "cup",
+"g": 80,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "pure vanilla extract",
+"q": 1,
+"u": "tsp",
+"g": 4,
+"k": "vanilla",
+"f": [
+"liq"
+]
+},
+{
+"n": "chopped nuts, any kind (such as walnuts)",
+"q": 1,
+"u": "cup",
+"g": 120,
+"k": "walnuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "oats and/or coconut sugar, for sprinkling (optional)",
+"q": 3,
+"u": "tbsp",
+"g": 16,
+"k": "oats",
+"f": [
+"grain"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Preheat the oven to 425\u00b0F. Grease a 12-cup muffin pan or line it with liners.",
+"s": 0
+},
+{
+"t": "Mix the dry ingredients",
+"x": "In a large bowl, whisk {0}, {1}, {2}, {3}, {4} and {5}.",
+"s": 0
+},
+{
+"t": "Mix the wet ingredients",
+"x": "In another bowl, whisk {6} with {7}, {8}, {9}, {10} and {11}.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Pour the wet ingredients into the dry, add {12}, and fold gently until no pockets of flour are left.",
+"s": 0
+},
+{
+"t": "Start the bake",
+"x": "Fill the muffin cups to the top and sprinkle with {13} if using. Bake 5 minutes at 425\u00b0F.",
+"s": 300
+},
+{
+"t": "Finish the bake",
+"x": "Leave the muffins in the oven, lower it to 350\u00b0F, and bake 15 to 16 minutes more, until a toothpick comes out clean.",
+"s": 930
+},
+{
+"t": "Cool",
+"x": "Cool 5 minutes in the pan, then move to a wire rack.",
+"s": 300
+}
+],
+"notes": "Mini muffins: bake at 350\u00b0F for 11 to 13 minutes. Storage: keep covered at room temperature for a few days or in the fridge up to 1 week. Freezing: freeze up to 3 months, thaw overnight in the fridge, then bring to room temperature or warm in the microwave. Quick oats can replace the rolled oats. To skip the oats, add about 3 tbsp (24 g) more flour. Honey can replace the maple syrup, but the flavor changes. The first 5 minutes at 425\u00b0F help the muffins rise.",
+"nut": {
+"kcal": 268.236,
+"prot": 6.403,
+"fat": 14.17,
+"sfa": 5.968,
+"mufa": 1.761,
+"pufa": 5.298,
+"n3": 0.95,
+"n6": 4.334,
+"chol": 31.667,
+"carb": 31.883,
+"fib": 4.129,
+"sug": 9.305,
+"na": 267.57,
+"k": 267.737,
+"ca": 65.961,
+"fe": 1.511,
+"mg": 61.126,
+"p": 184.314,
+"zn": 1.31,
+"vA": 17.297,
+"vC": 2.357,
+"vD": 0.253,
+"vE": 0.365,
+"vK": 1.028,
+"b1": 0.179,
+"b2": 0.239,
+"b3": 1.428,
+"b6": 0.256,
+"fol": 29.843,
+"b12": 0.104
+},
+"photo": null,
+"url": "https://sallysbakingaddiction.com/whole-wheat-banana-nut-muffins/",
+"cz": [
+"american"
+]
 }
 ]
