@@ -6009,10 +6009,10 @@ VARS={
   2:("Make the sauce","Stir half of the {8} and {9} into {7}.",0),
   3:("Assemble","Warm {10}. Fill with the chickpeas, the remaining cucumber, {11}, {12} and the sauce.",0)})],
 "turkey-zucchini-orzo":[
- dict(k="vegetarian",label="Vegetarian",title="Chickpea & Zucchini Orzo",repl={1:CHICKPEAS("canned chickpeas, drained and rinsed"),9:VEG_BROTH(1.5,360)},steps={
+ dict(k="vegetarian",label="Vegetarian",title="Chickpea & Zucchini Orzo",repl={1:CHICKPEAS("canned chickpeas, drained and rinsed"),9:VEG_BROTH(1.25,300)},steps={
   0:("Cook the vegetables","Heat {0} in a deep skillet over medium heat. Add {4}, {5}, {2} and {3}. Cook 5 minutes.",300),
   1:("Add the garlic and chickpeas","Add {6}, {7} and {1}. Cook 2 minutes.",120)}),
- dict(k="vegan",label="Vegan",title="Chickpea & Zucchini Orzo",repl={1:CHICKPEAS("canned chickpeas, drained and rinsed"),9:VEG_BROTH(1.5,360),12:None},steps={
+ dict(k="vegan",label="Vegan",title="Chickpea & Zucchini Orzo",repl={1:CHICKPEAS("canned chickpeas, drained and rinsed"),9:VEG_BROTH(1.25,300),12:None},steps={
   0:("Cook the vegetables","Heat {0} in a deep skillet over medium heat. Add {4}, {5}, {2} and {3}. Cook 5 minutes.",300),
   1:("Add the garlic and chickpeas","Add {6}, {7} and {1}. Cook 2 minutes.",120),
   3:("Finish","Stir in {10} until wilted, then {11}.",0)})],
