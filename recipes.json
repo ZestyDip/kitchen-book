@@ -64630,5 +64630,186 @@
 "cz": [
 "chinese"
 ]
+},
+{
+"id": "whole-wheat-pumpkin-muffins",
+"title": "Whole Wheat Pumpkin Muffins",
+"cat": "baking",
+"serves": 12,
+"yu": "muffins",
+"active": 10,
+"total": 30,
+"icon": "muffin",
+"src": "Saved screenshot",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "whole wheat flour",
+"q": 2,
+"u": "cup",
+"g": 240,
+"k": "whole_wheat_flour",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "pumpkin puree",
+"q": 1,
+"u": "cup",
+"g": 245,
+"k": "pumpkin",
+"f": []
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "pure maple syrup or honey",
+"q": 0.5,
+"u": "cup",
+"g": 160,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "melted coconut oil",
+"q": 0.5,
+"u": "cup",
+"g": 109,
+"k": "coconut_oil",
+"f": []
+},
+{
+"n": "milk (plant or dairy)",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "ground cinnamon",
+"q": 1,
+"u": "tsp",
+"g": 2.6,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "ground nutmeg",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "nutmeg",
+"f": []
+},
+{
+"n": "baking powder",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "baking_powder",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Preheat the oven to 350\u00b0F and line or grease a 12-cup muffin tin.",
+"s": 0
+},
+{
+"t": "Mix the dry ingredients",
+"x": "Whisk together {0}, {9}, {10}, {7} and {8}.",
+"s": 0
+},
+{
+"t": "Mix the wet ingredients",
+"x": "In a large bowl, whisk {6}, {1}, {2}, {3}, {4} and {5} until smooth.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Fold the dry ingredients into the wet until just combined. Do not overmix.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Divide the batter among the muffin cups and bake 15 to 20 minutes, until a toothpick comes out clean. Cool 5 minutes in the pan.",
+"s": 1200
+}
+],
+"notes": "Optional mix-ins, folded in before baking: pumpkin seeds, pecans or dark chocolate chips.",
+"nut": {
+"kcal": 219.543,
+"prot": 5.146,
+"fat": 11.199,
+"sfa": 8.311,
+"mufa": 1.131,
+"pufa": 0.538,
+"n3": 0.032,
+"n6": 0.491,
+"chol": 33.3,
+"carb": 26.332,
+"fib": 2.859,
+"sug": 9.765,
+"na": 150.631,
+"k": 182.994,
+"ca": 98.129,
+"fe": 1.276,
+"mg": 38.421,
+"p": 176.708,
+"zn": 0.953,
+"vA": 215.139,
+"vC": 0.867,
+"vD": 0.297,
+"vE": 0.465,
+"vK": 3.824,
+"b1": 0.124,
+"b2": 0.303,
+"b3": 1.125,
+"b6": 0.117,
+"fol": 16.218,
+"b12": 0.194
+},
+"photo": null,
+"cz": [
+"american"
+]
 }
 ]
