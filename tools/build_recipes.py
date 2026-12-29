@@ -5579,19 +5579,19 @@ add("parmesan-grits-salmon-brussels-sprouts","Parmesan Grits with Salmon and Roa
  ("Serve","Spoon the grits into bowls and top with the salmon and sprouts.",0)],
  notes="Salmon is cooked straight from frozen. Add a splash of broth or water to the grits if they get too thick.")
 
-add("sesame-ginger-rotini-stir-fry","Sesame Ginger Rotini Stir-Fry with Mushrooms, Bok Choy and Edamame","entrees",4,20,30,"skillet",[
- I("rotini",8,"oz",227,"rotini"),
+add("sesame-ginger-rotini-stir-fry","Sesame Ginger Rotini Stir-Fry with Mushrooms, Bok Choy and Edamame","entrees",2,20,30,"skillet",[
+ I("rotini",4,"oz",113,"rotini"),
  I("avocado oil",1,"tbsp",14,"avocado_oil"),
- I("white mushrooms, sliced",8,"oz",227,"mushroom_white"),
- I("carrots, thinly sliced",2,"",130,"carrot"),
- I("garlic cloves, minced",3,"",9,"garlic"),
- I("fresh ginger, minced",1,"tbsp",6,"ginger_fresh"),
- I("bok choy, stems sliced and leaves cut into wide strips",10,"oz",283,"bok_choy"),
- I("frozen shelled edamame",1,"cup",155,"edamame"),
+ I("white mushrooms, sliced",4,"oz",113,"mushroom_white"),
+ I("carrot, thinly sliced",1,"",65,"carrot"),
+ I("garlic cloves, minced",2,"",6,"garlic"),
+ I("fresh ginger, minced",0.5,"tbsp",3,"ginger_fresh"),
+ I("bok choy, stems sliced and leaves cut into wide strips",5,"oz",142,"bok_choy"),
+ I("frozen shelled edamame",0.5,"cup",78,"edamame"),
  I("eggs",2,"",100,"egg"),
- I("soy sauce",3,"tbsp",48,"soy_sauce"),
- I("toasted sesame oil",1,"tbsp",13.6,"sesame_oil"),
- I("mixed nuts, chopped (optional)",0.25,"cup",35,"mixed_nuts",opt=True)],[
+ I("soy sauce",1.5,"tbsp",24,"soy_sauce"),
+ I("toasted sesame oil",0.5,"tbsp",6.8,"sesame_oil"),
+ I("mixed nuts, chopped (optional)",2,"tbsp",18,"mixed_nuts",opt=True)],[
  ("Cook the rotini","Cook {0} in salted boiling water according to the package. Save 1/2 cup of the pasta water, then drain.",660),
  ("Brown the vegetables","Heat {1} in a large skillet or wok over medium-high heat. Cook {2} and {3} 6 to 7 minutes, until the mushrooms are browned and the carrots are tender-crisp.",420),
  ("Add the aromatics and greens","Stir in {4} and {5} for 30 seconds. Add {6} and {7} and cook 3 to 4 minutes, until the bok choy is tender.",270),
@@ -5672,24 +5672,24 @@ add("stuffed-red-peppers-chickpeas-spinach-feta","Greek-Style Stuffed Red Pepper
  notes="Two pepper halves per serving. Reheats well.")
 
 add("creamy-red-pepper-orzo-chickpeas-feta","Creamy Roasted Red Pepper Orzo with Crispy Chickpeas and Feta","entrees",2,15,40,"bowl",[
- I("large red bell peppers, cut into thick strips",3,"",600,"bell_pepper"),
- I("garlic cloves, unpeeled",4,"",12,"garlic"),
- I("canned chickpeas, drained, rinsed and patted dry",1,"can (15 oz)",240,"chickpeas"),
- I("olive oil, divided",3,"tbsp",40.5,"olive_oil"),
- I("smoked paprika, divided",1.5,"tsp",3.5,"smoked_paprika"),
- I("ground cumin",1,"tsp",2.1,"cumin"),
- I("dried oregano",1,"tsp",1,"oregano"),
+ I("large red bell peppers, cut into thick strips",2,"",400,"bell_pepper"),
+ I("garlic cloves, unpeeled",3,"",9,"garlic"),
+ I("canned chickpeas, drained, rinsed and patted dry",0.75,"cup",120,"chickpeas"),
+ I("olive oil, divided",2,"tbsp",27,"olive_oil"),
+ I("smoked paprika, divided",1,"tsp",2.3,"smoked_paprika"),
+ I("ground cumin",0.5,"tsp",1,"cumin"),
+ I("dried oregano",0.5,"tsp",0.5,"oregano"),
  I("salt",0.5,"tsp",3,"salt"),
  I("black pepper",0.25,"tsp",0.5,"black_pepper"),
- I("orzo",1,"cup",170,"orzo"),
- I("nuts (almonds or cashews)",0.25,"cup",35,"almonds"),
- I("feta, crumbled, divided",4,"oz",113,"feta"),
- I("fresh spinach",3,"cup",90,"spinach"),
+ I("orzo",0.5,"cup",85,"orzo"),
+ I("nuts (almonds or cashews)",2,"tbsp",18,"almonds"),
+ I("feta, crumbled, divided",3,"oz",85,"feta"),
+ I("fresh spinach",2,"cup",60,"spinach"),
  I("chopped fresh basil",0.25,"cup",10,"basil")],[
  ("Season the peppers","Preheat the oven to 425°F. On one side of a sheet pan, toss {0} and {1} with a third of the {3} and the {7}.",0),
  ("Roast with the chickpeas","On the other side, toss {2} with another third of the oil, {5}, {6} and two thirds of the {4}. Roast 25 minutes, until the peppers are soft and charred at the edges and the chickpeas are crisp.",1500),
- ("Cook the orzo","Meanwhile, cook {9} according to the package. Save 1 cup of the pasta water, then drain.",0),
- ("Blend the sauce","Squeeze the garlic out of its skins. Blend it with the peppers, {10}, half of the {11}, {8}, the rest of the oil and paprika, and 1/2 cup of the pasta water until smooth.",0),
+ ("Cook the orzo","Meanwhile, cook {9} according to the package. Save 1/2 cup of the pasta water, then drain.",0),
+ ("Blend the sauce","Squeeze the garlic out of its skins. Blend it with the peppers, {10}, half of the {11}, {8}, the rest of the oil and paprika, and 1/4 cup of the pasta water until smooth.",0),
  ("Combine","Return the orzo to the pot with the sauce and {12}. Stir over low heat until the spinach wilts, adding more pasta water if it is thick.",0),
  ("Serve","Top with the chickpeas, the rest of the feta and {13}.",0)])
 

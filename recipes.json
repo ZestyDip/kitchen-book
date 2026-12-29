@@ -64431,7 +64431,7 @@
 "id": "sesame-ginger-rotini-stir-fry",
 "title": "Sesame Ginger Rotini Stir-Fry with Mushrooms, Bok Choy and Edamame",
 "cat": "entrees",
-"serves": 4,
+"serves": 2,
 "yu": "servings",
 "active": 20,
 "total": 30,
@@ -64443,9 +64443,9 @@
 "ing": [
 {
 "n": "rotini",
-"q": 8,
+"q": 4,
 "u": "oz",
-"g": 227,
+"g": 113,
 "k": "rotini",
 "f": [
 "grain",
@@ -64465,27 +64465,27 @@
 },
 {
 "n": "white mushrooms, sliced",
-"q": 8,
+"q": 4,
 "u": "oz",
-"g": 227,
+"g": 113,
 "k": "mushroom_white",
 "f": [
 "fodmap"
 ]
 },
 {
-"n": "carrots, thinly sliced",
-"q": 2,
+"n": "carrot, thinly sliced",
+"q": 1,
 "u": "",
-"g": 130,
+"g": 65,
 "k": "carrot",
 "f": []
 },
 {
 "n": "garlic cloves, minced",
-"q": 3,
+"q": 2,
 "u": "",
-"g": 9,
+"g": 6,
 "k": "garlic",
 "f": [
 "fodmap"
@@ -64493,25 +64493,25 @@
 },
 {
 "n": "fresh ginger, minced",
-"q": 1,
+"q": 0.5,
 "u": "tbsp",
-"g": 6,
+"g": 3,
 "k": "ginger_fresh",
 "f": []
 },
 {
 "n": "bok choy, stems sliced and leaves cut into wide strips",
-"q": 10,
+"q": 5,
 "u": "oz",
-"g": 283,
+"g": 142,
 "k": "bok_choy",
 "f": []
 },
 {
 "n": "frozen shelled edamame",
-"q": 1,
+"q": 0.5,
 "u": "cup",
-"g": 155,
+"g": 78,
 "k": "edamame",
 "f": [
 "legume"
@@ -64529,9 +64529,9 @@
 },
 {
 "n": "soy sauce",
-"q": 3,
+"q": 1.5,
 "u": "tbsp",
-"g": 48,
+"g": 24,
 "k": "soy_sauce",
 "f": [
 "gluten",
@@ -64540,9 +64540,9 @@
 },
 {
 "n": "toasted sesame oil",
-"q": 1,
+"q": 0.5,
 "u": "tbsp",
-"g": 13.6,
+"g": 6.8,
 "k": "sesame_oil",
 "f": [
 "sesame",
@@ -64551,9 +64551,9 @@
 },
 {
 "n": "mixed nuts, chopped (optional)",
-"q": 0.25,
-"u": "cup",
-"g": 35,
+"q": 2,
+"u": "tbsp",
+"g": 18,
 "k": "mixed_nuts",
 "f": [
 "nut"
@@ -64595,36 +64595,36 @@
 ],
 "notes": "Add more pasta water if it gets dry.",
 "nut": {
-"kcal": 400.096,
-"prot": 19.395,
-"fat": 12.648,
-"sfa": 2.131,
-"mufa": 5.371,
-"pufa": 3.816,
-"n3": 0.247,
-"n6": 3.5,
-"chol": 93.0,
-"carb": 54.333,
-"fib": 6.189,
-"sug": 6.092,
-"na": 772.217,
-"k": 860.205,
-"ca": 145.317,
-"fe": 4.37,
-"mg": 90.415,
-"p": 327.555,
-"zn": 2.249,
-"vA": 472.635,
-"vC": 38.083,
-"vD": 0.614,
-"vE": 1.423,
-"vK": 47.461,
-"b1": 0.701,
-"b2": 0.721,
-"b3": 7.671,
-"b6": 0.452,
-"fol": 331.67,
-"b12": 0.245
+"kcal": 467.256,
+"prot": 22.586,
+"fat": 18.536,
+"sfa": 3.314,
+"mufa": 8.77,
+"pufa": 4.77,
+"n3": 0.308,
+"n6": 4.343,
+"chol": 186.0,
+"carb": 54.588,
+"fib": 6.21,
+"sug": 6.197,
+"na": 807.995,
+"k": 898.08,
+"ca": 161.035,
+"fe": 4.819,
+"mg": 93.655,
+"p": 378.03,
+"zn": 2.582,
+"vA": 513.215,
+"vC": 38.438,
+"vD": 1.113,
+"vE": 2.178,
+"vK": 47.729,
+"b1": 0.711,
+"b2": 0.835,
+"b3": 7.673,
+"b6": 0.504,
+"fol": 343.75,
+"b12": 0.468
 },
 "photo": null,
 "cz": [
@@ -65296,17 +65296,17 @@
 "ing": [
 {
 "n": "large red bell peppers, cut into thick strips",
-"q": 3,
+"q": 2,
 "u": "",
-"g": 600,
+"g": 400,
 "k": "bell_pepper",
 "f": []
 },
 {
 "n": "garlic cloves, unpeeled",
-"q": 4,
+"q": 3,
 "u": "",
-"g": 12,
+"g": 9,
 "k": "garlic",
 "f": [
 "fodmap"
@@ -65314,9 +65314,9 @@
 },
 {
 "n": "canned chickpeas, drained, rinsed and patted dry",
-"q": 1,
-"u": "can (15 oz)",
-"g": 240,
+"q": 0.75,
+"u": "cup",
+"g": 120,
 "k": "chickpeas",
 "f": [
 "legume",
@@ -65325,9 +65325,9 @@
 },
 {
 "n": "olive oil, divided",
-"q": 3,
+"q": 2,
 "u": "tbsp",
-"g": 40.5,
+"g": 27,
 "k": "olive_oil",
 "f": [
 "liq"
@@ -65335,25 +65335,25 @@
 },
 {
 "n": "smoked paprika, divided",
-"q": 1.5,
+"q": 1,
 "u": "tsp",
-"g": 3.5,
+"g": 2.3,
 "k": "smoked_paprika",
 "f": []
 },
 {
 "n": "ground cumin",
-"q": 1,
+"q": 0.5,
 "u": "tsp",
-"g": 2.1,
+"g": 1,
 "k": "cumin",
 "f": []
 },
 {
 "n": "dried oregano",
-"q": 1,
+"q": 0.5,
 "u": "tsp",
-"g": 1,
+"g": 0.5,
 "k": "oregano",
 "f": []
 },
@@ -65375,9 +65375,9 @@
 },
 {
 "n": "orzo",
-"q": 1,
+"q": 0.5,
 "u": "cup",
-"g": 170,
+"g": 85,
 "k": "orzo",
 "f": [
 "grain",
@@ -65387,9 +65387,9 @@
 },
 {
 "n": "nuts (almonds or cashews)",
-"q": 0.25,
-"u": "cup",
-"g": 35,
+"q": 2,
+"u": "tbsp",
+"g": 18,
 "k": "almonds",
 "f": [
 "nut"
@@ -65397,9 +65397,9 @@
 },
 {
 "n": "feta, crumbled, divided",
-"q": 4,
+"q": 3,
 "u": "oz",
-"g": 113,
+"g": 85,
 "k": "feta",
 "f": [
 "dairy"
@@ -65407,9 +65407,9 @@
 },
 {
 "n": "fresh spinach",
-"q": 3,
+"q": 2,
 "u": "cup",
-"g": 90,
+"g": 60,
 "k": "spinach",
 "f": []
 },
@@ -65435,12 +65435,12 @@
 },
 {
 "t": "Cook the orzo",
-"x": "Meanwhile, cook {9} according to the package. Save 1 cup of the pasta water, then drain.",
+"x": "Meanwhile, cook {9} according to the package. Save 1/2 cup of the pasta water, then drain.",
 "s": 0
 },
 {
 "t": "Blend the sauce",
-"x": "Squeeze the garlic out of its skins. Blend it with the peppers, {10}, half of the {11}, {8}, the rest of the oil and paprika, and 1/2 cup of the pasta water until smooth.",
+"x": "Squeeze the garlic out of its skins. Blend it with the peppers, {10}, half of the {11}, {8}, the rest of the oil and paprika, and 1/4 cup of the pasta water until smooth.",
 "s": 0
 },
 {
@@ -65456,36 +65456,36 @@
 ],
 "notes": "",
 "nut": {
-"kcal": 1036.475,
-"prot": 36.537,
-"fat": 47.282,
-"sfa": 12.664,
-"mufa": 23.968,
-"pufa": 7.035,
-"n3": 0.556,
-"n6": 6.402,
-"chol": 50.285,
-"carb": 120.128,
-"fib": 22.52,
-"sug": 18.462,
-"na": 1571.049,
-"k": 1550.784,
-"ca": 503.768,
-"fe": 9.54,
-"mg": 227.635,
-"p": 691.13,
-"zn": 5.68,
-"vA": 811.342,
-"vC": 399.588,
-"vD": 0.226,
-"vE": 14.274,
-"vK": 275.336,
-"b1": 1.127,
-"b2": 1.432,
-"b3": 11.157,
-"b6": 2.191,
-"fol": 527.9,
-"b12": 0.955
+"kcal": 608.313,
+"prot": 21.286,
+"fat": 30.412,
+"sfa": 8.96,
+"mufa": 15.187,
+"pufa": 4.071,
+"n3": 0.377,
+"n6": 3.653,
+"chol": 37.825,
+"carb": 64.724,
+"fib": 12.703,
+"sug": 12.008,
+"na": 1247.18,
+"k": 954.378,
+"ca": 342.039,
+"fe": 5.47,
+"mg": 131.719,
+"p": 416.096,
+"zn": 3.474,
+"vA": 550.55,
+"vC": 266.81,
+"vD": 0.17,
+"vE": 8.754,
+"vK": 189.449,
+"b1": 0.621,
+"b2": 0.905,
+"b3": 6.345,
+"b6": 1.345,
+"fol": 308.068,
+"b12": 0.718
 },
 "photo": null,
 "cz": [
