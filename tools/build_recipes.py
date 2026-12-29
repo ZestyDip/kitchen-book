@@ -5601,24 +5601,25 @@ add("sesame-ginger-rotini-stir-fry","Sesame Ginger Rotini Stir-Fry with Mushroom
  notes="Add more pasta water if it gets dry.")
 
 add("whole-wheat-pumpkin-muffins","Whole Wheat Pumpkin Muffins","baking",12,10,30,"muffin",[
- I("whole wheat flour",2,"cup",240,"whole_wheat_flour"),
- I("pumpkin puree",1,"cup",245,"pumpkin"),
- I("plain Greek yogurt",0.5,"cup",120,"greek_yogurt"),
  I("pure maple syrup or honey",0.5,"cup",160,"maple_syrup"),
- I("melted coconut oil",0.5,"cup",109,"coconut_oil"),
- I("milk (plant or dairy)",0.5,"cup",120,"milk"),
+ I("coconut oil or softened butter",0.5,"cup",109,"coconut_oil"),
+ I("pumpkin puree",1,"cup",245,"pumpkin"),
  I("eggs",2,"",100,"egg"),
- I("ground cinnamon",1,"tsp",2.6,"cinnamon"),
- I("ground nutmeg",0.25,"tsp",0.6,"nutmeg"),
- I("baking powder",2,"tsp",9,"baking_powder"),
- I("salt",0.25,"tsp",1.5,"salt")],[
- ("Preheat","Preheat the oven to 350°F and line or grease a 12-cup muffin tin.",0),
- ("Mix the dry ingredients","Whisk together {0}, {9}, {10}, {7} and {8}.",0),
- ("Mix the wet ingredients","In a large bowl, whisk {6}, {1}, {2}, {3}, {4} and {5} until smooth.",0),
- ("Combine","Fold the dry ingredients into the wet until just combined. Do not overmix.",0),
- ("Bake","Divide the batter among the muffin cups and bake 15 to 20 minutes, until a toothpick comes out clean. Cool 5 minutes in the pan.",1200)],
- notes="Optional mix-ins, folded in before baking: pumpkin seeds, pecans or dark chocolate chips.",
- yu="muffins",src="Saved screenshot")
+ I("plain Greek yogurt",0.5,"cup",120,"greek_yogurt"),
+ I("milk of choice",0.5,"cup",120,"milk"),
+ I("pure vanilla extract",1,"tsp",4,"vanilla"),
+ I("whole wheat flour",2,"cup",240,"whole_wheat_flour"),
+ I("baking soda",1,"tsp",5,"baking_soda"),
+ I("salt",1,"tsp",6,"salt"),
+ I("cinnamon",1.5,"tsp",3.9,"cinnamon"),
+ I("nutmeg",0.5,"tsp",1.1,"nutmeg"),
+ I("raisins, chocolate chips, or nuts (optional)",None,"",0,"raisins",opt=True)],[
+ ("Preheat","Preheat the oven to 350°F and grease a muffin pan.",0),
+ ("Mix the wet ingredients","In a large bowl, mix {0} and {1}. Mix in {3} until well blended. Add {2}, {4}, {5} and {6} and beat until smooth.",0),
+ ("Add the dry ingredients","Add {7}, {8}, {9}, {10} and {11} and mix until well blended. The batter will be thick. Stir in {12} if using.",0),
+ ("Bake","Fill the muffin cups about 2/3 full. Bake 15 to 20 minutes, until a toothpick inserted into the center of a muffin comes out clean.",1200)],
+ notes="You can also make this as a loaf of whole wheat pumpkin bread instead of muffins. Pour the batter into a greased loaf pan and bake 30 to 40 minutes, or until a toothpick inserted comes out clean. Both the muffins and the bread freeze well. The author has used cashew and almond milk. The author recommends using organic ingredients whenever possible.",
+ yu="muffins",src="Small Gestures Matter",url="https://smallgesturesmatter.com/whole-wheat-pumpkin-muffins/")
 
 VARS={
 "falsomagro":[

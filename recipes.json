@@ -64640,40 +64640,11 @@
 "active": 10,
 "total": 30,
 "icon": "muffin",
-"src": "Saved screenshot",
+"src": "Small Gestures Matter",
 "page": null,
 "med": true,
 "tags": [],
 "ing": [
-{
-"n": "whole wheat flour",
-"q": 2,
-"u": "cup",
-"g": 240,
-"k": "whole_wheat_flour",
-"f": [
-"grain",
-"gluten"
-]
-},
-{
-"n": "pumpkin puree",
-"q": 1,
-"u": "cup",
-"g": 245,
-"k": "pumpkin",
-"f": []
-},
-{
-"n": "plain Greek yogurt",
-"q": 0.5,
-"u": "cup",
-"g": 120,
-"k": "greek_yogurt",
-"f": [
-"dairy"
-]
-},
 {
 "n": "pure maple syrup or honey",
 "q": 0.5,
@@ -64686,7 +64657,7 @@
 ]
 },
 {
-"n": "melted coconut oil",
+"n": "coconut oil or softened butter",
 "q": 0.5,
 "u": "cup",
 "g": 109,
@@ -64694,15 +64665,12 @@
 "f": []
 },
 {
-"n": "milk (plant or dairy)",
-"q": 0.5,
+"n": "pumpkin puree",
+"q": 1,
 "u": "cup",
-"g": 120,
-"k": "milk",
-"f": [
-"dairy",
-"liq"
-]
+"g": 245,
+"k": "pumpkin",
+"f": []
 },
 {
 "n": "eggs",
@@ -64715,99 +64683,148 @@
 ]
 },
 {
-"n": "ground cinnamon",
+"n": "plain Greek yogurt",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "milk of choice",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "milk",
+"f": [
+"dairy",
+"liq"
+]
+},
+{
+"n": "pure vanilla extract",
 "q": 1,
 "u": "tsp",
-"g": 2.6,
-"k": "cinnamon",
-"f": []
+"g": 4,
+"k": "vanilla",
+"f": [
+"liq"
+]
 },
 {
-"n": "ground nutmeg",
-"q": 0.25,
-"u": "tsp",
-"g": 0.6,
-"k": "nutmeg",
-"f": []
-},
-{
-"n": "baking powder",
+"n": "whole wheat flour",
 "q": 2,
+"u": "cup",
+"g": 240,
+"k": "whole_wheat_flour",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "baking soda",
+"q": 1,
 "u": "tsp",
-"g": 9,
-"k": "baking_powder",
+"g": 5,
+"k": "baking_soda",
 "f": []
 },
 {
 "n": "salt",
-"q": 0.25,
+"q": 1,
 "u": "tsp",
-"g": 1.5,
+"g": 6,
 "k": "salt",
 "f": []
+},
+{
+"n": "cinnamon",
+"q": 1.5,
+"u": "tsp",
+"g": 3.9,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "nutmeg",
+"q": 0.5,
+"u": "tsp",
+"g": 1.1,
+"k": "nutmeg",
+"f": []
+},
+{
+"n": "raisins, chocolate chips, or nuts (optional)",
+"q": null,
+"u": "",
+"g": 0,
+"k": "raisins",
+"f": [
+"fodmap"
+],
+"o": 1
 }
 ],
 "steps": [
 {
 "t": "Preheat",
-"x": "Preheat the oven to 350\u00b0F and line or grease a 12-cup muffin tin.",
-"s": 0
-},
-{
-"t": "Mix the dry ingredients",
-"x": "Whisk together {0}, {9}, {10}, {7} and {8}.",
+"x": "Preheat the oven to 350\u00b0F and grease a muffin pan.",
 "s": 0
 },
 {
 "t": "Mix the wet ingredients",
-"x": "In a large bowl, whisk {6}, {1}, {2}, {3}, {4} and {5} until smooth.",
+"x": "In a large bowl, mix {0} and {1}. Mix in {3} until well blended. Add {2}, {4}, {5} and {6} and beat until smooth.",
 "s": 0
 },
 {
-"t": "Combine",
-"x": "Fold the dry ingredients into the wet until just combined. Do not overmix.",
+"t": "Add the dry ingredients",
+"x": "Add {7}, {8}, {9}, {10} and {11} and mix until well blended. The batter will be thick. Stir in {12} if using.",
 "s": 0
 },
 {
 "t": "Bake",
-"x": "Divide the batter among the muffin cups and bake 15 to 20 minutes, until a toothpick comes out clean. Cool 5 minutes in the pan.",
+"x": "Fill the muffin cups about 2/3 full. Bake 15 to 20 minutes, until a toothpick inserted into the center of a muffin comes out clean.",
 "s": 1200
 }
 ],
-"notes": "Optional mix-ins, folded in before baking: pumpkin seeds, pecans or dark chocolate chips.",
+"notes": "You can also make this as a loaf of whole wheat pumpkin bread instead of muffins. Pour the batter into a greased loaf pan and bake 30 to 40 minutes, or until a toothpick inserted comes out clean. Both the muffins and the bread freeze well. The author has used cashew and almond milk. The author recommends using organic ingredients whenever possible.",
 "nut": {
-"kcal": 219.543,
-"prot": 5.146,
-"fat": 11.199,
-"sfa": 8.311,
-"mufa": 1.131,
-"pufa": 0.538,
+"kcal": 220.592,
+"prot": 5.153,
+"fat": 11.216,
+"sfa": 8.322,
+"mufa": 1.132,
+"pufa": 0.539,
 "n3": 0.032,
-"n6": 0.491,
+"n6": 0.492,
 "chol": 33.3,
-"carb": 26.332,
-"fib": 2.859,
-"sug": 9.765,
-"na": 150.631,
-"k": 182.994,
-"ca": 98.129,
-"fe": 1.276,
-"mg": 38.421,
-"p": 176.708,
-"zn": 0.953,
-"vA": 215.139,
-"vC": 0.867,
+"carb": 26.275,
+"fib": 2.924,
+"sug": 9.811,
+"na": 330.521,
+"k": 183.98,
+"ca": 55.348,
+"fe": 1.206,
+"mg": 38.404,
+"p": 117.636,
+"zn": 0.957,
+"vA": 215.157,
+"vC": 0.873,
 "vD": 0.297,
-"vE": 0.465,
-"vK": 3.824,
+"vE": 0.467,
+"vK": 3.858,
 "b1": 0.124,
-"b2": 0.303,
-"b3": 1.125,
+"b2": 0.304,
+"b3": 1.129,
 "b6": 0.117,
-"fol": 16.218,
+"fol": 16.256,
 "b12": 0.194
 },
 "photo": null,
+"url": "https://smallgesturesmatter.com/whole-wheat-pumpkin-muffins/",
 "cz": [
 "american"
 ]
