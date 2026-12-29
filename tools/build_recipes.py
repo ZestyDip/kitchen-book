@@ -360,8 +360,8 @@ add("turkey-zucchini-orzo","Turkey & Zucchini Orzo","entrees",2,20,25,"bowl",[
  I("medium zucchini, diced",1,"",200,"zucchini"),
  I("garlic cloves, minced",2,"",6,"garlic"),
  I("dried oregano",1,"tsp",1,"oregano"),
- I("dry orzo",0.66,"cup",113,"orzo"),
- I("low-sodium chicken broth",1.5,"cup",360,"chicken_broth"),
+ I("dry orzo",0.5,"cup",93,"orzo"),
+ I("low-sodium chicken broth",1.25,"cup",300,"chicken_broth"),
  I("baby spinach",2,"cup",60,"spinach"),
  I("lemon juice",1,"tbsp",15,"lemon_juice"),
  I("feta, crumbled",0.25,"cup",38,"feta")],[
@@ -732,8 +732,8 @@ add("sesame-ginger-stir-fry","Sesame Ginger Stir-Fry over Rice","entrees",2,15,3
 add("crispy-chickpea-carrot-bowl","Crispy Chickpea & Roasted Carrot Bowl with Tahini-Lemon Dressing","entrees",2,20,45,"bowl",[
  I("canned chickpeas, drained, rinsed and patted dry",1,"can (15 oz)",240,"chickpeas"),
  I("carrots, cut into coins or sticks",3,"",180,"carrot"),
- I("dry quinoa",0.75,"cup",128,"quinoa"),
- I("water, for the quinoa",1.5,"cup",355,"water"),
+ I("dry quinoa",0.5,"cup",85,"quinoa"),
+ I("water, for the quinoa",1,"cup",240,"water"),
  I("olive oil",3,"tbsp",40,"olive_oil"),
  I("paprika",1,"tsp",2.3,"paprika"),
  I("ground cumin",0.75,"tsp",1.6,"cumin"),
@@ -4578,7 +4578,7 @@ add("krumkake","Krumkake (Traditional Norwegian Waffle Cookies)","holidays",30,4
  notes="Equipment: krumkake iron and cone form.",yu="cookies",src="True North Kitchen",url="https://true-north-kitchen.com/krumkake/",med=False,default=4)
 
 add("ginger-soy-chicken-kale-rice","Ginger-Soy Chicken & Kale Rice Bowls","entrees",2,20,40,"bowl",[
- I("rice, uncooked",0.75,"cup",140,"rice_dry"),
+ I("rice, uncooked",0.5,"cup",93,"rice_dry"),
  I("boneless skinless chicken breast, thinly sliced",0.75,"lb",340,"chicken_breast"),
  I("fresh kale, stems removed, chopped",6,"oz",170,"kale"),
  I("avocado oil",2,"tsp",9,"avocado_oil"),
@@ -4590,7 +4590,7 @@ add("ginger-soy-chicken-kale-rice","Ginger-Soy Chicken & Kale Rice Bowls","entre
  I("water, for the sauce",0.25,"cup",60,"water"),
  I("toasted sesame oil",2,"tsp",9,"sesame_oil"),
  I("sesame seeds",2,"tsp",6,"sesame_seeds")],[
- ("Cook the rice","Cook {0} with 1½ cups water according to the package, about 20 minutes.",1200),
+ ("Cook the rice","Cook {0} with 1 cup water according to the package, about 20 minutes.",1200),
  ("Make the sauce","Whisk {6}, {7}, {8}, {9}, {5} and half the {10} in a small bowl.",0),
  ("Cook the chicken","Heat {3} in a large skillet over medium heat. Cook {1} with {4} for 5 to 6 minutes, until no longer pink.",360),
  ("Add the kale","Add {2} and 2 tablespoons water. Cover and cook for 3 minutes, until the kale is bright and tender.",180),
@@ -4788,8 +4788,8 @@ add("tuscan-white-bean-kale-orzo","Tuscan White Bean & Kale Orzo","entrees",2,15
  I("fresh sage, chopped",1,"tbsp",3,"sage"),
  I("kale, stems removed, chopped",6,"oz",170,"kale"),
  I("canned cannellini beans, drained and rinsed",15,"oz",250,"white_beans"),
- I("low-sodium chicken broth",3,"cup",720,"chicken_broth"),
- I("orzo",0.75,"cup",140,"orzo"),
+ I("low-sodium chicken broth",2.25,"cup",540,"chicken_broth"),
+ I("orzo",0.5,"cup",93,"orzo"),
  I("black pepper",0.5,"tsp",1,"black_pepper"),
  I("salt",0.25,"tsp",1.5,"salt"),
  I("grated Parmesan",0.5,"cup",50,"parmesan")],[
@@ -4854,8 +4854,8 @@ add("italian-sausage-chicken-kale-orzo","Italian Sausage-Style Chicken & Kale Or
  I("black pepper",0.5,"tsp",1,"black_pepper"),
  I("salt",0.5,"tsp",3,"salt"),
  I("kale, stems removed, chopped",6,"oz",170,"kale"),
- I("orzo",0.75,"cup",140,"orzo"),
- I("low-sodium chicken broth",2.5,"cup",600,"chicken_broth"),
+ I("orzo",0.5,"cup",93,"orzo"),
+ I("low-sodium chicken broth",1.75,"cup",420,"chicken_broth"),
  I("grated Parmesan, optional",2,"tbsp",10,"parmesan",opt=True)],[
  ("Brown the chicken","Heat {1} in a large, deep skillet over medium-high heat. Add {0}, {3}, {6} and {7}. Cook, breaking it up, for 6 to 7 minutes, until browned and cooked through to 165°F.",420),
  ("Add the aromatics","Stir in {2}, {4} and {5} and cook for 1 minute.",60),
@@ -4873,8 +4873,8 @@ add("herb-crusted-baked-salmon-spinach-rice","Herb-Crusted Baked Salmon with Gar
  I("fresh parsley, chopped, divided",3,"tbsp",12,"parsley"),
  I("fresh basil, chopped",2,"tbsp",5,"basil"),
  I("dried oregano",0.5,"tsp",0.5,"oregano"),
- I("rice, uncooked",0.75,"cup",140,"rice_dry"),
- I("water",1.5,"cup",360,"water"),
+ I("rice, uncooked",0.5,"cup",93,"rice_dry"),
+ I("water",1,"cup",240,"water"),
  I("butter (for the rice)",1,"tbsp",14,"butter"),
  I("olive oil",1,"tbsp",14,"olive_oil"),
  I("garlic cloves, minced (spinach)",2,"",6,"garlic"),
@@ -4898,8 +4898,8 @@ add("korean-mushroom-bulgogi-rice-bowls","Korean-Style Mushroom Bulgogi Rice Bow
  I("fresh ginger, grated",1,"tbsp",6,"ginger_fresh"),
  I("pear, peeled and grated",0.25,"cup",60,"pear"),
  I("black pepper",0.25,"tsp",0.5,"black_pepper"),
- I("rice, uncooked",0.75,"cup",140,"rice_dry"),
- I("water",1.5,"cup",360,"water"),
+ I("rice, uncooked",0.5,"cup",93,"rice_dry"),
+ I("water",1,"cup",240,"water"),
  I("bok choy, stems sliced ½ inch thick, leaves cut into wide strips",10,"oz",283,"bok_choy"),
  I("avocado oil",2,"tsp",9,"avocado_oil"),
  I("garlic clove, minced (bok choy)",1,"",3,"garlic"),
