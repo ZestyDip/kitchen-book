@@ -65051,5 +65051,445 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "stuffed-red-peppers-chickpeas-spinach-feta",
+"title": "Greek-Style Stuffed Red Peppers with Chickpeas, Spinach and Feta",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 45,
+"icon": "bake",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "large red bell peppers, halved lengthwise and seeded",
+"q": 2,
+"u": "",
+"g": 400,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "basmati rice",
+"q": 0.5,
+"u": "cup",
+"g": 95,
+"k": "basmati",
+"f": [
+"grain"
+]
+},
+{
+"n": "olive oil, for the peppers",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil, for the filling",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "smoked paprika",
+"q": 1,
+"u": "tsp",
+"g": 2.3,
+"k": "smoked_paprika",
+"f": []
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "oregano",
+"f": []
+},
+{
+"n": "ground cinnamon",
+"q": 0.25,
+"u": "tsp",
+"g": 0.7,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "fresh spinach",
+"q": 4,
+"u": "cup",
+"g": 120,
+"k": "spinach",
+"f": []
+},
+{
+"n": "chopped fresh dill or parsley",
+"q": 0.25,
+"u": "cup",
+"g": 8,
+"k": "dill",
+"f": []
+},
+{
+"n": "feta, crumbled",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "feta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "chopped nuts",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "mixed_nuts",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Roast the peppers",
+"x": "Preheat the oven to 425\u00b0F. Rub {0} with {2} and roast cut side down for 20 minutes, until soft and browned at the edges.",
+"s": 1200
+},
+{
+"t": "Cook the rice",
+"x": "While the peppers roast, cook {1} according to the package.",
+"s": 0
+},
+{
+"t": "Cook the chickpeas",
+"x": "Heat {3} in a skillet over medium heat. Cook {5} for 5 minutes, until lightly golden.",
+"s": 300
+},
+{
+"t": "Season the filling",
+"x": "Stir in {4}, {6}, {7}, {8}, {9}, {10} and {11} for 1 minute. Add {12} and cook until wilted.",
+"s": 60
+},
+{
+"t": "Mix",
+"x": "Take the skillet off the heat and stir in the rice, {13} and most of the {14}. Lightly mash some of the chickpeas so the filling holds together.",
+"s": 0
+},
+{
+"t": "Fill and bake",
+"x": "Flip the peppers over, fill them, and top with the rest of the feta and {15}. Bake 10 minutes.",
+"s": 600
+}
+],
+"notes": "Two pepper halves per serving. Reheats well.",
+"nut": {
+"kcal": 807.023,
+"prot": 28.204,
+"fat": 39.271,
+"sfa": 11.548,
+"mufa": 19.015,
+"pufa": 5.83,
+"n3": 0.474,
+"n6": 5.274,
+"chol": 50.285,
+"carb": 89.276,
+"fib": 18.628,
+"sug": 12.015,
+"na": 1577.906,
+"k": 1291.09,
+"ca": 508.603,
+"fe": 8.721,
+"mg": 192.452,
+"p": 564.634,
+"zn": 4.813,
+"vA": 712.207,
+"vC": 278.296,
+"vD": 0.226,
+"vE": 11.774,
+"vK": 317.676,
+"b1": 0.607,
+"b2": 1.055,
+"b3": 6.103,
+"b6": 1.876,
+"fol": 421.602,
+"b12": 0.955
+},
+"photo": null,
+"cz": [
+"greek"
+]
+},
+{
+"id": "creamy-red-pepper-orzo-chickpeas-feta",
+"title": "Creamy Roasted Red Pepper Orzo with Crispy Chickpeas and Feta",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 40,
+"icon": "bowl",
+"src": "Claude",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "large red bell peppers, cut into thick strips",
+"q": 3,
+"u": "",
+"g": 600,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "garlic cloves, unpeeled",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "canned chickpeas, drained, rinsed and patted dry",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "olive oil, divided",
+"q": 3,
+"u": "tbsp",
+"g": 40.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "smoked paprika, divided",
+"q": 1.5,
+"u": "tsp",
+"g": 3.5,
+"k": "smoked_paprika",
+"f": []
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "oregano",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "orzo",
+"q": 1,
+"u": "cup",
+"g": 170,
+"k": "orzo",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "nuts (almonds or cashews)",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "almonds",
+"f": [
+"nut"
+]
+},
+{
+"n": "feta, crumbled, divided",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "feta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "fresh spinach",
+"q": 3,
+"u": "cup",
+"g": 90,
+"k": "spinach",
+"f": []
+},
+{
+"n": "chopped fresh basil",
+"q": 0.25,
+"u": "cup",
+"g": 10,
+"k": "basil",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Season the peppers",
+"x": "Preheat the oven to 425\u00b0F. On one side of a sheet pan, toss {0} and {1} with a third of the {3} and the {7}.",
+"s": 0
+},
+{
+"t": "Roast with the chickpeas",
+"x": "On the other side, toss {2} with another third of the oil, {5}, {6} and two thirds of the {4}. Roast 25 minutes, until the peppers are soft and charred at the edges and the chickpeas are crisp.",
+"s": 1500
+},
+{
+"t": "Cook the orzo",
+"x": "Meanwhile, cook {9} according to the package. Save 1 cup of the pasta water, then drain.",
+"s": 0
+},
+{
+"t": "Blend the sauce",
+"x": "Squeeze the garlic out of its skins. Blend it with the peppers, {10}, half of the {11}, {8}, the rest of the oil and paprika, and 1/2 cup of the pasta water until smooth.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Return the orzo to the pot with the sauce and {12}. Stir over low heat until the spinach wilts, adding more pasta water if it is thick.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with the chickpeas, the rest of the feta and {13}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 1036.475,
+"prot": 36.537,
+"fat": 47.282,
+"sfa": 12.664,
+"mufa": 23.968,
+"pufa": 7.035,
+"n3": 0.556,
+"n6": 6.402,
+"chol": 50.285,
+"carb": 120.128,
+"fib": 22.52,
+"sug": 18.462,
+"na": 1571.049,
+"k": 1550.784,
+"ca": 503.768,
+"fe": 9.54,
+"mg": 227.635,
+"p": 691.13,
+"zn": 5.68,
+"vA": 811.342,
+"vC": 399.588,
+"vD": 0.226,
+"vE": 14.274,
+"vK": 275.336,
+"b1": 1.127,
+"b2": 1.432,
+"b3": 11.157,
+"b6": 2.191,
+"fol": 527.9,
+"b12": 0.955
+},
+"photo": null,
+"cz": [
+"greek"
+]
 }
 ]
