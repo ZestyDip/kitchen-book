@@ -66843,5 +66843,440 @@
 "cz": [
 "caribbean"
 ]
+},
+{
+"id": "italian-lentil-soup",
+"title": "Italian Lentil Soup (Zuppa di Lenticchie)",
+"cat": "entrees",
+"serves": 4,
+"yu": "servings",
+"active": 20,
+"total": 40,
+"icon": "pot",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "olive oil",
+"q": 3,
+"u": "tbsp",
+"g": 40.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "small yellow onion, finely diced (about 1 1/2 cups)",
+"q": 1,
+"u": "",
+"g": 180,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "medium carrot, finely diced (about 1/2 cup)",
+"q": 1,
+"u": "",
+"g": 90,
+"k": "carrot",
+"f": []
+},
+{
+"n": "large celery stalks, finely diced (or 1/4 tsp fennel seeds)",
+"q": 2,
+"u": "",
+"g": 70,
+"k": "celery",
+"f": []
+},
+{
+"n": "medium garlic cloves, pressed or finely minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sea salt (1/2 to 3/4 tsp)",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "red pepper flakes",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "dry green or brown lentils (not red)",
+"q": 1,
+"u": "cup",
+"g": 192,
+"k": "lentils",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "water (4 to 5 cups)",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "olive oil, for drizzling (optional)",
+"q": null,
+"u": "",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+],
+"o": 1
+},
+{
+"n": "fresh parsley, for serving (optional)",
+"q": null,
+"u": "",
+"g": 8,
+"k": "parsley",
+"f": [],
+"o": 1
+},
+{
+"n": "vegan Parmesan, for serving (optional)",
+"q": null,
+"u": "",
+"g": 20,
+"k": "vegan_parmesan",
+"f": [
+"nut"
+],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Cook the onion",
+"x": "Heat {0} in a large pot or Dutch oven over medium-low heat. Cook {1} 3 to 5 minutes, until translucent.",
+"s": 240
+},
+{
+"t": "Cook the vegetables",
+"x": "Add {2}, {3}, {4}, {5}, {6} and {7}. Cook until most of the oil is absorbed and the vegetables just start to brown, about 10 minutes in total.",
+"s": 420
+},
+{
+"t": "Simmer the lentils",
+"x": "Stir in {8} to coat, then add {9} and bring to a boil. Lower to a simmer, cover, and cook 15 to 20 minutes, stirring now and then, until the lentils are tender and the soup has thickened. Add water as needed to keep the lentils covered.",
+"s": 1080
+},
+{
+"t": "Serve",
+"x": "Serve warm with {10}, {11} and {12}.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: with vegan garlic bread or rolls as a main, or alongside Italian herb tofu wraps or pesto baked chicken thighs. The site's 4 servings are side portions. Vegetable or bone broth can replace the water; leave out or cut back the salt if you use it. Instant Pot: saute the vegetables as above, add everything else, seal, and pressure cook on high 5 to 6 minutes for brown lentils or 7 to 8 minutes for green, then let the pressure release naturally. Keeps 3 to 4 days in the fridge or 1 month in the freezer.",
+"nut": {
+"kcal": 293.281,
+"prot": 12.847,
+"fat": 10.82,
+"sfa": 1.511,
+"mufa": 7.499,
+"pufa": 1.386,
+"n3": 0.131,
+"n6": 1.256,
+"chol": 0.0,
+"carb": 38.436,
+"fib": 6.936,
+"sug": 4.177,
+"na": 325.661,
+"k": 524.278,
+"ca": 48.007,
+"fe": 3.444,
+"mg": 32.827,
+"p": 165.122,
+"zn": 1.777,
+"vA": 195.06,
+"vC": 8.376,
+"vD": 0.0,
+"vE": 1.935,
+"vK": 17.098,
+"b1": 0.466,
+"b2": 0.143,
+"b3": 1.611,
+"b6": 0.397,
+"fol": 249.275,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/italian-lentil-soup-zuppa-di-lenticchie/",
+"cz": [
+"italian"
+]
+},
+{
+"id": "creamy-vegan-white-bean-chili",
+"title": "Creamy Vegan White Bean Chili",
+"cat": "entrees",
+"serves": 6,
+"yu": "servings",
+"active": 10,
+"total": 30,
+"icon": "pot",
+"src": "Minimalist Baker",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "water, for the cashew milk",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "raw cashews",
+"q": 0.667,
+"u": "cup",
+"g": 80,
+"k": "cashews",
+"f": [
+"nut"
+]
+},
+{
+"n": "olive or avocado oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "white or yellow onion, diced (about 1 medium)",
+"q": 1,
+"u": "cup",
+"g": 160,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic cloves, minced",
+"q": 4,
+"u": "",
+"g": 12,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground cumin",
+"q": 1,
+"u": "tsp",
+"g": 2.1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "sea salt (3/4 to 1 tsp)",
+"q": 0.75,
+"u": "tsp",
+"g": 4.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "cayenne, plus more to taste",
+"q": 1,
+"u": "pinch",
+"g": 0.2,
+"k": "cayenne",
+"f": []
+},
+{
+"n": "diced green chiles",
+"q": 2,
+"u": "can (4 oz)",
+"g": 226,
+"k": "green_chiles",
+"f": []
+},
+{
+"n": "canned white beans, such as cannellini, drained and rinsed",
+"q": 3,
+"u": "can (15 oz)",
+"g": 750,
+"k": "white_beans",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "frozen corn",
+"q": 1,
+"u": "cup",
+"g": 140,
+"k": "corn_frozen",
+"f": []
+},
+{
+"n": "baby spinach, baby kale or chopped kale",
+"q": 2,
+"u": "cup",
+"g": 60,
+"k": "spinach",
+"f": []
+},
+{
+"n": "cilantro, for serving (optional)",
+"q": null,
+"u": "",
+"g": 8,
+"k": "cilantro",
+"f": [],
+"o": 1
+},
+{
+"n": "green onion, for serving (optional)",
+"q": null,
+"u": "",
+"g": 15,
+"k": "scallion",
+"f": [
+"fodmap"
+],
+"o": 1
+},
+{
+"n": "hot sauce, for serving (optional)",
+"q": null,
+"u": "",
+"g": 5,
+"k": "hot_sauce",
+"f": [],
+"o": 1
+}
+],
+"steps": [
+{
+"t": "Make the cashew milk",
+"x": "Blend {0} and {1} 1 to 2 minutes, until smooth and creamy.",
+"s": 90
+},
+{
+"t": "Cook the onion",
+"x": "Heat {2} in a large pot over medium heat. Cook {3} and {4} about 5 minutes, until soft.",
+"s": 300
+},
+{
+"t": "Toast the spices",
+"x": "Stir in {5}, {6}, {7} and {8} and cook 1 minute.",
+"s": 60
+},
+{
+"t": "Add the beans",
+"x": "Stir in {9}, {10} and {11}.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Pour in the cashew milk and bring to a light boil. Simmer on low about 10 minutes, until thickened. Add water if it gets too thick.",
+"s": 600
+},
+{
+"t": "Finish",
+"x": "Taste and adjust the salt and cayenne. Take the pot off the heat and stir in {12} until wilted.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with {13}, {14} and {15}.",
+"s": 0
+}
+],
+"notes": "Serving suggestions from the original: cornbread, cilantro, green onion and hot sauce. If your blender isn't very strong, soak the cashews in hot water for 20 minutes first. For a cashew-free version, the author suggests canned coconut milk with water, but hasn't tested it. Keeps 3 to 4 days in the fridge or 1 month in the freezer. Add water when reheating to thin it.",
+"nut": {
+"kcal": 302.031,
+"prot": 13.309,
+"fat": 11.167,
+"sfa": 1.814,
+"mufa": 6.601,
+"pufa": 1.851,
+"n3": 0.126,
+"n6": 1.722,
+"chol": 0.0,
+"carb": 40.566,
+"fib": 8.329,
+"sug": 4.042,
+"na": 764.566,
+"k": 863.325,
+"ca": 133.999,
+"fe": 5.827,
+"mg": 141.872,
+"p": 260.796,
+"zn": 2.335,
+"vA": 52.434,
+"vC": 19.136,
+"vD": 0.0,
+"vE": 1.912,
+"vK": 61.2,
+"b1": 0.22,
+"b2": 0.114,
+"b3": 1.04,
+"b6": 0.329,
+"fol": 157.701,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://minimalistbaker.com/creamy-vegan-white-bean-chili/",
+"cz": [
+"southwestern"
+]
 }
 ]

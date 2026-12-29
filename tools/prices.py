@@ -313,6 +313,7 @@ PRICES = {
  "plantain":("plantain","Produce","each",270,0.68),
  "tamari":("tamari or soy sauce","Oils, vinegar & sauces","10 fl oz",340,3.98),
  "jerk_seasoning":("jerk seasoning","Spices","3 oz",85,2.98),
+ "green_chiles":("diced green chiles","Canned & jarred","4 oz can",113,0.98),
  "sweet_chili_sauce":("sweet chili sauce","Oils, vinegar & sauces","12 oz",340,2.48),
  "cabbage_green":("green cabbage","Produce","head (about 2 lb)",900,2.48),
  "lettuce":       ("Boston or romaine lettuce","Produce","1 head",200,2.48),
