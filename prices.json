@@ -769,6 +769,13 @@
 "g": 237,
 "usd": 5.98
 },
+"coconut_dried": {
+"n": "unsweetened shredded coconut",
+"a": "Baking",
+"p": "7 oz",
+"g": 198,
+"usd": 2.98
+},
 "coconut_milk": {
 "n": "coconut milk, full fat",
 "a": "Canned & jarred",
@@ -1815,6 +1822,13 @@
 "g": 227,
 "usd": 2.48
 },
+"napa_cabbage": {
+"n": "napa cabbage",
+"a": "Produce",
+"p": "1 head",
+"g": 900,
+"usd": 3.48
+},
 "nduja": {
 "n": "'nduja (spreadable spicy salami)",
 "a": "Meat & seafood",
@@ -2111,6 +2125,13 @@
 "g": 57,
 "usd": 5.48
 },
+"pineapple": {
+"n": "pineapple",
+"a": "Produce",
+"p": "each",
+"g": 450,
+"usd": 2.48
+},
 "pineapple_canned": {
 "n": "canned pineapple slices in juice",
 "a": "Canned & jarred",
@@ -2153,6 +2174,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 2.98
+},
+"plant_ground": {
+"n": "plant-based ground",
+"a": "Meat & seafood",
+"p": "12 oz",
+"g": 340,
+"usd": 6.97
 },
 "plant_milk": {
 "n": "unsweetened plant milk (any kind)",
@@ -2837,6 +2865,13 @@
 "g": 454,
 "usd": 1.08
 },
+"swiss_chard": {
+"n": "Swiss chard",
+"a": "Produce",
+"p": "1 bunch",
+"g": 300,
+"usd": 2.98
+},
 "taco_seasoning": {
 "n": "taco seasoning",
 "a": "Spices",
@@ -3057,6 +3092,13 @@
 "p": "48 fl oz",
 "g": 1330,
 "usd": 3.98
+},
+"vegan_mayo": {
+"n": "vegan mayonnaise",
+"a": "Oils, vinegar & sauces",
+"p": "12 fl oz",
+"g": 330,
+"usd": 4.48
 },
 "vegan_parmesan": {
 "n": "vegan Parmesan",

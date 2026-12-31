@@ -67409,5 +67409,961 @@
 "cz": [
 "southwestern"
 ]
+},
+{
+"id": "mealime-tofu-pineapple-bok-choy-coconut-rice",
+"title": "Asian Tofu Stir-Fry with Pineapple, Bok Choy and Coconut Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 35,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "jasmine rice, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, for the rice",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "tamari or soy sauce",
+"q": 2,
+"u": "tbsp",
+"g": 36,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "rice vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "cornstarch, for the sauce",
+"q": 1,
+"u": "tbsp",
+"g": 8,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "chili-garlic sauce",
+"q": 2,
+"u": "tsp",
+"g": 12,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "brown sugar",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "onion powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.2,
+"k": "onion_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cornstarch, for the tofu",
+"q": 1,
+"u": "tbsp",
+"g": 8,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "salt, for the tofu",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "toasted sesame oil, for the tofu",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "baby bok choy (or 1 medium regular bok choy)",
+"q": 4,
+"u": "",
+"g": 350,
+"k": "bok_choy",
+"f": []
+},
+{
+"n": "small pineapple",
+"q": 0.5,
+"u": "",
+"g": 225,
+"k": "pineapple",
+"f": []
+},
+{
+"n": "toasted sesame oil, for the vegetables",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "unsweetened shredded coconut",
+"q": 0.125,
+"u": "cup",
+"g": 10,
+"k": "coconut_dried",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Start the rice",
+"x": "Rinse {1} and drain. Put it in a small saucepan with {2} and {3} and bring to a boil over high heat. Stir, cover, and cook on low 15 to 18 minutes, until the liquid is absorbed. Let it stand off the heat, covered, for 5 minutes.",
+"s": 1020
+},
+{
+"t": "Mix the sauce",
+"x": "Whisk {4}, {5}, {6}, {7}, {8} and {9}. Set aside.",
+"s": 0
+},
+{
+"t": "Coat the tofu",
+"x": "Heat a nonstick skillet over medium-high. Dice the tofu and toss it gently with {10}, {11} and {12}.",
+"s": 0
+},
+{
+"t": "Crisp the tofu",
+"x": "Add {13} to the hot skillet and cook the tofu 6 to 8 minutes, turning it now and then, until golden and crisp. Move it to a plate.",
+"s": 420
+},
+{
+"t": "Prep the vegetables",
+"x": "While the tofu cooks, trim {14} and cut it crosswise into 1-inch strips. Peel, core and dice {15}.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Put the skillet back on medium-high with {16}. Stir-fry the bok choy and pineapple 2 to 3 minutes, until they start to soften.",
+"s": 150
+},
+{
+"t": "Add the sauce",
+"x": "Return the tofu to the skillet, pour in the sauce, and stir-fry 2 to 3 minutes, until it thickens slightly.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Fluff the rice and stir in {17}. Serve the stir-fry with the rice.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 693.321,
+"prot": 38.36,
+"fat": 30.173,
+"sfa": 6.766,
+"mufa": 7.991,
+"pufa": 13.322,
+"n3": 1.11,
+"n6": 12.167,
+"chol": 0.0,
+"carb": 75.734,
+"fib": 9.085,
+"sug": 19.695,
+"na": 1732.025,
+"k": 1118.707,
+"ca": 1386.771,
+"fe": 9.131,
+"mg": 171.691,
+"p": 489.866,
+"zn": 3.911,
+"vA": 396.692,
+"vC": 133.755,
+"vD": 0.0,
+"vE": 0.463,
+"vK": 86.825,
+"b1": 0.72,
+"b2": 0.384,
+"b3": 4.819,
+"b6": 0.747,
+"fol": 297.832,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-tofu-stir-fry-pineapple-bok-choy-coconut-rice-gf/29290",
+"cz": [
+"chinese"
+]
+},
+{
+"id": "mealime-veggie-ground-noodle-soup",
+"title": "Asian Veggie Ground Noodle Soup with Swiss Chard, Mushrooms and Lime",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "pot",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cremini mushrooms",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "mushroom_white",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "Swiss chard",
+"q": 0.5,
+"u": "bunch",
+"g": 150,
+"k": "swiss_chard",
+"f": []
+},
+{
+"n": "neutral vegetable oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "veg_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "plant-based veggie ground",
+"q": 8,
+"u": "oz",
+"g": 227,
+"k": "plant_ground",
+"f": [
+"legume"
+]
+},
+{
+"n": "crushed red pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "vegetable or chicken broth",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "water",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "tamari or soy sauce",
+"q": 3,
+"u": "tbsp",
+"g": 54,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "flat rice noodles (pad Thai)",
+"q": 3,
+"u": "oz",
+"g": 85,
+"k": "rice_noodles",
+"f": [
+"grain"
+]
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "lime, juiced",
+"q": 0.5,
+"u": "",
+"g": 15,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the vegetables",
+"x": "Peel and mince {0} and {1}, and thinly slice {2}. Pull the stems from {3}, slice the stems thin and cut the leaves into bite-size pieces, keeping stems and leaves separate.",
+"s": 0
+},
+{
+"t": "Brown the veggie ground",
+"x": "Heat {4} in a medium saucepan over medium heat. Add the ginger, garlic, mushrooms, chard stems, {5}, {6}, {7} and {8}. Cook about 5 minutes, breaking it up, until browned and crumbly.",
+"s": 300
+},
+{
+"t": "Boil the broth",
+"x": "Add {9}, {10} and {11}. Cover and bring to a boil over high heat.",
+"s": 0
+},
+{
+"t": "Cook the noodles",
+"x": "Stir in {12} and simmer uncovered over medium heat 6 to 8 minutes, stirring now and then, until almost soft.",
+"s": 420
+},
+{
+"t": "Chop the herbs",
+"x": "While the noodles cook, chop the leaves of {13} and thinly slice {14}. Keep half of each for the top.",
+"s": 0
+},
+{
+"t": "Wilt the greens",
+"x": "Add the chard leaves and the other half of the cilantro and green onions a handful at a time. Cook 1 to 2 minutes more, until the noodles and leaves are tender.",
+"s": 90
+},
+{
+"t": "Finish",
+"x": "Take the pan off the heat and stir in the juice of {15}. Top with the rest of the cilantro and green onions.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 546.499,
+"prot": 29.81,
+"fat": 22.989,
+"sfa": 6.436,
+"mufa": 10.324,
+"pufa": 4.667,
+"n3": 0.886,
+"n6": 3.753,
+"chol": 0.0,
+"carb": 57.464,
+"fib": 7.682,
+"sug": 6.474,
+"na": 3054.023,
+"k": 1519.553,
+"ca": 201.132,
+"fe": 7.72,
+"mg": 136.793,
+"p": 480.677,
+"zn": 6.001,
+"vA": 350.066,
+"vC": 34.845,
+"vD": 0.227,
+"vE": 3.159,
+"vK": 700.417,
+"b1": 1.326,
+"b2": 0.975,
+"b3": 13.359,
+"b6": 0.71,
+"fol": 127.71,
+"b12": 2.883
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-veggie-ground-noodle-soup-swiss-chard-mushrooms-lime-gf/28681",
+"cz": [
+"vietnamese"
+]
+},
+{
+"id": "mealime-pork-napa-soup",
+"title": "Asian-Style Pork Soup with Napa Cabbage, Potatoes, Carrots and Mushrooms",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "pot",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "medium yellow potato",
+"q": 1,
+"u": "",
+"g": 170,
+"k": "potato",
+"f": []
+},
+{
+"n": "medium carrot",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+},
+{
+"n": "cremini mushrooms",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "mushroom_white",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "medium yellow onion",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra virgin olive oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "lean ground pork",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "ground coriander",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "coriander",
+"f": []
+},
+{
+"n": "medium head napa cabbage",
+"q": 0.5,
+"u": "",
+"g": 450,
+"k": "napa_cabbage",
+"f": []
+},
+{
+"n": "chicken or vegetable broth",
+"q": 4,
+"u": "cup",
+"g": 960,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "tamari or soy sauce",
+"q": 2,
+"u": "tbsp",
+"g": 36,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "chili-garlic sauce",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "chili_garlic",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Prep the vegetables",
+"x": "Dice {0}. Peel {1} and dice it small. Thinly slice {2}. Dice {3} small and mince {4}.",
+"s": 0
+},
+{
+"t": "Brown the pork",
+"x": "Heat {5} in a medium saucepan over medium-high heat. Add {6}, {7}, {8} and {9} and cook 4 to 5 minutes, breaking it up, until browned and crumbly.",
+"s": 270
+},
+{
+"t": "Soften the vegetables",
+"x": "Add the chopped vegetables and cook 3 to 4 minutes, stirring now and then.",
+"s": 210
+},
+{
+"t": "Cut the cabbage",
+"x": "While they cook, trim the root end off {10}, halve it lengthwise and slice it crosswise into 1-inch strips.",
+"s": 0
+},
+{
+"t": "Simmer",
+"x": "Add the cabbage, {11}, {12} and {13}. Bring to a boil over high heat, then simmer on low 12 to 15 minutes, stirring now and then, until the vegetables are tender.",
+"s": 810
+},
+{
+"t": "Serve",
+"x": "Divide between bowls.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 690.312,
+"prot": 44.209,
+"fat": 42.625,
+"sfa": 14.55,
+"mufa": 19.764,
+"pufa": 4.36,
+"n3": 0.253,
+"n6": 3.885,
+"chol": 127.2,
+"carb": 36.736,
+"fib": 7.485,
+"sug": 10.541,
+"na": 2576.102,
+"k": 2362.76,
+"ca": 258.595,
+"fe": 4.633,
+"mg": 117.467,
+"p": 702.072,
+"zn": 5.594,
+"vA": 295.642,
+"vC": 86.46,
+"vD": 1.077,
+"vE": 1.505,
+"vK": 105.912,
+"b1": 1.593,
+"b2": 1.204,
+"b3": 17.163,
+"b6": 1.689,
+"fol": 244.443,
+"b12": 1.135
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-style-pork-soup-napa-cabbage-potatoes-carrots-mushrooms-gf/28408",
+"cz": [
+"chinese"
+]
+},
+{
+"id": "mealime-spicy-tofu-skewers",
+"title": "Grilled Spicy Asian Tofu Skewers with Pineapple Salsa and Cabbage Slaw",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 35,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "small pineapple",
+"q": 0.5,
+"u": "",
+"g": 225,
+"k": "pineapple",
+"f": []
+},
+{
+"n": "extra virgin olive oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, for the pineapple",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "vegan mayonnaise",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "vegan_mayo",
+"f": []
+},
+{
+"n": "chili-garlic sauce, for the tofu",
+"q": 1.5,
+"u": "tsp",
+"g": 9,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "salt, for the tofu",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "shallot, minced",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "lime, juiced",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "tamari or soy sauce",
+"q": 2,
+"u": "tbsp",
+"g": 36,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "brown sugar",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "chili-garlic sauce, for the dressing",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "medium head napa cabbage",
+"q": 0.5,
+"u": "",
+"g": 450,
+"k": "napa_cabbage",
+"f": []
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "roasted unsalted cashews",
+"q": 0.333,
+"u": "cup",
+"g": 45,
+"k": "cashews",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Wrap {0} in clean towels on a baking sheet and set a cutting board with something heavy on top. If you are using wooden skewers, soak 4 to 6 of them in water.",
+"s": 0
+},
+{
+"t": "Prep the pineapple",
+"x": "Peel and core {1} and cut it into long, thick planks. Coat with {2} and {3}.",
+"s": 0
+},
+{
+"t": "Grill the pineapple",
+"x": "Heat a grill pan or skillet over medium-high. Cook the pineapple about 8 minutes, turning it now and then, until tender and charred in spots. Move it to a plate.",
+"s": 480
+},
+{
+"t": "Coat the tofu",
+"x": "While the pineapple cooks, whisk {4}, {5} and {6} in a medium bowl. Cut the tofu into large cubes, toss it in the bowl, and thread it onto skewers, or leave it loose. Keep the bowl.",
+"s": 0
+},
+{
+"t": "Grill the tofu",
+"x": "Cook the tofu in the same pan over medium-high about 8 minutes, turning it now and then, until hot and charred in spots.",
+"s": 480
+},
+{
+"t": "Make the dressing",
+"x": "In the bowl you kept, whisk {7}, the juice of {8}, {9}, {10} and {11}.",
+"s": 0
+},
+{
+"t": "Make the salsa",
+"x": "Dice the grilled pineapple small and toss it with half of the dressing.",
+"s": 0
+},
+{
+"t": "Make the slaw",
+"x": "Trim {12}, slice it into thin shreds, and add it to the rest of the dressing. Chop the leaves of {13} and roughly chop {14}, then toss them in.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve the tofu with the slaw and the pineapple salsa.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 641.355,
+"prot": 39.443,
+"fat": 40.356,
+"sfa": 6.269,
+"mufa": 14.605,
+"pufa": 16.657,
+"n3": 1.82,
+"n6": 14.811,
+"chol": 0.0,
+"carb": 43.059,
+"fib": 9.806,
+"sug": 22.9,
+"na": 1765.733,
+"k": 1374.655,
+"ca": 1379.695,
+"fe": 7.971,
+"mg": 221.456,
+"p": 571.595,
+"zn": 4.884,
+"vA": 85.925,
+"vC": 123.727,
+"vD": 0.028,
+"vE": 1.946,
+"vK": 166.355,
+"b1": 0.577,
+"b2": 0.383,
+"b3": 3.252,
+"b6": 1.001,
+"fol": 268.76,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/grilled-spicy-asian-tofu-skewers-pineapple-salsa-cabbage-slaw-gf/27865",
+"cz": [
+"thai"
+]
 }
 ]
