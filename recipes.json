@@ -63856,7 +63856,7 @@
 "serves": 2,
 "yu": "servings",
 "active": 20,
-"total": 25,
+"total": 30,
 "icon": "skillet",
 "src": "Claude",
 "page": null,
@@ -63959,9 +63959,34 @@
 "g": 90,
 "k": "kale",
 "f": []
+},
+{
+"n": "rice, uncooked (or 2 cups mashed potatoes instead)",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
 }
 ],
 "steps": [
+{
+"t": "Start the rice first",
+"x": "In a small pot, boil {12}. Stir in {11}. Cover and simmer on low 15 to 18 minutes, until the water is absorbed. If you are making mashed potatoes instead, start them now.",
+"s": 1020
+},
 {
 "t": "Brown the sweet potato",
 "x": "Heat {2} in a large skillet over medium-high heat. Add {1} and cook 8 minutes, stirring now and then, until the edges brown.",
@@ -63984,41 +64009,41 @@
 },
 {
 "t": "Serve",
-"x": "Serve hot, over mashed potatoes or rice if you like.",
+"x": "Spoon the pork and sweet potato over the rice or mashed potatoes.",
 "s": 0
 }
 ],
-"notes": "Serving suggestion: over mashed potatoes or rice. Thaw frozen pork in the fridge first, or start it from frozen in the covered skillet and break it up as it softens. Ground pork is cooked to 160\u00b0F.",
+"notes": "Thaw frozen pork in the fridge first, or start it from frozen in the covered skillet and break it up as it softens. Ground pork is cooked to 160\u00b0F.",
 "nut": {
-"kcal": 520.226,
-"prot": 24.284,
-"fat": 31.907,
-"sfa": 10.07,
-"mufa": 15.919,
-"pufa": 3.288,
-"n3": 0.222,
-"n6": 2.921,
+"kcal": 689.951,
+"prot": 27.586,
+"fat": 32.214,
+"sfa": 10.154,
+"mufa": 16.016,
+"pufa": 3.372,
+"n3": 0.236,
+"n6": 2.991,
 "chol": 82.02,
-"carb": 35.399,
-"fib": 6.599,
-"sug": 7.261,
-"na": 791.119,
-"k": 1111.173,
-"ca": 149.036,
-"fe": 3.588,
-"mg": 84.934,
-"p": 329.888,
-"zn": 3.355,
+"carb": 72.599,
+"fib": 7.204,
+"sug": 7.316,
+"na": 793.444,
+"k": 1164.648,
+"ca": 162.056,
+"fe": 5.588,
+"mg": 96.559,
+"p": 383.363,
+"zn": 3.867,
 "vA": 1266.782,
 "vC": 59.783,
 "vD": 0.568,
-"vE": 2.657,
-"vK": 329.739,
-"b1": 1.013,
-"b2": 0.448,
-"b3": 6.494,
-"b6": 0.886,
-"fol": 86.876,
+"vE": 2.708,
+"vK": 329.786,
+"b1": 1.282,
+"b2": 0.471,
+"b3": 8.447,
+"b6": 0.96,
+"fol": 194.291,
 "b12": 0.583
 },
 "photo": null,

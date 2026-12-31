@@ -5524,7 +5524,7 @@ add("sheet-pan-gnocchi-roasted-vegetables","Sheet Pan Gnocchi with Roasted Veget
  notes="Serving suggestions from the original: a complete meal on its own; for a sweet finish, bake cinnamon baked apples in the oven once the gnocchi is done, or serve a fruit salad. The author's favorite is shelf-stable gnocchi (she uses Pranzo from Trader Joe's). Frozen potato or sweet potato gnocchi also work but come out chewier; frozen cauliflower gnocchi was more tender than frozen potato. Homemade gnocchi: boil about 2 minutes before roasting. Store-bought gnocchi does not need boiling. Ingredients can be prepped the night before, and the leftovers make good lunches. Store-bought roasted red peppers can replace the fresh red pepper; stir them in with the spinach. A yellow or white onion can replace the red. Add fresh basil after plating instead of roasting it. Italian seasoning can replace the individual herbs. Parmesan is optional; ricotta, burrata or goat cheese also work. Seasonal swaps: fennel, butternut squash and kale in fall; asparagus and radish in spring; zucchini and green beans in summer. Other flavor directions: Herbes de Provence, or Greek oregano with lemon zest and rosemary. Readers add more spinach, use kale or broccoli instead, or add shrimp near the end or chicken sausage. Some found 40 minutes too long and cut 7 to 10 minutes.",
  src="The Mediterranean Dish",url="https://www.themediterraneandish.com/sheet-pan-gnocchi-with-roasted-vegetables/")
 
-add("garlic-herb-pork-sweet-potato-skillet","Garlic Herb Pork and Sweet Potato Skillet","entrees",2,20,25,"skillet",[
+add("garlic-herb-pork-sweet-potato-skillet","Garlic Herb Pork and Sweet Potato Skillet","entrees",2,20,30,"skillet",[
  I("ground pork",8,"oz",227,"ground_pork"),
  I("medium sweet potato (about 10 oz), cut into 1/2-inch cubes",1,"",285,"sweet_potato"),
  I("olive oil",1,"tbsp",14,"olive_oil"),
@@ -5535,13 +5535,16 @@ add("garlic-herb-pork-sweet-potato-skillet","Garlic Herb Pork and Sweet Potato S
  I("salt",0.5,"tsp",3,"salt"),
  I("black pepper",0.25,"tsp",0.5,"black_pepper"),
  I("chicken broth",0.25,"cup",60,"chicken_broth"),
- I("chopped kale, stems removed",3,"cup",90,"kale")],[
+ I("chopped kale, stems removed",3,"cup",90,"kale"),
+ I("rice, uncooked (or 2 cups mashed potatoes instead)",0.5,"cup",93,"rice_dry"),
+ I("water for the rice",1,"cup",240,"water")],[
+ ("Start the rice first","In a small pot, boil {12}. Stir in {11}. Cover and simmer on low 15 to 18 minutes, until the water is absorbed. If you are making mashed potatoes instead, start them now.",1020),
  ("Brown the sweet potato","Heat {2} in a large skillet over medium-high heat. Add {1} and cook 8 minutes, stirring now and then, until the edges brown.",480),
  ("Cook the pork","Push the sweet potato aside and add {0}. Break it up and cook 5 to 6 minutes, until browned and cooked through to 160°F. Spoon off extra fat if there is a lot.",360),
  ("Add the seasonings","Stir in {3}, {4}, {5}, {6}, {7} and {8} and cook 1 minute.",60),
  ("Steam the kale","Add {9} and {10}, cover, and cook 4 to 5 minutes, until the sweet potato is tender and the kale has wilted.",300),
- ("Serve","Serve hot, over mashed potatoes or rice if you like.",0)],
- notes="Serving suggestion: over mashed potatoes or rice. Thaw frozen pork in the fridge first, or start it from frozen in the covered skillet and break it up as it softens. Ground pork is cooked to 160°F.")
+ ("Serve","Spoon the pork and sweet potato over the rice or mashed potatoes.",0)],
+ notes="Thaw frozen pork in the fridge first, or start it from frozen in the covered skillet and break it up as it softens. Ground pork is cooked to 160°F.")
 
 add("sheet-pan-paprika-chicken-vegetables","Sheet Pan Paprika Chicken and Vegetables","entrees",6,15,50,"bake",[
  I("chicken thighs, bone-in, skin-on",6,"",900,"chicken_thigh_bone",ng=680),
