@@ -69302,5 +69302,1041 @@
 "cz": [
 "chinese"
 ]
+},
+{
+"id": "mealime-chickpea-eggplant-basil",
+"title": "Asian Chickpea, Eggplant, Pepper, Mushroom and Basil Stir-Fry with Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "jasmine rice, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "eggplant",
+"q": 1,
+"u": "",
+"g": 450,
+"k": "eggplant",
+"f": []
+},
+{
+"n": "toasted sesame oil, for the eggplant",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "medium red onion",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "red bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "portobello mushroom caps",
+"q": 2,
+"u": "",
+"g": 170,
+"k": "mushroom_white",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "toasted sesame oil, for the vegetables",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "soy sauce",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "water, for the sauce",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "natural peanut butter",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "peanut_butter",
+"f": [
+"nut",
+"legume"
+]
+},
+{
+"n": "pure maple syrup",
+"q": 2,
+"u": "tsp",
+"g": 13,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "cornstarch",
+"q": 1.5,
+"u": "tsp",
+"g": 4,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "rice vinegar",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "toasted sesame oil, for the sauce",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "chili-garlic sauce",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "small package fresh basil",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "basil",
+"f": []
+},
+{
+"n": "sesame seeds",
+"q": 2,
+"u": "tsp",
+"g": 6,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+}
+],
+"steps": [
+{
+"t": "Start the rice",
+"x": "Rinse {0} and drain. Bring it to a boil with {1} in a small saucepan over high heat. Stir, cover, and cook on low 15 to 18 minutes, until the liquid is absorbed. Let it stand off the heat, covered, for 5 minutes.",
+"s": 1020
+},
+{
+"t": "Brown the eggplant",
+"x": "Quarter {2} lengthwise and slice it 1/4 inch thick. Heat {3} in a skillet over medium-high heat and cook the eggplant 8 to 10 minutes, stirring now and then, until golden brown. Move it to a plate.",
+"s": 540
+},
+{
+"t": "Cut the vegetables",
+"x": "While the eggplant cooks, dice {4} and slice {5} and {6} into thin strips.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Put the skillet back on medium-high with {7}. Cook the onion, pepper and mushrooms 5 to 6 minutes, until almost tender.",
+"s": 330
+},
+{
+"t": "Mix the sauce",
+"x": "Mince {9} and {10} and whisk them with {11}, {12}, {13}, {14}, {15}, {16}, {17}, {18} and {19}.",
+"s": 0
+},
+{
+"t": "Add the chickpeas",
+"x": "Add {8} to the skillet and cook 2 to 3 minutes, until the vegetables are tender and the chickpeas are hot.",
+"s": 150
+},
+{
+"t": "Finish",
+"x": "Slice the leaves of {20} into ribbons. Add the sauce, half of the basil and the eggplant to the skillet. Cook 1 to 2 minutes, stirring often, until the sauce thickens.",
+"s": 90
+},
+{
+"t": "Serve",
+"x": "Serve over the rice, topped with {21} and the rest of the basil.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 674.685,
+"prot": 22.165,
+"fat": 23.956,
+"sfa": 3.592,
+"mufa": 8.871,
+"pufa": 9.281,
+"n3": 0.186,
+"n6": 9.003,
+"chol": 0.0,
+"carb": 98.691,
+"fib": 20.436,
+"sug": 18.761,
+"na": 1696.4,
+"k": 1444.128,
+"ca": 161.533,
+"fe": 6.02,
+"mg": 150.023,
+"p": 422.12,
+"zn": 3.331,
+"vA": 111.668,
+"vC": 88.108,
+"vD": 0.17,
+"vE": 3.034,
+"vK": 38.342,
+"b1": 0.567,
+"b2": 0.685,
+"b3": 9.523,
+"b6": 1.419,
+"fol": 293.847,
+"b12": 0.034
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-chickpea-eggplant-pepper-mushroom-basil-stir-fry-rice/16166",
+"cz": [
+"thai"
+]
+},
+{
+"id": "mealime-pork-meatballs-salad",
+"title": "Grilled Asian Pork Meatballs with Cucumber, Tomato and Carrot Salad",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 25,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lime, zested and juiced",
+"q": 0.5,
+"u": "",
+"g": 15,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "lean ground pork",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "fish sauce, for the meatballs",
+"q": 2,
+"u": "tsp",
+"g": 12,
+"k": "fish_sauce",
+"f": [
+"fish"
+]
+},
+{
+"n": "crushed red pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.2,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "sesame seeds",
+"q": 4,
+"u": "tsp",
+"g": 12,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "toasted sesame oil, for the pan",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "toasted sesame oil, for the dressing",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "rice vinegar",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "fish sauce, for the dressing",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "fish_sauce",
+"f": [
+"fish"
+]
+},
+{
+"n": "brown sugar",
+"q": 0.5,
+"u": "tsp",
+"g": 2.3,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "black pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "salt",
+"q": 1,
+"u": "pinch",
+"g": 0.3,
+"k": "salt",
+"f": []
+},
+{
+"n": "English cucumber",
+"q": 0.5,
+"u": "",
+"g": 150,
+"k": "cucumber",
+"f": []
+},
+{
+"n": "tomato",
+"q": 1,
+"u": "",
+"g": 123,
+"k": "tomato",
+"f": []
+},
+{
+"n": "medium carrot",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Mix the pork",
+"x": "Put the zest and juice of {0} in a medium bowl. Mince {1}, {2} and {3}. Add the ginger, garlic and half of the green onions to the bowl with {4}, {5} and {6}, and mix well with your hands. Put the rest of the green onions in a second bowl for the salad.",
+"s": 0
+},
+{
+"t": "Shape the meatballs",
+"x": "Spread {7} on a plate. Using a scant 1/4 cup each, shape the pork into 8 short sausage shapes about 3 inches long, and roll them in the seeds.",
+"s": 0
+},
+{
+"t": "Grill the meatballs",
+"x": "Heat a grill pan or skillet over medium-high and coat it with {8}. Cook the meatballs 10 to 12 minutes, turning every 2 to 3 minutes, until browned and cooked through.",
+"s": 660
+},
+{
+"t": "Make the dressing",
+"x": "While they cook, whisk {9}, {10}, {11}, {12}, {13} and {14} into the second bowl.",
+"s": 0
+},
+{
+"t": "Make the salad",
+"x": "Peel and dice {15}, dice {16}, and peel and coarsely grate {17}. Stir them into the dressing.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve the meatballs with the salad.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 618.319,
+"prot": 32.135,
+"fat": 48.447,
+"sfa": 15.215,
+"mufa": 20.745,
+"pufa": 8.454,
+"n3": 0.182,
+"n6": 8.049,
+"chol": 122.4,
+"carb": 14.152,
+"fib": 3.375,
+"sug": 6.43,
+"na": 890.979,
+"k": 991.952,
+"ca": 135.022,
+"fe": 3.313,
+"mg": 81.281,
+"p": 400.466,
+"zn": 4.698,
+"vA": 299.92,
+"vC": 20.241,
+"vD": 0.85,
+"vE": 1.204,
+"vK": 64.174,
+"b1": 1.376,
+"b2": 0.506,
+"b3": 8.747,
+"b6": 0.781,
+"fol": 48.654,
+"b12": 1.075
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/grilled-asian-pork-meatballs-cucumber-tomato-carrot-salad/15749",
+"cz": [
+"vietnamese"
+]
+},
+{
+"id": "mealime-tofu-peanut-lettuce-wraps",
+"title": "Asian Tofu-Peanut Lettuce Wraps with Carrot, Cucumber, Cilantro and Mint",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 35,
+"icon": "wrap",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "lime, zested and juiced",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "shallot",
+"q": 1,
+"u": "",
+"g": 40,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "brown sugar, for the tofu",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "chili-garlic sauce, for the tofu",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "soy sauce",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "brown sugar, for the sauce",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "chili-garlic sauce, for the sauce",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "medium carrot",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+},
+{
+"n": "English cucumber",
+"q": 0.5,
+"u": "",
+"g": 150,
+"k": "cucumber",
+"f": []
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "small package fresh mint",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "mint",
+"f": []
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "roasted unsalted peanuts",
+"q": 0.5,
+"u": "cup",
+"g": 73,
+"k": "peanuts_roasted",
+"f": [
+"nut"
+]
+},
+{
+"n": "head butter (Boston) lettuce",
+"q": 0.5,
+"u": "",
+"g": 85,
+"k": "lettuce",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Cook the shallot",
+"x": "Put the zest and juice of {1} in a small bowl. Thinly slice {2}. Heat {3} in a skillet over medium-high heat and cook the shallot 2 to 3 minutes, until soft and golden.",
+"s": 150
+},
+{
+"t": "Cook the tofu",
+"x": "Crumble the tofu into the skillet. Add half of the lime mixture, {4}, {5} and {6}. Cook 8 to 10 minutes, stirring often, until golden brown.",
+"s": 540
+},
+{
+"t": "Mix the sauce",
+"x": "Whisk {7}, {8} and {9} into the rest of the lime mixture.",
+"s": 0
+},
+{
+"t": "Make the salad",
+"x": "Peel and thinly slice {10}, and dice {11} small. Chop the leaves of {12} and {13}. Stir everything together in a medium bowl.",
+"s": 0
+},
+{
+"t": "Finish the tofu",
+"x": "Mince {14} and roughly chop {15}. Stir them into the tofu and take the skillet off the heat.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Separate {16} into leaves and stack two per wrap. Fill with the salad and tofu, and drizzle with the sauce.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 674.22,
+"prot": 41.067,
+"fat": 46.907,
+"sfa": 6.663,
+"mufa": 17.627,
+"pufa": 19.851,
+"n3": 1.098,
+"n6": 18.713,
+"chol": 0.0,
+"carb": 35.214,
+"fib": 10.412,
+"sug": 16.699,
+"na": 1192.32,
+"k": 1168.39,
+"ca": 1256.91,
+"fe": 7.04,
+"mg": 200.92,
+"p": 530.55,
+"zn": 4.501,
+"vA": 502.125,
+"vC": 16.319,
+"vD": 0.0,
+"vE": 3.318,
+"vK": 97.415,
+"b1": 0.527,
+"b2": 0.324,
+"b3": 6.832,
+"b6": 0.507,
+"fol": 192.845,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-tofu-peanut-lettuce-wraps-carrot-cucumber-cilantro-mint/14958",
+"cz": [
+"vietnamese"
+]
+},
+{
+"id": "mealime-chili-garlic-tofu-salad",
+"title": "Asian Chili-Garlic Salad with Grilled Tofu, Peanuts and Fresh Herbs",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 25,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra virgin olive oil, for the marinade",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "soy sauce",
+"q": 4,
+"u": "tsp",
+"g": 21,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "rice vinegar",
+"q": 4,
+"u": "tsp",
+"g": 20,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "chili-garlic sauce",
+"q": 2,
+"u": "tsp",
+"g": 12,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "pure maple syrup",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "medium carrots",
+"q": 2,
+"u": "",
+"g": 122,
+"k": "carrot",
+"f": []
+},
+{
+"n": "grape tomatoes",
+"q": 0.5,
+"u": "pint",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "English cucumber",
+"q": 1,
+"u": "",
+"g": 300,
+"k": "cucumber",
+"f": []
+},
+{
+"n": "small package fresh mint",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "mint",
+"f": []
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra virgin olive oil, for the pan",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "roasted unsalted peanuts",
+"q": 0.333,
+"u": "cup",
+"g": 49,
+"k": "peanuts_roasted",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Make the marinade",
+"x": "Mince {0} into a baking dish and whisk in {1}, {2}, {3}, {4} and {5}.",
+"s": 0
+},
+{
+"t": "Marinate the tofu",
+"x": "Cut {6} into 1-inch-thick slices and press them gently between clean towels. Turn them in the marinade and set aside.",
+"s": 0
+},
+{
+"t": "Make the salad",
+"x": "Peel {7} into thin, noodle-like strips. Halve {8} and slice {9} into thin half-moons. Mince the leaves of {10} and {11}, and slice {12}. Put everything in a medium bowl.",
+"s": 0
+},
+{
+"t": "Grill the tofu",
+"x": "Heat a grill pan or skillet over medium-high and coat it with {13}. Cook the tofu about 6 minutes, flipping once, until charred. Keep the marinade.",
+"s": 360
+},
+{
+"t": "Toss",
+"x": "Cut the tofu into strips and toss it with the salad and the rest of the marinade.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Roughly chop {14} and sprinkle on top.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 640.955,
+"prot": 39.162,
+"fat": 45.656,
+"sfa": 6.453,
+"mufa": 22.49,
+"pufa": 14.304,
+"n3": 1.16,
+"n6": 13.135,
+"chol": 0.0,
+"carb": 30.44,
+"fib": 10.543,
+"sug": 12.441,
+"na": 806.01,
+"k": 1357.07,
+"ca": 1268.44,
+"fe": 7.146,
+"mg": 196.42,
+"p": 518.75,
+"zn": 4.405,
+"vA": 605.2,
+"vC": 26.654,
+"vD": 0.0,
+"vE": 5.543,
+"vK": 126.256,
+"b1": 0.524,
+"b2": 0.396,
+"b3": 5.989,
+"b6": 0.513,
+"fol": 144.95,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-chili-garlic-salad-grilled-tofu-peanuts-fresh-herbs/14125",
+"cz": [
+"thai"
+]
 }
 ]
