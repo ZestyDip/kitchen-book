@@ -2608,15 +2608,18 @@ add("lamb-shanks-pomegranate","Lamb Shanks with Pomegranate Sauce","entrees",4,3
  I("tomato paste",2,"tbsp",32,"tomato_paste"),
  I("beef stock (in place of the wine)",1,"cup",240,"beef_broth"),
  I("beef stock (see page 484)",2,"cup",480,"beef_broth"),
- I("pomegranate juice",1,"cup",240,"pomegranate_juice")],[
+ I("pomegranate juice",1,"cup",240,"pomegranate_juice"),
+ I("rice, uncooked (or couscous instead)",1,"cup",185,"rice_dry"),
+ I("water for the rice",2,"cup",480,"water")],[
  ("Season","Heat the oven to 350°F. Season {0} with salt and pepper.",0),
  ("Brown","Warm {2} in a Dutch oven over medium-high heat. Brown the shanks on all sides, standing them on their edges to brown those too.",0),
  ("Aromatics","Take the shanks out and set aside. Add {3} and {4}, lower the heat to medium and cook, stirring often, until the onion softens slightly, about 5 minutes.",300),
  ("Build the sauce","Add {5}, {6}, {7}, {8}, {9}, {10}, {11} and {12}. Cook, stirring constantly, for 5 minutes.",300),
  ("Braise","Put the shanks back in the pot, cover and move to the oven. Roast for 2 hours, checking every 30 minutes and turning the shanks over in the sauce each time.",5400),
  ("Pomegranate","After about 1½ hours, stir in {13}. Cook 30 minutes more, until the meat is very tender and nearly falling off the bone.",1800),
- ("Serve","The sauce will be thick and concentrated; thin it with a little water if you like. Spoon it over the shanks and serve with rice or couscous.",0)],
- notes="Made without wine: the book uses 1 cup sweet red wine in step 3. Homemade beef stock: p. 484.",
+ ("Cook the rice","Start this as soon as the pomegranate juice goes in. In a small pot, boil {15}. Stir in {14}. Cover and simmer on low 15 to 18 minutes, until the water is absorbed.",1020),
+ ("Serve","The sauce will be thick and concentrated; thin it with a little water if you like. Spoon it over the shanks and serve with the rice.",0)],
+ notes="Made without wine: the book uses 1 cup sweet red wine in step 3. The book gives no rice amount, so the one here was added. Homemade beef stock: p. 484.",
  src="The Encyclopedia of Mediterranean",page=157)
 
 add("pasta-con-le-sarde","Pasta con le Sarde","entrees",4,50,120,"pot",[
@@ -5118,7 +5121,10 @@ add("braised-short-ribs","Braised Short Ribs","entrees",4,30,180,"pot",[
  I("low-sodium beef broth",2.5,"cup",600,"beef_broth"),
  I("tomato paste",2,"tbsp",32,"tomato_paste"),
  I("fresh thyme sprigs",2,"",2,"thyme"),
- I("fresh rosemary sprigs",2,"",4,"rosemary")],[
+ I("fresh rosemary sprigs",2,"",4,"rosemary"),
+ I("potatoes, peeled and cut into chunks, for mashing",2,"lb",907,"potato"),
+ I("butter, for the potatoes",4,"tbsp",57,"butter"),
+ I("milk of choice, warmed, for the potatoes",0.5,"cup",120,"plant_milk")],[
  ("Preheat","Heat the oven to 350°F.",0),
  ("Soften the vegetables","Heat 1 tablespoon of {0} in a Dutch oven over medium-high heat. Cook {1} and {2} for a few minutes until they start to soften, then move them to a plate.",0),
  ("Sear the ribs","Season {3} with {4}, then coat them in {5}. Heat the remaining 2 tablespoons of oil in the same pot and brown the ribs on all sides, in batches if the pot is crowded. Move them to a plate.",0),
@@ -5126,9 +5132,10 @@ add("braised-short-ribs","Braised Short Ribs","entrees",4,30,180,"pot",[
  ("Build the sauce","Stir in {7}, a pinch of salt and pepper, and {8}. Taste and adjust the seasoning.",0),
  ("Assemble","Return the ribs and vegetables to the pot and tuck {9} and {10} in around them.",0),
  ("Braise","Cover the pot and bake at 350°F for 2 hours. Lower the oven to 325°F and bake 30 to 45 minutes more, until the meat is very tender.",9000),
- ("Rest and skim","Leave the pot covered for 20 minutes, then skim the fat off the surface of the sauce.",1200),
- ("Serve","Serve the ribs with spoonfuls of the sauce, over mashed potatoes if you like.",0)],
- notes="Serving suggestion from the original: serve the ribs over mashed potatoes with spoonfuls of the sauce. The original uses 1 cup dry red wine; beef broth replaces it here. Slow cooker: do the stovetop steps through deglazing, move everything to the slow cooker and cook on low 6 to 8 hours. Instant Pot: sauté and brown as above, then pressure cook on high for 45 minutes with a 15 minute natural release. Make ahead: fully cooked ribs keep 3 to 4 days in the fridge, or freeze 3 to 4 months. Raw, they can be frozen up to the braise for 4 to 5 months; thaw in the fridge 24 hours.",
+ ("Make the mashed potatoes","Take the pot out of the oven and leave it covered to rest. While it rests, cover {11} with cold salted water, bring to a boil, and cook 15 to 20 minutes, until fork-tender. Drain, then mash with {12} and {13}. Season with salt and pepper.",1080),
+ ("Skim the sauce","Once the ribs have rested at least 20 minutes, skim the fat off the surface of the sauce.",0),
+ ("Serve","Serve the ribs with spoonfuls of the sauce, over the mashed potatoes.",0)],
+ notes="Serving suggestion from the original: serve the ribs over mashed potatoes with spoonfuls of the sauce. It gives no potato recipe, so the one here was added. The original uses 1 cup dry red wine; beef broth replaces it here. Slow cooker: do the stovetop steps through deglazing, move everything to the slow cooker and cook on low 6 to 8 hours. Instant Pot: sauté and brown as above, then pressure cook on high for 45 minutes with a 15 minute natural release. Make ahead: fully cooked ribs keep 3 to 4 days in the fridge, or freeze 3 to 4 months. Raw, they can be frozen up to the braise for 4 to 5 months; thaw in the fridge 24 hours.",
  med=False,default=4,src="Tastes Better from Scratch",url="https://tastesbetterfromscratch.com/braised-short-ribs/")
 
 add("thai-quinoa-salad","Thai Quinoa Salad","lunches",6,25,35,"bowl",[
@@ -5342,14 +5349,17 @@ add("warming-chickpea-curry","Warming 1-Pot Chickpea Curry (Vindaloo-Inspired)",
  I("sea salt",0.5,"tsp",3,"salt"),
  I("apple cider vinegar",2,"tsp",10,"vinegar"),
  I("coconut sugar (or maple syrup)",2,"tsp",8,"coconut_sugar"),
- I("baby spinach (optional)",2.5,"cup",75,"spinach",opt=True)],[
+ I("baby spinach (optional)",2.5,"cup",75,"spinach",opt=True),
+ I("rice, uncooked (or naan instead)",1,"cup",185,"rice_dry"),
+ I("water for the rice",2,"cup",480,"water")],[
  ("Soften the vegetables","Heat {0} in a large pot over medium heat. Cook {1} for 2 to 3 minutes, then add {2} and cook 3 to 4 minutes until tender.",420),
  ("Add the aromatics","Add {3}, {4} and {5}, with a little more oil if needed. Cook 1 minute until fragrant.",60),
  ("Cook the tomatoes","Add {6} and cook 5 to 7 minutes until they break down. Stir in {7}, {8}, {9}, {10} and {11} and cook 1 minute.",420),
  ("Simmer","Add {12}, {13}, {14}, {15} and {16}. Bring to a simmer over medium-high heat, then cover, turn to low and cook 20 to 25 minutes.",1500),
+ ("Start the rice","Do this as soon as the curry is covered. In a small pot, boil {19}. Stir in {18}. Cover and simmer on low 15 to 18 minutes, until the water is absorbed.",1020),
  ("Thicken","Uncover, raise the heat and cook 5 to 10 minutes until thick. Taste and adjust the vinegar, sweetener and salt. Stir in {17} until wilted if using.",600),
- ("Serve","Serve hot. Reheat leftovers with a splash of water if needed.",0)],
- notes="Serving suggestions from the original: jeera rice or another grain, vegan or gluten-free naan, coconut yogurt, and fresh cilantro. If serving with rice or naan, start it first. Leftovers keep 3 to 4 days in the fridge or 1 month in the freezer. Canned tomatoes made the flavor too strong for the author, so fresh is recommended. Broth was preferred over water. Loosely adapted from a chicken vindaloo recipe by Swasthi. Readers report success adding a serrano, using garam masala in place of the coriander, and using kidney or butter beans. Instant Pot (untested by the author): about 4 to 5 minutes on high pressure with extra liquid, per a commenter.",
+ ("Serve","Serve hot over the rice. Reheat leftovers with a splash of water if needed.",0)],
+ notes="Serving suggestions from the original: jeera rice or another grain, vegan or gluten-free naan, coconut yogurt, and fresh cilantro. The original gives no rice amount, so the one here was added. Leftovers keep 3 to 4 days in the fridge or 1 month in the freezer. Canned tomatoes made the flavor too strong for the author, so fresh is recommended. Broth was preferred over water. Loosely adapted from a chicken vindaloo recipe by Swasthi. Readers report success adding a serrano, using garam masala in place of the coriander, and using kidney or butter beans. Instant Pot (untested by the author): about 4 to 5 minutes on high pressure with extra liquid, per a commenter.",
  src="Minimalist Baker",url="https://minimalistbaker.com/warming-1-pot-chickpea-curry/")
 
 add("baked-cod-spring-vegetables","Easy Baked Cod with Spring Vegetables","entrees",4,10,30,"fish",[
@@ -5447,15 +5457,18 @@ add("tofu-cauliflower-korma","Creamy Vegan Tofu Cauliflower Curry (Korma-Inspire
  I("water",1.5,"cup",355,"water"),
  I("water, for deglazing",0.5,"cup",118,"water"),
  I("raw cashews",0.25,"cup",35,"cashews"),
- I("lemon juice (optional)",1,"tbsp",15,"lemon_juice",opt=True)],[
+ I("lemon juice (optional)",1,"tbsp",15,"lemon_juice",opt=True),
+ I("basmati rice, uncooked",1,"cup",185,"rice_dry"),
+ I("water for the rice",2,"cup",480,"water")],[
  ("Roast the cauliflower and tofu","Heat the oven to 425°F (218°C) and line a baking sheet with parchment. Spread {0} and {1} on the sheet, drizzle with {2}, dust with {3} and {4} and toss. Roast 20 to 25 minutes, flipping halfway, until the cauliflower is tender and golden and the tofu is slightly crisp.",1500),
  ("Soften the aromatics","While that roasts, heat {5} in a large skillet over medium heat. Cook {6}, {7} and {8} about 10 minutes, until soft and golden.",600),
  ("Add the spices","Stir in {9}, {10} and {11} and cook 2 to 3 minutes until fragrant. Add {13} to deglaze and simmer about 3 minutes, until slightly reduced.",180),
+ ("Start the rice","Do this before blending the sauce. In a small pot, boil {17}. Stir in {16}. Cover and simmer on low 15 to 18 minutes, until the water is absorbed.",1020),
  ("Blend","Blend that mixture with {12} and {14} on high for about 2 minutes, until very smooth.",120),
  ("Simmer the sauce","Return the sauce to the pan and bring to a simmer over medium heat. Lower the heat and simmer 10 to 15 minutes, until thickened.",900),
  ("Combine","Add the roasted cauliflower and tofu and simmer about 5 minutes, to your preferred thickness. Adjust the salt and add {15} if you want more brightness.",300),
- ("Serve","Serve over rice with coconut yogurt, quick pickled onions and fresh cilantro.",0)],
- notes="Serving suggestions from the original: rice (basmati suggested) or cauliflower rice, coconut yogurt, quick pickled onions and fresh cilantro. Keeps 4 to 5 days in the fridge or about 1 month in the freezer. The author likes the sauce close to a cheese sauce in thickness. Homemade curry powder is recommended; with store-bought, add some spices from the homemade blend, fresh spices, more salt or a longer simmer if it tastes bland. Cashew butter (2 to 3 tbsp, starting with less water) may replace the cashews. Coconut milk with less water makes a nut-free version, or use silken tofu, though the flavor changes. Nutritional yeast is not recommended. Frozen cauliflower or broccoli works in a pinch but will not caramelize and bakes faster. Shiitakes might work in place of cauliflower; other mushrooms may be too moist. For less heat, use less ginger and leave cayenne out of the homemade curry powder. Loosely inspired by Yotam Ottolenghi's tofu and cauliflower korma.",
+ ("Serve","Serve over the rice with coconut yogurt, quick pickled onions and fresh cilantro.",0)],
+ notes="Serving suggestions from the original: rice (basmati suggested) or cauliflower rice, coconut yogurt, quick pickled onions and fresh cilantro. The original gives no rice amount, so the one here was added. Keeps 4 to 5 days in the fridge or about 1 month in the freezer. The author likes the sauce close to a cheese sauce in thickness. Homemade curry powder is recommended; with store-bought, add some spices from the homemade blend, fresh spices, more salt or a longer simmer if it tastes bland. Cashew butter (2 to 3 tbsp, starting with less water) may replace the cashews. Coconut milk with less water makes a nut-free version, or use silken tofu, though the flavor changes. Nutritional yeast is not recommended. Frozen cauliflower or broccoli works in a pinch but will not caramelize and bakes faster. Shiitakes might work in place of cauliflower; other mushrooms may be too moist. For less heat, use less ginger and leave cayenne out of the homemade curry powder. Loosely inspired by Yotam Ottolenghi's tofu and cauliflower korma.",
  src="Minimalist Baker",url="https://minimalistbaker.com/creamy-vegan-tofu-cauliflower-korma-curry/")
 
 add("curried-black-eyed-pea-soup","Creamy Curried Black Eyed Pea Soup","soups",4,15,60,"pot",[

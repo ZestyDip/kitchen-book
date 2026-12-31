@@ -32479,6 +32479,26 @@
 "f": [
 "liq"
 ]
+},
+{
+"n": "rice, uncooked (or couscous instead)",
+"q": 1,
+"u": "cup",
+"g": 185,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "water",
+"f": [
+"liq"
+]
 }
 ],
 "steps": [
@@ -32513,42 +32533,47 @@
 "s": 1800
 },
 {
+"t": "Cook the rice",
+"x": "Start this as soon as the pomegranate juice goes in. In a small pot, boil {15}. Stir in {14}. Cover and simmer on low 15 to 18 minutes, until the water is absorbed.",
+"s": 1020
+},
+{
 "t": "Serve",
-"x": "The sauce will be thick and concentrated; thin it with a little water if you like. Spoon it over the shanks and serve with rice or couscous.",
+"x": "The sauce will be thick and concentrated; thin it with a little water if you like. Spoon it over the shanks and serve with the rice.",
 "s": 0
 }
 ],
-"notes": "Made without wine: the book uses 1 cup sweet red wine in step 3. Homemade beef stock: p. 484.",
+"notes": "Made without wine: the book uses 1 cup sweet red wine in step 3. The book gives no rice amount, so the one here was added. Homemade beef stock: p. 484.",
 "nut": {
-"kcal": 543.103,
-"prot": 47.934,
-"fat": 31.268,
-"sfa": 10.998,
-"mufa": 14.976,
-"pufa": 2.85,
-"n3": 0.411,
-"n6": 2.323,
+"kcal": 711.915,
+"prot": 51.217,
+"fat": 31.573,
+"sfa": 11.081,
+"mufa": 15.073,
+"pufa": 2.933,
+"n3": 0.425,
+"n6": 2.393,
 "chol": 153.0,
-"carb": 16.158,
-"fib": 1.928,
-"sug": 10.254,
-"na": 1170.738,
-"k": 1050.776,
-"ca": 73.677,
-"fe": 5.216,
-"mg": 75.514,
-"p": 491.815,
-"zn": 9.068,
+"carb": 53.158,
+"fib": 2.529,
+"sug": 10.309,
+"na": 1173.051,
+"k": 1103.963,
+"ca": 86.627,
+"fe": 7.205,
+"mg": 87.077,
+"p": 545.002,
+"zn": 9.577,
 "vA": 6.705,
 "vC": 6.149,
 "vD": 0.225,
-"vE": 2.052,
-"vK": 16.94,
-"b1": 0.32,
-"b2": 0.627,
-"b3": 15.113,
-"b6": 0.523,
-"fol": 71.466,
+"vE": 2.103,
+"vK": 16.986,
+"b1": 0.588,
+"b2": 0.65,
+"b3": 17.056,
+"b6": 0.597,
+"fol": 178.303,
 "b12": 5.805
 },
 "photo": null,
@@ -60212,6 +60237,32 @@
 "g": 4,
 "k": "rosemary",
 "f": []
+},
+{
+"n": "potatoes, peeled and cut into chunks, for mashing",
+"q": 2,
+"u": "lb",
+"g": 907,
+"k": "potato",
+"f": []
+},
+{
+"n": "butter, for the potatoes",
+"q": 4,
+"u": "tbsp",
+"g": 57,
+"k": "butter",
+"f": [
+"dairy"
+]
+},
+{
+"n": "milk of choice, warmed, for the potatoes",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "plant_milk",
+"f": []
 }
 ],
 "steps": [
@@ -60251,48 +60302,53 @@
 "s": 9000
 },
 {
-"t": "Rest and skim",
-"x": "Leave the pot covered for 20 minutes, then skim the fat off the surface of the sauce.",
-"s": 1200
+"t": "Make the mashed potatoes",
+"x": "Take the pot out of the oven and leave it covered to rest. While it rests, cover {11} with cold salted water, bring to a boil, and cook 15 to 20 minutes, until fork-tender. Drain, then mash with {12} and {13}. Season with salt and pepper.",
+"s": 1080
+},
+{
+"t": "Skim the sauce",
+"x": "Once the ribs have rested at least 20 minutes, skim the fat off the surface of the sauce.",
+"s": 0
 },
 {
 "t": "Serve",
-"x": "Serve the ribs with spoonfuls of the sauce, over mashed potatoes if you like.",
+"x": "Serve the ribs with spoonfuls of the sauce, over the mashed potatoes.",
 "s": 0
 }
 ],
-"notes": "Serving suggestion from the original: serve the ribs over mashed potatoes with spoonfuls of the sauce. The original uses 1 cup dry red wine; beef broth replaces it here. Slow cooker: do the stovetop steps through deglazing, move everything to the slow cooker and cook on low 6 to 8 hours. Instant Pot: saut\u00e9 and brown as above, then pressure cook on high for 45 minutes with a 15 minute natural release. Make ahead: fully cooked ribs keep 3 to 4 days in the fridge, or freeze 3 to 4 months. Raw, they can be frozen up to the braise for 4 to 5 months; thaw in the fridge 24 hours.",
+"notes": "Serving suggestion from the original: serve the ribs over mashed potatoes with spoonfuls of the sauce. It gives no potato recipe, so the one here was added. The original uses 1 cup dry red wine; beef broth replaces it here. Slow cooker: do the stovetop steps through deglazing, move everything to the slow cooker and cook on low 6 to 8 hours. Instant Pot: saut\u00e9 and brown as above, then pressure cook on high for 45 minutes with a 15 minute natural release. Make ahead: fully cooked ribs keep 3 to 4 days in the fridge, or freeze 3 to 4 months. Raw, they can be frozen up to the braise for 4 to 5 months; thaw in the fridge 24 hours.",
 "nut": {
-"kcal": 605.345,
-"prot": 41.531,
-"fat": 41.4,
-"sfa": 13.908,
-"mufa": 20.926,
-"pufa": 2.396,
-"n3": 0.181,
-"n6": 2.117,
-"chol": 140.0,
-"carb": 15.772,
-"fib": 2.646,
-"sug": 4.687,
-"na": 1292.515,
-"k": 1024.07,
-"ca": 61.555,
-"fe": 5.241,
-"mg": 56.135,
-"p": 414.325,
-"zn": 9.893,
-"vA": 384.49,
-"vC": 8.208,
-"vD": 0.2,
-"vE": 2.529,
-"vK": 15.975,
-"b1": 0.257,
-"b2": 0.454,
-"b3": 10.069,
-"b6": 0.776,
-"fol": 50.333,
-"b12": 5.01
+"kcal": 892.015,
+"prot": 47.057,
+"fat": 53.664,
+"sfa": 21.361,
+"mufa": 24.038,
+"pufa": 3.215,
+"n3": 0.276,
+"n6": 2.84,
+"chol": 170.637,
+"carb": 55.972,
+"fib": 7.497,
+"sug": 6.659,
+"na": 1321.188,
+"k": 2027.178,
+"ca": 128.185,
+"fe": 7.178,
+"mg": 113.072,
+"p": 558.992,
+"zn": 10.646,
+"vA": 499.96,
+"vC": 52.878,
+"vD": 0.53,
+"vE": 3.03,
+"vK": 22.108,
+"b1": 0.449,
+"b2": 0.586,
+"b3": 12.516,
+"b6": 1.468,
+"fol": 86.273,
+"b12": 5.364
 },
 "photo": null,
 "url": "https://tastesbetterfromscratch.com/braised-short-ribs/",
@@ -62238,6 +62294,26 @@
 "k": "spinach",
 "f": [],
 "o": 1
+},
+{
+"n": "rice, uncooked (or naan instead)",
+"q": 1,
+"u": "cup",
+"g": 185,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "water",
+"f": [
+"liq"
+]
 }
 ],
 "steps": [
@@ -62262,47 +62338,52 @@
 "s": 1500
 },
 {
+"t": "Start the rice",
+"x": "Do this as soon as the curry is covered. In a small pot, boil {19}. Stir in {18}. Cover and simmer on low 15 to 18 minutes, until the water is absorbed.",
+"s": 1020
+},
+{
 "t": "Thicken",
 "x": "Uncover, raise the heat and cook 5 to 10 minutes until thick. Taste and adjust the vinegar, sweetener and salt. Stir in {17} until wilted if using.",
 "s": 600
 },
 {
 "t": "Serve",
-"x": "Serve hot. Reheat leftovers with a splash of water if needed.",
+"x": "Serve hot over the rice. Reheat leftovers with a splash of water if needed.",
 "s": 0
 }
 ],
-"notes": "Serving suggestions from the original: jeera rice or another grain, vegan or gluten-free naan, coconut yogurt, and fresh cilantro. If serving with rice or naan, start it first. Leftovers keep 3 to 4 days in the fridge or 1 month in the freezer. Canned tomatoes made the flavor too strong for the author, so fresh is recommended. Broth was preferred over water. Loosely adapted from a chicken vindaloo recipe by Swasthi. Readers report success adding a serrano, using garam masala in place of the coriander, and using kidney or butter beans. Instant Pot (untested by the author): about 4 to 5 minutes on high pressure with extra liquid, per a commenter.",
+"notes": "Serving suggestions from the original: jeera rice or another grain, vegan or gluten-free naan, coconut yogurt, and fresh cilantro. The original gives no rice amount, so the one here was added. Leftovers keep 3 to 4 days in the fridge or 1 month in the freezer. Canned tomatoes made the flavor too strong for the author, so fresh is recommended. Broth was preferred over water. Loosely adapted from a chicken vindaloo recipe by Swasthi. Readers report success adding a serrano, using garam masala in place of the coriander, and using kidney or butter beans. Instant Pot (untested by the author): about 4 to 5 minutes on high pressure with extra liquid, per a commenter.",
 "nut": {
-"kcal": 280.094,
-"prot": 10.707,
-"fat": 9.02,
-"sfa": 1.04,
-"mufa": 4.412,
-"pufa": 2.302,
-"n3": 0.118,
-"n6": 2.108,
+"kcal": 448.906,
+"prot": 13.991,
+"fat": 9.326,
+"sfa": 1.123,
+"mufa": 4.509,
+"pufa": 2.385,
+"n3": 0.132,
+"n6": 2.177,
 "chol": 0.0,
-"carb": 41.964,
-"fib": 12.519,
-"sug": 8.736,
-"na": 679.319,
-"k": 654.916,
-"ca": 90.153,
-"fe": 2.821,
-"mg": 65.775,
-"p": 189.517,
-"zn": 1.521,
+"carb": 78.964,
+"fib": 13.12,
+"sug": 8.792,
+"na": 681.631,
+"k": 708.103,
+"ca": 103.103,
+"fe": 4.809,
+"mg": 77.338,
+"p": 242.705,
+"zn": 2.03,
 "vA": 132.881,
 "vC": 79.297,
 "vD": 0.0,
-"vE": 2.732,
-"vK": 13.619,
-"b1": 0.123,
-"b2": 0.119,
-"b3": 1.501,
-"b6": 1.031,
-"fol": 112.318,
+"vE": 2.783,
+"vK": 13.665,
+"b1": 0.391,
+"b2": 0.143,
+"b3": 3.443,
+"b6": 1.105,
+"fol": 219.155,
 "b12": 0.0
 },
 "photo": null,
@@ -63181,6 +63262,26 @@
 "liq"
 ],
 "o": 1
+},
+{
+"n": "basmati rice, uncooked",
+"q": 1,
+"u": "cup",
+"g": 185,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 2,
+"u": "cup",
+"g": 480,
+"k": "water",
+"f": [
+"liq"
+]
 }
 ],
 "steps": [
@@ -63200,6 +63301,11 @@
 "s": 180
 },
 {
+"t": "Start the rice",
+"x": "Do this before blending the sauce. In a small pot, boil {17}. Stir in {16}. Cover and simmer on low 15 to 18 minutes, until the water is absorbed.",
+"s": 1020
+},
+{
 "t": "Blend",
 "x": "Blend that mixture with {12} and {14} on high for about 2 minutes, until very smooth.",
 "s": 120
@@ -63216,41 +63322,41 @@
 },
 {
 "t": "Serve",
-"x": "Serve over rice with coconut yogurt, quick pickled onions and fresh cilantro.",
+"x": "Serve over the rice with coconut yogurt, quick pickled onions and fresh cilantro.",
 "s": 0
 }
 ],
-"notes": "Serving suggestions from the original: rice (basmati suggested) or cauliflower rice, coconut yogurt, quick pickled onions and fresh cilantro. Keeps 4 to 5 days in the fridge or about 1 month in the freezer. The author likes the sauce close to a cheese sauce in thickness. Homemade curry powder is recommended; with store-bought, add some spices from the homemade blend, fresh spices, more salt or a longer simmer if it tastes bland. Cashew butter (2 to 3 tbsp, starting with less water) may replace the cashews. Coconut milk with less water makes a nut-free version, or use silken tofu, though the flavor changes. Nutritional yeast is not recommended. Frozen cauliflower or broccoli works in a pinch but will not caramelize and bakes faster. Shiitakes might work in place of cauliflower; other mushrooms may be too moist. For less heat, use less ginger and leave cayenne out of the homemade curry powder. Loosely inspired by Yotam Ottolenghi's tofu and cauliflower korma.",
+"notes": "Serving suggestions from the original: rice (basmati suggested) or cauliflower rice, coconut yogurt, quick pickled onions and fresh cilantro. The original gives no rice amount, so the one here was added. Keeps 4 to 5 days in the fridge or about 1 month in the freezer. The author likes the sauce close to a cheese sauce in thickness. Homemade curry powder is recommended; with store-bought, add some spices from the homemade blend, fresh spices, more salt or a longer simmer if it tastes bland. Cashew butter (2 to 3 tbsp, starting with less water) may replace the cashews. Coconut milk with less water makes a nut-free version, or use silken tofu, though the flavor changes. Nutritional yeast is not recommended. Frozen cauliflower or broccoli works in a pinch but will not caramelize and bakes faster. Shiitakes might work in place of cauliflower; other mushrooms may be too moist. For less heat, use less ginger and leave cayenne out of the homemade curry powder. Loosely inspired by Yotam Ottolenghi's tofu and cauliflower korma.",
 "nut": {
-"kcal": 336.867,
-"prot": 21.601,
-"fat": 23.476,
-"sfa": 3.549,
-"mufa": 11.653,
-"pufa": 6.742,
-"n3": 0.687,
-"n6": 6.035,
+"kcal": 505.68,
+"prot": 24.885,
+"fat": 23.781,
+"sfa": 3.632,
+"mufa": 11.75,
+"pufa": 6.826,
+"n3": 0.701,
+"n6": 6.104,
 "chol": 0.0,
-"carb": 16.912,
-"fib": 6.756,
-"sug": 4.929,
-"na": 773.487,
-"k": 696.04,
-"ca": 731.852,
-"fe": 4.512,
-"mg": 110.359,
-"p": 308.167,
-"zn": 2.596,
+"carb": 53.912,
+"fib": 7.357,
+"sug": 4.985,
+"na": 775.8,
+"k": 749.228,
+"ca": 744.803,
+"fe": 6.5,
+"mg": 121.921,
+"p": 361.355,
+"zn": 3.104,
 "vA": 4.48,
 "vC": 45.723,
 "vD": 0.0,
-"vE": 2.478,
-"vK": 28.349,
-"b1": 0.271,
-"b2": 0.185,
-"b3": 1.195,
-"b6": 0.375,
-"fol": 88.96,
+"vE": 2.529,
+"vK": 28.395,
+"b1": 0.539,
+"b2": 0.208,
+"b3": 3.138,
+"b6": 0.449,
+"fol": 195.798,
 "b12": 0.0
 },
 "photo": null,
