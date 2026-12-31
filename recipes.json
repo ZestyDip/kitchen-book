@@ -68365,5 +68365,942 @@
 "cz": [
 "thai"
 ]
+},
+{
+"id": "mealime-tofu-sesame-salad",
+"title": "Asian Tofu with Crunchy Carrot, Asparagus, Avocado and Sesame Salad",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "bake",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "soy sauce, for the tofu",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil, for the tofu",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "pure maple syrup",
+"q": 1,
+"u": "tbsp",
+"g": 20,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "chili-garlic sauce, for the tofu",
+"q": 2,
+"u": "tsp",
+"g": 12,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "mayonnaise",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "rice vinegar",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "toasted sesame oil, for the dressing",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "soy sauce, for the dressing",
+"q": 2,
+"u": "tsp",
+"g": 11,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "chili-garlic sauce, for the dressing",
+"q": 1.5,
+"u": "tsp",
+"g": 9,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "small bunch asparagus",
+"q": 1,
+"u": "",
+"g": 250,
+"k": "asparagus",
+"f": []
+},
+{
+"n": "medium carrots",
+"q": 2,
+"u": "",
+"g": 122,
+"k": "carrot",
+"f": []
+},
+{
+"n": "avocado",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "avocado",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top. Preheat the oven to 425\u00b0F.",
+"s": 0
+},
+{
+"t": "Make the sauce",
+"x": "Peel and mince {1} and {2}. Whisk them in a medium bowl with {3}, {4}, {5} and {6}.",
+"s": 0
+},
+{
+"t": "Bake the tofu",
+"x": "Cut the tofu planks in half, then cut each half into 4 triangles. Coat them in the sauce, spread in a baking dish, and bake 18 to 20 minutes, flipping halfway, until golden and crisp. The oven doesn't have to be fully hot when they go in. Wipe out the bowl.",
+"s": 1140
+},
+{
+"t": "Make the dressing",
+"x": "While the tofu bakes, whisk {7}, {8}, {9}, {10}, {11} and {12} in the bowl.",
+"s": 0
+},
+{
+"t": "Make the salad",
+"x": "Snap the woody ends off {13} and slice the spears into thin coins. Peel {14} and slice into thin rounds. Dice {15}. Gently stir everything into the dressing.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve the tofu with the salad.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 621.002,
+"prot": 36.12,
+"fat": 45.085,
+"sfa": 6.556,
+"mufa": 15.457,
+"pufa": 20.577,
+"n3": 1.765,
+"n6": 18.777,
+"chol": 5.88,
+"carb": 28.401,
+"fib": 10.411,
+"sug": 13.289,
+"na": 2176.98,
+"k": 1053.34,
+"ca": 1300.955,
+"fe": 8.799,
+"mg": 164.88,
+"p": 477.48,
+"zn": 4.215,
+"vA": 572.4,
+"vC": 13.107,
+"vD": 0.028,
+"vE": 3.951,
+"vK": 89.593,
+"b1": 0.563,
+"b2": 0.566,
+"b3": 3.704,
+"b6": 0.504,
+"fol": 137.42,
+"b12": 0.017
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-tofu-crunchy-carrot-asparagus-avocado-sesame-salad/25267",
+"cz": [
+"japanese"
+]
+},
+{
+"id": "mealime-chicken-hoisin-wraps",
+"title": "Asian Chicken Salad Wraps with Cucumber, Bell Pepper and Hoisin Sauce",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 20,
+"icon": "wrap",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lime",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "hoisin sauce, for the dressing",
+"q": 0.25,
+"u": "cup",
+"g": 64,
+"k": "hoisin",
+"f": [
+"legume",
+"gluten"
+]
+},
+{
+"n": "black pepper",
+"q": 1,
+"u": "pinch",
+"g": 0.2,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "English cucumber",
+"q": 0.5,
+"u": "",
+"g": 150,
+"k": "cucumber",
+"f": []
+},
+{
+"n": "orange bell pepper",
+"q": 0.5,
+"u": "",
+"g": 60,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "romaine heart",
+"q": 1,
+"u": "",
+"g": 170,
+"k": "lettuce",
+"f": []
+},
+{
+"n": "rotisserie chicken (30 oz), white and dark meat",
+"q": 0.5,
+"u": "",
+"g": 210,
+"k": "rotisserie",
+"f": [
+"poultry"
+]
+},
+{
+"n": "small flour tortillas",
+"q": 6,
+"u": "",
+"g": 190,
+"k": "flour_tortilla",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "hoisin sauce, for dipping",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "hoisin",
+"f": [
+"legume",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Make the dressing",
+"x": "Cut {0} in half. Juice one half into a medium bowl and cut the other half into wedges for serving. Thinly slice {1} and stir into the lime juice with {2} and {3}.",
+"s": 0
+},
+{
+"t": "Cut the vegetables",
+"x": "Halve {4} lengthwise and slice it into thin half-moons. Cut {5} into thin strips. Halve {6} lengthwise and slice it into thin shreds. Add everything to the bowl.",
+"s": 0
+},
+{
+"t": "Add the chicken",
+"x": "Pull the meat from {7}, shred it, and toss it with the salad.",
+"s": 0
+},
+{
+"t": "Warm the tortillas",
+"x": "Warm {8} in a skillet, the oven or the microwave (optional).",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Fill the tortillas with the chicken salad and sprinkle with {9}. Serve with the lime wedges and {10} for dipping.",
+"s": 0
+}
+],
+"notes": "Half a rotisserie chicken is about 1 1/2 cups of meat, so the same amount of any cooked chicken works.",
+"nut": {
+"kcal": 655.496,
+"prot": 40.227,
+"fat": 19.384,
+"sfa": 5.26,
+"mufa": 7.462,
+"pufa": 4.856,
+"n3": 0.359,
+"n6": 4.399,
+"chol": 95.94,
+"carb": 80.058,
+"fib": 7.481,
+"sug": 20.704,
+"na": 1873.385,
+"k": 876.219,
+"ca": 228.328,
+"fe": 6.676,
+"mg": 93.506,
+"p": 430.633,
+"zn": 3.357,
+"vA": 473.777,
+"vC": 52.352,
+"vD": 0.21,
+"vE": 1.404,
+"vK": 147.739,
+"b1": 0.662,
+"b2": 0.685,
+"b3": 13.61,
+"b6": 0.703,
+"fol": 253.262,
+"b12": 0.315
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-chicken-salad-wraps-cucumber-bell-pepper-hoisin-sauce/23827",
+"cz": [
+"chinese"
+]
+},
+{
+"id": "mealime-spicy-pork-bok-choy",
+"title": "Spicy Asian Pork, Bok Choy and Snap Pea Stir-Fry over Jasmine Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "jasmine rice, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "chicken or vegetable broth",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "chicken_broth",
+"f": [
+"poultry",
+"liq"
+]
+},
+{
+"n": "chili-garlic sauce",
+"q": 1,
+"u": "tbsp",
+"g": 18,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "tamari or soy sauce",
+"q": 1,
+"u": "tbsp",
+"g": 18,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "rice vinegar",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "brown sugar",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "cornstarch",
+"q": 1,
+"u": "tsp",
+"g": 2.7,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "baby bok choy (or 1 small regular bok choy)",
+"q": 3,
+"u": "",
+"g": 260,
+"k": "bok_choy",
+"f": []
+},
+{
+"n": "sugar snap peas",
+"q": 1,
+"u": "package (8 oz)",
+"g": 227,
+"k": "snap_peas",
+"f": []
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "small bunch green onions",
+"q": 1,
+"u": "",
+"g": 80,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "lean ground pork",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "ground_pork",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Start the rice",
+"x": "Rinse {0} and drain. Bring it to a boil with {1} in a small saucepan over high heat. Stir, cover, and cook on low 15 to 18 minutes, until the liquid is absorbed. Let it stand off the heat, covered, for 5 minutes.",
+"s": 1020
+},
+{
+"t": "Mix the sauce",
+"x": "Whisk {2}, {3}, {4}, {5}, {6} and {7}. Set aside.",
+"s": 0
+},
+{
+"t": "Prep the vegetables",
+"x": "Cut {8} crosswise into 1-inch strips and halve {9}. Mince {10} and {11}. Cut {12} into 1/4-inch pieces and keep half for the top.",
+"s": 0
+},
+{
+"t": "Brown the pork",
+"x": "Heat {13} in a skillet over medium-high heat. Cook {14} 4 to 5 minutes, breaking it up, until browned and crumbly.",
+"s": 270
+},
+{
+"t": "Cook the vegetables",
+"x": "Add the bok choy, snap peas, ginger, garlic, half of the green onions, {15} and {16}. Stir-fry about 3 minutes, until the vegetables soften.",
+"s": 180
+},
+{
+"t": "Add the sauce",
+"x": "Pour in the sauce and cook 2 to 3 minutes, stirring now and then, until it thickens.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Serve over the rice, topped with the rest of the green onions.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 750.012,
+"prot": 39.782,
+"fat": 39.38,
+"sfa": 13.983,
+"mufa": 17.079,
+"pufa": 4.511,
+"n3": 0.197,
+"n6": 4.091,
+"chol": 123.0,
+"carb": 58.311,
+"fib": 6.224,
+"sug": 10.063,
+"na": 1300.466,
+"k": 1325.639,
+"ca": 265.313,
+"fe": 7.946,
+"mg": 112.269,
+"p": 512.003,
+"zn": 5.089,
+"vA": 379.124,
+"vC": 137.315,
+"vD": 0.85,
+"vE": 1.259,
+"vK": 171.387,
+"b1": 1.777,
+"b2": 0.684,
+"b3": 11.609,
+"b6": 1.17,
+"fol": 279.169,
+"b12": 0.88
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/spicy-asian-pork-bok-choy-snap-pea-stir-fry-over-jasmine-rice-gf/19487",
+"cz": [
+"chinese"
+]
+},
+{
+"id": "mealime-tofu-green-bean-carrot",
+"title": "Asian Tofu Stir-Fry with Green Beans and Carrots over Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "basmati rice, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, for the rice",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "green beans",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "green_beans",
+"f": []
+},
+{
+"n": "medium carrots",
+"q": 2,
+"u": "",
+"g": 122,
+"k": "carrot",
+"f": []
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "cold water, for the sauce",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "soy sauce",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "cornstarch",
+"q": 1,
+"u": "tbsp",
+"g": 8,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "rice vinegar",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "chili-garlic sauce",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "toasted sesame oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "salt, for the tofu",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 1,
+"u": "",
+"g": 80,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Start the rice",
+"x": "Rinse {1} and drain. Bring it to a boil with {2} and {3} in a small saucepan over high heat. Stir, cover, and cook on low 15 to 18 minutes, until the liquid is absorbed. Let it stand off the heat, covered, for 5 minutes.",
+"s": 1020
+},
+{
+"t": "Prep the vegetables",
+"x": "Trim {4} and cut into 1-inch pieces. Peel {5} and slice into thin rounds.",
+"s": 0
+},
+{
+"t": "Mix the sauce",
+"x": "Mince {6} and {7} and whisk them with {8}, {9}, {10}, {11} and {12}. Set aside.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Heat {13} in a skillet over medium-high heat. Stir-fry the green beans and carrots 5 to 6 minutes, until they start to soften.",
+"s": 330
+},
+{
+"t": "Add the tofu",
+"x": "Crumble the tofu into the skillet with your fingers and season with {14} and {15}. Cook 5 to 6 minutes, stirring often, until golden brown. Meanwhile, cut {16} into 1/4-inch pieces.",
+"s": 330
+},
+{
+"t": "Add the sauce",
+"x": "Add the sauce, half of the green onions and {17}. Cook 1 to 2 minutes, stirring often, until the sauce thickens slightly.",
+"s": 90
+},
+{
+"t": "Serve",
+"x": "Stir the rest of the green onions into the rice and serve with the stir-fry.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 666.788,
+"prot": 38.431,
+"fat": 31.446,
+"sfa": 4.577,
+"mufa": 9.588,
+"pufa": 15.313,
+"n3": 1.115,
+"n6": 14.14,
+"chol": 0.0,
+"carb": 66.174,
+"fib": 11.238,
+"sug": 8.918,
+"na": 1761.422,
+"k": 1129.117,
+"ca": 1322.647,
+"fe": 9.598,
+"mg": 184.761,
+"p": 511.785,
+"zn": 4.279,
+"vA": 570.643,
+"vC": 26.723,
+"vD": 0.0,
+"vE": 1.384,
+"vK": 146.233,
+"b1": 0.752,
+"b2": 0.416,
+"b3": 5.13,
+"b6": 0.609,
+"fol": 239.368,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-tofu-stir-fry-green-beans-carrots-over-rice/17399",
+"cz": [
+"chinese"
+]
 }
 ]

@@ -1143,6 +1143,13 @@
 "g": 2268,
 "usd": 2.74
 },
+"flour_tortilla": {
+"n": "small flour tortillas",
+"a": "Grains, beans & pasta",
+"p": "10 ct",
+"g": 320,
+"usd": 1.98
+},
 "fregola": {
 "n": "fregola (Sardinian toasted pasta)",
 "a": "Grains, beans & pasta",
@@ -1376,6 +1383,13 @@
 "p": "bunch",
 "g": 60,
 "usd": 0.98
+},
+"hoisin": {
+"n": "hoisin sauce",
+"a": "Oils, vinegar & sauces",
+"p": "8.5 oz",
+"g": 241,
+"usd": 2.48
 },
 "honey": {
 "n": "honey",
@@ -2710,6 +2724,13 @@
 "p": "8 oz",
 "g": 227,
 "usd": 8.98
+},
+"snap_peas": {
+"n": "sugar snap peas",
+"a": "Produce",
+"p": "8 oz",
+"g": 227,
+"usd": 2.98
 },
 "sole": {
 "n": "sole fillets",
