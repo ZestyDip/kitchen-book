@@ -323,6 +323,7 @@ PRICES = {
  "hoisin":("hoisin sauce","Oils, vinegar & sauces","8.5 oz",241,2.48),
  "flour_tortilla":("small flour tortillas","Grains, beans & pasta","10 ct",320,1.98),
  "snap_peas":("sugar snap peas","Produce","8 oz",227,2.98),
+ "gf_breadcrumbs":("gluten-free bread crumbs","Baking","8 oz",227,3.98),
  "sweet_chili_sauce":("sweet chili sauce","Oils, vinegar & sauces","12 oz",340,2.48),
  "cabbage_green":("green cabbage","Produce","head (about 2 lb)",900,2.48),
  "lettuce":       ("Boston or romaine lettuce","Produce","1 head",200,2.48),

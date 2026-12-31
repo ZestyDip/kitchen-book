@@ -70338,5 +70338,1039 @@
 "cz": [
 "thai"
 ]
+},
+{
+"id": "mealime-rice-salad-crispy-tofu",
+"title": "Asian Rice Salad with Crispy Tofu, Cilantro and Ginger-Peanut Dressing",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "jasmine rice, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "natural peanut butter",
+"q": 1.5,
+"u": "tbsp",
+"g": 24,
+"k": "peanut_butter",
+"f": [
+"nut",
+"legume"
+]
+},
+{
+"n": "rice vinegar",
+"q": 1.5,
+"u": "tbsp",
+"g": 22,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "soy sauce",
+"q": 1.5,
+"u": "tbsp",
+"g": 24,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "water, for the dressing",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "toasted sesame oil, for the dressing",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "chili-garlic sauce",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "cornstarch",
+"q": 2,
+"u": "tbsp",
+"g": 16,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "toasted sesame oil, for the tofu",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "red bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "sugar snap peas",
+"q": 4,
+"u": "oz",
+"g": 113,
+"k": "snap_peas",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "medium carrot",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Start the rice",
+"x": "Rinse {0} and drain. Bring it to a boil with {1} in a small saucepan over high heat. Stir, cover, and cook on low 15 to 18 minutes, until the liquid is absorbed. Spread it on a baking sheet to cool for about 5 minutes.",
+"s": 1020
+},
+{
+"t": "Press the tofu",
+"x": "While the rice cooks, cut {2} in half the long way, wrap it in clean towels, and set a cutting board with something heavy on top.",
+"s": 0
+},
+{
+"t": "Make the dressing",
+"x": "Mince {3} and whisk it in a small bowl with {4}, {5}, {6}, {7}, {8} and {9}.",
+"s": 0
+},
+{
+"t": "Crisp the tofu",
+"x": "Cut the tofu into large cubes and toss with {10}. Heat {11} in a skillet over medium-high heat and cook the tofu about 10 minutes, turning every few minutes, until golden and crisp on all sides. Drain on a paper towel.",
+"s": 600
+},
+{
+"t": "Cut the vegetables",
+"x": "While the tofu cooks, dice {12}, slice {13} and {14} into 1/4-inch pieces, peel and coarsely grate {15}, and mince the leaves of {16}. Put everything in a large bowl.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Toss the rice with the vegetables. Top with the tofu and drizzle with the dressing.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 712.754,
+"prot": 39.483,
+"fat": 35.435,
+"sfa": 5.494,
+"mufa": 11.831,
+"pufa": 15.765,
+"n3": 1.081,
+"n6": 14.634,
+"chol": 0.0,
+"carb": 66.015,
+"fib": 9.755,
+"sug": 9.348,
+"na": 847.86,
+"k": 1042.895,
+"ca": 1245.37,
+"fe": 9.092,
+"mg": 172.555,
+"p": 503.635,
+"zn": 4.141,
+"vA": 424.585,
+"vC": 119.804,
+"vD": 0.0,
+"vE": 3.103,
+"vK": 99.656,
+"b1": 0.715,
+"b2": 0.376,
+"b3": 6.133,
+"b6": 0.646,
+"fol": 246.07,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-rice-salad-crispy-tofu-cilantro-ginger-peanut-dressing/13954",
+"cz": [
+"thai"
+]
+},
+{
+"id": "mealime-sticky-cauliflower-slaw",
+"title": "Sticky Asian Cauliflower Bites with Carrot and Snap Pea Slaw",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 25,
+"total": 35,
+"icon": "bake",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "toasted sesame oil, for the pan",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "medium head cauliflower",
+"q": 1,
+"u": "",
+"g": 575,
+"k": "cauliflower",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "eggs",
+"q": 2,
+"u": "",
+"g": 100,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "gluten-free bread crumbs",
+"q": 1,
+"u": "cup",
+"g": 108,
+"k": "gf_breadcrumbs",
+"f": [
+"grain"
+]
+},
+{
+"n": "garlic clove, for the slaw",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "toasted sesame oil, for the slaw",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "rice vinegar, for the slaw",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "pure maple syrup, for the slaw",
+"q": 2,
+"u": "tsp",
+"g": 13,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "tamari or soy sauce, for the slaw",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "chili-garlic sauce, for the slaw",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "small head red cabbage",
+"q": 0.5,
+"u": "",
+"g": 340,
+"k": "cabbage_red",
+"f": []
+},
+{
+"n": "medium carrot",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+},
+{
+"n": "sugar snap peas",
+"q": 1,
+"u": "package (8 oz)",
+"g": 227,
+"k": "snap_peas",
+"f": []
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic cloves, for the sauce",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "toasted sesame oil, for the sauce",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "chicken or vegetable broth",
+"q": 0.5,
+"u": "cup",
+"g": 120,
+"k": "veg_broth",
+"f": [
+"liq"
+]
+},
+{
+"n": "tamari or soy sauce, for the sauce",
+"q": 3,
+"u": "tbsp",
+"g": 54,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "pure maple syrup, for the sauce",
+"q": 2,
+"u": "tbsp",
+"g": 40,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "rice vinegar, for the sauce",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "chili-garlic sauce, for the sauce",
+"q": 1,
+"u": "tsp",
+"g": 6,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "water",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "cornstarch",
+"q": 1,
+"u": "tbsp",
+"g": 8,
+"k": "cornstarch",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Preheat the oven to 400\u00b0F. Line a baking sheet with foil and coat it with {0}. Cut {1} into bite-size florets.",
+"s": 0
+},
+{
+"t": "Bread the cauliflower",
+"x": "Whisk {2} with {3} and {4} in a medium bowl. Working in three batches, coat the florets in the egg, shake off the extra, then toss in a third of {5}, pressing gently so it sticks. Put them on the baking sheet.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake about 25 minutes, until golden and fork-tender.",
+"s": 1500
+},
+{
+"t": "Make the slaw",
+"x": "While that bakes, mince {6} into a medium bowl and whisk in {7}, {8}, {9}, {10} and {11}. Core {12} and slice it thin, peel and coarsely grate {13}, and halve {14}. Toss everything in the bowl.",
+"s": 0
+},
+{
+"t": "Start the sauce",
+"x": "Mince {15} and {16}. Heat {17} in a small saucepan over medium heat and cook the ginger and garlic about 1 minute, until fragrant.",
+"s": 60
+},
+{
+"t": "Thicken the sauce",
+"x": "Whisk in {18}, {19}, {20}, {21} and {22} and bring to a simmer over medium-high heat. Mix {23} with {24} until smooth, then whisk it in slowly. Simmer about 2 minutes, until thick.",
+"s": 120
+},
+{
+"t": "Serve",
+"x": "Spoon the sauce over the cauliflower and serve with the slaw.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 729.261,
+"prot": 28.585,
+"fat": 25.077,
+"sfa": 4.954,
+"mufa": 8.85,
+"pufa": 9.064,
+"n3": 0.245,
+"n6": 8.703,
+"chol": 186.0,
+"carb": 103.904,
+"fib": 16.086,
+"sug": 38.512,
+"na": 2860.445,
+"k": 1951.292,
+"ca": 371.725,
+"fe": 9.522,
+"mg": 153.155,
+"p": 488.53,
+"zn": 3.585,
+"vA": 511.108,
+"vC": 306.794,
+"vD": 1.0,
+"vE": 1.894,
+"vK": 148.126,
+"b1": 0.937,
+"b2": 1.204,
+"b3": 8.088,
+"b6": 1.369,
+"fol": 338.262,
+"b12": 0.445
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/sticky-asian-cauliflower-bites-carrot-snap-pea-slaw-gf/12400",
+"cz": [
+"chinese"
+]
+},
+{
+"id": "mealime-cabbage-quinoa-edamame",
+"title": "Red Cabbage, Quinoa and Edamame Salad with Asian Peanut-Herb Dressing",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "quinoa, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 85,
+"k": "quinoa",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the quinoa",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "frozen shelled edamame",
+"q": 1,
+"u": "cup",
+"g": 155,
+"k": "edamame",
+"f": [
+"legume"
+]
+},
+{
+"n": "lime, zested and juiced",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "small package fresh mint",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "mint",
+"f": []
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "roasted unsalted peanuts",
+"q": 0.25,
+"u": "cup",
+"g": 37,
+"k": "peanuts_roasted",
+"f": [
+"nut"
+]
+},
+{
+"n": "soy sauce",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "extra virgin olive oil",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "crushed red pepper",
+"q": 1,
+"u": "pinch",
+"g": 0.1,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "small head red cabbage",
+"q": 0.5,
+"u": "",
+"g": 340,
+"k": "cabbage_red",
+"f": []
+},
+{
+"n": "baby spinach",
+"q": 2.5,
+"u": "oz",
+"g": 71,
+"k": "spinach",
+"f": []
+},
+{
+"n": "avocado",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "avocado",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Start the quinoa",
+"x": "Bring {0}, {1} and {2} to a boil in a small saucepan. Cover and simmer 15 to 18 minutes, then spread it on a baking sheet to cool.",
+"s": 1020
+},
+{
+"t": "Thaw the edamame",
+"x": "Rinse {3} in a colander under hot running water, then let it drain.",
+"s": 0
+},
+{
+"t": "Make the dressing",
+"x": "Put the zest and juice of {4} in a large salad bowl. Mince {5}, {6} and {7} and the leaves of {8} and {9} and add them. Roughly chop {10} and add half. Whisk in {11}, {12}, {13} and {14}.",
+"s": 0
+},
+{
+"t": "Dress the cabbage",
+"x": "Core {15}, slice it thin, and toss it well with the dressing.",
+"s": 0
+},
+{
+"t": "Toss the salad",
+"x": "Add {16}, the edamame and the quinoa and toss again.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Slice {17}. Top the salad with the avocado and the rest of the peanuts.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 650.076,
+"prot": 25.682,
+"fat": 39.039,
+"sfa": 5.228,
+"mufa": 20.555,
+"pufa": 10.794,
+"n3": 0.647,
+"n6": 10.087,
+"chol": 0.0,
+"carb": 58.794,
+"fib": 15.507,
+"sug": 10.212,
+"na": 1700.013,
+"k": 1558.357,
+"ca": 251.824,
+"fe": 7.909,
+"mg": 249.79,
+"p": 502.087,
+"zn": 3.868,
+"vA": 331.786,
+"vC": 123.846,
+"vD": 0.0,
+"vE": 7.113,
+"vK": 337.161,
+"b1": 0.559,
+"b2": 0.54,
+"b3": 5.938,
+"b6": 0.878,
+"fol": 475.703,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/red-cabbage-quinoa-edamame-salad-asian-peanut-herb-dressing/11197",
+"cz": [
+"thai"
+]
+},
+{
+"id": "mealime-rice-noodle-salad-edamame",
+"title": "Asian Rice Noodle Salad with Edamame, Jalape\u00f1os and Fresh Herbs",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 25,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "jalape\u00f1o",
+"q": 0.5,
+"u": "",
+"g": 7,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "lime, juiced",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "soy sauce",
+"q": 3,
+"u": "tbsp",
+"g": 48,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "brown sugar",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "frozen shelled edamame",
+"q": 1,
+"u": "cup",
+"g": 155,
+"k": "edamame",
+"f": [
+"legume"
+]
+},
+{
+"n": "flat rice noodles (pad Thai)",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "rice_noodles",
+"f": [
+"grain"
+]
+},
+{
+"n": "medium carrot",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+},
+{
+"n": "tomato",
+"q": 1,
+"u": "",
+"g": 123,
+"k": "tomato",
+"f": []
+},
+{
+"n": "small head red cabbage",
+"q": 0.5,
+"u": "",
+"g": 340,
+"k": "cabbage_red",
+"f": []
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "small package fresh mint",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "mint",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Boil the water",
+"x": "Half fill a large pot with hot water, cover, and bring to a boil over high heat.",
+"s": 0
+},
+{
+"t": "Make the dressing",
+"x": "Mince {0} into a large bowl. Slice {1} into thin rounds, take out the seeds, and add it. Whisk in the juice of {2}, {3}, {4} and {5}. Wash your hands after handling the jalape\u00f1o and keep them away from your eyes.",
+"s": 0
+},
+{
+"t": "Cook the edamame",
+"x": "Add {6} to the boiling water, bring it back to a boil, and cook about 2 minutes, until tender.",
+"s": 120
+},
+{
+"t": "Soak the noodles",
+"x": "Take the pot off the heat and add {7}. Soak 10 minutes, or as the package says. Drain everything and rinse under cold water.",
+"s": 600
+},
+{
+"t": "Cut the vegetables",
+"x": "While the noodles soak, peel and coarsely grate {8}, cut {9} into thin wedges, core {10} and slice it thin, and roughly chop the leaves of {11} and {12}. Add everything to the dressing.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Add the noodles and edamame to the bowl and toss.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 550.822,
+"prot": 17.414,
+"fat": 11.985,
+"sfa": 1.635,
+"mufa": 3.908,
+"pufa": 5.14,
+"n3": 0.391,
+"n6": 4.711,
+"chol": 0.0,
+"carb": 95.362,
+"fib": 11.329,
+"sug": 21.568,
+"na": 1419.59,
+"k": 1310.89,
+"ca": 186.745,
+"fe": 4.855,
+"mg": 124.385,
+"p": 293.515,
+"zn": 2.372,
+"vA": 428.72,
+"vC": 124.348,
+"vD": 0.0,
+"vE": 1.839,
+"vK": 127.276,
+"b1": 0.379,
+"b2": 0.356,
+"b3": 4.187,
+"b6": 0.683,
+"fol": 308.555,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-rice-noodle-salad-edamame-jalapenos-fresh-herbs/10768",
+"cz": [
+"vietnamese"
+]
 }
 ]
