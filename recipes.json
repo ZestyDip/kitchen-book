@@ -76456,5 +76456,947 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "mealime-greek-tofu-salad-breadsticks",
+"title": "Greek Tofu Salad with Tomato, Olives, Yogurt Dressing and Breadsticks",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "leaf",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "flatbread or naan",
+"q": 1,
+"u": "",
+"g": 125,
+"k": "naan",
+"f": [
+"grain",
+"gluten",
+"dairy"
+]
+},
+{
+"n": "extra virgin olive oil, for the breadsticks",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic powder",
+"q": 0.25,
+"u": "tsp",
+"g": 0.8,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, for the breadsticks",
+"q": 1,
+"u": "pinch",
+"g": 0.3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the breadsticks",
+"q": 1,
+"u": "pinch",
+"g": 0.1,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the tofu",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "oregano",
+"f": []
+},
+{
+"n": "salt, for the tofu",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the tofu",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "small bunch fresh dill",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "dill",
+"f": []
+},
+{
+"n": "lemon, juiced",
+"q": 0.5,
+"u": "",
+"g": 24,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "shallot",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "water",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, for the dressing",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the dressing",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "English cucumber",
+"q": 0.5,
+"u": "",
+"g": 150,
+"k": "cucumber",
+"f": []
+},
+{
+"n": "grape tomatoes",
+"q": 0.5,
+"u": "pint",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "kalamata olives, pitted",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "olives",
+"f": []
+},
+{
+"n": "head romaine lettuce",
+"q": 1,
+"u": "",
+"g": 400,
+"k": "lettuce",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. Preheat the oven to 425\u00b0F.",
+"s": 0
+},
+{
+"t": "Bake the breadsticks",
+"x": "Drizzle {1} with {2}, season with {3}, {4} and {5}, and cut into 1 1/2-inch-wide strips. Bake on another baking sheet 8 to 10 minutes, until crisp. The oven doesn't have to be fully heated when they go in.",
+"s": 540
+},
+{
+"t": "Cook the tofu",
+"x": "Dice the tofu. Heat {6} in a skillet over medium-high heat. Add the tofu, {7}, {8} and {9} and cook 8 to 10 minutes, turning now and then, until golden and crisp.",
+"s": 540
+},
+{
+"t": "Make the dressing",
+"x": "While the tofu cooks, mince the leaves of {10} into a medium bowl and add the juice of {11}. Mince {12} and stir it in with {13}, {14}, {15} and {16}.",
+"s": 0
+},
+{
+"t": "Make the salad",
+"x": "Quarter {17} lengthwise and cut into bite-sized pieces, halve {18}, and roughly chop {19}. Chop or tear {20}. Toss everything in the dressing.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top the salad with the tofu and serve the breadsticks on the side.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 653.768,
+"prot": 42.385,
+"fat": 35.234,
+"sfa": 5.918,
+"mufa": 15.318,
+"pufa": 11.379,
+"n3": 1.397,
+"n6": 9.966,
+"chol": 5.775,
+"carb": 53.068,
+"fib": 12.048,
+"sug": 11.233,
+"na": 1408.307,
+"k": 1409.18,
+"ca": 1360.435,
+"fe": 9.59,
+"mg": 174.625,
+"p": 535.658,
+"zn": 4.294,
+"vA": 944.297,
+"vC": 30.42,
+"vD": 0.0,
+"vE": 3.439,
+"vK": 239.134,
+"b1": 0.863,
+"b2": 0.643,
+"b3": 4.836,
+"b6": 0.53,
+"fol": 410.228,
+"b12": 0.225
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/greek-tofu-salad-tomato-olives-yogurt-dressing-breadsticks/27199",
+"cz": [
+"greek"
+]
+},
+{
+"id": "mealime-tofu-scramble-tostadas",
+"title": "Tofu Scramble Breakfast Tostadas with Tomatoes, Olives and Parsley",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 15,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "small corn tortillas",
+"q": 4,
+"u": "",
+"g": 96,
+"k": "corn_tortilla",
+"f": [
+"grain"
+]
+},
+{
+"n": "extra virgin olive oil, for the tortillas",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, for the tortillas",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the tofu",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 1,
+"u": "tsp",
+"g": 1,
+"k": "oregano",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, for the tofu",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "tomatoes",
+"q": 2,
+"u": "",
+"g": 246,
+"k": "tomato",
+"f": []
+},
+{
+"n": "small bunch flat-leaf parsley",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "parsley",
+"f": []
+},
+{
+"n": "kalamata olives, pitted",
+"q": 0.25,
+"u": "cup",
+"g": 35,
+"k": "olives",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. Preheat the oven to 400\u00b0F.",
+"s": 0
+},
+{
+"t": "Crisp the tortillas",
+"x": "Lay {1} on another baking sheet, coat both sides with {2}, and season with {3}. Bake 5 to 7 minutes, until starting to crisp. The oven doesn't have to be fully heated when they go in.",
+"s": 360
+},
+{
+"t": "Cook the tofu",
+"x": "Heat {4} in a skillet over medium-high heat. Crumble in the tofu in large pieces and add {5}, {6}, {7} and {8}. Cook 6 to 8 minutes, stirring now and then, until golden brown.",
+"s": 420
+},
+{
+"t": "Prep the vegetables",
+"x": "While the tofu cooks, dice {9}, mince the leaves of {10}, and roughly chop {11}.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Take the tofu off the heat and stir in the tomatoes, parsley and olives. Spoon over the tortillas.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 464.346,
+"prot": 33.91,
+"fat": 25.966,
+"sfa": 3.701,
+"mufa": 10.542,
+"pufa": 10.058,
+"n3": 1.077,
+"n6": 8.969,
+"chol": 0.0,
+"carb": 33.23,
+"fib": 9.629,
+"sug": 4.867,
+"na": 1056.898,
+"k": 863.566,
+"ca": 1244.829,
+"fe": 6.488,
+"mg": 155.775,
+"p": 513.783,
+"zn": 3.706,
+"vA": 97.719,
+"vC": 30.512,
+"vD": 0.0,
+"vE": 2.635,
+"vK": 185.41,
+"b1": 0.381,
+"b2": 0.244,
+"b3": 2.294,
+"b6": 0.389,
+"fol": 87.434,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/tofu-scramble-breakfast-tostadas-tomatoes-olives-parsley/26965",
+"cz": [
+"mexican"
+]
+},
+{
+"id": "mealime-peanut-coconut-tofu-curry",
+"title": "Peanut-Coconut Tofu Curry with Zucchini, Tomato and Cauliflower Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 35,
+"icon": "pot",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "medium head cauliflower",
+"q": 0.5,
+"u": "",
+"g": 290,
+"k": "cauliflower",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "medium zucchini",
+"q": 1,
+"u": "",
+"g": 196,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "grape tomatoes",
+"q": 0.5,
+"u": "pint",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "yellow bell pepper",
+"q": 0.5,
+"u": "",
+"g": 60,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "virgin coconut oil, for the curry",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "coconut_oil",
+"f": []
+},
+{
+"n": "curry powder",
+"q": 1,
+"u": "tbsp",
+"g": 6.3,
+"k": "curry_powder",
+"f": []
+},
+{
+"n": "ground coriander",
+"q": 2,
+"u": "tsp",
+"g": 3.6,
+"k": "coriander",
+"f": []
+},
+{
+"n": "salt, for the curry",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "coconut milk",
+"q": 0.5,
+"u": "can (13.5 oz)",
+"g": 200,
+"k": "coconut_milk",
+"f": [
+"liq"
+]
+},
+{
+"n": "natural peanut butter",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "peanut_butter",
+"f": [
+"nut",
+"legume"
+]
+},
+{
+"n": "brown sugar",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "chili-garlic sauce",
+"q": 2,
+"u": "tsp",
+"g": 12,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "soy sauce",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "virgin coconut oil, for the cauliflower rice",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "coconut_oil",
+"f": []
+},
+{
+"n": "water",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, for the cauliflower rice",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Make the cauliflower rice",
+"x": "Coarsely grate {1} on a box grater, or pulse it in a food processor until it looks like rice. Set it aside to cook later.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Quarter {2} lengthwise and cut into bite-sized pieces, halve {3}, and dice {4}. Heat {5} in a medium saucepan over medium-high heat. Add the vegetables, {6}, {7}, {8} and {9} and cook about 3 minutes, stirring now and then, until they start to soften.",
+"s": 180
+},
+{
+"t": "Simmer the curry",
+"x": "Stir in {10}, {11}, {12}, {13} and {14} and bring to a simmer. Dice the tofu and add it. Cook on low 8 to 10 minutes, stirring now and then, until the vegetables are tender and the curry is a little thicker.",
+"s": 540
+},
+{
+"t": "Cook the cauliflower rice",
+"x": "While the curry simmers, heat {15} in a skillet over medium-high heat. Add the cauliflower, {16} and {17} and cook about 5 minutes, stirring now and then, until soft. Mince the leaves of {18} and stir them in off the heat.",
+"s": 300
+},
+{
+"t": "Serve",
+"x": "Serve the curry with the cauliflower rice.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 733.71,
+"prot": 41.036,
+"fat": 54.807,
+"sfa": 30.584,
+"mufa": 9.28,
+"pufa": 11.046,
+"n3": 1.092,
+"n6": 9.917,
+"chol": 0.0,
+"carb": 34.625,
+"fib": 12.967,
+"sug": 18.77,
+"na": 1182.745,
+"k": 1786.493,
+"ca": 1287.227,
+"fe": 10.67,
+"mg": 242.594,
+"p": 628.062,
+"zn": 5.082,
+"vA": 126.68,
+"vC": 140.857,
+"vD": 0.0,
+"vE": 3.72,
+"vK": 73.226,
+"b1": 0.492,
+"b2": 0.441,
+"b3": 5.639,
+"b6": 0.85,
+"fol": 217.541,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/peanut-coconut-tofu-curry-zucchini-tomato-cauliflower-rice/26935",
+"cz": [
+"thai"
+]
+},
+{
+"id": "mealime-broiled-parmesan-tofu",
+"title": "Broiled Parmesan Tofu with Saut\u00e9ed Broccoli, Zucchini and Pine Nuts",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 25,
+"icon": "bake",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "crown broccoli",
+"q": 1,
+"u": "",
+"g": 225,
+"k": "broccoli",
+"f": []
+},
+{
+"n": "medium zucchini",
+"q": 1,
+"u": "",
+"g": 196,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "lemon, juiced",
+"q": 0.5,
+"u": "",
+"g": 24,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "Parmesan cheese, finely grated",
+"q": 1,
+"u": "oz",
+"g": 28,
+"k": "parmesan",
+"f": [
+"dairy"
+]
+},
+{
+"n": "mayonnaise",
+"q": 0.25,
+"u": "cup",
+"g": 56,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "dried basil",
+"q": 0.25,
+"u": "tsp",
+"g": 0.2,
+"k": "basil_dried",
+"f": []
+},
+{
+"n": "onion powder",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "onion_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, for the topping",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the topping",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the tofu",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra virgin olive oil, for the vegetables",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "pine nuts",
+"q": 0.25,
+"u": "cup",
+"g": 34,
+"k": "pine_nuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "salt, for the vegetables",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the vegetables",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. Put a rack in the upper third of the oven and turn the broiler to high.",
+"s": 0
+},
+{
+"t": "Prep the vegetables",
+"x": "Cut {1} into bite-sized florets and the stems into smaller pieces. Halve {2} lengthwise and slice into 1/4-inch half-moons.",
+"s": 0
+},
+{
+"t": "Make the topping",
+"x": "Mix the juice of {3} with {4}, {5}, {6}, {7}, {8} and {9}.",
+"s": 0
+},
+{
+"t": "Broil the tofu",
+"x": "Dry the baking sheet and coat both sides of the tofu with {10} on it. Broil about 4 minutes, until hot.",
+"s": 240
+},
+{
+"t": "Cook the vegetables",
+"x": "While the tofu broils, heat {11} in a skillet over medium heat. Add the broccoli, zucchini, {12}, {13} and {14} and cook 6 to 7 minutes, stirring often, until tender-crisp.",
+"s": 390
+},
+{
+"t": "Brown the topping",
+"x": "Carefully flip the tofu and spread the topping over it. Broil 1 to 2 minutes more, until browned. Watch it, it goes fast.",
+"s": 90
+},
+{
+"t": "Serve",
+"x": "Serve the tofu with the vegetables.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 743.587,
+"prot": 41.495,
+"fat": 60.785,
+"sfa": 9.923,
+"mufa": 19.308,
+"pufa": 27.082,
+"n3": 2.544,
+"n6": 24.387,
+"chol": 21.28,
+"carb": 19.402,
+"fib": 8.622,
+"sug": 6.597,
+"na": 1042.933,
+"k": 1154.954,
+"ca": 1404.535,
+"fe": 6.996,
+"mg": 190.781,
+"p": 637.851,
+"zn": 5.038,
+"vA": 79.91,
+"vC": 123.1,
+"vD": 0.126,
+"vE": 4.867,
+"vK": 184.077,
+"b1": 0.474,
+"b2": 0.487,
+"b3": 2.61,
+"b6": 0.572,
+"fol": 154.882,
+"b12": 0.202
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/broiled-parmesan-tofu-sauteed-broccoli-zucchini-pine-nuts/26737",
+"cz": [
+"italian"
+]
 }
 ]

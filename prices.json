@@ -874,6 +874,13 @@
 "g": 473,
 "usd": 3.48
 },
+"corn_tortilla": {
+"n": "small corn tortillas",
+"a": "Grains, beans & pasta",
+"p": "30 ct",
+"g": 720,
+"usd": 2.48
+},
 "cornbread_stuffing": {
 "n": "cornbread stuffing mix",
 "a": "Bakery",
@@ -1877,6 +1884,13 @@
 "p": "8 oz jar",
 "g": 227,
 "usd": 2.48
+},
+"naan": {
+"n": "naan or flatbread",
+"a": "Bakery",
+"p": "2 ct",
+"g": 250,
+"usd": 3.28
 },
 "napa_cabbage": {
 "n": "napa cabbage",
