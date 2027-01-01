@@ -72208,5 +72208,860 @@
 "cz": [
 "thai"
 ]
+},
+{
+"id": "mealime-salmon-zucchini-sweet-potato",
+"title": "Asian-Style Salmon with Roasted Zucchini and Sweet Potatoes",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 40,
+"icon": "fish",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "sweet potatoes",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "sweet_potato",
+"f": []
+},
+{
+"n": "medium zucchini",
+"q": 2,
+"u": "",
+"g": 392,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra virgin olive oil, for the vegetables",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "tamari or soy sauce",
+"q": 1,
+"u": "tbsp",
+"g": 18,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "extra virgin olive oil, for the sauce",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 0.5,
+"u": "tsp",
+"g": 2.3,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "honey",
+"q": 0.5,
+"u": "tsp",
+"g": 3.5,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "frozen salmon fillets (about 6 oz each)",
+"q": 2,
+"u": "",
+"g": 340,
+"k": "salmon",
+"f": [
+"fish"
+]
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sesame seeds",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+}
+],
+"steps": [
+{
+"t": "Prep the vegetables",
+"x": "Preheat the oven to 425\u00b0F. Peel {0} and cut into 1/2-inch cubes. Cut {1} into 1/2-inch cubes. Mince {2}. Toss everything on a large baking sheet with {3}, {4} and {5}.",
+"s": 0
+},
+{
+"t": "Make the sauce",
+"x": "Mince or grate {6} and whisk it with {7}, {8}, {9} and {10}.",
+"s": 0
+},
+{
+"t": "Add the salmon",
+"x": "Push the vegetables to the sides in a single layer. Put {11} in the middle, straight from frozen and skin side down, and spoon the sauce over the top.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Roast 22 to 25 minutes, stirring the vegetables halfway, until the salmon reaches 145\u00b0F and the vegetables are tender.",
+"s": 1410
+},
+{
+"t": "Serve",
+"x": "Slice {12} into 1/4-inch pieces. Sprinkle the green onions and {13} over the salmon and vegetables.",
+"s": 0
+}
+],
+"notes": "Mealime uses fresh salmon and adds it after the vegetables have roasted for 10 minutes. The timing here is changed for frozen fillets.",
+"nut": {
+"kcal": 691.541,
+"prot": 41.467,
+"fat": 38.571,
+"sfa": 7.559,
+"mufa": 16.947,
+"pufa": 8.994,
+"n3": 4.631,
+"n6": 3.69,
+"chol": 93.5,
+"carb": 45.511,
+"fib": 7.93,
+"sug": 14.175,
+"na": 1007.478,
+"k": 1808.258,
+"ca": 128.61,
+"fe": 3.059,
+"mg": 136.422,
+"p": 592.272,
+"zn": 2.045,
+"vA": 1333.567,
+"vC": 44.013,
+"vD": 18.7,
+"vE": 8.882,
+"vK": 61.778,
+"b1": 0.621,
+"b2": 0.587,
+"b3": 17.172,
+"b6": 1.838,
+"fol": 125.585,
+"b12": 5.44
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-style-salmon-roasted-zucchini-sweet-potatoes-gf/3163",
+"cz": [
+"japanese"
+]
+},
+{
+"id": "mealime-salmon-zucchini-noodles",
+"title": "Asian Salmon Zucchini Noodle Bowl with Carrots and Sugar Snap Peas",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 40,
+"icon": "fish",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "coconut aminos",
+"q": 2,
+"u": "tbsp",
+"g": 36,
+"k": "coconut_aminos",
+"f": []
+},
+{
+"n": "rice vinegar",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "medium carrots",
+"q": 2,
+"u": "",
+"g": 122,
+"k": "carrot",
+"f": []
+},
+{
+"n": "medium zucchini",
+"q": 2,
+"u": "",
+"g": 392,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "sugar snap peas",
+"q": 1,
+"u": "package (8 oz)",
+"g": 227,
+"k": "snap_peas",
+"f": []
+},
+{
+"n": "virgin coconut oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "coconut_oil",
+"f": []
+},
+{
+"n": "frozen salmon fillets (about 6 oz each)",
+"q": 2,
+"u": "",
+"g": 340,
+"k": "salmon",
+"f": [
+"fish"
+]
+},
+{
+"n": "avocado",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "avocado",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1,
+"u": "tsp",
+"g": 3,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+}
+],
+"steps": [
+{
+"t": "Make the sauce",
+"x": "Mince or grate {0} and whisk it with {1}, {2} and {3}.",
+"s": 0
+},
+{
+"t": "Cut the vegetables",
+"x": "Peel {4} and {5} into thin, noodle-like strips. Halve {6} on an angle.",
+"s": 0
+},
+{
+"t": "Brown the salmon",
+"x": "Heat {7} in a skillet over medium heat. Add {8} straight from frozen, flesh side down, and cook uncovered about 4 minutes, until browned.",
+"s": 240
+},
+{
+"t": "Cook it through",
+"x": "Flip the salmon skin side down and spoon 1 tablespoon of the sauce over it. Cover and cook 6 to 8 minutes, until it reaches 145\u00b0F. Move it to a plate.",
+"s": 420
+},
+{
+"t": "Cook the noodles",
+"x": "Add the carrots, zucchini, snap peas and the rest of the sauce to the skillet. Toss 2 to 3 minutes, until slightly softened.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Slice {9} and {10}. Divide the noodles and avocado between bowls, flake the salmon over the top, and sprinkle with the green onions and {11}.",
+"s": 0
+}
+],
+"notes": "Mealime uses fresh salmon, marinated in the sauce and cooked 3 to 4 minutes per side. The steps here are changed for frozen fillets.",
+"nut": {
+"kcal": 682.116,
+"prot": 42.245,
+"fat": 45.006,
+"sfa": 13.043,
+"mufa": 16.598,
+"pufa": 9.434,
+"n3": 4.612,
+"n6": 4.132,
+"chol": 93.5,
+"carb": 28.957,
+"fib": 9.851,
+"sug": 15.718,
+"na": 1603.965,
+"k": 1670.755,
+"ca": 184.978,
+"fe": 4.764,
+"mg": 135.205,
+"p": 585.98,
+"zn": 2.008,
+"vA": 713.84,
+"vC": 110.73,
+"vD": 18.7,
+"vE": 10.21,
+"vK": 87.825,
+"b1": 0.708,
+"b2": 0.606,
+"b3": 17.336,
+"b6": 1.723,
+"fol": 167.335,
+"b12": 5.44
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-salmon-zucchini-noodle-bowl-carrots-sugar-snap-peas/2496",
+"cz": [
+"japanese"
+]
+},
+{
+"id": "mealime-steak-mango-salad",
+"title": "Asian Steak and Mango Salad with Bell Pepper and Romaine",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "ribeye steak",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "ribeye",
+"f": [
+"meat"
+]
+},
+{
+"n": "salt",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the steak",
+"q": 1.5,
+"u": "tsp",
+"g": 7,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "lime, juiced",
+"q": 0.5,
+"u": "",
+"g": 15,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the dressing",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "soy sauce",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "head romaine lettuce",
+"q": 0.5,
+"u": "",
+"g": 300,
+"k": "lettuce",
+"f": []
+},
+{
+"n": "mango",
+"q": 1,
+"u": "",
+"g": 200,
+"k": "mango",
+"f": []
+},
+{
+"n": "red bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1.5,
+"u": "tsp",
+"g": 4.5,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the steak",
+"x": "Season {0} on both sides with {1} and {2}. Heat {3} in a skillet over medium-high heat and cook the steak 2 to 5 minutes per side, until done the way you like. Move it to a plate and cover loosely with foil.",
+"s": 420
+},
+{
+"t": "Make the dressing",
+"x": "Whisk the juice of {4} with {5}, minced, and {6}, {7} and {8}.",
+"s": 0
+},
+{
+"t": "Make the salad",
+"x": "Cut {9} into 1-inch strips. Peel {10} and cut it into thin strips, cut {11} into thin strips, and chop {12}. Toss in a large bowl.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Slice the steak thin against the grain. Put it on the salad, drizzle with the dressing, and sprinkle with {13}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 696.356,
+"prot": 36.398,
+"fat": 48.935,
+"sfa": 16.356,
+"mufa": 24.355,
+"pufa": 3.296,
+"n3": 0.384,
+"n6": 2.833,
+"chol": 119.0,
+"carb": 29.987,
+"fib": 6.944,
+"sug": 21.35,
+"na": 395.225,
+"k": 1244.544,
+"ca": 115.249,
+"fe": 5.868,
+"mg": 85.425,
+"p": 398.185,
+"zn": 8.534,
+"vA": 806.884,
+"vC": 115.978,
+"vD": 0.17,
+"vE": 3.83,
+"vK": 210.043,
+"b1": 0.318,
+"b2": 0.484,
+"b3": 10.17,
+"b6": 1.103,
+"fol": 298.404,
+"b12": 3.4
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-steak-mango-salad-bell-pepper-romaine/1544",
+"cz": [
+"thai"
+]
+},
+{
+"id": "mealime-chicken-brussels-stir-fry",
+"title": "Asian Chicken and Brussels Sprouts Stir-Fry with Basmati Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 40,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "basmati rice, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "basmati",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "boneless skinless chicken breasts",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "chicken_breast",
+"f": [
+"poultry"
+]
+},
+{
+"n": "soy sauce, for the chicken",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "Brussels sprouts",
+"q": 1,
+"u": "lb",
+"g": 454,
+"k": "brussels_sprouts",
+"f": []
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3.0,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "virgin coconut oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "coconut_oil",
+"f": []
+},
+{
+"n": "crushed red pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.2,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "soy sauce, for the sauce",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "rice vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "honey",
+"q": 0.5,
+"u": "tbsp",
+"g": 10.5,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 0.5,
+"u": "tsp",
+"g": 2.3,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "water, for the sauce",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "roasted unsalted peanuts",
+"q": 0.125,
+"u": "cup",
+"g": 18,
+"k": "peanuts_roasted",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Start the rice",
+"x": "Rinse {0} and drain. Bring it to a boil with {1} in a small saucepan over high heat. Stir, cover, and cook on low 15 to 18 minutes, until the liquid is absorbed. Let it stand off the heat, covered, for 5 minutes.",
+"s": 1020
+},
+{
+"t": "Prep the chicken and vegetables",
+"x": "Slice {2} into thin strips and toss with {3}. Trim and thinly slice {4}. Mince {5} and {6}, and chop {7}.",
+"s": 0
+},
+{
+"t": "Cook the chicken",
+"x": "Heat most of {8} in a skillet over medium-high heat. Cook the chicken 3 to 4 minutes per side, until cooked through (165\u00b0F). Move it to a plate.",
+"s": 420
+},
+{
+"t": "Cook the sprouts",
+"x": "Add the rest of the oil to the skillet. Cook the garlic, ginger and {9} 15 to 30 seconds, until fragrant. Add the sprouts and cook 2 to 3 minutes, stirring now and then, until softened.",
+"s": 150
+},
+{
+"t": "Add the sauce",
+"x": "Whisk {10}, {11}, {12}, {13} and {14}. Pour it into the skillet and cook 2 to 3 minutes, stirring now and then, until it thickens.",
+"s": 150
+},
+{
+"t": "Serve",
+"x": "Toss in the chicken and green onions and take the skillet off the heat. Serve over the rice, topped with {15}, roughly chopped.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 634.775,
+"prot": 53.445,
+"fat": 17.961,
+"sfa": 7.664,
+"mufa": 4.464,
+"pufa": 3.135,
+"n3": 0.282,
+"n6": 2.818,
+"chol": 124.1,
+"carb": 67.384,
+"fib": 10.748,
+"sug": 10.348,
+"na": 1157.605,
+"k": 1726.099,
+"ca": 146.851,
+"fe": 6.687,
+"mg": 147.487,
+"p": 639.968,
+"zn": 3.106,
+"vA": 113.641,
+"vC": 197.503,
+"vD": 0.17,
+"vE": 3.227,
+"vK": 443.909,
+"b1": 0.804,
+"b2": 0.49,
+"b3": 22.12,
+"b6": 2.037,
+"fol": 282.451,
+"b12": 0.34
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-chicken-brussels-sprouts-stir-fry-basmati-rice/1020",
+"cz": [
+"chinese"
+]
 }
 ]

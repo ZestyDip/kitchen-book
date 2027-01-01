@@ -2442,6 +2442,13 @@
 "g": 42,
 "usd": 1.98
 },
+"ribeye": {
+"n": "ribeye steak",
+"a": "Meat & seafood",
+"p": "12 oz",
+"g": 340,
+"usd": 12.98
+},
 "rice_cooked": {
 "n": "rice (for cooked rice)",
 "a": "Grains, beans & pasta",

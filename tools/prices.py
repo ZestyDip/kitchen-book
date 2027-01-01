@@ -328,6 +328,7 @@ PRICES = {
  "strip_steak":("New York strip steak","Meat & seafood","12 oz",340,11.98),
  "gf_spaghetti":("gluten-free spaghetti","Grains, beans & pasta","12 oz box",340,2.48),
  "broccoli_slaw":("broccoli slaw","Produce","12 oz bag",340,2.48),
+ "ribeye":("ribeye steak","Meat & seafood","12 oz",340,12.98),
  "sweet_chili_sauce":("sweet chili sauce","Oils, vinegar & sauces","12 oz",340,2.48),
  "cabbage_green":("green cabbage","Produce","head (about 2 lb)",900,2.48),
  "lettuce":       ("Boston or romaine lettuce","Produce","1 head",200,2.48),
