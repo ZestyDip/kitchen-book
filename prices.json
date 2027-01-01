@@ -340,6 +340,13 @@
 "g": 57,
 "usd": 3.98
 },
+"blue_cheese": {
+"n": "crumbled blue cheese",
+"a": "Dairy & eggs",
+"p": "4 oz",
+"g": 113,
+"usd": 2.98
+},
 "blueberries_frozen": {
 "n": "frozen blueberries",
 "a": "Frozen",
@@ -2273,6 +2280,13 @@
 "g": 283,
 "usd": 6.98
 },
+"poppy_seeds": {
+"n": "poppy seeds",
+"a": "Spices",
+"p": "1.25 oz",
+"g": 35,
+"usd": 2.98
+},
 "pork_belly": {
 "n": "pork belly",
 "a": "Meat & seafood",
@@ -2398,6 +2412,13 @@
 "p": "1 head",
 "g": 200,
 "usd": 2.48
+},
+"radish": {
+"n": "radishes",
+"a": "Produce",
+"p": "1 bunch",
+"g": 200,
+"usd": 1.48
 },
 "radishes": {
 "n": "radishes",

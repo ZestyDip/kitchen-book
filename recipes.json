@@ -74019,5 +74019,1850 @@
 "cz": [
 "american"
 ]
+},
+{
+"id": "mealime-sesame-orzo-crispy-tofu",
+"title": "Sesame-Ginger Orzo Pasta Salad with Crispy Tofu, Carrot and Bell Pepper",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "salt, for the pasta water",
+"q": 0.5,
+"u": "tsp",
+"g": 0,
+"k": "salt",
+"f": []
+},
+{
+"n": "orzo",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "orzo",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "soy sauce, for the dressing",
+"q": 0.25,
+"u": "cup",
+"g": 64,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "rice vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "toasted sesame oil, for the dressing",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "pure maple syrup",
+"q": 2,
+"u": "tsp",
+"g": 13,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "garlic powder, for the dressing",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, for the dressing",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the dressing",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "soy sauce, for the tofu",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "garlic powder, for the tofu",
+"q": 1,
+"u": "tsp",
+"g": 3.1,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, for the tofu",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the tofu",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "cornstarch",
+"q": 2,
+"u": "tsp",
+"g": 5.3,
+"k": "cornstarch",
+"f": []
+},
+{
+"n": "toasted sesame oil, for the tofu",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "medium carrot",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "English cucumber",
+"q": 0.5,
+"u": "",
+"g": 150,
+"k": "cucumber",
+"f": []
+},
+{
+"n": "red bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Cook the orzo",
+"x": "Bring a medium saucepan half full of water to a boil. Add {1} and {2} and cook about 8 minutes, until done the way you like. Drain and rinse under cold water.",
+"s": 480
+},
+{
+"t": "Make the dressing",
+"x": "While the orzo cooks, mince {3} into a medium bowl and whisk in {4}, {5}, {6}, {7}, {8}, {9}, {10} and {11}.",
+"s": 0
+},
+{
+"t": "Coat the tofu",
+"x": "Dice the tofu and toss it in another bowl with {12}, {13}, {14} and {15}. Sprinkle with {16} and toss gently again.",
+"s": 0
+},
+{
+"t": "Crisp the tofu",
+"x": "Heat {17} in a skillet over medium-high heat. Cook the tofu 5 to 7 minutes, turning it now and then, until browned and crisp.",
+"s": 360
+},
+{
+"t": "Make the salad",
+"x": "Peel and coarsely grate {18}, thinly slice {19}, quarter {20} lengthwise and slice it thin, and dice {21} small. Stir everything into the dressing with the orzo.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top the orzo salad with the tofu.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 744.329,
+"prot": 44.876,
+"fat": 30.059,
+"sfa": 4.371,
+"mufa": 8.75,
+"pufa": 14.648,
+"n3": 1.093,
+"n6": 13.517,
+"chol": 0.0,
+"carb": 80.679,
+"fib": 10.396,
+"sug": 12.839,
+"na": 2548.624,
+"k": 1208.921,
+"ca": 1284.918,
+"fe": 9.291,
+"mg": 211.775,
+"p": 599.781,
+"zn": 4.861,
+"vA": 362.692,
+"vC": 85.052,
+"vD": 0.0,
+"vE": 1.572,
+"vK": 66.776,
+"b1": 1.065,
+"b2": 0.723,
+"b3": 8.669,
+"b6": 0.67,
+"fol": 282.034,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/sesame-ginger-orzo-pasta-salad-crispy-tofu-carrot-bell-pepper/30124",
+"cz": [
+"chinese"
+]
+},
+{
+"id": "mealime-lime-tofu-skewers-black-bean",
+"title": "Grilled Lime Tofu Skewers with Black Bean, Corn, Pepper and Tomato Salad",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 25,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "lime, zested and juiced",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "extra virgin olive oil, for the dressing",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "pure maple syrup",
+"q": 1.5,
+"u": "tsp",
+"g": 10,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "dried oregano",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "oregano",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, for the dressing",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "crushed red pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "canned black beans, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 250,
+"k": "black_beans",
+"f": []
+},
+{
+"n": "frozen corn",
+"q": 1.5,
+"u": "cup",
+"g": 210,
+"k": "corn_frozen",
+"f": []
+},
+{
+"n": "soy sauce",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "salt, for the tofu",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the pan",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "tomatoes",
+"q": 2,
+"u": "",
+"g": 246,
+"k": "tomato",
+"f": []
+},
+{
+"n": "orange bell pepper",
+"q": 0.5,
+"u": "",
+"g": 60,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "small bunch flat-leaf parsley",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "parsley",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. If you are using wooden skewers, soak 4 to 6 of them in water.",
+"s": 0
+},
+{
+"t": "Make the dressing",
+"x": "Put the zest of {1} in one medium bowl and the juice in another. Whisk {2}, {3}, {4}, {5}, {6} and {7} into the juice. Add {8}. Rinse {9} under hot water to thaw it, drain, and add it too.",
+"s": 0
+},
+{
+"t": "Season the tofu",
+"x": "Cut the tofu into large cubes and toss it with the lime zest, {10}, {11} and {12}. Thread onto skewers, or leave it loose.",
+"s": 0
+},
+{
+"t": "Grill the tofu",
+"x": "Heat a grill pan or skillet over medium-high and coat it with {13}. Cook the tofu about 8 minutes, turning it now and then, until charred and hot.",
+"s": 480
+},
+{
+"t": "Finish the salad",
+"x": "While the tofu cooks, dice {14} and {15} and roughly chop the leaves of {16}. Stir them into the beans and corn.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve the tofu with the salad.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 639.648,
+"prot": 42.677,
+"fat": 31.046,
+"sfa": 4.477,
+"mufa": 14.137,
+"pufa": 10.641,
+"n3": 1.187,
+"n6": 9.439,
+"chol": 0.0,
+"carb": 59.729,
+"fib": 16.368,
+"sug": 12.668,
+"na": 2016.8,
+"k": 1478.546,
+"ca": 1252.93,
+"fe": 8.473,
+"mg": 204.052,
+"p": 591.849,
+"zn": 4.649,
+"vA": 156.622,
+"vC": 77.253,
+"vD": 0.0,
+"vE": 3.66,
+"vK": 193.02,
+"b1": 0.518,
+"b2": 0.44,
+"b3": 4.363,
+"b6": 0.558,
+"fol": 187.666,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/grilled-lime-tofu-skewers-black-bean-corn-pepper-tomato-salad/29914",
+"cz": [
+"southwestern"
+]
+},
+{
+"id": "mealime-hot-honey-tofu-wedge",
+"title": "Hot Honey Tofu Fingers and Blue Cheese Wedge Salad with Herby Ranch",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 25,
+"total": 35,
+"icon": "bake",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "panko bread crumbs",
+"q": 0.5,
+"u": "cup",
+"g": 30,
+"k": "panko",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "paprika",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "paprika",
+"f": []
+},
+{
+"n": "salt, for the crumbs",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the crumbs",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "mayonnaise, for the tofu",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "soy sauce",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "salt, for the tofu",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra virgin olive oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "honey",
+"q": 2,
+"u": "tbsp",
+"g": 42,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "hot sauce",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "hot_sauce",
+"f": []
+},
+{
+"n": "lemon, juiced",
+"q": 0.5,
+"u": "",
+"g": 24,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "small bunch fresh dill",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "dill",
+"f": []
+},
+{
+"n": "small package fresh chives",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "chives",
+"f": []
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "mayonnaise, for the ranch",
+"q": 1.5,
+"u": "tbsp",
+"g": 21,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, for the ranch",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the ranch",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "head romaine lettuce",
+"q": 0.5,
+"u": "",
+"g": 300,
+"k": "lettuce",
+"f": []
+},
+{
+"n": "grape tomatoes",
+"q": 0.5,
+"u": "pint",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "crumbled blue cheese",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "blue_cheese",
+"f": [
+"dairy"
+]
+},
+{
+"n": "salt, for the honey and tomatoes",
+"q": 2,
+"u": "pinches",
+"g": 0.6,
+"k": "salt",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. Preheat the oven to 375\u00b0F.",
+"s": 0
+},
+{
+"t": "Mix the coatings",
+"x": "Mix {1}, {2}, {3} and {4} in a small bowl. Mix {5}, {6} and {7} in a medium bowl.",
+"s": 0
+},
+{
+"t": "Coat the tofu",
+"x": "Cut the tofu crosswise into 1-inch-wide fingers and toss gently in the mayo mixture, then in the crumbs. Spread on the dried baking sheet in one layer and drizzle with {8}.",
+"s": 0
+},
+{
+"t": "Bake",
+"x": "Bake about 15 minutes, until golden and hot. The oven doesn't have to be fully heated when they go in.",
+"s": 900
+},
+{
+"t": "Make the hot honey",
+"x": "While the tofu bakes, whisk {9} with {10} and 1 pinch of the salt.",
+"s": 0
+},
+{
+"t": "Make the ranch",
+"x": "Put the juice of {11} and the leaves of {12} in a blender. Chop {13} and add half, along with {14}, {15}, {16}, {17} and {18}. Blend until smooth.",
+"s": 0
+},
+{
+"t": "Cut the salad",
+"x": "Cut {19} lengthwise into 2 wedges. Halve {20} and sprinkle with the other pinch of salt.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top the wedges with the ranch, tomatoes, {21} and the rest of the chives. Serve with the tofu and the hot honey for dipping.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 755.985,
+"prot": 43.815,
+"fat": 48.965,
+"sfa": 11.978,
+"mufa": 13.874,
+"pufa": 19.955,
+"n3": 2.445,
+"n6": 17.502,
+"chol": 35.565,
+"carb": 45.364,
+"fib": 9.293,
+"sug": 24.874,
+"na": 1789.275,
+"k": 1233.205,
+"ca": 1452.353,
+"fe": 8.091,
+"mg": 155.014,
+"p": 583.204,
+"zn": 4.565,
+"vA": 807.09,
+"vC": 32.426,
+"vD": 0.192,
+"vE": 2.386,
+"vK": 291.207,
+"b1": 0.56,
+"b2": 0.58,
+"b3": 3.239,
+"b6": 0.476,
+"fol": 313.193,
+"b12": 0.596
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/hot-honey-tofu-fingers-blue-cheese-wedge-salad-herby-ranch/29299",
+"cz": [
+"american"
+]
+},
+{
+"id": "mealime-vietnamese-noodle-bowl-tofu",
+"title": "Vietnamese-Style Noodle Bowl with Tofu, Mushrooms and Pickled Veggies",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 35,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "rice vinegar",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "brown sugar, for the pickles",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "medium carrot",
+"q": 1,
+"u": "",
+"g": 61,
+"k": "carrot",
+"f": []
+},
+{
+"n": "bunch radishes",
+"q": 0.5,
+"u": "",
+"g": 100,
+"k": "radish",
+"f": []
+},
+{
+"n": "fish sauce, for the marinade",
+"q": 2,
+"u": "tbsp",
+"g": 36,
+"k": "fish_sauce",
+"f": [
+"fish"
+]
+},
+{
+"n": "soy sauce",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "neutral vegetable oil",
+"q": 1,
+"u": "tbsp",
+"g": 14,
+"k": "veg_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "brown sugar, for the marinade",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "crushed red pepper, for the marinade",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "cremini mushrooms",
+"q": 0.5,
+"u": "lb",
+"g": 227,
+"k": "mushroom_white",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "flat rice noodles (pad Thai)",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "rice_noodles",
+"f": [
+"grain"
+]
+},
+{
+"n": "lime, juiced",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "shallot",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fish sauce, for the dressing",
+"q": 2,
+"u": "tbsp",
+"g": 36,
+"k": "fish_sauce",
+"f": [
+"fish"
+]
+},
+{
+"n": "brown sugar, for the dressing",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "crushed red pepper, for the dressing",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "small package fresh mint",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "mint",
+"f": []
+},
+{
+"n": "roasted unsalted peanuts",
+"q": 0.25,
+"u": "cup",
+"g": 37,
+"k": "peanuts_roasted",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. Preheat the oven to 450\u00b0F.",
+"s": 0
+},
+{
+"t": "Pickle the vegetables",
+"x": "Stir {1}, {2} and {3} in a small bowl. Peel {4} and slice into thin rounds, thinly slice {5}, and stir both in. Set aside.",
+"s": 0
+},
+{
+"t": "Marinate the tofu",
+"x": "Whisk {6}, {7}, {8}, {9} and {10} in a medium bowl. Dice the tofu, quarter {11}, and toss both in the marinade.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Spread the tofu and mushrooms on the dried baking sheet and keep the bowl. Roast 15 to 18 minutes, stirring halfway, until the mushrooms are tender and the tofu is golden.",
+"s": 990
+},
+{
+"t": "Soak the noodles",
+"x": "While that roasts, bring a medium saucepan half full of water to a boil. Take it off the heat, add {12}, and soak 10 minutes, or as the package says. Drain and rinse under cold water.",
+"s": 600
+},
+{
+"t": "Make the dressing",
+"x": "Put the juice of {13} in the bowl you kept. Mince {14} and {15} and whisk them in with {16}, {17} and {18}.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Chop the leaves of {19} and stir half into the tofu and mushrooms. Roughly chop {20}. Divide the noodles between bowls and top with the tofu, mushrooms, pickled vegetables, the rest of the mint and the peanuts. Serve the dressing on the side.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 793.092,
+"prot": 43.5,
+"fat": 32.147,
+"sfa": 4.169,
+"mufa": 12.363,
+"pufa": 13.676,
+"n3": 1.677,
+"n6": 11.936,
+"chol": 0.0,
+"carb": 88.746,
+"fib": 10.314,
+"sug": 17.689,
+"na": 3943.718,
+"k": 1469.9,
+"ca": 1251.374,
+"fe": 7.287,
+"mg": 179.721,
+"p": 614.608,
+"zn": 4.997,
+"vA": 285.172,
+"vC": 19.019,
+"vD": 0.227,
+"vE": 3.042,
+"vK": 14.609,
+"b1": 0.533,
+"b2": 0.765,
+"b3": 10.23,
+"b6": 0.582,
+"fol": 129.706,
+"b12": 0.945
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/vietnamese-style-noodle-bowl-tofu-mushrooms-pickled-veggies/28600",
+"cz": [
+"vietnamese"
+]
+},
+{
+"id": "mealime-cheddar-panko-tofu",
+"title": "Cheddar-Panko Crusted Tofu with Creamy Bell Pepper and Broccoli Slaw",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 25,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "egg",
+"q": 1,
+"u": "",
+"g": 50,
+"k": "egg",
+"f": [
+"egg"
+]
+},
+{
+"n": "cheddar cheese, grated",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "cheddar",
+"f": [
+"dairy"
+]
+},
+{
+"n": "panko bread crumbs",
+"q": 0.333,
+"u": "cup",
+"g": 20,
+"k": "panko",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "salt, for the coating",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.25,
+"u": "tsp",
+"g": 0.8,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "smoked paprika",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "smoked_paprika",
+"f": []
+},
+{
+"n": "extra virgin olive oil",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "mayonnaise",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "apple cider vinegar",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, for the slaw",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "yellow bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "broccoli slaw",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "broccoli_slaw",
+"f": [
+"fodmap"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, then cut each piece in half crosswise. Wrap in clean towels on a baking sheet and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Set up the coating",
+"x": "Beat {1} in a medium bowl. In another bowl, mix {2}, {3}, {4}, {5} and {6}.",
+"s": 0
+},
+{
+"t": "Coat the tofu",
+"x": "Dip the tofu in the egg, let the extra drip off, then press it into the cheese mixture.",
+"s": 0
+},
+{
+"t": "Fry the tofu",
+"x": "Heat {7} in a large skillet over medium-high heat. Cook the tofu 3 to 4 minutes per side, until golden brown.",
+"s": 420
+},
+{
+"t": "Make the slaw",
+"x": "While the tofu cooks, whisk {8}, {9}, {10} and {11} in a clean bowl. Slice {12} into thin strips and stir in with {13}.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve the tofu on top of the slaw.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 665.189,
+"prot": 43.415,
+"fat": 48.081,
+"sfa": 11.494,
+"mufa": 16.867,
+"pufa": 16.437,
+"n3": 1.937,
+"n6": 14.408,
+"chol": 127.095,
+"carb": 22.009,
+"fib": 8.002,
+"sug": 6.398,
+"na": 1305.979,
+"k": 878.563,
+"ca": 1441.817,
+"fe": 6.697,
+"mg": 137.513,
+"p": 591.41,
+"zn": 4.758,
+"vA": 323.473,
+"vC": 140.923,
+"vD": 0.699,
+"vE": 3.94,
+"vK": 114.147,
+"b1": 0.464,
+"b2": 0.587,
+"b3": 2.488,
+"b6": 0.56,
+"fol": 159.501,
+"b12": 0.553
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/cheddar-panko-crusted-tofu-creamy-bell-pepper-broccoli-slaw/28447",
+"cz": [
+"american"
+]
+},
+{
+"id": "mealime-everything-tofu-rice-bowl",
+"title": "Everything Spice Baked Tofu Rice Bowl with Avocado, Tomatoes and Dill",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "jasmine rice, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1.5,
+"u": "tbsp",
+"g": 13.5,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+},
+{
+"n": "poppy seeds",
+"q": 1,
+"u": "tsp",
+"g": 2.8,
+"k": "poppy_seeds",
+"f": []
+},
+{
+"n": "onion powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.2,
+"k": "onion_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic powder",
+"q": 0.25,
+"u": "tsp",
+"g": 0.8,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "black pepper, for the spice mix",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "mayonnaise",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "Dijon mustard",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "dijon",
+"f": []
+},
+{
+"n": "salt, for the tofu",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "grape tomatoes",
+"q": 1,
+"u": "pint",
+"g": 300,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the tomatoes",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, for the tomatoes",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "lemon, zested and juiced",
+"q": 1,
+"u": "",
+"g": 48,
+"k": "lemon_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "small bunch fresh dill",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "dill",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the dressing",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "salt, for the dressing",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the dressing",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "avocado",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "avocado",
+"f": []
+},
+{
+"n": "capers",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "capers",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. Preheat the oven to 450\u00b0F.",
+"s": 0
+},
+{
+"t": "Start the rice",
+"x": "Rinse {1} and drain. Bring it to a boil with {2} in a small saucepan over high heat. Stir, cover, and cook on low 15 to 18 minutes, until the liquid is absorbed. Let it stand off the heat, covered, for 5 minutes.",
+"s": 1020
+},
+{
+"t": "Mix the seasonings",
+"x": "Mix {3}, {4}, {5}, {6} and {7} in a small bowl. Mix {8} and {9} in another.",
+"s": 0
+},
+{
+"t": "Coat the tofu",
+"x": "Cut the tofu planks in half crosswise and put them on one half of the dried baking sheet. Season with {10}. Spread half of the Dijon mayo on top and press on half of the spice mix. Flip and repeat on the other side.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Toss {11} with {12} and {13} on the other half of the sheet. Roast 18 to 20 minutes, stirring the tomatoes halfway, until the tofu is golden and the tomatoes are blistered.",
+"s": 1140
+},
+{
+"t": "Make the dressing",
+"x": "While that roasts, mix the zest and juice of {14} with the chopped leaves of {15}, {16}, {17} and {18}. Slice {19}.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Divide the rice between bowls. Top with the tofu, tomatoes, avocado and {20}, and drizzle with the dressing.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 756.204,
+"prot": 36.858,
+"fat": 47.446,
+"sfa": 6.802,
+"mufa": 20.143,
+"pufa": 18.042,
+"n3": 1.867,
+"n6": 16.157,
+"chol": 5.88,
+"carb": 54.923,
+"fib": 9.365,
+"sug": 6.079,
+"na": 1889.457,
+"k": 958.489,
+"ca": 1318.848,
+"fe": 8.987,
+"mg": 169.423,
+"p": 487.397,
+"zn": 4.289,
+"vA": 93.406,
+"vC": 34.781,
+"vD": 0.028,
+"vE": 4.537,
+"vK": 47.889,
+"b1": 0.694,
+"b2": 0.278,
+"b3": 4.07,
+"b6": 0.464,
+"fol": 203.662,
+"b12": 0.017
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/everything-spice-baked-tofu-rice-bowl-avocado-tomatoes-dill/28225",
+"cz": [
+"american"
+]
+},
+{
+"id": "mealime-tofu-fajita-rice-bowl",
+"title": "Sheet Pan Tofu Fajita Rice Bowl with Avocado, Lime and Cilantro",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 35,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "basmati rice, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "basmati",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "lime",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "neutral vegetable oil",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "veg_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "tamari or soy sauce",
+"q": 2,
+"u": "tsp",
+"g": 12,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "chili powder",
+"q": 1,
+"u": "tbsp",
+"g": 8,
+"k": "chili_powder",
+"f": []
+},
+{
+"n": "ground cumin",
+"q": 1.5,
+"u": "tsp",
+"g": 3.1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "red bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "yellow bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "medium red onion",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "avocado",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "avocado",
+"f": []
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. Preheat the oven to 425\u00b0F.",
+"s": 0
+},
+{
+"t": "Start the rice",
+"x": "Rinse {1} and drain. Bring it to a boil with {2} in a small saucepan over high heat. Stir, cover, and cook on low 15 to 18 minutes, until the liquid is absorbed. Let it stand off the heat, covered, for 5 minutes.",
+"s": 1020
+},
+{
+"t": "Mix the spice paste",
+"x": "Cut {3} in half. Juice one half into a small bowl and cut the other into wedges for serving. Stir {4}, {5}, {6}, {7} and {8} into the juice.",
+"s": 0
+},
+{
+"t": "Fill the pan",
+"x": "Dice the tofu and put it on the dried baking sheet. Slice {9} and {10} into thin strips and {11} into 1/2-inch half-moons and add them. Drizzle with the spice paste, stir to coat, and spread in one layer.",
+"s": 0
+},
+{
+"t": "Roast",
+"x": "Roast about 20 minutes, stirring halfway, until the tofu is browned and the vegetables are fork-tender.",
+"s": 1200
+},
+{
+"t": "Prep the toppings",
+"x": "When the vegetables are nearly done, slice {12} and chop the leaves of {13}.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Stir half of the cilantro into the pan. Divide the rice between bowls and top with the tofu, vegetables, avocado and the rest of the cilantro. Serve with the lime wedges.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 740.977,
+"prot": 37.202,
+"fat": 41.991,
+"sfa": 4.954,
+"mufa": 21.048,
+"pufa": 13.726,
+"n3": 2.402,
+"n6": 11.219,
+"chol": 0.0,
+"carb": 63.624,
+"fib": 12.727,
+"sug": 10.411,
+"na": 2239.639,
+"k": 1038.779,
+"ca": 1276.76,
+"fe": 9.694,
+"mg": 158.223,
+"p": 466.86,
+"zn": 4.025,
+"vA": 297.712,
+"vC": 166.837,
+"vD": 0.0,
+"vE": 9.133,
+"vK": 56.74,
+"b1": 0.688,
+"b2": 0.402,
+"b3": 4.975,
+"b6": 0.875,
+"fol": 238.47,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/sheet-pan-tofu-fajita-rice-bowl-avocado-lime-cilantro-gf/28012",
+"cz": [
+"tex-mex"
+]
 }
 ]
