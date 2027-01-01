@@ -71372,5 +71372,841 @@
 "cz": [
 "vietnamese"
 ]
+},
+{
+"id": "mealime-pork-noodles-lime-basil",
+"title": "Asian Pork Noodles with Lime, Basil and Spinach",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "salt, for the pasta water",
+"q": 1,
+"u": "tsp",
+"g": 0,
+"k": "salt",
+"f": []
+},
+{
+"n": "gluten-free spaghetti",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "gf_spaghetti",
+"f": [
+"grain"
+]
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "virgin coconut oil",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "coconut_oil",
+"f": []
+},
+{
+"n": "pork sausages",
+"q": 3,
+"u": "",
+"g": 300,
+"k": "pork_sausage",
+"f": [
+"meat"
+]
+},
+{
+"n": "lime, juiced",
+"q": 0.5,
+"u": "",
+"g": 15,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "small package fresh basil",
+"q": 0.5,
+"u": "",
+"g": 10,
+"k": "basil",
+"f": []
+},
+{
+"n": "baby spinach",
+"q": 1,
+"u": "package (5 oz)",
+"g": 142,
+"k": "spinach",
+"f": []
+},
+{
+"n": "fish sauce",
+"q": 1,
+"u": "tbsp",
+"g": 18,
+"k": "fish_sauce",
+"f": [
+"fish"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Cook the pasta",
+"x": "Half fill a large pot with hot water, cover, and bring to a boil over high heat. Add {0}. Snap {1} into thirds, add it, and cook 8 to 10 minutes, until done the way you like. Drain and set aside.",
+"s": 540
+},
+{
+"t": "Brown the sausage",
+"x": "While the pasta cooks, mince {2} and {3}. Heat {4} in a skillet over medium-high heat. Squeeze {5} out of the casings into the skillet, add the garlic and ginger, and cook 4 to 5 minutes, breaking it up, until browned and crumbly.",
+"s": 270
+},
+{
+"t": "Wilt the spinach",
+"x": "Juice {6} and pick the leaves off {7}. Turn the heat to low, add {8} and half of the basil, and stir until the spinach wilts.",
+"s": 0
+},
+{
+"t": "Combine",
+"x": "Add the pasta, lime juice, {9}, {10} and {11} and stir constantly until well mixed.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with the rest of the basil.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 705.543,
+"prot": 29.495,
+"fat": 38.157,
+"sfa": 13.527,
+"mufa": 15.445,
+"pufa": 4.52,
+"n3": 0.275,
+"n6": 4.067,
+"chol": 105.0,
+"carb": 61.419,
+"fib": 3.988,
+"sug": 1.543,
+"na": 2183.215,
+"k": 926.327,
+"ca": 119.38,
+"fe": 4.313,
+"mg": 110.525,
+"p": 378.935,
+"zn": 4.056,
+"vA": 355.408,
+"vC": 24.86,
+"vD": 1.2,
+"vE": 1.862,
+"vK": 364.203,
+"b1": 0.889,
+"b2": 0.445,
+"b3": 8.903,
+"b6": 0.761,
+"fol": 155.452,
+"b12": 1.275
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-pork-noodles-lime-basil-spinach-gf/7646",
+"cz": [
+"thai"
+]
+},
+{
+"id": "mealime-chicken-drumsticks-broccoli",
+"title": "Sheet Pan Asian Chicken Drumsticks with Broccoli and Spiced Walnuts",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 40,
+"icon": "bake",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic cloves",
+"q": 2,
+"u": "",
+"g": 6,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "soy sauce, for the marinade",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil, for the marinade",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "chili-garlic sauce",
+"q": 2,
+"u": "tsp",
+"g": 12,
+"k": "chili_garlic",
+"f": []
+},
+{
+"n": "brown sugar, for the marinade",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "chicken drumsticks",
+"q": 1.25,
+"u": "lb",
+"g": 567,
+"k": "chicken_drumsticks",
+"f": [
+"poultry"
+]
+},
+{
+"n": "crown broccoli",
+"q": 1,
+"u": "",
+"g": 300,
+"k": "broccoli",
+"f": []
+},
+{
+"n": "toasted sesame oil, for the broccoli",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "soy sauce, for the broccoli",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "walnuts",
+"q": 0.333,
+"u": "cup",
+"g": 39,
+"k": "walnuts",
+"f": [
+"nut"
+]
+},
+{
+"n": "water",
+"q": 1.5,
+"u": "tsp",
+"g": 7,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "brown sugar, for the walnuts",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "ground cinnamon",
+"q": 0.125,
+"u": "tsp",
+"g": 0.3,
+"k": "cinnamon",
+"f": []
+},
+{
+"n": "cayenne",
+"q": 1,
+"u": "pinch",
+"g": 0.1,
+"k": "cayenne",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Preheat",
+"x": "Preheat the oven to 450\u00b0F with one rack in the center and one at the bottom. Line two baking sheets with foil (optional).",
+"s": 0
+},
+{
+"t": "Marinate the chicken",
+"x": "Mince {0} and {1} into a large bowl and whisk in {2}, {3}, {4} and {5}. Toss {6} in the marinade.",
+"s": 0
+},
+{
+"t": "Roast the chicken",
+"x": "Spread the chicken on one sheet and keep the marinade. Roast on the bottom rack 30 to 35 minutes in total, until cooked through (165\u00b0F). About halfway, flip the drumsticks, spoon the rest of the marinade over them, and put them back in the oven.",
+"s": 1950
+},
+{
+"t": "Start the broccoli",
+"x": "Cut {7} into small florets and thinly slice the stem. Toss with {8} and {9} and spread on the second sheet. Roast 5 to 8 minutes on the center rack during the last 15 minutes of the chicken.",
+"s": 390
+},
+{
+"t": "Spice the walnuts",
+"x": "Roughly chop {10} and toss with {11}. Mix {12}, {13} and {14}, then toss the walnuts in it.",
+"s": 0
+},
+{
+"t": "Finish the broccoli",
+"x": "Sprinkle the walnuts over the broccoli and roast 5 to 8 minutes more, until the broccoli is tender-crisp and the walnuts are toasted.",
+"s": 390
+},
+{
+"t": "Serve",
+"x": "Serve the chicken with the broccoli and walnuts.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 581.404,
+"prot": 43.406,
+"fat": 37.688,
+"sfa": 6.796,
+"mufa": 11.108,
+"pufa": 15.766,
+"n3": 2.023,
+"n6": 13.737,
+"chol": 174.8,
+"carb": 20.416,
+"fib": 5.631,
+"sug": 7.885,
+"na": 1413.685,
+"k": 1074.089,
+"ca": 128.737,
+"fe": 3.406,
+"mg": 111.511,
+"p": 500.827,
+"zn": 4.96,
+"vA": 107.758,
+"vC": 135.777,
+"vD": 0.19,
+"vE": 2.03,
+"vK": 159.035,
+"b1": 0.324,
+"b2": 0.567,
+"b3": 11.483,
+"b6": 1.034,
+"fol": 125.667,
+"b12": 0.665
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/sheet-pan-asian-chicken-drumsticks-broccoli-spiced-walnuts/4573",
+"cz": [
+"chinese"
+]
+},
+{
+"id": "mealime-noodle-salad-peanut",
+"title": "Asian Noodle Salad with Broccoli Slaw and Creamy Peanut Sauce",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 30,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "salt, for the pasta water",
+"q": 1,
+"u": "tbsp",
+"g": 0,
+"k": "salt",
+"f": []
+},
+{
+"n": "spaghetti",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "spaghetti",
+"f": [
+"grain",
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "warm water",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "natural peanut butter",
+"q": 4,
+"u": "tbsp",
+"g": 64,
+"k": "peanut_butter",
+"f": [
+"nut",
+"legume"
+]
+},
+{
+"n": "rice vinegar",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "soy sauce",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "pure maple syrup",
+"q": 0.5,
+"u": "tbsp",
+"g": 10,
+"k": "maple_syrup",
+"f": [
+"sugar",
+"liq"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 0.5,
+"u": "tbsp",
+"g": 6.8,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "crushed red pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.2,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "broccoli slaw",
+"q": 6,
+"u": "oz",
+"g": 170,
+"k": "broccoli_slaw",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "lime",
+"q": 0.5,
+"u": "",
+"g": 15,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "roasted unsalted peanuts",
+"q": 0.25,
+"u": "cup",
+"g": 37,
+"k": "peanuts_roasted",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Cook the pasta",
+"x": "Bring 7 cups of water to a boil in a medium saucepan. Add {0} and {1} and cook 8 to 10 minutes, until done the way you like.",
+"s": 540
+},
+{
+"t": "Make the sauce",
+"x": "While the pasta cooks, mince {2} and whisk it with {3}, {4}, {5}, {6}, {7}, {8} and {9}.",
+"s": 0
+},
+{
+"t": "Prep the slaw",
+"x": "Put {10} in a large bowl with the minced leaves of {11}. Cut {12} into wedges and roughly chop {13}.",
+"s": 0
+},
+{
+"t": "Toss",
+"x": "Drain the pasta, rinse it under cold water, and shake it dry. Toss it with the slaw and the peanut sauce.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Top with the peanuts and serve with the lime wedges.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 694.714,
+"prot": 25.665,
+"fat": 30.619,
+"sfa": 5.395,
+"mufa": 14.191,
+"pufa": 8.854,
+"n3": 0.091,
+"n6": 8.753,
+"chol": 0.0,
+"carb": 84.937,
+"fib": 8.443,
+"sug": 11.602,
+"na": 621.715,
+"k": 857.309,
+"ca": 100.573,
+"fe": 4.645,
+"mg": 157.667,
+"p": 404.218,
+"zn": 3.22,
+"vA": 120.931,
+"vC": 69.279,
+"vD": 0.0,
+"vE": 5.137,
+"vK": 108.349,
+"b1": 0.936,
+"b2": 0.574,
+"b3": 13.872,
+"b6": 0.506,
+"fol": 315.656,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-noodle-salad-broccoli-slaw-creamy-peanut-sauce/4563",
+"cz": [
+"thai"
+]
+},
+{
+"id": "mealime-steak-salad-napa",
+"title": "Asian Steak Salad with Cucumber, Napa Cabbage and Peanuts",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "lime, juiced",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "New York strip steak",
+"q": 0.75,
+"u": "lb",
+"g": 340,
+"k": "strip_steak",
+"f": [
+"meat"
+]
+},
+{
+"n": "tamari or soy sauce",
+"q": 2,
+"u": "tbsp",
+"g": 36,
+"k": "tamari",
+"f": [
+"legume",
+"liq"
+]
+},
+{
+"n": "virgin coconut oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "coconut_oil",
+"f": []
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "toasted sesame oil",
+"q": 2,
+"u": "tbsp",
+"g": 27,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "rice vinegar",
+"q": 2,
+"u": "tbsp",
+"g": 30,
+"k": "rice_vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "crushed red pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.2,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "medium head napa cabbage",
+"q": 0.5,
+"u": "",
+"g": 450,
+"k": "napa_cabbage",
+"f": []
+},
+{
+"n": "English cucumber",
+"q": 0.5,
+"u": "",
+"g": 150,
+"k": "cucumber",
+"f": []
+},
+{
+"n": "roasted unsalted peanuts",
+"q": 0.125,
+"u": "cup",
+"g": 18,
+"k": "peanuts_roasted",
+"f": [
+"nut"
+]
+}
+],
+"steps": [
+{
+"t": "Marinate the steak",
+"x": "Juice {0} into a small bowl. Pierce {1} all over with a fork in a shallow dish. Pour half of the lime juice and {2} over it, turn to coat, and leave it 10 minutes.",
+"s": 600
+},
+{
+"t": "Cook the steak",
+"x": "Heat a grill pan or skillet over medium-high heat and coat it with {3}. Pat the steak dry and cook 2 to 5 minutes per side, until done the way you like. Move it to a plate and cover loosely with foil.",
+"s": 420
+},
+{
+"t": "Make the dressing",
+"x": "Mince {4} and whisk it into the rest of the lime juice with {5}, {6}, {7} and {8}.",
+"s": 0
+},
+{
+"t": "Make the salad",
+"x": "Core {9} and slice it thin. Halve {10} lengthwise and slice it thin. Toss both with the dressing in a large bowl.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Slice the steak against the grain. Serve with the salad and sprinkle with {11}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 641.549,
+"prot": 44.105,
+"fat": 45.861,
+"sfa": 16.436,
+"mufa": 16.925,
+"pufa": 8.224,
+"n3": 0.191,
+"n6": 7.992,
+"chol": 115.6,
+"carb": 14.695,
+"fib": 4.058,
+"sug": 5.389,
+"na": 1405.24,
+"k": 1316.459,
+"ca": 225.321,
+"fe": 4.274,
+"mg": 100.075,
+"p": 476.258,
+"zn": 7.71,
+"vA": 47.231,
+"vC": 67.966,
+"vD": 0.17,
+"vE": 1.683,
+"vK": 113.189,
+"b1": 0.285,
+"b2": 0.364,
+"b3": 13.705,
+"b6": 1.624,
+"fol": 219.641,
+"b12": 2.04
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/asian-steak-salad-cucumber-napa-cabbage-peanuts-gf/3195",
+"cz": [
+"thai"
+]
 }
 ]

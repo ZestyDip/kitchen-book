@@ -417,6 +417,13 @@
 "g": 340,
 "usd": 1.28
 },
+"broccoli_slaw": {
+"n": "broccoli slaw",
+"a": "Produce",
+"p": "12 oz bag",
+"g": 340,
+"usd": 2.48
+},
 "brown_sugar": {
 "n": "brown sugar",
 "a": "Baking",
@@ -621,6 +628,13 @@
 "p": "32 oz carton",
 "g": 946,
 "usd": 1.48
+},
+"chicken_drumsticks": {
+"n": "chicken drumsticks",
+"a": "Meat & seafood",
+"p": "5 lb pack",
+"g": 2268,
+"usd": 5.98
 },
 "chicken_fat": {
 "n": "rendered chicken fat (schmaltz)",
@@ -1199,6 +1213,13 @@
 "p": "8 oz",
 "g": 227,
 "usd": 3.98
+},
+"gf_spaghetti": {
+"n": "gluten-free spaghetti",
+"a": "Grains, beans & pasta",
+"p": "12 oz box",
+"g": 340,
+"usd": 2.48
 },
 "ginger_fresh": {
 "n": "fresh ginger",
@@ -2836,6 +2857,13 @@
 "p": "12 oz bag",
 "g": 340,
 "usd": 1.68
+},
+"strip_steak": {
+"n": "New York strip steak",
+"a": "Meat & seafood",
+"p": "12 oz",
+"g": 340,
+"usd": 11.98
 },
 "sugar": {
 "n": "sugar",
