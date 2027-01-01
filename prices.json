@@ -108,6 +108,13 @@
 "g": 680,
 "usd": 1.98
 },
+"apricot_fresh": {
+"n": "fresh apricots",
+"a": "Produce",
+"p": "1 lb",
+"g": 454,
+"usd": 3.98
+},
 "arborio": {
 "n": "arborio rice",
 "a": "Grains, beans & pasta",
@@ -2237,6 +2244,13 @@
 "p": "each",
 "g": 270,
 "usd": 0.68
+},
+"plum": {
+"n": "plums",
+"a": "Produce",
+"p": "1 lb",
+"g": 454,
+"usd": 2.98
 },
 "polenta": {
 "n": "quick-cook polenta",

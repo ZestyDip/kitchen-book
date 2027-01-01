@@ -73063,5 +73063,961 @@
 "cz": [
 "chinese"
 ]
+},
+{
+"id": "mealime-tofu-skewers-plum-corn",
+"title": "Grilled Tofu Skewers with Plum, Tomato, Corn, Feta and Cilantro Salad",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 25,
+"total": 35,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "lime",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "mayonnaise",
+"q": 2,
+"u": "tbsp",
+"g": 28,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "crushed red pepper, for the tofu",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "salt, for the tofu",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the pan",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra virgin olive oil, for the dressing",
+"q": 1.5,
+"u": "tbsp",
+"g": 20,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tsp",
+"g": 7,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "salt, for the dressing",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "crushed red pepper, for the dressing",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "frozen corn",
+"q": 1,
+"u": "cup",
+"g": 140,
+"k": "corn_frozen",
+"f": []
+},
+{
+"n": "plums",
+"q": 2,
+"u": "",
+"g": 132,
+"k": "plum",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "grape tomatoes",
+"q": 0.5,
+"u": "pint",
+"g": 150,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "crumbled feta",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "feta",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. If you are using wooden skewers, soak 4 to 6 of them in water.",
+"s": 0
+},
+{
+"t": "Marinate the tofu",
+"x": "Zest half of {1} into a medium bowl and keep that half. Cut the other half into wedges for serving. Whisk {2}, {3}, {4}, {5} and {6} into the zest. Cut the tofu into large cubes, coat them in the marinade, and thread them onto skewers, or leave them loose.",
+"s": 0
+},
+{
+"t": "Grill the tofu",
+"x": "Heat a grill pan or skillet over medium-high and coat it with {7}. Cook the tofu about 8 minutes, turning it now and then, until hot and charred in spots.",
+"s": 480
+},
+{
+"t": "Make the dressing",
+"x": "While the tofu cooks, juice the zested lime half into a clean bowl. Thinly slice {8} and whisk it in with {9}, {10}, {11} and {12}.",
+"s": 0
+},
+{
+"t": "Make the salad",
+"x": "Rinse {13} under hot water to thaw it, then drain. Pit {14} and cut into 1/4-inch slices. Halve {15}. Add everything to the dressing with the leaves of {16} and {17} and stir gently.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve the tofu with the salad and the lime wedges.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 658.154,
+"prot": 37.742,
+"fat": 44.8,
+"sfa": 9.869,
+"mufa": 16.469,
+"pufa": 16.068,
+"n3": 1.842,
+"n6": 14.211,
+"chol": 31.245,
+"carb": 37.889,
+"fib": 8.243,
+"sug": 16.751,
+"na": 1033.33,
+"k": 1021.703,
+"ca": 1346.091,
+"fe": 6.459,
+"mg": 143.401,
+"p": 527.904,
+"zn": 4.384,
+"vA": 141.829,
+"vC": 30.704,
+"vD": 0.142,
+"vE": 3.462,
+"vK": 118.002,
+"b1": 0.417,
+"b2": 0.532,
+"b3": 3.088,
+"b6": 0.493,
+"fol": 119.62,
+"b12": 0.498
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/grilled-tofu-skewers-plum-tomato-corn-feta-cilantro-salad/31105",
+"cz": [
+"southwestern"
+]
+},
+{
+"id": "mealime-tofu-zucchini-tacos",
+"title": "Grilled Tofu, Bell Pepper and Zucchini Tacos with Spicy Apricot Sauce",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 30,
+"icon": "wrap",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "fresh apricots",
+"q": 3,
+"u": "",
+"g": 105,
+"k": "apricot_fresh",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "brown sugar",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "apple cider vinegar",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "soy sauce",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "salt, for the sauce",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "crushed red pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.45,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "ground coriander",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "coriander",
+"f": []
+},
+{
+"n": "salt, for the tofu",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the tofu",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the tofu",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "medium zucchini",
+"q": 1,
+"u": "",
+"g": 196,
+"k": "zucchini",
+"f": []
+},
+{
+"n": "red bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "extra virgin olive oil, for the vegetables",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "onion powder",
+"q": 0.25,
+"u": "tsp",
+"g": 0.6,
+"k": "onion_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic powder",
+"q": 0.25,
+"u": "tsp",
+"g": 0.8,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, for the vegetables",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the vegetables",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "small flour tortillas",
+"q": 6,
+"u": "",
+"g": 190,
+"k": "flour_tortilla",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Start the sauce",
+"x": "Pit {1} and dice small. Put them in a small saucepan with {2}, {3}, {4}, {5} and {6}. Cook over medium-low heat 10 to 15 minutes, stirring now and then, until soft and juicy.",
+"s": 750
+},
+{
+"t": "Grill the tofu",
+"x": "Slice the tofu into 2-inch-wide planks and season both sides with {7}, {8} and {9}. Heat a grill pan or skillet over medium-high and coat it with {10}. Cook the tofu 3 to 4 minutes per side, until golden brown. Move it to a plate and cover with foil.",
+"s": 420
+},
+{
+"t": "Cut the vegetables",
+"x": "While the tofu cooks, slice {11} lengthwise into 1/4-inch planks and quarter {12}. Toss with {13}, {14}, {15}, {16} and {17}.",
+"s": 0
+},
+{
+"t": "Grill the vegetables",
+"x": "Cook the vegetables in the same pan over medium-high about 5 minutes, turning them now and then, until charred and fork-tender.",
+"s": 300
+},
+{
+"t": "Mash the sauce",
+"x": "Take the apricots off the heat and mash into a mostly smooth sauce.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Roughly chop the tofu and vegetables. Warm {18} if you like, then fill them and top with the apricot sauce.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 754.431,
+"prot": 40.131,
+"fat": 36.717,
+"sfa": 6.416,
+"mufa": 16.487,
+"pufa": 11.516,
+"n3": 1.253,
+"n6": 10.237,
+"chol": 0.0,
+"carb": 73.503,
+"fib": 10.18,
+"sug": 20.757,
+"na": 1712.439,
+"k": 1089.13,
+"ca": 1324.957,
+"fe": 8.996,
+"mg": 155.298,
+"p": 539.924,
+"zn": 3.829,
+"vA": 159.15,
+"vC": 100.311,
+"vD": 0.0,
+"vE": 3.757,
+"vK": 24.52,
+"b1": 0.849,
+"b2": 0.579,
+"b3": 5.942,
+"b6": 0.58,
+"fol": 192.127,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/grilled-tofu-bell-pepper-zucchini-tacos-spicy-apricot-sauce/30625",
+"cz": [
+"mexican"
+]
+},
+{
+"id": "mealime-poached-tofu-noodles",
+"title": "Poached Tofu with Scallion-Ginger Sauce, Noodles, Carrots and Bok Choy",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 25,
+"icon": "bowl",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "flat rice noodles (pad Thai)",
+"q": 5,
+"u": "oz",
+"g": 142,
+"k": "rice_noodles",
+"f": [
+"grain"
+]
+},
+{
+"n": "fresh ginger, 1-inch piece",
+"q": 1,
+"u": "",
+"g": 6,
+"k": "ginger_fresh",
+"f": []
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "soy sauce, for the sauce",
+"q": 2,
+"u": "tbsp",
+"g": 32,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "toasted sesame oil, for the sauce",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "brown sugar",
+"q": 1,
+"u": "tsp",
+"g": 4.5,
+"k": "brown_sugar",
+"f": [
+"sugar"
+]
+},
+{
+"n": "crushed red pepper",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "red_pepper_flakes",
+"f": []
+},
+{
+"n": "baby bok choy (or 1 medium regular bok choy)",
+"q": 4,
+"u": "",
+"g": 350,
+"k": "bok_choy",
+"f": []
+},
+{
+"n": "medium carrots",
+"q": 2,
+"u": "",
+"g": 122,
+"k": "carrot",
+"f": []
+},
+{
+"n": "toasted sesame oil, for the vegetables",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "soy sauce, for the vegetables",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+}
+],
+"steps": [
+{
+"t": "Poach the tofu",
+"x": "Cut {0} in half the short way to make two blocks. Cover with hot water in a medium saucepan and bring to a boil over high heat. Simmer about 15 minutes, until heated through.",
+"s": 900
+},
+{
+"t": "Soak the noodles",
+"x": "While the tofu simmers, half fill a large pot with hot water, cover, and bring to a boil. Carefully pour it into a heatproof bowl and add {1}. Soak 10 minutes, or as the package says, then drain. Keep the pot.",
+"s": 600
+},
+{
+"t": "Make the sauce",
+"x": "While the noodles soak, mince {2} and {3} and thinly slice {4}. Stir together with {5}, {6}, {7} and {8}.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Trim {9} and separate the leaves (cut regular bok choy into strips). Peel {10} into long, noodle-like strips. Heat {11} in the pot over medium-high heat. Add the vegetables and {12} and stir-fry 3 to 4 minutes, until fork-tender.",
+"s": 210
+},
+{
+"t": "Add the noodles",
+"x": "Stir in the noodles and cook about 1 minute, until hot.",
+"s": 60
+},
+{
+"t": "Serve",
+"x": "Divide the noodles between bowls, top with the tofu, and spoon the sauce over it.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 704.96,
+"prot": 37.509,
+"fat": 29.604,
+"sfa": 4.302,
+"mufa": 8.807,
+"pufa": 14.424,
+"n3": 1.107,
+"n6": 13.269,
+"chol": 0.0,
+"carb": 77.393,
+"fib": 9.43,
+"sug": 8.909,
+"na": 1519.61,
+"k": 1320.811,
+"ca": 1400.129,
+"fe": 7.129,
+"mg": 174.131,
+"p": 493.823,
+"zn": 3.909,
+"vA": 918.965,
+"vC": 87.408,
+"vD": 0.0,
+"vE": 1.092,
+"vK": 135.466,
+"b1": 0.459,
+"b2": 0.402,
+"b3": 4.17,
+"b6": 0.709,
+"fol": 197.934,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/poached-tofu-scallion-ginger-sauce-noodles-carrots-bok-choy/30610",
+"cz": [
+"chinese"
+]
+},
+{
+"id": "mealime-tofu-broccoli-skewers",
+"title": "Grilled Tofu and Broccoli Skewers with Creamy Chickpea Salad",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 25,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "vegan mayonnaise",
+"q": 3,
+"u": "tbsp",
+"g": 42,
+"k": "vegan_mayo",
+"f": []
+},
+{
+"n": "Dijon mustard",
+"q": 1,
+"u": "tbsp",
+"g": 15,
+"k": "dijon",
+"f": []
+},
+{
+"n": "white wine vinegar",
+"q": 2,
+"u": "tsp",
+"g": 10,
+"k": "vinegar",
+"f": [
+"liq"
+]
+},
+{
+"n": "dried dill",
+"q": 0.5,
+"u": "tsp",
+"g": 0.5,
+"k": "dill_dried",
+"f": []
+},
+{
+"n": "curry powder",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "curry_powder",
+"f": []
+},
+{
+"n": "salt, for the salad",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the salad",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "crown broccoli",
+"q": 1,
+"u": "",
+"g": 300,
+"k": "broccoli",
+"f": []
+},
+{
+"n": "celery stalks",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "celery",
+"f": []
+},
+{
+"n": "canned chickpeas, drained and rinsed",
+"q": 1,
+"u": "can (15 oz)",
+"g": 240,
+"k": "chickpeas",
+"f": [
+"legume",
+"fodmap"
+]
+},
+{
+"n": "soy sauce",
+"q": 1,
+"u": "tbsp",
+"g": 16,
+"k": "soy_sauce",
+"f": [
+"gluten",
+"legume"
+]
+},
+{
+"n": "extra virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, for the skewers",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the skewers",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. If you are using wooden skewers, soak 4 to 6 of them in water.",
+"s": 0
+},
+{
+"t": "Make the dressing",
+"x": "Whisk {1}, {2}, {3}, {4}, {5}, {6} and {7} in a medium bowl.",
+"s": 0
+},
+{
+"t": "Make the chickpea salad",
+"x": "Cut {8} into bite-size florets and set them aside in another bowl. Dice the broccoli stems and {9} small and stir them into the dressing with {10}.",
+"s": 0
+},
+{
+"t": "Season the skewers",
+"x": "Cut the tofu into large cubes and add to the florets. Toss gently with {11}, {12}, {13}, {14} and {15}. Thread onto skewers, or leave everything loose.",
+"s": 0
+},
+{
+"t": "Grill",
+"x": "Heat a grill pan or skillet over medium-high. Cook the skewers 8 to 10 minutes, turning them now and then, until the tofu is hot and the broccoli is tender-crisp.",
+"s": 540
+},
+{
+"t": "Serve",
+"x": "Serve the skewers with the chickpea salad.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 690.479,
+"prot": 43.837,
+"fat": 42.051,
+"sfa": 6.022,
+"mufa": 13.309,
+"pufa": 19.51,
+"n3": 2.188,
+"n6": 17.241,
+"chol": 0.0,
+"carb": 44.999,
+"fib": 18.234,
+"sug": 4.425,
+"na": 1921.987,
+"k": 1257.699,
+"ca": 1315.264,
+"fe": 7.806,
+"mg": 186.196,
+"p": 592.19,
+"zn": 4.614,
+"vA": 62.111,
+"vC": 135.748,
+"vD": 0.042,
+"vE": 3.421,
+"vK": 211.653,
+"b1": 0.44,
+"b2": 0.421,
+"b3": 2.29,
+"b6": 1.222,
+"fol": 231.746,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/grilled-tofu-broccoli-skewers-creamy-chickpea-salad/30583",
+"cz": [
+"american"
+]
 }
 ]
