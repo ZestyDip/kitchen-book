@@ -334,6 +334,8 @@ PRICES = {
  "blue_cheese":("crumbled blue cheese","Dairy & eggs","4 oz",113,2.98),
  "radish":("radishes","Produce","1 bunch",200,1.48),
  "poppy_seeds":("poppy seeds","Spices","1.25 oz",35,2.98),
+ "whole_grain_bun":("whole grain buns","Bakery","8 ct",440,3.48),
+ "taco_shell":("hard taco shells","Grains, beans & pasta","12 ct",156,1.98),
  "sweet_chili_sauce":("sweet chili sauce","Oils, vinegar & sauces","12 oz",340,2.48),
  "cabbage_green":("green cabbage","Produce","head (about 2 lb)",900,2.48),
  "lettuce":       ("Boston or romaine lettuce","Produce","1 head",200,2.48),

@@ -75864,5 +75864,597 @@
 "cz": [
 "tex-mex"
 ]
+},
+{
+"id": "mealime-tofu-tacos-avocado-salsa",
+"title": "Vegan Tofu Tacos with Bell Pepper, Lettuce, Avocado and Salsa",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 20,
+"icon": "wrap",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "red bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "medium red onion",
+"q": 0.5,
+"u": "",
+"g": 75,
+"k": "red_onion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "garlic clove",
+"q": 1,
+"u": "",
+"g": 3,
+"k": "garlic",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "extra virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "romaine heart",
+"q": 1,
+"u": "",
+"g": 170,
+"k": "lettuce",
+"f": []
+},
+{
+"n": "avocado",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "avocado",
+"f": []
+},
+{
+"n": "taco seasoning",
+"q": 1.5,
+"u": "tbsp",
+"g": 12,
+"k": "taco_seasoning",
+"f": []
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "hard taco shells",
+"q": 6,
+"u": "",
+"g": 78,
+"k": "taco_shell",
+"f": [
+"grain"
+]
+},
+{
+"n": "salsa",
+"q": 0.25,
+"u": "cup",
+"g": 65,
+"k": "salsa",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Dice {1} and {2} small and mince {3}. Heat {4} in a skillet over medium heat and cook them 4 to 5 minutes, stirring often, until soft.",
+"s": 270
+},
+{
+"t": "Prep the toppings",
+"x": "While they cook, shred {5} and dice {6}.",
+"s": 0
+},
+{
+"t": "Cook the tofu",
+"x": "Crumble the tofu into small pieces into the skillet with {7}, {8} and {9}. Cook 4 to 5 minutes, stirring now and then, until golden brown.",
+"s": 270
+},
+{
+"t": "Serve",
+"x": "Warm {10} in the microwave if you like. Fill with the tofu, {11}, lettuce and avocado.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 676.159,
+"prot": 36.059,
+"fat": 42.309,
+"sfa": 7.629,
+"mufa": 20.051,
+"pufa": 11.947,
+"n3": 1.253,
+"n6": 10.613,
+"chol": 0.0,
+"carb": 47.682,
+"fib": 14.303,
+"sug": 8.438,
+"na": 2148.8,
+"k": 1110.704,
+"ca": 1301.091,
+"fe": 7.467,
+"mg": 177.471,
+"p": 491.192,
+"zn": 3.91,
+"vA": 498.584,
+"vC": 85.91,
+"vD": 0.0,
+"vE": 5.705,
+"vK": 104.725,
+"b1": 0.501,
+"b2": 0.355,
+"b3": 2.836,
+"b6": 0.633,
+"fol": 217.016,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/vegan-tofu-tacos-bell-pepper-lettuce-avocado-salsa/27691",
+"cz": [
+"tex-mex"
+]
+},
+{
+"id": "mealime-mexican-tofu-scramble",
+"title": "Mexican-Style Tofu Scramble with Bell Pepper, Green Onion and Tortillas",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 15,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "red bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "jalape\u00f1o",
+"q": 0.5,
+"u": "",
+"g": 7,
+"k": "chile_fresh",
+"f": []
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "extra virgin olive oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "chili powder",
+"q": 1,
+"u": "tsp",
+"g": 2.7,
+"k": "chili_powder",
+"f": []
+},
+{
+"n": "ground coriander",
+"q": 0.5,
+"u": "tsp",
+"g": 0.9,
+"k": "coriander",
+"f": []
+},
+{
+"n": "salt, for the vegetables",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "salt, for the tofu",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "small flour tortillas",
+"q": 4,
+"u": "",
+"g": 127,
+"k": "flour_tortilla",
+"f": [
+"grain",
+"gluten"
+]
+},
+{
+"n": "hot sauce",
+"q": 1,
+"u": "tsp",
+"g": 5,
+"k": "hot_sauce",
+"f": []
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Prep the vegetables",
+"x": "Dice {1} small and thinly slice {2}. Seed and mince {3}, and wash your hands well afterwards. Mince the leaves of {4}.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Heat {5} in a skillet over medium-high heat. Add the vegetables, half of the cilantro, {6}, {7} and {8}. Cook 2 to 3 minutes, stirring now and then, until soft.",
+"s": 150
+},
+{
+"t": "Cook the tofu",
+"x": "Crumble the tofu into large pieces into the skillet with {9} and {10}. Cook 4 to 5 minutes, stirring now and then, until golden.",
+"s": 270
+},
+{
+"t": "Serve",
+"x": "Warm {11} in another skillet or the microwave if you like. Top the scramble with the rest of the cilantro and serve with the tortillas and {12}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 516.752,
+"prot": 36.082,
+"fat": 24.941,
+"sfa": 4.358,
+"mufa": 8.814,
+"pufa": 9.982,
+"n3": 1.112,
+"n6": 8.836,
+"chol": 0.0,
+"carb": 43.821,
+"fib": 8.48,
+"sug": 6.567,
+"na": 1006.71,
+"k": 766.103,
+"ca": 1278.134,
+"fe": 7.856,
+"mg": 130.816,
+"p": 453.298,
+"zn": 3.405,
+"vA": 161.344,
+"vC": 87.919,
+"vD": 0.0,
+"vE": 2.765,
+"vK": 86.429,
+"b1": 0.644,
+"b2": 0.433,
+"b3": 4.222,
+"b6": 0.453,
+"fol": 154.419,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/mexican-style-tofu-scramble-bell-pepper-green-onion-tortillas/27664",
+"cz": [
+"mexican"
+]
+},
+{
+"id": "mealime-turmeric-tofu-scramble-buns",
+"title": "Open Face Turmeric Tofu Scramble Buns with Tomato and Curry Mayo",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 15,
+"icon": "loaf",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "mayonnaise",
+"q": 3,
+"u": "tbsp",
+"g": 42,
+"k": "mayo",
+"f": [
+"egg"
+]
+},
+{
+"n": "curry powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "curry_powder",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.125,
+"u": "tsp",
+"g": 0.4,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt, for the curry mayo",
+"q": 0.125,
+"u": "tsp",
+"g": 0.75,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the curry mayo",
+"q": 1,
+"u": "pinch",
+"g": 0.1,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "green bell pepper",
+"q": 1,
+"u": "",
+"g": 120,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "small bunch green onions",
+"q": 0.5,
+"u": "",
+"g": 40,
+"k": "scallion",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "tomato",
+"q": 1,
+"u": "",
+"g": 123,
+"k": "tomato",
+"f": []
+},
+{
+"n": "extra virgin olive oil",
+"q": 2,
+"u": "tsp",
+"g": 9,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "turmeric",
+"q": 0.25,
+"u": "tsp",
+"g": 0.75,
+"k": "turmeric",
+"f": []
+},
+{
+"n": "salt, for the tofu",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the tofu",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "whole grain buns or rolls",
+"q": 2,
+"u": "",
+"g": 110,
+"k": "whole_grain_bun",
+"f": [
+"grain",
+"gluten"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Make the curry mayo",
+"x": "Mix {1}, {2}, {3}, {4} and {5} in a small bowl.",
+"s": 0
+},
+{
+"t": "Prep the vegetables",
+"x": "Dice {6} small, and thinly slice {7} and {8}. Keep the tomato separate.",
+"s": 0
+},
+{
+"t": "Cook the vegetables",
+"x": "Heat {9} in a skillet over medium-high heat. Cook the bell pepper and green onions 2 to 3 minutes, stirring now and then, until soft.",
+"s": 150
+},
+{
+"t": "Cook the tofu",
+"x": "Crumble the tofu into the skillet and season with {10}, {11} and {12}. Cook 3 to 4 minutes more, until hot and golden.",
+"s": 210
+},
+{
+"t": "Serve",
+"x": "Split {13} and toast them if you like. Spread with the curry mayo and top with the tomato and the scramble.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 613.646,
+"prot": 36.626,
+"fat": 37.947,
+"sfa": 5.778,
+"mufa": 11.158,
+"pufa": 18.728,
+"n3": 2.134,
+"n6": 16.556,
+"chol": 8.82,
+"carb": 38.993,
+"fib": 10.415,
+"sug": 9.332,
+"na": 860.959,
+"k": 890.652,
+"ca": 1249.783,
+"fe": 7.089,
+"mg": 160.544,
+"p": 484.731,
+"zn": 4.117,
+"vA": 134.517,
+"vC": 89.334,
+"vD": 0.042,
+"vE": 3.153,
+"vK": 93.247,
+"b1": 0.535,
+"b2": 0.369,
+"b3": 4.215,
+"b6": 0.52,
+"fol": 125.204,
+"b12": 0.025
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/open-face-turmeric-tofu-scramble-buns-tomato-curry-mayo/27343",
+"cz": [
+"american"
+]
 }
 ]

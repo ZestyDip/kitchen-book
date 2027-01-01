@@ -2977,6 +2977,13 @@
 "g": 28,
 "usd": 0.98
 },
+"taco_shell": {
+"n": "hard taco shells",
+"a": "Grains, beans & pasta",
+"p": "12 ct",
+"g": 156,
+"usd": 1.98
+},
 "tagliatelle": {
 "n": "tagliatelle or fettuccine",
 "a": "Grains, beans & pasta",
@@ -3274,6 +3281,13 @@
 "p": "1 lb",
 "g": 454,
 "usd": 2.98
+},
+"whole_grain_bun": {
+"n": "whole grain buns",
+"a": "Bakery",
+"p": "8 ct",
+"g": 440,
+"usd": 3.48
 },
 "whole_tomatoes": {
 "n": "whole peeled tomatoes",
