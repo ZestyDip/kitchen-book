@@ -839,6 +839,13 @@
 "g": 454,
 "usd": 8.98
 },
+"coleslaw_mix": {
+"n": "coleslaw mix",
+"a": "Produce",
+"p": "14 oz bag",
+"g": 397,
+"usd": 1.98
+},
 "coriander": {
 "n": "ground coriander",
 "a": "Spices",
@@ -2456,6 +2463,13 @@
 "g": 340,
 "usd": 2.98
 },
+"ranch": {
+"n": "ranch dressing",
+"a": "Oils, vinegar & sauces",
+"p": "16 oz",
+"g": 454,
+"usd": 2.98
+},
 "ras_el_hanout": {
 "n": "ras el hanout",
 "a": "Spices",
@@ -2906,6 +2920,13 @@
 "p": "1 oz",
 "g": 28,
 "usd": 4.98
+},
+"stir_fry_sauce": {
+"n": "stir-fry sauce",
+"a": "Oils, vinegar & sauces",
+"p": "14 oz",
+"g": 397,
+"usd": 2.98
 },
 "stirfry_veg": {
 "n": "frozen stir-fry vegetables",

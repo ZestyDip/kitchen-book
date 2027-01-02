@@ -77398,5 +77398,816 @@
 "cz": [
 "italian"
 ]
+},
+{
+"id": "mealime-spicy-tofu-mexican-corn-salad",
+"title": "Spicy Grilled Tofu with Tomato-Cilantro Salsa and Mexican Corn Salad",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 25,
+"total": 30,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "hot sauce",
+"q": 1.5,
+"u": "tbsp",
+"g": 22,
+"k": "hot_sauce",
+"f": []
+},
+{
+"n": "extra virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "honey",
+"q": 1,
+"u": "tbsp",
+"g": 21,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "garlic powder",
+"q": 1,
+"u": "tsp",
+"g": 3.1,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "ground cumin",
+"q": 0.5,
+"u": "tsp",
+"g": 1,
+"k": "cumin",
+"f": []
+},
+{
+"n": "salt, for the marinade",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the marinade",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "ears of corn",
+"q": 2,
+"u": "",
+"g": 500,
+"k": "corn_ear",
+"f": []
+},
+{
+"n": "lime, zested and juiced",
+"q": 1,
+"u": "",
+"g": 30,
+"k": "lime_juice",
+"f": [
+"liq"
+]
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "shallots",
+"q": 2,
+"u": "",
+"g": 80,
+"k": "shallot",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "chili powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.3,
+"k": "chili_powder",
+"f": []
+},
+{
+"n": "salt, for the lime dressing",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper, for the lime dressing",
+"q": 0.125,
+"u": "tsp",
+"g": 0.25,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "grape tomatoes",
+"q": 1,
+"u": "pint",
+"g": 300,
+"k": "cherry_tomatoes",
+"f": []
+},
+{
+"n": "orange bell pepper",
+"q": 0.5,
+"u": "",
+"g": 60,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "crumbled feta",
+"q": 2,
+"u": "oz",
+"g": 57,
+"k": "feta",
+"f": [
+"dairy"
+]
+},
+{
+"n": "plain Greek yogurt",
+"q": 0.25,
+"u": "cup",
+"g": 60,
+"k": "greek_yogurt",
+"f": [
+"dairy"
+]
+},
+{
+"n": "mayonnaise",
+"q": 1.5,
+"u": "tbsp",
+"g": 21,
+"k": "mayo",
+"f": [
+"egg"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Marinate the tofu",
+"x": "Mix {1}, {2}, {3}, {4}, {5}, {6} and {7} in a medium bowl. Cut each tofu plank in half, then cut each half into 2 triangles. Coat them in the marinade.",
+"s": 0
+},
+{
+"t": "Grill the corn",
+"x": "Husk {8} and snap each ear in half. Heat a grill pan, grill or skillet over medium-high. Cook the corn 4 to 5 minutes, turning now and then, until lightly charred. Let it cool on a plate and keep the pan.",
+"s": 270
+},
+{
+"t": "Make the lime dressing",
+"x": "Put the zest and juice of {9} in a second bowl. Mince the leaves of {10} and mince {11}, and stir them in with {12}, {13} and {14}. Move half of it to a third bowl.",
+"s": 0
+},
+{
+"t": "Grill the tofu",
+"x": "Put the pan back over medium-high heat. Cook the tofu 3 to 4 minutes per side, until charred and hot.",
+"s": 420
+},
+{
+"t": "Make the salsa",
+"x": "While the tofu cooks, quarter {15} and dice {16}. Stir them into one bowl of the dressing.",
+"s": 0
+},
+{
+"t": "Make the corn salad",
+"x": "Coarsely grate the corn off the cob into the other bowl of dressing, catching the juices. Stir in {17}, {18} and {19}.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve the tofu with the corn salad and the salsa.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 673.755,
+"prot": 42.442,
+"fat": 38.468,
+"sfa": 9.485,
+"mufa": 12.086,
+"pufa": 14.227,
+"n3": 1.649,
+"n6": 12.554,
+"chol": 33.675,
+"carb": 52.415,
+"fib": 10.327,
+"sug": 23.77,
+"na": 1571.906,
+"k": 1366.218,
+"ca": 1387.868,
+"fe": 7.166,
+"mg": 165.266,
+"p": 621.425,
+"zn": 4.94,
+"vA": 239.286,
+"vC": 73.174,
+"vD": 0.135,
+"vE": 3.411,
+"vK": 72.643,
+"b1": 0.47,
+"b2": 0.654,
+"b3": 4.003,
+"b6": 0.823,
+"fol": 150.889,
+"b12": 0.719
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/spicy-grilled-tofu-tomato-cilantro-salsa-mexican-corn-salad/26623",
+"cz": [
+"mexican"
+]
+},
+{
+"id": "mealime-sweet-spicy-tofu-pineapple",
+"title": "Sweet and Spicy Tofu Stir-Fry with Pineapple, Bell Pepper and Rice",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 20,
+"total": 35,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "jasmine rice, uncooked",
+"q": 0.5,
+"u": "cup",
+"g": 93,
+"k": "rice_dry",
+"f": [
+"grain"
+]
+},
+{
+"n": "water for the rice",
+"q": 1,
+"u": "cup",
+"g": 240,
+"k": "water",
+"f": [
+"liq"
+]
+},
+{
+"n": "small bunch cilantro",
+"q": 0.5,
+"u": "",
+"g": 20,
+"k": "cilantro",
+"f": []
+},
+{
+"n": "stir-fry sauce",
+"q": 0.5,
+"u": "cup",
+"g": 140,
+"k": "stir_fry_sauce",
+"f": [
+"gluten",
+"fodmap"
+]
+},
+{
+"n": "hot sauce",
+"q": 1.5,
+"u": "tbsp",
+"g": 22,
+"k": "hot_sauce",
+"f": []
+},
+{
+"n": "honey",
+"q": 2,
+"u": "tsp",
+"g": 14,
+"k": "honey",
+"f": [
+"honey",
+"fodmap"
+]
+},
+{
+"n": "small pineapple",
+"q": 0.5,
+"u": "",
+"g": 225,
+"k": "pineapple",
+"f": []
+},
+{
+"n": "red bell peppers",
+"q": 2,
+"u": "",
+"g": 240,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "toasted sesame oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work.",
+"s": 0
+},
+{
+"t": "Start the rice",
+"x": "Rinse {1} and drain. Bring it to a boil with {2} in a small saucepan over high heat. Stir, cover, and cook on low 15 to 18 minutes, until the liquid is absorbed. Let it stand off the heat, covered, for 5 minutes.",
+"s": 1020
+},
+{
+"t": "Make the sauce",
+"x": "Mince the leaves of {3}. Mix half of them with {4}, {5} and {6}.",
+"s": 0
+},
+{
+"t": "Prep the pineapple and peppers",
+"x": "Peel, core and dice {7}. Halve {8} crosswise and slice into thin strips.",
+"s": 0
+},
+{
+"t": "Stir-fry",
+"x": "Heat {9} in a skillet over medium-high heat. Cook the pineapple and bell peppers 2 to 3 minutes, stirring now and then, until the peppers start to soften.",
+"s": 150
+},
+{
+"t": "Add the tofu",
+"x": "Crumble in the tofu and cook about 2 minutes, until hot.",
+"s": 120
+},
+{
+"t": "Add the sauce",
+"x": "Stir in the sauce and cook 1 to 2 minutes, until slightly thicker. Take it off the heat and cover to keep warm.",
+"s": 90
+},
+{
+"t": "Serve",
+"x": "Serve over the rice with the rest of the cilantro on top.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 683.877,
+"prot": 36.555,
+"fat": 23.186,
+"sfa": 3.356,
+"mufa": 6.277,
+"pufa": 11.754,
+"n3": 1.093,
+"n6": 10.589,
+"chol": 0.0,
+"carb": 89.724,
+"fib": 9.216,
+"sug": 38.545,
+"na": 1740.57,
+"k": 990.64,
+"ca": 1213.765,
+"fe": 8.116,
+"mg": 154.345,
+"p": 450.855,
+"zn": 3.883,
+"vA": 232.075,
+"vC": 211.37,
+"vD": 0.0,
+"vE": 2.512,
+"vK": 43.619,
+"b1": 0.706,
+"b2": 0.394,
+"b3": 5.073,
+"b6": 0.762,
+"fol": 242.815,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/sweet-n-spicy-tofu-stir-fry-pineapple-bell-pepper-rice/26407",
+"cz": [
+"chinese"
+]
+},
+{
+"id": "mealime-chili-tofu-skewers-ranch-slaw",
+"title": "Grilled Chili Tofu Skewers with Ranch Cabbage, Apple and Cucumber Slaw",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 15,
+"total": 20,
+"icon": "skillet",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "extra virgin olive oil",
+"q": 1,
+"u": "tbsp",
+"g": 13.5,
+"k": "olive_oil",
+"f": [
+"liq"
+]
+},
+{
+"n": "chili powder",
+"q": 2,
+"u": "tsp",
+"g": 5.4,
+"k": "chili_powder",
+"f": []
+},
+{
+"n": "garlic powder",
+"q": 0.5,
+"u": "tsp",
+"g": 1.5,
+"k": "garlic_powder",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "salt",
+"q": 0.5,
+"u": "tsp",
+"g": 3,
+"k": "salt",
+"f": []
+},
+{
+"n": "English cucumber",
+"q": 0.5,
+"u": "",
+"g": 150,
+"k": "cucumber",
+"f": []
+},
+{
+"n": "Granny Smith apple",
+"q": 1,
+"u": "",
+"g": 180,
+"k": "apple",
+"f": [
+"fodmap"
+]
+},
+{
+"n": "avocado",
+"q": 1,
+"u": "",
+"g": 150,
+"k": "avocado",
+"f": []
+},
+{
+"n": "shredded cabbage (coleslaw mix)",
+"q": 7,
+"u": "oz",
+"g": 198,
+"k": "coleslaw_mix",
+"f": []
+},
+{
+"n": "ranch dressing",
+"q": 3,
+"u": "tbsp",
+"g": 45,
+"k": "ranch",
+"f": [
+"dairy"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. If you are using wooden skewers, soak 4 to 6 of them in water.",
+"s": 0
+},
+{
+"t": "Season the tofu",
+"x": "Cut the tofu into large cubes and coat with {1}, {2}, {3} and {4}. Thread onto skewers, or leave it loose.",
+"s": 0
+},
+{
+"t": "Grill the tofu",
+"x": "Heat a grill pan, grill or skillet over medium-high. Cook the tofu 8 to 10 minutes, turning now and then, until golden brown.",
+"s": 540
+},
+{
+"t": "Make the slaw",
+"x": "While the tofu cooks, dice {5}, {6} and {7}. Stir them together with {8} and {9}.",
+"s": 0
+},
+{
+"t": "Serve",
+"x": "Serve the tofu with the slaw.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 601.246,
+"prot": 32.86,
+"fat": 43.717,
+"sfa": 6.296,
+"mufa": 18.961,
+"pufa": 15.883,
+"n3": 1.81,
+"n6": 13.931,
+"chol": 5.85,
+"carb": 31.282,
+"fib": 11.511,
+"sug": 16.594,
+"na": 2078.914,
+"k": 889.935,
+"ca": 1271.44,
+"fe": 6.303,
+"mg": 137.82,
+"p": 433.685,
+"zn": 3.318,
+"vA": 153.291,
+"vC": 39.503,
+"vD": 0.022,
+"vE": 5.631,
+"vK": 119.827,
+"b1": 0.401,
+"b2": 0.309,
+"b3": 1.612,
+"b6": 0.479,
+"fol": 96.428,
+"b12": 0.022
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/grilled-chili-tofu-skewers-ranch-cabbage-apple-cucumber-slaw/26353",
+"cz": [
+"american"
+]
+},
+{
+"id": "mealime-orange-hoisin-tofu",
+"title": "Sheet Pan Orange-Hoisin Tofu with Broccoli, Bell Pepper and Sesame",
+"cat": "entrees",
+"serves": 2,
+"yu": "servings",
+"active": 10,
+"total": 25,
+"icon": "bake",
+"src": "Mealime",
+"page": null,
+"med": true,
+"tags": [],
+"ing": [
+{
+"n": "extra-firm tofu",
+"q": 1,
+"u": "package (12 oz)",
+"g": 340,
+"k": "tofu",
+"f": [
+"legume"
+]
+},
+{
+"n": "yellow bell peppers",
+"q": 2,
+"u": "",
+"g": 240,
+"k": "bell_pepper",
+"f": []
+},
+{
+"n": "broccoli florets",
+"q": 9,
+"u": "oz",
+"g": 255,
+"k": "broccoli",
+"f": []
+},
+{
+"n": "toasted sesame oil, for the vegetables",
+"q": 1.5,
+"u": "tbsp",
+"g": 20.4,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "salt",
+"q": 0.25,
+"u": "tsp",
+"g": 1.5,
+"k": "salt",
+"f": []
+},
+{
+"n": "black pepper",
+"q": 0.25,
+"u": "tsp",
+"g": 0.5,
+"k": "black_pepper",
+"f": []
+},
+{
+"n": "orange, juiced",
+"q": 1,
+"u": "",
+"g": 85,
+"k": "orange",
+"f": []
+},
+{
+"n": "hoisin sauce",
+"q": 0.333,
+"u": "cup",
+"g": 85,
+"k": "hoisin",
+"f": [
+"legume",
+"gluten"
+]
+},
+{
+"n": "toasted sesame oil, for the sauce",
+"q": 1,
+"u": "tbsp",
+"g": 13.6,
+"k": "sesame_oil",
+"f": [
+"sesame",
+"liq"
+]
+},
+{
+"n": "sesame seeds",
+"q": 1,
+"u": "tbsp",
+"g": 9,
+"k": "sesame_seeds",
+"f": [
+"sesame"
+]
+}
+],
+"steps": [
+{
+"t": "Press the tofu",
+"x": "Cut {0} in half the long way, wrap it in clean towels on a baking sheet, and set a cutting board with something heavy on top while you work. Preheat the oven to 450\u00b0F.",
+"s": 0
+},
+{
+"t": "Roast the vegetables",
+"x": "Slice {1} into 1/2-inch strips. Toss on another baking sheet with {2}, {3}, {4} and {5} and spread out. Roast 10 to 12 minutes, until starting to soften. The oven doesn't have to be fully heated when they go in.",
+"s": 660
+},
+{
+"t": "Sauce the tofu",
+"x": "While the vegetables roast, mix the juice of {6} with {7} and {8} in a medium bowl. Dice the tofu and stir it in.",
+"s": 0
+},
+{
+"t": "Finish baking",
+"x": "Stir the tofu and all of the sauce into the vegetables and spread out. Bake 7 to 8 minutes more, until the vegetables are tender and the tofu is hot.",
+"s": 450
+},
+{
+"t": "Serve",
+"x": "Sprinkle with {9}.",
+"s": 0
+}
+],
+"notes": "",
+"nut": {
+"kcal": 615.517,
+"prot": 36.83,
+"fat": 36.362,
+"sfa": 5.212,
+"mufa": 11.256,
+"pufa": 17.273,
+"n3": 1.164,
+"n6": 16.058,
+"chol": 1.275,
+"carb": 45.397,
+"fib": 12.549,
+"sug": 23.84,
+"na": 1048.28,
+"k": 1210.942,
+"ca": 1305.188,
+"fe": 7.188,
+"mg": 170.455,
+"p": 489.15,
+"zn": 4.063,
+"vA": 232.668,
+"vC": 290.45,
+"vD": 0.0,
+"vE": 3.363,
+"vK": 142.435,
+"b1": 0.495,
+"b2": 0.553,
+"b3": 3.496,
+"b6": 0.818,
+"fol": 211.757,
+"b12": 0.0
+},
+"photo": null,
+"url": "https://www.mealime.com/recipes/sheet-pan-orange-hoisin-tofu-broccoli-bell-pepper-sesame/26290",
+"cz": [
+"chinese"
+]
 }
 ]
